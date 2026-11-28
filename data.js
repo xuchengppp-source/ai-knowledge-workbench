@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
- "generatedAt": "2026-11-28",
- "generatedTime": "2026-11-28 23:24",
+ "generatedAt": "2026-11-29",
+ "generatedTime": "2026-11-29 00:06",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 81,
- "weeklyChanges": 680,
+ "weeklyPages": 75,
+ "weeklyChanges": 654,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-11-28｜AI知识增量整理.md",
  "topics": [
@@ -25184,18 +25184,18 @@ window.OBSIDIAN_DATA = {
     "assignee": "伊森"
    },
    {
-    "id": "KP-194",
-    "title": "隔离应用口述拆字段改用 MiniMax 并复跑失败典型用例",
-    "status": "todo",
-    "priority": "high",
-    "assignee": "伊森"
-   },
-   {
     "id": "KP-193",
     "title": "己未ADP关键判断模型兜底覆盖扩展",
     "status": "in_progress",
     "priority": "high",
     "assignee": "Codex"
+   },
+   {
+    "id": "KP-194",
+    "title": "隔离应用口述拆字段改用 MiniMax 并复跑失败典型用例",
+    "status": "todo",
+    "priority": "high",
+    "assignee": "伊森"
    },
    {
     "id": "KP-191",
@@ -25213,7 +25213,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 160,
-  "fetchedAt": "2026年11月28日 23:24"
+  "fetchedAt": "2026年11月29日 00:07"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -26038,66 +26038,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "原始资料 / 养料",
    "wordCount": 2543,
    "desc": "- 场景：中关村女性成长专委会、北大承长读书会、进化家联合主办「IP打造+AI增速」第 2 期，2026-09-03 20:00，黄有璨主讲。"
-  },
-  {
-   "path": "70_知识流水线/每日学习整理/2026-11-27｜AI知识增量整理.md",
-   "title": "2026-11-27｜AI知识增量整理",
-   "updated": "2026-11-27",
-   "updatedTime": "2026-11-27 23:02",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 4237,
-   "desc": "- 日期：2026-11-27（周五）"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-11-27｜澎湃政务（中国信通院）｜AI-1127-25｜智能体Harness工程能力标准与评估.md",
-   "title": "智能体 Harness 工程能力标准：四维能力清单与评估流程（11-26 团体标准立项，7-29 已发布并启动首批评估）",
-   "updated": "2026-11-27",
-   "updatedTime": "2026-11-27 13:59",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 5149,
-   "desc": "收录理由成立：这是目前唯一一份把 Harness 从「各家自建的做法」写成可对照、可评估的工程能力清单的官方文件，且四维划分与自建 Harness（DSH／AI Office Ru"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-11-26｜腾讯云开发者社区｜AI-1126-18｜企业Agent从自动化到可审计的业务执行体.md",
-   "title": "企业 Agent 从自动化到可审计的业务执行体",
-   "updated": "2026-11-27",
-   "updatedTime": "2026-11-27 11:26",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 2283,
-   "desc": "腾讯云开发者社区页面显示为原创文章，发布时间为 2026-11-25，作者显示名为“用户12339161”。原文页面可读。本文保留来源链接和结构化摘要，不复制整篇网页正文。"
-  },
-  {
-   "path": "40_专题知识库/企业AI与智能体商业化/02_企业AI架构与知识资产/企业Agent可信执行控制面：三级授权操作留痕与业务语义层.md",
-   "title": "企业Agent可信执行控制面：三级授权、操作留痕与业务语义层",
-   "updated": "2026-11-27",
-   "updatedTime": "2026-11-27 11:26",
-   "topic": "enterprise",
-   "topicName": "企业AI与智能体商业化",
-   "wordCount": 3501,
-   "desc": "上级：40专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题"
-  },
-  {
-   "path": "40_专题知识库/AI Agent工程知识/03_生产级工程与架构/生产级Agent六大治理模块与工程骨架.md",
-   "title": "生产级Agent六大治理模块与工程骨架",
-   "updated": "2026-11-27",
-   "updatedTime": "2026-11-27 11:25",
-   "topic": "agent",
-   "topicName": "AI Agent工程知识",
-   "wordCount": 4200,
-   "desc": "生产级 Agent 的六个治理模块分别回答：调哪个、怎么调、调得怎样、谁能调、如何持续调好，以及工具调用格式如何稳定表达。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-11-27｜齐鲁网财经（华泰研报）｜AI-1127-07｜百融硅基客服岗位化交付与RaaS计费.md",
-   "title": "百融硅基客服：以「一个企业的一个岗位」为单位交付，按有效通话与工单计价",
-   "updated": "2026-11-27",
-   "updatedTime": "2026-11-27 11:15",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 9535,
-   "desc": "这个判断抓住了这篇稿子真正的方法论内核，也是本文的阅读主线："
   }
  ]
 };
