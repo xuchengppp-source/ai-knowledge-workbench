@@ -1,6 +1,6 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-11-28",
- "generatedTime": "2026-11-28 23:02",
+ "generatedTime": "2026-11-28 23:24",
  "rootTitle": "徐总的知识库",
  "weeklyPages": 81,
  "weeklyChanges": 680,
@@ -4052,7 +4052,7 @@ window.OBSIDIAN_DATA = {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未ADP试点搭建记录.md",
    "title": "己未ADP试点搭建记录",
    "updated": "2026-11-28",
-   "updatedTime": "2026-11-28 16:30",
+   "updatedTime": "2026-11-28 23:11",
    "topic": "enterprise",
    "links": [
     "40_专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题",
@@ -4073,7 +4073,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/企业AI与智能体商业化/企业AI专题索引.md"
    ],
    "desc": "上级：40专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题、40专题知识库/企业AI与智能体商业化/04项目与客户落地/己未文化资料速查入口",
-   "wordCount": 187798
+   "wordCount": 189342
   },
   {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未ADP试点运行契约与验收口径.md",
@@ -25213,7 +25213,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 160,
-  "fetchedAt": "2026年11月28日 23:02"
+  "fetchedAt": "2026年11月28日 23:24"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -25290,6 +25290,16 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未ADP试点搭建记录.md",
+   "title": "己未ADP试点搭建记录",
+   "updated": "2026-11-28",
+   "updatedTime": "2026-11-28 23:11",
+   "topic": "enterprise",
+   "topicName": "企业AI与智能体商业化",
+   "wordCount": 189342,
+   "desc": "上级：40专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题、40专题知识库/企业AI与智能体商业化/04项目与客户落地/己未文化资料速查入口"
+  },
+  {
    "path": "70_知识流水线/每日学习整理/2026-11-28｜AI知识增量整理.md",
    "title": "2026-11-28｜AI知识增量整理",
    "updated": "2026-11-28",
@@ -25328,16 +25338,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "知识流水线",
    "wordCount": 9064,
    "desc": "上级：70知识流水线/知识流水线V3导航、00入口与导航/知识库V3逻辑导航"
-  },
-  {
-   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未ADP试点搭建记录.md",
-   "title": "己未ADP试点搭建记录",
-   "updated": "2026-11-28",
-   "updatedTime": "2026-11-28 16:30",
-   "topic": "enterprise",
-   "topicName": "企业AI与智能体商业化",
-   "wordCount": 187798,
-   "desc": "上级：40专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题、40专题知识库/企业AI与智能体商业化/04项目与客户落地/己未文化资料速查入口"
   },
   {
    "path": "40_专题知识库/企业AI与智能体商业化/05_行业案例与外部证据/五粮液H321营销AI采购公告拆解：一年期八项服务怎么交付.md",
