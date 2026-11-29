@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
- "generatedAt": "2026-11-29",
- "generatedTime": "2026-11-29 23:04",
+ "generatedAt": "2026-11-30",
+ "generatedTime": "2026-11-30 00:09",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 168,
- "weeklyChanges": 1221,
+ "weeklyPages": 99,
+ "weeklyChanges": 1126,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-11-29｜AI知识增量整理.md",
  "topics": [
@@ -25786,7 +25786,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 160,
-  "fetchedAt": "2026年11月29日 23:04"
+  "fetchedAt": "2026年11月30日 00:09"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -26851,216 +26851,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "任务面板与知识库",
    "wordCount": 2769,
    "desc": "上级：90系统与协作/任务面板与知识库/00总入口、全局记忆/智能体启动与身份连续性统一合同"
-  },
-  {
-   "path": "70_知识流水线/每日学习整理/2026-11-28｜AI知识增量整理.md",
-   "title": "2026-11-28｜AI知识增量整理",
-   "updated": "2026-11-28",
-   "updatedTime": "2026-11-28 23:02",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 5305,
-   "desc": "1. 黄有璨给出「老板 AI 化」的可验收完成判据——产出能力不再受限于老板能管多少人、能盯多少事、能投多少时间，即「人数」和「老板时间」两根绳同时剪断；只剪一根或只是效率 +20"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-11-28｜抖音分享｜4天完成一家企业AI部署客户成了合伙人：制造业AI工作台报价画图排产实战（菲戈传输）.md",
-   "title": "4天完成一家企业AI部署客户成了合伙人：制造业AI工作台报价画图排产实战（菲戈传输）",
-   "updated": "2026-11-28",
-   "updatedTime": "2026-11-28 20:22",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 5992,
-   "desc": "- 来源：抖音分享，作者「菲戈传输」（播放页显示粉丝 1.1 万、获赞 6.1 万）；视频 ID 7713137290227086847。"
-  },
-  {
-   "path": "40_专题知识库/企业AI与智能体商业化/05_行业案例与外部证据/五粮液H321营销AI采购公告拆解：一年期八项服务怎么交付.md",
-   "title": "五粮液H321营销AI采购：交付全过程与技术栈拆解",
-   "updated": "2026-11-28",
-   "updatedTime": "2026-11-28 16:21",
-   "topic": "enterprise",
-   "topicName": "企业AI与智能体商业化",
-   "wordCount": 3492,
-   "desc": "这份标不是\"买一套系统\"，而是把一条营销流水线拆成 8 个能力模块外包一年：数据资产 → 洞察 → 策略 → 内容 → 分发 → 监测 → 复盘 → 迭代。技术上是 Octo 承载"
-  },
-  {
-   "path": "50_资产库/AI工具与自动化资产/README.md",
-   "title": "50_资产库/AI工具与自动化资产",
-   "updated": "2026-11-28",
-   "updatedTime": "2026-11-28 13:19",
-   "topic": "aitools",
-   "topicName": "AI 工具操作手册",
-   "wordCount": 692,
-   "desc": "- 2026-11-28-Obsidian官方Agent连接器技能包 — Obsidian 官方 7 项 Agent Skills；Mac Codex 已安装并启用 v1.2.0，"
-  },
-  {
-   "path": "50_资产库/AI工具与自动化资产/2026-11-28-Obsidian官方Agent连接器技能包.md",
-   "title": "Obsidian 官方 Agent 连接器与技能包",
-   "updated": "2026-11-28",
-   "updatedTime": "2026-11-28 13:19",
-   "topic": "aitools",
-   "topicName": "AI 工具操作手册",
-   "wordCount": 1466,
-   "desc": "这是 Obsidian 官方发布的 Agent Skills / Connector 包，教 Agent 按 Obsidian 的开放文件格式和 CLI 操作本地知识库。它不是 O"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-11-28｜CSDN（weixin_29051149）｜腾讯Agent Suite办公智能体套件落地复盘.md",
-   "title": "腾讯 Agent Suite 办公智能体套件落地复盘（CSDN）——通用实施经验可用，产品事实需纠偏",
-   "updated": "2026-11-28",
-   "updatedTime": "2026-11-28 12:46",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 9718,
-   "desc": "按「内容丰富即收录」处理。收录价值集中在第 4、5 节：接入前三个问题、Agent 定义四要素、评测维度表（意图识别准确率 ≥90%、工具调用成功率 ≥95%、异常兜底不许静默失败"
-  },
-  {
-   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未ADP改造项目结构.md",
-   "title": "己未ADP改造项目结构说明",
-   "updated": "2026-11-28",
-   "updatedTime": "2026-11-28 10:57",
-   "topic": "enterprise",
-   "topicName": "企业AI与智能体商业化",
-   "wordCount": 1352,
-   "desc": "登记日期：2026-11-28"
-  },
-  {
-   "path": "70_知识流水线/AI知识系统：从原始资料到可调用知识与反馈循环.md",
-   "title": "AI知识系统：从原始资料到可调用知识与反馈循环",
-   "updated": "2026-11-28",
-   "updatedTime": "2026-11-28 10:30",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 2504,
-   "desc": "真正的 AI 知识系统不是高级收藏夹，而是一条可循环的生产链："
-  },
-  {
-   "path": "70_知识流水线/Obsidian知识底座治理与知识自主生长方案.md",
-   "title": "Obsidian知识底座治理与知识自主生长方案",
-   "updated": "2026-11-28",
-   "updatedTime": "2026-11-28 10:30",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 6968,
-   "desc": "上级：70知识流水线/知识流水线、徐总的知识库"
-  },
-  {
-   "path": "70_知识流水线/知识流水线V3导航.md",
-   "title": "知识流水线V3导航",
-   "updated": "2026-11-28",
-   "updatedTime": "2026-11-28 10:30",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 1143,
-   "desc": "上级：00入口与导航/知识库V3逻辑导航、70知识流水线/知识流水线"
-  },
-  {
-   "path": "70_知识流水线/D_输出成果.md",
-   "title": "D_输出成果",
-   "updated": "2026-11-28",
-   "updatedTime": "2026-11-28 10:29",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 525,
-   "desc": "上级：70知识流水线/知识流水线"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-11-28｜机器最前线｜AI-1126-08｜36氪从招股书算企业 AI 账：年消费超 10 万美元客户 20→11900 家，但组织权责不改仍难把工作交给 AI.md",
-   "title": "36氪从招股书算企业 AI 账：年消费超 10 万美元客户 20→11900 家，但组织权责不改仍难把工作交给 AI",
-   "updated": "2026-11-28",
-   "updatedTime": "2026-11-28 09:58",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 5203,
-   "desc": "AI进厂，先革企业的命"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-11-28｜腾讯新闻｜AI-1126-32｜8090 创始人自述：Agent 工作流扩张、Token 支出增加，利润率较前一日低约 1%.md",
-   "title": "8090 创始人自述：Agent 工作流扩张、Token 支出增加，利润率较前一日低约 1%",
-   "updated": "2026-11-28",
-   "updatedTime": "2026-11-28 09:58",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 5062,
-   "desc": "2026年11月，美国中期选举尘埃落定，美股AI板块的剧烈震荡与信贷市场的信用利差走阔，正在把华尔街拉入一场关于“AI投资周期持久性”的深度拷问。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-11-28｜艾瑞网｜AI-1127-29｜AI 客服六项验收建议：按有效工单计完成率，按有效解决量核算单件成本.md",
-   "title": "AI 客服六项验收建议：按有效工单计完成率，按有效解决量核算单件成本",
-   "updated": "2026-11-28",
-   "updatedTime": "2026-11-28 09:58",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 7494,
-   "desc": "导语："
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-11-28｜工人日报·中工网｜AI-1126-27｜AI 面试官上岗的边界共识：初筛可交给 AI、终面回归真人，必须保留人工复核与申诉通道.md",
-   "title": "AI 面试官上岗的边界共识：初筛可交给 AI、终面回归真人，必须保留人工复核与申诉通道",
-   "updated": "2026-11-28",
-   "updatedTime": "2026-11-28 09:58",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 3239,
-   "desc": "原标题：AI面试官上岗，需兼顾效率与公平"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-11-28｜新眸｜AI-1127-11｜BOSS直聘把 AI 用于闭环招聘服务，披露进展仍缺分项收入和计费细节.md",
-   "title": "BOSS直聘把 AI 用于闭环招聘服务，披露进展仍缺分项收入和计费细节",
-   "updated": "2026-11-28",
-   "updatedTime": "2026-11-28 09:58",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 5376,
-   "desc": "AI时代，招聘平台的生意变大了吗？"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-11-28｜腾讯云 CloudBase 官方｜AI-1126-49｜CloudBase MCP v2.37.x 加入破坏性操作 fail-closed 确认与托管路径限制.md",
-   "title": "CloudBase MCP v2.37.x 加入破坏性操作 fail-closed 确认与托管路径限制",
-   "updated": "2026-11-28",
-   "updatedTime": "2026-11-28 09:58",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 5689,
-   "desc": "AI 写代码，CloudBase 管后端。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-11-28｜白鲸出海 张凯然｜AI-1127-36｜Fluently 用产品演示内容获客，以标记链接评估转化.md",
-   "title": "Fluently 用产品演示内容获客，以标记链接评估转化",
-   "updated": "2026-11-28",
-   "updatedTime": "2026-11-28 09:58",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 4299,
-   "desc": "千万美元ARR的成就，又有AI语言学习App达成？"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-11-28｜Unite.AI｜AI-1125-12｜Google 把智能体治理写进入口：Workspace Agent 须走 MCP 与专用 OAuth、敏感动作人工确认，.md",
-   "title": "Google 把智能体治理写进入口：Workspace Agent 须走 MCP 与专用 OAuth、敏感动作人工确认，2027-02-01 起技术强制",
-   "updated": "2026-11-28",
-   "updatedTime": "2026-11-28 09:58",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 6260,
-   "desc": "AI Models & Platforms"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-11-28｜21世纪经济报道｜AI-1126-19｜OPC 商业化拐点：社区半年 95→618 个、存活率不足 10%，投资人现场追问“卖给谁、为何付费、如何扩大”.md",
-   "title": "OPC 商业化拐点：社区半年 95→618 个、存活率不足 10%，投资人现场追问“卖给谁、为何付费、如何扩大”",
-   "updated": "2026-11-28",
-   "updatedTime": "2026-11-28 09:58",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 6828,
-   "desc": "2026年11月19日至20日，“2026数智化增长与AI新商业领袖峰会”在杭州阿里巴巴西溪园区成功举办。峰会以“AI+·融合·全域增长”为主题，汇聚线下各行各业精英，现场展位直播"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-11-28｜澎湃新闻｜AI-1126-31｜Orb 80 家 AI Agent 公司样本中，结果计费占 3.8%；混合计价仍是主流.md",
-   "title": "Orb 80 家 AI Agent 公司样本中，结果计费占 3.8%；混合计价仍是主流",
-   "updated": "2026-11-28",
-   "updatedTime": "2026-11-28 09:58",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 10063,
-   "desc": "大模型收费，不会一直按词元算钱"
   }
  ]
 };
