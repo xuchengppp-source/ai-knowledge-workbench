@@ -1,6 +1,6 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-11-29",
- "generatedTime": "2026-11-29 10:07",
+ "generatedTime": "2026-11-29 11:37",
  "rootTitle": "徐总的知识库",
  "weeklyPages": 76,
  "weeklyChanges": 662,
@@ -7076,8 +7076,8 @@ window.OBSIDIAN_DATA = {
   {
    "path": "70_知识流水线/00_采集与发现.md",
    "title": "采集与发现",
-   "updated": "2026-11-28",
-   "updatedTime": "2026-11-28 16:58",
+   "updated": "2026-11-29",
+   "updatedTime": "2026-11-29 11:37",
    "topic": "pipeline",
    "links": [
     "70_知识流水线/知识流水线V3导航",
@@ -7114,7 +7114,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/已整理｜2026-11-25｜用户提供｜FDE乙方商业链条与缺口驱动采集方向：教育认知商务竞争到工程交付.md"
    ],
    "desc": "上级：70知识流水线/知识流水线V3导航、00入口与导航/知识库V3逻辑导航",
-   "wordCount": 9064
+   "wordCount": 9532
   },
   {
    "path": "70_知识流水线/01_选题缺口台账.md",
@@ -25242,7 +25242,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 160,
-  "fetchedAt": "2026年11月29日 10:07"
+  "fetchedAt": "2026年11月29日 11:37"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -25319,6 +25319,16 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "70_知识流水线/00_采集与发现.md",
+   "title": "采集与发现",
+   "updated": "2026-11-29",
+   "updatedTime": "2026-11-29 11:37",
+   "topic": "pipeline",
+   "topicName": "知识流水线",
+   "wordCount": 9532,
+   "desc": "上级：70知识流水线/知识流水线V3导航、00入口与导航/知识库V3逻辑导航"
+  },
+  {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未ADP试点搭建记录.md",
    "title": "己未ADP试点搭建记录",
    "updated": "2026-11-29",
@@ -25367,16 +25377,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "原始资料 / 养料",
    "wordCount": 5992,
    "desc": "- 来源：抖音分享，作者「菲戈传输」（播放页显示粉丝 1.1 万、获赞 6.1 万）；视频 ID 7713137290227086847。"
-  },
-  {
-   "path": "70_知识流水线/00_采集与发现.md",
-   "title": "采集与发现",
-   "updated": "2026-11-28",
-   "updatedTime": "2026-11-28 16:58",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 9064,
-   "desc": "上级：70知识流水线/知识流水线V3导航、00入口与导航/知识库V3逻辑导航"
   },
   {
    "path": "40_专题知识库/企业AI与智能体商业化/05_行业案例与外部证据/五粮液H321营销AI采购公告拆解：一年期八项服务怎么交付.md",
