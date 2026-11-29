@@ -111,19 +111,22 @@ def save_state(state):
 
 
 def build_message(items, total_pending, now):
-    lines = [f"【候选未上屏 · {len(items)} 条】{now.strftime('%m-%d %H:%M')}", ""]
+    lines = [f"【伊森初判 P1/P2 · 未上屏 {len(items)} 条】{now.strftime('%m-%d %H:%M')}", ""]
     for x in items:
-        lines.append(f"{x['cid']} {x['title']}")
+        tag = x.get("priority") or ""
+        head = (tag + " " if tag else "") + f"{x['cid']} {x['title']}"
+        lines.append(head)
         meta = "｜".join([p for p in [x.get("publisher", ""), x.get("date", "")] if p])
         if meta:
             lines.append(meta)
-        if x.get("reason"):
-            lines.append(f"未上屏理由：{x['reason']}")
+        note = x.get("myRatingNote") or x.get("reason") or ""
+        if note:
+            lines.append(f"判定：{note}")
         if x.get("url"):
             lines.append(x["url"])
         lines.append("")
     if total_pending > len(items):
-        lines.append(f"另有 {total_pending - len(items)} 条候选，见工作台左侧「采集发现」。")
+        lines.append(f"另有 {total_pending - len(items)} 条待看，见工作台左侧「采集发现」。")
     lines.append("要入库直接回编号，如「录入 " + items[0]["cid"] + "」。")
     lines.append(SITE)
     return "\n".join(lines)
@@ -153,7 +156,10 @@ def main():
     for x in items:
         if x.get("displayId") or x.get("archived"):
             continue
-        if x.get("decision") != "candidate":
+        # 徐总 2026-11-29：定级权收回伊森，公众号条目走 priority 而不是 decision。
+        # 推 P1/P2（伊森初判），也兼容旧的 candidate 判定。
+        pri = x.get("priority") or ""
+        if pri not in ("P1", "P2") and x.get("decision") != "candidate":
             continue
         cid = x.get("cid")
         if not cid or cid in done:

@@ -108,12 +108,28 @@ function cidOf(url) {
 }
 
 // 3) 合并全部来源池（跨轮去重）
-// Codex 的判定回写文件（公众号待评清单的答案）：键为 cid
+// Codex 的判定回写文件（历史遗留，仅作参考展示）：键为 cid
 const DECISIONS_FILE = path.join(DATA_DIR, 'codex-review-decisions.json');
 let codexDecisions = {};
 try {
   if (fs.existsSync(DECISIONS_FILE)) codexDecisions = JSON.parse(fs.readFileSync(DECISIONS_FILE, 'utf-8')) || {};
 } catch (e) { codexDecisions = {}; }
+
+// 伊森初判定级（徐总 2026-11-29 拍板：定级权收回给伊森，不再等 Codex）
+// 键为 cid，值形如 {"priority":"P1|P2|P3","note":"一句理由","ratedAt":"2026-11-29"}
+// 只做初判、不淘汰：P3 也保留在清单里，只是不占首页与提醒。
+const RATINGS_FILE = path.join(DATA_DIR, 'ethan-ratings.json');
+let ethanRatings = {};
+try {
+  if (fs.existsSync(RATINGS_FILE)) ethanRatings = JSON.parse(fs.readFileSync(RATINGS_FILE, 'utf-8')) || {};
+} catch (e) { ethanRatings = {}; }
+function ratingOf(cid) {
+  if (!cid) return null;
+  const table = (ethanRatings && ethanRatings.items) || ethanRatings || {};
+  const r = table[cid];
+  if (!r || !/^P[123]$/.test(String(r.priority || ''))) return null;
+  return r;
+}
 
 const poolDir = path.join(DATA_DIR, 'source-pools');
 const files = fs.existsSync(poolDir)
@@ -138,8 +154,8 @@ function tierOf(channel) {
 function rankOf(priority, hasFeed, decision, tier) {
   if (PRIORITY_RANK[priority]) return PRIORITY_RANK[priority];
   if (hasFeed) return 4;
-  // 徐总 2026-11-26 明确：公众号星标的文章由伊森全量梳理出来即可，谁候选、谁上屏交给 Codex 评。
-  // 因此公众号来源一律 rank 5（默认可见），不再因历史 background/excluded 判定被藏起来。
+  // 徐总 2026-11-29 拍板：定级权收回给伊森做初判，不再等 Codex。
+  // 公众号文章哪怕判 P3 也全部可见（只排序靠后），不再隐藏或淘汰。
   if (tier === 'wechat') return 5;
   if (decision === 'candidate') return 5;
   return 9; // 扩展渠道的背景 / 排除：默认隐藏，只在「全部」里看
@@ -157,6 +173,11 @@ for (const f of files) {
     if (seen.has(key)) { dupMerged++; continue; }
     if (s.dedup === 'duplicate' || s.decision === 'duplicate') continue;
     const card = feedByUrl[normUrl(s.canonicalUrl)] || feedByTitle[normTitle(s.title)] || null;
+    const cid = cidOf(normUrl(s.canonicalUrl) || ('T:' + normTitle(s.title)));
+    const rating = ratingOf(cid);
+    // 定级来源优先级：上屏卡 > 伊森初判文件 > 来源池本轮自带的 priority（采集轮现场判的）
+    const poolPriority = /^P[123]$/.test(String(s.priority || '')) ? s.priority : '';
+    const myPriority = card ? '' : (rating ? rating.priority : poolPriority);
     const rec = {
       title: s.title || '',
       publisher: s.publisher || '',
@@ -166,15 +187,16 @@ for (const f of files) {
       decision: s.decision || '',
       reason: s.excludeReason || '',
       url: s.canonicalUrl || '',
-      cid: cidOf(normUrl(s.canonicalUrl) || ('T:' + normTitle(s.title))),
+      cid: cid,
       readStatus: s.readStatus || '',
       displayId: card ? card.displayId : '',
-      priority: card ? card.priority : '',
+      priority: card ? card.priority : myPriority,
       summary: card ? card.summary : '',
       round: runId,
-      // 公众号来源：只要梳理出来就算待评，判定权在 Codex，不在伊森。
-      reviewOwner: tierOf(s.discoveryChannel) === 'wechat' ? 'codex' : '',
-      myPriorDecision: s.decision || '', // 保留我原来的判定留痕，仅供 Codex 参考，不作为过滤依据
+      // 定级权归伊森（2026-11-29）：rateOwner 只用于页面区分「谁判的」，不再阻塞等待。
+      rateOwner: card ? '' : (myPriority ? 'ethan' : ''),
+      myRatingNote: rating ? (rating.note || '') : (s.priorityReason || ''),
+      myPriorDecision: s.decision || '',
       placeholder: tierOf(s.discoveryChannel) === 'wechat' && PLACEHOLDER_RE.test(String(s.title || '')) ? true : false,
     };
     if (card && (card.archived || archived.has(card.displayId))) rec.archived = true;
@@ -218,12 +240,17 @@ const stat = {
   important: items.filter(x => x.rank <= 5).length,
   p1: items.filter(x => x.priority === 'P1').length,
   p2: items.filter(x => x.priority === 'P2').length,
+  p3: items.filter(x => x.priority === 'P3').length,
+  unrated: items.filter(x => !x.priority).length,
   wechat: items.filter(x => x.tier === 'wechat').length,
   // 公众号全量：梳理出来就算数，不看历史判定（徐总 2026-11-26 口径）
   wechatAll: items.filter(x => x.tier === 'wechat' && !x.placeholder).length,
   wechatImportant: items.filter(x => x.tier === 'wechat' && x.rank <= 5).length,
-  // Pending Codex review: WeChat items not on Feed, not archived, and not yet decided.
-  wechatPendingReview: items.filter(x => x.tier === 'wechat' && !x.placeholder && !x.displayId && !x.archived && !x.codexDecision).length,
+  wechatP1: items.filter(x => x.tier === 'wechat' && x.priority === 'P1').length,
+  wechatP2: items.filter(x => x.tier === 'wechat' && x.priority === 'P2').length,
+  wechatP3: items.filter(x => x.tier === 'wechat' && x.priority === 'P3').length,
+  // 未定级：公众号条目里既没上屏、也没初判的（采集轮还没来得及判）
+  wechatUnrated: items.filter(x => x.tier === 'wechat' && !x.placeholder && !x.displayId && !x.priority).length,
   sogou: items.filter(x => x.tier === 'sogou').length,
   web: items.filter(x => x.tier === 'web').length,
   webImportant: items.filter(x => x.tier === 'web' && x.rank <= 5).length,
@@ -251,9 +278,9 @@ const out = {
 
 fs.writeFileSync(OUT, 'window.OBSIDIAN_COLLECTED = ' + JSON.stringify(out) + ';\n', 'utf-8');
 
-// 给 Codex 的待评队列：公众号星标全量梳理清单。
-// 分工（徐总 2026-11-26 拍板）：伊森只负责"梳理出来"（抓全、去重、编号、给链接），
-// 谁进候选、谁上屏由 Codex 判。Codex 把判定写进 codex-review-decisions.json，本文件下次重建时带出来。
+// 公众号星标全量清单（含伊森初判的 P1/P2/P3）。
+// 分工（徐总 2026-11-29 拍板改回）：伊森抓全、去重、编号、并自己做初步定级；
+// Codex 不再承担首轮判定，历史判定文件只作参考保留，不阻塞、不再等待。
 const reviewQueue = items
   .filter(x => x.tier === 'wechat' && !x.placeholder)
   .map(x => {
@@ -269,7 +296,9 @@ const reviewQueue = items
       readStatus: x.readStatus,
       onFeed: x.displayId || '',
       archived: !!x.archived,
-      myPriorDecision: x.myPriorDecision || '',  // 仅供参考，不作判定
+      myPriorDecision: x.myPriorDecision || '',
+      myPriority: x.priority || '',
+      myNote: x.myRatingNote || '',
       codexDecision: dec ? (dec.decision || '') : '',
       codexPriority: dec ? (dec.priority || '') : '',
       codexNote: dec ? (dec.note || '') : '',
@@ -283,15 +312,20 @@ const reviewQueue = items
   });
 
 const queueOut = {
-  schemaVersion: 1,
+  schemaVersion: 2,
   generatedAt: localStamp(),
-  owner: 'codex',
-  note: '星标公众号全量梳理清单，伊森只梳理不淘汰。Codex 判定写进 data/codex-review-decisions.json，键为 cid，值形如 {"decision":"feed|candidate|background|excluded","priority":"P1|P2|P3","note":"理由","reviewedAt":"2026-11-27"}。',
+  owner: 'ethan',
+  note: '星标公众号全量清单（不淘汰）。伊森按 data/research-priority-rubric.md 初判 P1/P2/P3，判定结果写 data/ethan-ratings.json，键为 cid，值形如 {"priority":"P1|P2|P3","note":"一句理由","ratedAt":"2026-11-29"}。P3 仍全部列出，只是不进首页焦点、不发提醒；徐总可直接改判。',
   count: reviewQueue.length,
-  unreviewed: reviewQueue.filter(x => !x.codexDecision).length,
+  unreviewed: reviewQueue.filter(x => !x.myPriority).length,
+  distribution: {
+    P1: reviewQueue.filter(x => x.myPriority === 'P1').length,
+    P2: reviewQueue.filter(x => x.myPriority === 'P2').length,
+    P3: reviewQueue.filter(x => x.myPriority === 'P3').length,
+  },
   items: reviewQueue,
 };
-fs.writeFileSync(path.join(DATA_DIR, 'codex-review-queue.json'), JSON.stringify(queueOut, null, 1), 'utf-8');
+fs.writeFileSync(path.join(DATA_DIR, 'wechat-rating-queue.json'), JSON.stringify(queueOut, null, 1), 'utf-8');
 
 
 // 采集编号映射回写（键排序，diff 稳定；只增不减）
