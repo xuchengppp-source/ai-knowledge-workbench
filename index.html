@@ -1190,9 +1190,9 @@
   <div id="live-body" class="app-body"></div>
 </div>
 
-<script src="data.js?v=202611291608"></script>
-<script src="collected.js?v=202611291608"></script>
-<script src="docs.js?v=202611291608" defer></script>
+<script src="data.js?v=202611291808"></script>
+<script src="collected.js?v=202611291808"></script>
+<script src="docs.js?v=202611291808" defer></script>
 <script>
 /* 悬浮式底部控制条浏览器（华为/UC/夸克/小米/百度等）会覆盖页面底部，给 html 打标记以便上抬底部栏 */
 (function () {
@@ -2177,7 +2177,7 @@ function collectedCardHtml(x, showTier){
   if (x.archived) { badge = '已入库' + (x.displayId ? ' ' + x.displayId : cid); bg = '#ECFDF5'; fg = '#047857'; }
   else if (x.displayId) { badge = '已上屏 ' + x.displayId + ' · ' + (x.priority || ''); bg = '#EEF4FF'; fg = '#1D4ED8'; }
   else if (x.priority) { badge = '伊森初判 ' + x.priority + cid; bg = rs[0]; fg = rs[1]; }
-  else if (x.codexDecision) { badge = 'Codex 判 ' + (COLLECTED_DECISION_LABEL[x.codexDecision] || x.codexDecision) + (x.codexPriority ? ' · ' + x.codexPriority : '') + cid; bg = '#F5F3FF'; fg = '#6D28D9'; }
+  else if (x.codexDecision) { badge = 'Codex 复核 ' + (COLLECTED_DECISION_LABEL[x.codexDecision] || x.codexDecision) + (x.codexPriority ? ' · ' + x.codexPriority : '') + cid; bg = '#F5F3FF'; fg = '#6D28D9'; }
   else if (x.decision === 'candidate') { badge = '候选未定级' + cid; bg = '#FFF7E6'; fg = '#9A6700'; }
   else if (x.decision === 'excluded') { badge = (x.tier === 'wechat' ? '未采用·仅梳理留档' : '已排除') + cid; bg = '#F4F5F7'; fg = '#6B7280'; }
   else { badge = '未定级' + cid; bg = '#F4F5F7'; fg = '#6B7280'; }
@@ -2640,7 +2640,9 @@ switchTab('today');
 
 
 
+
 </div>
+
 
 
 
