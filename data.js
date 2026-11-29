@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-11-29",
- "generatedTime": "2026-11-29 20:08",
+ "generatedTime": "2026-11-29 22:08",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 164,
- "weeklyChanges": 1206,
+ "weeklyPages": 166,
+ "weeklyChanges": 1212,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-11-28｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 362
+   "count": 364
   }
  ],
  "nodes": [
@@ -4173,7 +4173,7 @@ window.OBSIDIAN_DATA = {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未ADP试点搭建记录.md",
    "title": "己未ADP试点搭建记录",
    "updated": "2026-11-29",
-   "updatedTime": "2026-11-29 19:57",
+   "updatedTime": "2026-11-29 21:37",
    "topic": "enterprise",
    "links": [
     "40_专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题",
@@ -4184,7 +4184,9 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/企业生产级Agent判断与交付顺序：从业务切片到控制面",
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化咨询公司 FDE 落地与生产级 Agent 实战手册",
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未ADP试点运行契约与验收口径",
-    "40_专题知识库/AI/01_企业AI与生产级Agent总框架"
+    "40_专题知识库/AI/01_企业AI与生产级Agent总框架",
+    "30_资料库/原始资料/已整理｜2026-11-29｜ChatGPT（用户提供）｜己未CRM简单业务与生产级工程复杂度讨论",
+    "30_资料库/原始资料/已整理｜2026-11-29｜ChatGPT（用户提供）｜生产级AI知识体系的三种应用方式：工程师、销售商务与案例评估"
    ],
    "backlinks": [
     "40_专题知识库/AI Agent工程知识/03_生产级工程与架构/企业AI生产级架构八层与工程深度分级：从业务目标到真实交付的通用底座.md",
@@ -4245,7 +4247,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-11-29｜腾讯新闻｜AI-1129-15｜Claude争议收窄为过度谨慎：长任务隐式约束膨胀与四类失败归因.md"
    ],
    "desc": "上级：40专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题、40专题知识库/企业AI与智能体商业化/04项目与客户落地/己未文化资料速查入口",
-   "wordCount": 200934
+   "wordCount": 201992
   },
   {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未ADP试点运行契约与验收口径.md",
@@ -7575,7 +7577,7 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-11-29",
-   "updatedTime": "2026-11-29 19:56",
+   "updatedTime": "2026-11-29 21:16",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未ADP试点搭建记录",
@@ -7642,6 +7644,9 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/企业AI与智能体商业化/02_企业AI架构与知识资产/企业AI平台架构：业务工作台、统一控制面与运行服务\\",
     "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/生产级AI Agent成熟度评估框架：八维五阶评估模型与行业适配\\",
     "30_资料库/原始资料/部分回流｜2026-11-17｜用户提供｜自建Agent与Python对比腾讯ADP、零一万智万策与FDE两层复用（ChatGPT整理稿）\\",
+    "30_资料库/原始资料/已整理｜2026-11-29｜ChatGPT（用户提供）｜己未CRM简单业务与生产级工程复杂度讨论",
+    "40_专题知识库/AI/01_企业AI与生产级Agent总框架",
+    "30_资料库/原始资料/已整理｜2026-11-29｜ChatGPT（用户提供）｜生产级AI知识体系的三种应用方式：工程师、销售商务与案例评估",
     "30_资料库/原始资料/已整理｜2026-11-29｜公众号｜WorkBuddy 手搓：餐饮经营大屏，真的震撼\\",
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/WorkBuddy餐饮方法稿对甘食记项目的增量：口径字典、双态大屏与Skill生产线\\",
     "30_资料库/原始资料/已整理｜2026-11-29｜公众号｜WorkBuddy正式进入连锁餐饮：这10个应用场景正在加速落地\\",
@@ -7663,7 +7668,6 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI Agent工程知识/08_项目运行记录/基于DeepSeek Harness的企业级Agent平台：MOVO社区版的产品增强层与多用户运行时治理",
     "30_资料库/原始资料/已整理｜2026-11-18｜公众号｜基于DeepSeek Harness构建的企业级Agent，如何让几百人同时使用？\\",
     "30_资料库/原始资料/已整理｜2026-11-17｜ChatGPT｜企业AI主框架核心讨论原文",
-    "40_专题知识库/AI/01_企业AI与生产级Agent总框架",
     "40_专题知识库/AI/02_生产级AI Agent知识体系总览：层级·特性·术语",
     "30_资料库/原始资料/已整理｜2026-11-16｜财新网｜特稿·马兴瑞家族腐败案探解：旧改项目背后的政商关系网\\",
     "40_专题知识库/政府资源配置与政策落地机制/央企名号与旧改资源套利：中信置业—桦盛系政商交易链条（马兴瑞案）\\",
@@ -8248,7 +8252,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-11-28｜阿里云开发者社区｜AI-1128-09｜周琦专访：跨店调拨 Agent 按门店授权，超量交经理审批.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 110947
+   "wordCount": 111544
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -22440,6 +22444,38 @@ window.OBSIDIAN_DATA = {
    "wordCount": 3266
   },
   {
+   "path": "30_资料库/原始资料/已整理｜2026-11-29｜ChatGPT（用户提供）｜己未CRM简单业务与生产级工程复杂度讨论.md",
+   "title": "己未CRM简单业务与生产级工程复杂度：四种复杂度不等同",
+   "updated": "2026-11-29",
+   "updatedTime": "2026-11-29 21:37",
+   "topic": "raw",
+   "links": [
+    "40_专题知识库/AI/01_企业AI与生产级Agent总框架"
+   ],
+   "backlinks": [
+    "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未ADP试点搭建记录.md",
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 来源：徐总提供的 ChatGPT 对话完整文本，原文保存在下方。",
+   "wordCount": 4553
+  },
+  {
+   "path": "30_资料库/原始资料/已整理｜2026-11-29｜ChatGPT（用户提供）｜生产级AI知识体系的三种应用方式：工程师、销售商务与案例评估.md",
+   "title": "生产级AI知识体系的三种应用方式：工程师、销售商务与案例评估",
+   "updated": "2026-11-29",
+   "updatedTime": "2026-11-29 21:28",
+   "topic": "raw",
+   "links": [
+    "40_专题知识库/AI/01_企业AI与生产级Agent总框架"
+   ],
+   "backlinks": [
+    "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未ADP试点搭建记录.md",
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 来源：徐总提供的 ChatGPT 对话完整文本，原文保存在下方。",
+   "wordCount": 4665
+  },
+  {
    "path": "30_资料库/原始资料/已整理｜2026-11-29｜公众号｜WorkBuddy 手搓：餐饮经营大屏，真的震撼.md",
    "title": "WorkBuddy 手搓：餐饮经营大屏，真的震撼",
    "updated": "2026-11-29",
@@ -24454,7 +24490,7 @@ window.OBSIDIAN_DATA = {
      "path": "40_专题知识库/AI/01_企业AI与生产级Agent总框架.md",
      "title": "01_企业AI与生产级Agent总框架",
      "kind": "note",
-     "wordCount": 9780,
+     "wordCount": 13317,
      "excerpt": "企业 AI 与生产级 Agent 总框架[!important] AI 总专题第一核心框架本页正文是企业 AI 与生产级 Agent 的主判断框架。近期 ChatGPT 对话原文统一保存在 30_资料库/原始资料/已整理",
      "hasBody": true
     },
@@ -24540,7 +24576,7 @@ window.OBSIDIAN_DATA = {
      "path": "知识库索引.md",
      "title": "知识库索引",
      "kind": "note",
-     "wordCount": 116875,
+     "wordCount": 116939,
      "excerpt": "2026-11-29｜AI 与餐饮结合行业框架：甘食记降级为案例40_专题知识库/企业AI与智能体商业化/AI与餐饮结合：行业框架与案例索引\\：新建餐饮行业专属总入口，作为企业 AI 总框架在日经营型业务上的分属展开；先",
      "hasBody": true
     },
@@ -24604,7 +24640,7 @@ window.OBSIDIAN_DATA = {
      "path": "40_专题知识库/AI/01_企业AI与生产级Agent总框架.md",
      "title": "01_企业AI与生产级Agent总框架",
      "kind": "note",
-     "wordCount": 9780,
+     "wordCount": 13317,
      "excerpt": "企业 AI 与生产级 Agent 总框架[!important] AI 总专题第一核心框架本页正文是企业 AI 与生产级 Agent 的主判断框架。近期 ChatGPT 对话原文统一保存在 30_资料库/原始资料/已整理",
      "hasBody": true
     },
@@ -25737,7 +25773,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 160,
-  "fetchedAt": "2026年11月29日 20:08"
+  "fetchedAt": "2026年11月29日 22:08"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -25814,6 +25850,46 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未ADP试点搭建记录.md",
+   "title": "己未ADP试点搭建记录",
+   "updated": "2026-11-29",
+   "updatedTime": "2026-11-29 21:37",
+   "topic": "enterprise",
+   "topicName": "企业AI与智能体商业化",
+   "wordCount": 201992,
+   "desc": "上级：40专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题、40专题知识库/企业AI与智能体商业化/04项目与客户落地/己未文化资料速查入口"
+  },
+  {
+   "path": "30_资料库/原始资料/已整理｜2026-11-29｜ChatGPT（用户提供）｜己未CRM简单业务与生产级工程复杂度讨论.md",
+   "title": "己未CRM简单业务与生产级工程复杂度：四种复杂度不等同",
+   "updated": "2026-11-29",
+   "updatedTime": "2026-11-29 21:37",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 4553,
+   "desc": "- 来源：徐总提供的 ChatGPT 对话完整文本，原文保存在下方。"
+  },
+  {
+   "path": "30_资料库/原始资料/已整理｜2026-11-29｜ChatGPT（用户提供）｜生产级AI知识体系的三种应用方式：工程师、销售商务与案例评估.md",
+   "title": "生产级AI知识体系的三种应用方式：工程师、销售商务与案例评估",
+   "updated": "2026-11-29",
+   "updatedTime": "2026-11-29 21:28",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 4665,
+   "desc": "- 来源：徐总提供的 ChatGPT 对话完整文本，原文保存在下方。"
+  },
+  {
+   "path": "70_知识流水线/A_原始资料.md",
+   "title": "A_原始资料",
+   "updated": "2026-11-29",
+   "updatedTime": "2026-11-29 21:16",
+   "topic": "pipeline",
+   "topicName": "知识流水线",
+   "wordCount": 111544,
+   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
    "path": "70_知识流水线/B_知识蒸馏.md",
    "title": "B_知识蒸馏",
    "updated": "2026-11-29",
@@ -25862,16 +25938,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "企业AI与智能体商业化",
    "wordCount": 1274,
    "desc": "此后以知识库本目录为准。WorkBuddy 侧不再单独维护一份平行正文。本页只说明文件分工；方法与案例分析入口见实战手册，现行规则见运行契约，搭建过程见搭建记录。回溯总框架见 40"
-  },
-  {
-   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未ADP试点搭建记录.md",
-   "title": "己未ADP试点搭建记录",
-   "updated": "2026-11-29",
-   "updatedTime": "2026-11-29 19:57",
-   "topic": "enterprise",
-   "topicName": "企业AI与智能体商业化",
-   "wordCount": 200934,
-   "desc": "上级：40专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题、40专题知识库/企业AI与智能体商业化/04项目与客户落地/己未文化资料速查入口"
   },
   {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未ADP试点运行契约与验收口径.md",
@@ -26162,16 +26228,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "任务面板与知识库",
    "wordCount": 7784,
    "desc": "- 事项：177 要求 CodeX 与 Grok Bot 各自留一条版本确认（口径文件是哪一份、当前是代码基线还是已改状态、与规范三处出入是否接受）。"
-  },
-  {
-   "path": "70_知识流水线/A_原始资料.md",
-   "title": "A_原始资料",
-   "updated": "2026-11-29",
-   "updatedTime": "2026-11-29 19:56",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 110947,
-   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
   },
   {
    "path": "90_系统与协作/任务面板与知识库/己未文化/20261104-Base智能体与Worker结合方案.md",
@@ -26992,26 +27048,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "原始资料 / 养料",
    "wordCount": 7820,
    "desc": "麻烦交给 AI，生活还给用户。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-11-28｜Frederick AI｜AI-1126-16｜Polsia 一人运营千家公司：AI CEO 每夜自主决策并用 Opus 4.6 做判断层，30 天破百万美元 ARR.md",
-   "title": "Polsia 一人运营千家公司：AI CEO 每夜自主决策并用 Opus 4.6 做判断层，30 天破百万美元 ARR",
-   "updated": "2026-11-28",
-   "updatedTime": "2026-11-28 09:58",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 7001,
-   "desc": "Founder Story: Ben Broca of Polsia"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-11-28｜IT Brief Asia｜AI-1126-26｜Sona8 用 AI 语音 Agent 访谈全员：已做 1 万+场、单例 400 场识别 35 个 AI 用例与 13 .md",
-   "title": "Sona8 用 AI 语音 Agent 访谈全员：已做 1 万+场、单例 400 场识别 35 个 AI 用例与 13 项障碍，按 GDPR 与工会要求设计",
-   "updated": "2026-11-28",
-   "updatedTime": "2026-11-28 09:58",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 4249,
-   "desc": "Sona8 launches AI voice agents for staff interviews"
   }
  ]
 };
