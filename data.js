@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-11-29",
- "generatedTime": "2026-11-29 11:37",
+ "generatedTime": "2026-11-29 12:07",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 76,
- "weeklyChanges": 662,
+ "weeklyPages": 77,
+ "weeklyChanges": 667,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-11-28｜AI知识增量整理.md",
  "topics": [
@@ -4054,7 +4054,7 @@ window.OBSIDIAN_DATA = {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未ADP试点搭建记录.md",
    "title": "己未ADP试点搭建记录",
    "updated": "2026-11-29",
-   "updatedTime": "2026-11-29 10:00",
+   "updatedTime": "2026-11-29 12:06",
    "topic": "enterprise",
    "links": [
     "40_专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题",
@@ -4075,7 +4075,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/企业AI与智能体商业化/企业AI专题索引.md"
    ],
    "desc": "上级：40专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题、40专题知识库/企业AI与智能体商业化/04项目与客户落地/己未文化资料速查入口",
-   "wordCount": 194984
+   "wordCount": 196308
   },
   {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未ADP试点运行契约与验收口径.md",
@@ -7077,7 +7077,7 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/00_采集与发现.md",
    "title": "采集与发现",
    "updated": "2026-11-29",
-   "updatedTime": "2026-11-29 11:37",
+   "updatedTime": "2026-11-29 11:49",
    "topic": "pipeline",
    "links": [
     "70_知识流水线/知识流水线V3导航",
@@ -7114,7 +7114,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/已整理｜2026-11-25｜用户提供｜FDE乙方商业链条与缺口驱动采集方向：教育认知商务竞争到工程交付.md"
    ],
    "desc": "上级：70知识流水线/知识流水线V3导航、00入口与导航/知识库V3逻辑导航",
-   "wordCount": 9532
+   "wordCount": 9785
   },
   {
    "path": "70_知识流水线/01_选题缺口台账.md",
@@ -15046,8 +15046,8 @@ window.OBSIDIAN_DATA = {
   {
    "path": "90_系统与协作/任务面板与知识库/方向推进与接力.md",
    "title": "方向推进与接力",
-   "updated": "2026-10-07",
-   "updatedTime": "2026-10-07 11:55",
+   "updated": "2026-11-29",
+   "updatedTime": "2026-11-29 12:06",
    "topic": "taskboard",
    "links": [
     "90_系统与协作/任务面板与知识库/00_总入口",
@@ -15070,7 +15070,7 @@ window.OBSIDIAN_DATA = {
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness项目记录.md"
    ],
    "desc": "上级：90系统与协作/任务面板与知识库/00总入口、全局记忆/智能体启动与身份连续性统一合同",
-   "wordCount": 2766
+   "wordCount": 2769
   },
   {
    "path": "90_系统与协作/任务面板与知识库/智能体协作-任务面板操作手册.md",
@@ -25242,7 +25242,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 160,
-  "fetchedAt": "2026年11月29日 11:37"
+  "fetchedAt": "2026年11月29日 12:07"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -25319,24 +25319,34 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
-   "path": "70_知识流水线/00_采集与发现.md",
-   "title": "采集与发现",
-   "updated": "2026-11-29",
-   "updatedTime": "2026-11-29 11:37",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 9532,
-   "desc": "上级：70知识流水线/知识流水线V3导航、00入口与导航/知识库V3逻辑导航"
-  },
-  {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未ADP试点搭建记录.md",
    "title": "己未ADP试点搭建记录",
    "updated": "2026-11-29",
-   "updatedTime": "2026-11-29 10:00",
+   "updatedTime": "2026-11-29 12:06",
    "topic": "enterprise",
    "topicName": "企业AI与智能体商业化",
-   "wordCount": 194984,
+   "wordCount": 196308,
    "desc": "上级：40专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题、40专题知识库/企业AI与智能体商业化/04项目与客户落地/己未文化资料速查入口"
+  },
+  {
+   "path": "90_系统与协作/任务面板与知识库/方向推进与接力.md",
+   "title": "方向推进与接力",
+   "updated": "2026-11-29",
+   "updatedTime": "2026-11-29 12:06",
+   "topic": "taskboard",
+   "topicName": "任务面板与知识库",
+   "wordCount": 2769,
+   "desc": "上级：90系统与协作/任务面板与知识库/00总入口、全局记忆/智能体启动与身份连续性统一合同"
+  },
+  {
+   "path": "70_知识流水线/00_采集与发现.md",
+   "title": "采集与发现",
+   "updated": "2026-11-29",
+   "updatedTime": "2026-11-29 11:49",
+   "topic": "pipeline",
+   "topicName": "知识流水线",
+   "wordCount": 9785,
+   "desc": "上级：70知识流水线/知识流水线V3导航、00入口与导航/知识库V3逻辑导航"
   },
   {
    "path": "70_知识流水线/A_原始资料.md",
