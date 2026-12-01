@@ -1,6 +1,6 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-01",
- "generatedTime": "2026-12-01 02:09",
+ "generatedTime": "2026-12-01 08:09",
  "rootTitle": "徐总的知识库",
  "weeklyPages": 33,
  "weeklyChanges": 850,
@@ -4196,7 +4196,7 @@ window.OBSIDIAN_DATA = {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未ADP试点搭建记录.md",
    "title": "己未ADP试点搭建记录",
    "updated": "2026-12-01",
-   "updatedTime": "2026-12-01 00:24",
+   "updatedTime": "2026-12-01 08:00",
    "topic": "enterprise",
    "links": [
     "40_专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题",
@@ -4274,7 +4274,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-11-30｜用户提供｜己未ADP复盘：从定制工作流到可复制企业AI资产——三层可复制性与FDE商业模式.md"
    ],
    "desc": "上级：40专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题、40专题知识库/企业AI与智能体商业化/04项目与客户落地/己未文化资料速查入口",
-   "wordCount": 209779
+   "wordCount": 210826
   },
   {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未ADP试点运行契约与验收口径.md",
@@ -26125,7 +26125,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 162,
-  "fetchedAt": "2026年12月1日 02:09"
+  "fetchedAt": "2026年12月1日 08:09"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -26201,6 +26201,16 @@ window.OBSIDIAN_DATA = {
   }
  ],
  "recentUpdates": [
+  {
+   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未ADP试点搭建记录.md",
+   "title": "己未ADP试点搭建记录",
+   "updated": "2026-12-01",
+   "updatedTime": "2026-12-01 08:00",
+   "topic": "enterprise",
+   "topicName": "企业AI与智能体商业化",
+   "wordCount": 210826,
+   "desc": "上级：40专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题、40专题知识库/企业AI与智能体商业化/04项目与客户落地/己未文化资料速查入口"
+  },
   {
    "path": "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE上线安全清单：从能跑到敢用的六道门自动化四级与可靠性服务目标.md",
    "title": "FDE上线安全清单：从\"能跑\"到\"敢用\"的六道门、自动化四级与可靠性服务目标",
@@ -26300,16 +26310,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "Codex 工作区",
    "wordCount": 4000,
    "desc": "这个文件用于区分“真正项目目录”“Codex 会话目录”和“长期知识库”，同时为平板 Codex 与 Mac Codex 提供统一的 工作区 入口。"
-  },
-  {
-   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未ADP试点搭建记录.md",
-   "title": "己未ADP试点搭建记录",
-   "updated": "2026-12-01",
-   "updatedTime": "2026-12-01 00:24",
-   "topic": "enterprise",
-   "topicName": "企业AI与智能体商业化",
-   "wordCount": 209779,
-   "desc": "上级：40专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题、40专题知识库/企业AI与智能体商业化/04项目与客户落地/己未文化资料速查入口"
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-11-30｜抖音分享｜后AI时代最重要问题的解方：冯骥AI观点与普通人5-10年AI做IP窗口期（AI逼逼叨）.md",
