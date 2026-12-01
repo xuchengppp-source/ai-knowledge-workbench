@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
- "generatedAt": "2026-12-01",
- "generatedTime": "2026-12-01 23:03",
+ "generatedAt": "2026-12-02",
+ "generatedTime": "2026-12-02 00:11",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 40,
- "weeklyChanges": 906,
+ "weeklyPages": 21,
+ "weeklyChanges": 708,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-01｜AI知识增量整理.md",
  "topics": [
@@ -40,7 +40,7 @@ window.OBSIDIAN_DATA = {
    "key": "codex",
    "icon": "🛠",
    "v3group": "system",
-   "count": 80
+   "count": 81
   },
   {
    "name": "DeepSeek Harness 项目",
@@ -12489,6 +12489,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "90_系统与协作/Codex工作区/2026-08-05_WorkBuddy_伊森飞书长连接启动失败修复.md",
+    "90_系统与协作/Codex工作区/2026-12-01_WorkBuddy微信Claw通道回复丢失与长时间无响应修复.md",
     "90_系统与协作/Codex工作区/飞书多智能体连接基线与故障域.md"
    ],
    "desc": "群里同时出现两个叠加症状：",
@@ -12506,6 +12507,7 @@ window.OBSIDIAN_DATA = {
     "90_系统与协作/Codex工作区/2026-08-04_QoderWork_Lucas飞书长连接修复"
    ],
    "backlinks": [
+    "90_系统与协作/Codex工作区/2026-12-01_WorkBuddy微信Claw通道回复丢失与长时间无响应修复.md",
     "90_系统与协作/Codex工作区/飞书多智能体连接基线与故障域.md"
    ],
    "desc": "这次不是密钥、不是权限、也不是 OpenClaw 占位冲突，而是 WorkBuddy 启动瞬间网络不通，飞书通道 Bot probe fetch failed；而飞书 Claw 通",
@@ -12536,6 +12538,21 @@ window.OBSIDIAN_DATA = {
    ],
    "desc": "结论摘要：subagentm3（MiniMax-M3 子代理派发）本身完全可用。此前调用报 Error: subagent run failed 是端点点错了：Harness 的 ",
    "wordCount": 2303
+  },
+  {
+   "path": "90_系统与协作/Codex工作区/2026-12-01_WorkBuddy微信Claw通道回复丢失与长时间无响应修复.md",
+   "title": "WorkBuddy 微信 Claw 通道回复丢失与长时间无响应修复（2026-12-01）",
+   "updated": "2026-12-02",
+   "updatedTime": "2026-12-02 00:04",
+   "topic": "codex",
+   "links": [
+    "90_系统与协作/Codex工作区/2026-08-05_WorkBuddy_伊森飞书长连接启动失败修复",
+    "90_系统与协作/Codex工作区/2026-08-04_WorkBuddy_伊森飞书长连接假connected修复",
+    "90_系统与协作/Codex工作区/飞书多智能体连接基线与故障域"
+   ],
+   "backlinks": [],
+   "desc": "微信发消息能进来，但正式回复发不回微信，是两条独立原因叠加：一是模型进程重启空窗导致 run 报错、只回兜底话术；二是微信和桌面端共用同一会话、串行执行，长任务超过 30 分钟的入",
+   "wordCount": 3280
   },
   {
    "path": "90_系统与协作/Codex工作区/AGENTS.md",
@@ -14372,6 +14389,7 @@ window.OBSIDIAN_DATA = {
     "90_系统与协作/Codex工作区/2026-08-04_QoderWork_Lucas飞书长连接修复.md",
     "90_系统与协作/Codex工作区/2026-08-04_WorkBuddy_伊森飞书长连接假connected修复.md",
     "90_系统与协作/Codex工作区/2026-08-05_WorkBuddy_伊森飞书长连接启动失败修复.md",
+    "90_系统与协作/Codex工作区/2026-12-01_WorkBuddy微信Claw通道回复丢失与长时间无响应修复.md",
     "90_系统与协作/Codex工作区/OpenClaw跨渠道MEMORY实时同步机制.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-04.md"
    ],
@@ -24740,7 +24758,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "模型与推理",
-   "matched": 87,
+   "matched": 88,
    "status": "已形成"
   },
   {
@@ -25028,7 +25046,7 @@ window.OBSIDIAN_DATA = {
      "path": "知识库索引.md",
      "title": "知识库索引",
      "kind": "note",
-     "wordCount": 117185,
+     "wordCount": 117817,
      "excerpt": "2026-11-29｜AI 与餐饮结合行业框架：甘食记降级为案例40_专题知识库/企业AI与智能体商业化/AI与餐饮结合：行业框架与案例索引\\：新建餐饮行业专属总入口，作为企业 AI 总框架在日经营型业务上的分属展开；先",
      "hasBody": true
     },
@@ -26225,7 +26243,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 162,
-  "fetchedAt": "2026年12月1日 23:03"
+  "fetchedAt": "2026年12月2日 00:11"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -26301,6 +26319,16 @@ window.OBSIDIAN_DATA = {
   }
  ],
  "recentUpdates": [
+  {
+   "path": "90_系统与协作/Codex工作区/2026-12-01_WorkBuddy微信Claw通道回复丢失与长时间无响应修复.md",
+   "title": "WorkBuddy 微信 Claw 通道回复丢失与长时间无响应修复（2026-12-01）",
+   "updated": "2026-12-02",
+   "updatedTime": "2026-12-02 00:04",
+   "topic": "codex",
+   "topicName": "Codex 工作区",
+   "wordCount": 3280,
+   "desc": "微信发消息能进来，但正式回复发不回微信，是两条独立原因叠加：一是模型进程重启空窗导致 run 报错、只回兜底话术；二是微信和桌面端共用同一会话、串行执行，长任务超过 30 分钟的入"
+  },
   {
    "path": "70_知识流水线/每日学习整理/2026-12-01｜AI知识增量整理.md",
    "title": "2026-12-01｜AI知识增量整理",
@@ -26500,206 +26528,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "知识流水线",
    "wordCount": 5697,
    "desc": "- 来源自述/转述：单人解说，前半段转述冯骥文章《后AI时代最重要的问题》（视频未给原文链接或出处），后半段为博主本人的“破解”主张与自述案例（九州文化、今天造物）。"
-  },
-  {
-   "path": "70_知识流水线/每日学习整理/2026-11-30｜AI知识增量整理.md",
-   "title": "2026-11-30｜AI知识增量整理",
-   "updated": "2026-11-30",
-   "updatedTime": "2026-11-30 23:02",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 4773,
-   "desc": "正式层（新建 / 更新）"
-  },
-  {
-   "path": "40_专题知识库/企业AI与智能体商业化/原始资料/ChatGPT对话｜己未系统设计：AI录入净价值、工程复杂度与交付验收｜2026-11-30.md",
-   "title": "ChatGPT对话｜己未系统设计：AI录入净价值、工程复杂度与交付验收",
-   "updated": "2026-11-30",
-   "updatedTime": "2026-11-30 23:01",
-   "topic": "enterprise",
-   "topicName": "企业AI与智能体商业化",
-   "wordCount": 3615,
-   "desc": "- 对话标题：己未系统设计；conversation ID：6a9cd452-bad4-83ea-a46b-19ae40022915；[打开原始对话](chatgpt-conver"
-  },
-  {
-   "path": "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE立项与验收的硬门槛：从要不要上到留下什么.md",
-   "title": "FDE立项与验收的硬门槛：从要不要上到留下什么",
-   "updated": "2026-11-30",
-   "updatedTime": "2026-11-30 23:01",
-   "topic": "enterprise",
-   "topicName": "企业AI与智能体商业化",
-   "wordCount": 5505,
-   "desc": "上级：40专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题"
-  },
-  {
-   "path": "40_专题知识库/企业AI与智能体商业化/原始资料.md",
-   "title": "原始资料",
-   "updated": "2026-11-30",
-   "updatedTime": "2026-11-30 23:01",
-   "topic": "enterprise",
-   "topicName": "企业AI与智能体商业化",
-   "wordCount": 30168,
-   "desc": "上级：企业AI与智能体商业化专题"
-  },
-  {
-   "path": "40_专题知识库/AI产业链与数字基础设施/吉姆查诺斯AI投资泡沫论：技术价值与投资回报的分离.md",
-   "title": "吉姆查诺斯AI投资泡沫论：技术价值与投资回报的分离",
-   "updated": "2026-11-30",
-   "updatedTime": "2026-11-30 22:54",
-   "topic": "infrastructure",
-   "topicName": "AI产业链与数字基础设施",
-   "wordCount": 4540,
-   "desc": "上级：40专题知识库/AI产业链与数字基础设施/AI产业链与数字基础设施专题、40专题知识库/AI产业链与数字基础设施/AI时代资本支出链：从电力、算力、存储到Agent应用"
-  },
-  {
-   "path": "40_专题知识库/AI产业链与数字基础设施/AI产业链与数字基础设施专题.md",
-   "title": "AI产业链与数字基础设施专题",
-   "updated": "2026-11-30",
-   "updatedTime": "2026-11-30 22:52",
-   "topic": "infrastructure",
-   "topicName": "AI产业链与数字基础设施",
-   "wordCount": 9881,
-   "desc": "上级：40专题知识库/AI/00AI专题总览"
-  },
-  {
-   "path": "30_资料库/原始资料/已整理｜2026-10-09｜用户提供｜2026年AI商业化生态：到底应该做什么样的AI业务.md",
-   "title": "2026年AI商业化生态：到底应该做什么样的AI业务",
-   "updated": "2026-11-30",
-   "updatedTime": "2026-11-30 21:58",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 10017,
-   "desc": "- 来源：用户提供的完整文章"
-  },
-  {
-   "path": "40_专题知识库/企业AI与智能体商业化/2026年AI商业化生态认知框架：从六种形态到三条路径的商业判断.md",
-   "title": "2026年AI商业化生态认知框架：从六种形态到三条路径的商业判断",
-   "updated": "2026-11-30",
-   "updatedTime": "2026-11-30 21:58",
-   "topic": "enterprise",
-   "topicName": "企业AI与智能体商业化",
-   "wordCount": 17884,
-   "desc": "上级：40专题知识库/企业AI与智能体商业化/企业AI专题索引"
-  },
-  {
-   "path": "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/政务国企案例：345万央国企报销智能体——LangGraph多智能体+知识图谱规则引擎.md",
-   "title": "345万央国企报销智能体项目：LangGraph多智能体+知识图谱规则引擎",
-   "updated": "2026-11-30",
-   "updatedTime": "2026-11-30 21:58",
-   "topic": "enterprise",
-   "topicName": "企业AI与智能体商业化",
-   "wordCount": 8828,
-   "desc": "上级：央国企AI落地专题：从工程痛点到组织体系的完整框架、FDE企业真实落地案例库：按行业分类的企业AI落地实战、40专题知识库/企业AI与智能体商业化/企业AI专题索引"
-  },
-  {
-   "path": "60_问题与洞察/我的洞察/AI商业化生态研究线：从六种形态到三条路径的商业判断.md",
-   "title": "AI商业化生态研究线：从六种形态到三条路径的商业判断",
-   "updated": "2026-11-30",
-   "updatedTime": "2026-11-30 21:58",
-   "topic": "myinsights",
-   "topicName": "我的洞察",
-   "wordCount": 9975,
-   "desc": "------|------|------|"
-  },
-  {
-   "path": "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE企业真实落地案例库：按行业分类的企业AI落地实战.md",
-   "title": "FDE企业真实落地案例库：按行业分类的企业AI落地实战",
-   "updated": "2026-11-30",
-   "updatedTime": "2026-11-30 21:58",
-   "topic": "enterprise",
-   "topicName": "企业AI与智能体商业化",
-   "wordCount": 5606,
-   "desc": "上级：40专题知识库/企业AI与智能体商业化/企业AI专题索引、知识库索引"
-  },
-  {
-   "path": "70_知识流水线/YC开源QM多人在线Agent Harness对我们的启示.md",
-   "title": "YC开源QM：多人在线Agent Harness对我们与企业AI的启示",
-   "updated": "2026-11-30",
-   "updatedTime": "2026-11-30 21:58",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 3273,
-   "desc": "过去一年几乎所有Agent都是\"个人助理模式\"：一个Agent服务一个人。QM 直接点出这套模式天花板——硬把一个助理Agent魔改成服务全公司，很快会变得极其复杂。"
-  },
-  {
-   "path": "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜从流量逻辑到任务逻辑AI Agent终结互联网免费午餐.md",
-   "title": "原始资料｜从流量逻辑到任务逻辑，AI Agent 正在终结互联网的免费午餐",
-   "updated": "2026-11-30",
-   "updatedTime": "2026-11-30 21:58",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 3857,
-   "desc": "上级：70知识流水线/A原始资料、30资料库/资料库V3导航"
-  },
-  {
-   "path": "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/央国企AI落地专题：从工程痛点到组织体系的完整框架.md",
-   "title": "央国企AI落地专题：从工程痛点到组织体系的完整框架",
-   "updated": "2026-11-30",
-   "updatedTime": "2026-11-30 21:58",
-   "topic": "enterprise",
-   "topicName": "企业AI与智能体商业化",
-   "wordCount": 2724,
-   "desc": "上级：FDE企业真实落地案例库：按行业分类的企业AI落地实战、40专题知识库/企业AI与智能体商业化/企业AI专题索引"
-  },
-  {
-   "path": "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/央国企AI落地组织体系：四层协作、场景选择与人的获得感.md",
-   "title": "央国企AI落地组织体系：四层协作、场景选择与人的获得感",
-   "updated": "2026-11-30",
-   "updatedTime": "2026-11-30 21:58",
-   "topic": "enterprise",
-   "topicName": "企业AI与智能体商业化",
-   "wordCount": 5807,
-   "desc": "上级：央国企AI落地专题：从工程痛点到组织体系的完整框架、40专题知识库/企业AI与智能体商业化/企业AI专题索引"
-  },
-  {
-   "path": "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/央国企智能体落地难：90%项目被砍掉的四大工程痛点与生产级解法.md",
-   "title": "央国企智能体落地难：90%项目被砍掉的四大工程痛点与生产级解法",
-   "updated": "2026-11-30",
-   "updatedTime": "2026-11-30 21:58",
-   "topic": "enterprise",
-   "topicName": "企业AI与智能体商业化",
-   "wordCount": 5374,
-   "desc": "上级：央国企AI落地专题：从工程痛点到组织体系的完整框架、FDE企业真实落地案例库：按行业分类的企业AI落地实战、40专题知识库/企业AI与智能体商业化/企业AI专题索引"
-  },
-  {
-   "path": "40_专题知识库/企业AI与智能体商业化/05_行业案例与外部证据/电力合作伙伴能力画像与充电桩新政挂钩.md",
-   "title": "电力合作伙伴能力画像与充电桩新政挂钩",
-   "updated": "2026-11-30",
-   "updatedTime": "2026-11-30 21:58",
-   "topic": "enterprise",
-   "topicName": "企业AI与智能体商业化",
-   "wordCount": 3128,
-   "desc": "一句话画像：一位以电力施工为主业、兼做设备材料供应的一线电力工程伙伴（公司主体：四川京锋电力工程有限公司），不做设计；擅长高压/弱电/电路分配施工与用电保障。"
-  },
-  {
-   "path": "30_资料库/原始资料/已整理｜2026-11-30｜AI-1129-31｜虎嗅｜AI时代的十种破局模式：十种靠AI赚钱的路子.md",
-   "title": "AI时代的十种破局模式：十种靠AI赚钱的路子（虎嗅/孤独大脑）",
-   "updated": "2026-11-30",
-   "updatedTime": "2026-11-30 21:48",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 8147,
-   "desc": "- 通道：通道 A（WorkBuddy 日更 Discovery feed 点选），候选号 displayId: AI-1129-31；feed 内部条目 id/itemid: w"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-11-30｜用户提供｜己未ADP复盘：从定制工作流到可复制企业AI资产——三层可复制性与FDE商业模式.md",
-   "title": "己未ADP复盘：从定制工作流到可复制企业AI资产——三层可复制性与FDE商业模式",
-   "updated": "2026-11-30",
-   "updatedTime": "2026-11-30 10:36",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 7129,
-   "desc": "- 来源：徐总 2026-11-30 在对话中上传的 Markdown 附件（第一人称项目复盘稿），附件下载链接：https://aka.doubaocdn.com/s/lcxqE"
-  },
-  {
-   "path": "30_资料库/原始资料/已整理｜2026-11-17｜ChatGPT｜企业AI主框架核心讨论原文.md",
-   "title": "企业AI主框架核心讨论原文",
-   "updated": "2026-11-30",
-   "updatedTime": "2026-11-30 00:11",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 50939,
-   "desc": "- [第01轮：万智、万策、ADP 与五种业务责任形态](nav-turn-01)"
   }
  ]
 };
