@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-01",
- "generatedTime": "2026-12-01 10:10",
+ "generatedTime": "2026-12-01 12:10",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 36,
- "weeklyChanges": 860,
+ "weeklyPages": 39,
+ "weeklyChanges": 906,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-11-30｜AI知识增量整理.md",
  "topics": [
@@ -132,19 +132,23 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 372
+   "count": 373
   }
  ],
  "nodes": [
   {
    "path": "40_专题知识库/AI Agent工程知识/01_基础概念与术语/AI Agent专业术语词典.md",
    "title": "AI Agent 专业术语词典",
-   "updated": "2026-11-18",
-   "updatedTime": "2026-11-18 01:08",
+   "updated": "2026-12-01",
+   "updatedTime": "2026-12-01 10:50",
    "topic": "agent",
    "links": [
     "AI Agent工程知识专题",
     "AI Agent工程知识框架",
+    "40_专题知识库/AI Agent工程知识/03_生产级工程与架构/Agent系统架构模式选型：从单Agent到Graph Workflow",
+    "40_专题知识库/AI Agent工程知识/03_生产级工程与架构/Agent系统架构模式选型：从单Agent到Graph Workflow\\",
+    "40_专题知识库/AI/01_企业AI与生产级Agent总框架\\",
+    "40_专题知识库/AI/02_生产级AI Agent知识体系总览：层级·特性·术语\\",
     "AI Agent全面理解",
     "Agent系统架构模式选型：从单Agent到Graph Workflow",
     "40_专题知识库/AI Agent工程知识/02_业务语义与Ontology/Ontology基础概念：从本体论到企业业务对象",
@@ -171,10 +175,12 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE在甲方搭建Ontology Objects的完整工作流（含客户沟通+行业语言对齐）",
     "40_专题知识库/企业AI与智能体商业化/05_行业案例与外部证据/飞书跨部门协作案例：从汽车销售生产到甘食记经营任务闭环",
     "40_专题知识库/企业AI与智能体商业化/05_行业案例与外部证据/飞书轻量经营系统 vs Palantir 企业级壁垒：核心哲学一致但工程代差",
-    "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE建设轻量业务Ontology：从关系模型设计到飞书实施验收"
+    "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE建设轻量业务Ontology：从关系模型设计到飞书实施验收",
+    "40_专题知识库/AI Agent工程知识/08_项目运行记录/DeepSeek Harness 插件与模式设计规范 V1.2"
    ],
    "backlinks": [
     "40_专题知识库/AI Agent工程知识/02_业务语义与Ontology/Ontology基础概念：从本体论到企业业务对象.md",
+    "40_专题知识库/AI Agent工程知识/03_生产级工程与架构/Agent系统架构模式选型：从单Agent到Graph Workflow.md",
     "40_专题知识库/AI Agent工程知识/03_生产级工程与架构/生产级AI Agent工程体系的完整链路.md",
     "40_专题知识库/AI Agent工程知识/AI Agent工程知识V3导航.md",
     "40_专题知识库/企业AI与智能体商业化/02_企业AI架构与知识资产/企业AI平台架构：业务工作台、统一控制面与运行服务.md",
@@ -187,10 +193,11 @@ window.OBSIDIAN_DATA = {
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-09.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-11.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-28.md",
-    "30_资料库/原始资料/已整理｜2026-08-06｜抖音豆包｜张宇技术栈Agent系统7种架构.md"
+    "30_资料库/原始资料/已整理｜2026-08-06｜抖音豆包｜张宇技术栈Agent系统7种架构.md",
+    "30_资料库/原始资料/已整理｜2026-12-01｜抖音分享｜Agent开发架构怎么选：7个代表项目系统对比（AI产品千媚）.md"
    ],
    "desc": "上级：AI Agent工程知识专题",
-   "wordCount": 41353
+   "wordCount": 46818
   },
   {
    "path": "40_专题知识库/AI Agent工程知识/01_基础概念与术语/AI Agent全面理解.md",
@@ -421,8 +428,8 @@ window.OBSIDIAN_DATA = {
   {
    "path": "40_专题知识库/AI Agent工程知识/03_生产级工程与架构/Agent系统架构模式选型：从单Agent到Graph Workflow.md",
    "title": "企业业务型 AI Agent 怎么选架构：从业务确定性到生产复杂度",
-   "updated": "2026-11-18",
-   "updatedTime": "2026-11-18 01:08",
+   "updated": "2026-12-01",
+   "updatedTime": "2026-12-01 11:20",
    "topic": "agent",
    "links": [
     "40_专题知识库/AI Agent工程知识/AI Agent工程知识专题",
@@ -430,9 +437,13 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI Agent工程知识/03_生产级工程与架构/生产级AI Agent工程体系的完整链路",
     "30_资料库/原始资料/已整理｜2026-10-04｜ChatGPT｜企业AI Agent架构选型：业务确定性到生产复杂度",
     "30_资料库/原始资料/已整理｜2026-10-04｜用户上传｜Agent系统架构模式选型原稿",
-    "30_资料库/原始资料/已整理｜2026-10-04｜用户补充｜Agent责任分类与业务型架构选型边界"
+    "30_资料库/原始资料/已整理｜2026-10-04｜用户补充｜Agent责任分类与业务型架构选型边界",
+    "30_资料库/原始资料/已整理｜2026-12-01｜抖音分享｜Agent开发架构怎么选：7个代表项目系统对比（AI产品千媚）",
+    "40_专题知识库/AI Agent工程知识/08_项目运行记录/DeepSeek Harness 插件与模式设计规范 V1.2",
+    "40_专题知识库/AI Agent工程知识/01_基础概念与术语/AI Agent专业术语词典"
    ],
    "backlinks": [
+    "40_专题知识库/AI Agent工程知识/01_基础概念与术语/AI Agent专业术语词典.md",
     "40_专题知识库/AI Agent工程知识/03_生产级工程与架构/企业AI生产级架构八层与工程深度分级：从业务目标到真实交付的通用底座.md",
     "40_专题知识库/AI Agent工程知识/03_生产级工程与架构/企业AI自然语言交互与业务执行机制：把自然语言转换为有依据的业务行为.md",
     "40_专题知识库/AI Agent工程知识/03_生产级工程与架构/企业AI语义—业务执行架构：把人类语言转化为可信业务行为的六套工程机制.md",
@@ -459,10 +470,11 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/已整理｜2026-10-04｜用户上传｜Agent系统架构模式选型原稿.md",
     "30_资料库/原始资料/已整理｜2026-10-04｜用户补充｜Agent责任分类与业务型架构选型边界.md",
     "30_资料库/原始资料/已整理｜2026-10-27｜用户提供｜企业AI自然语言交互与业务执行机制：把自然语言转换为有依据的业务行为.md",
-    "30_资料库/原始资料/已整理｜2026-10-29｜用户提供｜己未RC16大厂逐项工程对标与企业AI生产级架构八层体系.md"
+    "30_资料库/原始资料/已整理｜2026-10-29｜用户提供｜己未RC16大厂逐项工程对标与企业AI生产级架构八层体系.md",
+    "30_资料库/原始资料/已整理｜2026-12-01｜抖音分享｜Agent开发架构怎么选：7个代表项目系统对比（AI产品千媚）.md"
    ],
    "desc": "上级：40专题知识库/AI Agent工程知识/AI Agent工程知识专题",
-   "wordCount": 13027
+   "wordCount": 24744
   },
   {
    "path": "40_专题知识库/AI Agent工程知识/03_生产级工程与架构/从daily-work-summary实践看生产级AI工程化的通用标准.md",
@@ -1418,6 +1430,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI Agent工程知识/AI Agent工程知识专题"
    ],
    "backlinks": [
+    "40_专题知识库/AI Agent工程知识/01_基础概念与术语/AI Agent专业术语词典.md",
+    "40_专题知识库/AI Agent工程知识/03_生产级工程与架构/Agent系统架构模式选型：从单Agent到Graph Workflow.md",
     "40_专题知识库/AI Agent工程知识/08_项目运行记录/DeepSeek Harness 飞书 IM 接入搭建与运行记录.md",
     "40_专题知识库/AI Agent工程知识/AI Agent工程知识V3导航.md",
     "70_知识流水线/B_知识蒸馏/测试 Jarvis 四阶段工作流验证.md",
@@ -1427,7 +1441,7 @@ window.OBSIDIAN_DATA = {
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness 插件体系结构官方分层说明.md",
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness项目索引.md",
     "30_资料库/原始资料/已整理｜2026-08-21｜人工测试｜测试 Jarvis 四阶段工作流验证.md",
-    "30_资料库/原始资料/未整理｜2026-12-01｜抖音分享｜Agent开发架构怎么选：7个代表项目系统对比（AI产品千媚）.md"
+    "30_资料库/原始资料/已整理｜2026-12-01｜抖音分享｜Agent开发架构怎么选：7个代表项目系统对比（AI产品千媚）.md"
    ],
    "desc": "上级：AI Agent工程知识专题",
    "wordCount": 22089
@@ -3806,7 +3820,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "40_专题知识库/企业AI与智能体商业化/企业AI与智能体商业化V3导航.md",
-    "30_资料库/原始资料/未整理｜2026-12-01｜抖音分享｜Agent开发架构怎么选：7个代表项目系统对比（AI产品千媚）.md"
+    "30_资料库/原始资料/已整理｜2026-12-01｜抖音分享｜Agent开发架构怎么选：7个代表项目系统对比（AI产品千媚）.md"
    ],
    "desc": "日期：2026-06-18",
    "wordCount": 1551
@@ -3974,8 +3988,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "90_系统与协作/Codex工作区/飞书多智能体会议流程：群协同与Obsidian拍板机制.md",
-    "30_资料库/原始资料/未整理｜2026-11-29｜全景网｜AI-1128-45｜迈富时业务型智能体四层中台与自述成效.md",
-    "30_资料库/原始资料/未整理｜2026-12-01｜抖音分享｜Agent开发架构怎么选：7个代表项目系统对比（AI产品千媚）.md"
+    "30_资料库/原始资料/已整理｜2026-12-01｜抖音分享｜Agent开发架构怎么选：7个代表项目系统对比（AI产品千媚）.md",
+    "30_资料库/原始资料/未整理｜2026-11-29｜全景网｜AI-1128-45｜迈富时业务型智能体四层中台与自述成效.md"
    ],
    "desc": "上级：企业AI与智能体商业化专题",
    "wordCount": 17885
@@ -7713,7 +7727,7 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-01",
-   "updatedTime": "2026-12-01 10:09",
+   "updatedTime": "2026-12-01 10:42",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未ADP试点搭建记录",
@@ -7782,9 +7796,10 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/企业AI与智能体商业化/02_企业AI架构与知识资产/企业AI平台架构：业务工作台、统一控制面与运行服务\\",
     "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/生产级AI Agent成熟度评估框架：八维五阶评估模型与行业适配\\",
     "30_资料库/原始资料/部分回流｜2026-11-17｜用户提供｜自建Agent与Python对比腾讯ADP、零一万智万策与FDE两层复用（ChatGPT整理稿）\\",
+    "30_资料库/原始资料/未整理｜2026-12-01｜用户提供｜己未复盘：业务事实优先与企业AI设计顺序（ChatGPT整理稿）.md",
+    "40_专题知识库/AI/01_企业AI与生产级Agent总框架",
     "30_资料库/原始资料/已整理｜2026-11-29｜ChatGPT（用户提供）｜己未CRM简单业务与生产级工程复杂度讨论",
     "30_资料库/原始资料/已整理｜2026-11-17｜ChatGPT｜企业AI主框架核心讨论原文",
-    "40_专题知识库/AI/01_企业AI与生产级Agent总框架",
     "30_资料库/原始资料/已整理｜2026-11-29｜ChatGPT（用户提供）｜生产级AI知识体系的三种应用方式：工程师、销售商务与案例评估",
     "30_资料库/原始资料/已整理｜2026-11-29｜公众号｜WorkBuddy 手搓：餐饮经营大屏，真的震撼\\",
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/WorkBuddy餐饮方法稿对甘食记项目的增量：口径字典、双态大屏与Skill生产线\\",
@@ -8201,7 +8216,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/已整理｜2026-11-30｜AI-1129-31｜虎嗅｜AI时代的十种破局模式：十种靠AI赚钱的路子.md",
     "已整理｜2026-11-30｜抖音分享｜AI泡沫要爆了吗：AI泡沫产业债务股市三层拆解与传导（黄大圣叨叨叨）",
     "40_专题知识库/AI产业链与数字基础设施/AI泡沫三层传导：产业-债务-股市、AI债务与金融反身性（黄大圣叨叨叨）",
-    "30_资料库/原始资料/未整理｜2026-12-01｜抖音分享｜Agent开发架构怎么选：7个代表项目系统对比（AI产品千媚）.md"
+    "已整理｜2026-12-01｜抖音分享｜Agent开发架构怎么选：7个代表项目系统对比（AI产品千媚）"
    ],
    "backlinks": [
     "40_专题知识库/企业AI与智能体商业化/02_企业AI架构与知识资产/企业AI专题轻量编译流程.md",
@@ -8329,6 +8344,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/已整理｜2026-11-29｜公众号｜刘润年度演讲2026：进化的力量（演讲全文+全套PPT）.md",
     "30_资料库/原始资料/已整理｜2026-11-29｜公众号｜餐饮分析也能“生产线化”：WorkBuddy打造自动化经营分析Skill.md",
     "30_资料库/原始资料/已整理｜2026-11-30｜抖音分享｜AI泡沫要爆了吗：AI泡沫产业债务股市三层拆解与传导（黄大圣叨叨叨）.md",
+    "30_资料库/原始资料/已整理｜2026-12-01｜抖音分享｜Agent开发架构怎么选：7个代表项目系统对比（AI产品千媚）.md",
     "30_资料库/原始资料/未整理｜2026-11-24｜36氪｜AI-1124-21｜FDE火了先查它的主数据.md",
     "30_资料库/原始资料/未整理｜2026-11-24｜Concret｜AI-1124-19｜FDE不是万能药老岗位新经济.md",
     "30_资料库/原始资料/未整理｜2026-11-24｜GlobeNewswire｜AI-1124-09｜Levenza企业个人Agent.md",
@@ -8397,12 +8413,11 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-11-28｜金山软件｜AI-1127-39｜金山软件 Q3 办公收入增 16%，WPS 365 席位加 AI 用量仍待收费实证.md",
     "30_资料库/原始资料/未整理｜2026-11-28｜阿里云开发者社区｜AI-1128-09｜周琦专访：跨店调拨 Agent 按门店授权，超量交经理审批.md",
     "30_资料库/原始资料/未整理｜2026-11-30｜抖音分享｜后AI时代最重要问题的解方：冯骥AI观点与普通人5-10年AI做IP窗口期（AI逼逼叨）.md",
-    "30_资料库/原始资料/未整理｜2026-12-01｜抖音分享｜Agent开发架构怎么选：7个代表项目系统对比（AI产品千媚）.md",
     "30_资料库/原始资料/未整理｜2026-12-01｜环曜Agent｜AI-1130-35｜付款权五道闸与企业Agent授权链.md",
     "30_资料库/原始资料/未整理｜2026-12-01｜腾讯云开发者社区｜AI-1130-34｜在DSH上做企业级私有化要补身份口径边界审计.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 117811
+   "wordCount": 118556
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -22850,6 +22865,27 @@ window.OBSIDIAN_DATA = {
    "wordCount": 13840
   },
   {
+   "path": "30_资料库/原始资料/已整理｜2026-12-01｜抖音分享｜Agent开发架构怎么选：7个代表项目系统对比（AI产品千媚）.md",
+   "title": "Agent 开发架构怎么选？7 个代表项目系统对比：Framework/Runtime/Harness 三阶段与 Claude Agent SDK、Deep Agents、Pi、OpenCode、OpenClaw、Hermes、DeepSeek Harness 七项目选型（AI产品千媚）",
+   "updated": "2026-12-01",
+   "updatedTime": "2026-12-01 10:38",
+   "topic": "raw",
+   "links": [
+    "70_知识流水线/A_原始资料",
+    "40_专题知识库/企业AI与智能体商业化/03_WorkBuddy与Agent平台/内部超级团队架构：WorkBuddy与平板Codex调用OpenClaw和Hermes",
+    "40_专题知识库/AI Agent工程知识/08_项目运行记录/DeepSeek Harness 插件与模式设计规范 V1.2",
+    "40_专题知识库/企业AI与智能体商业化/03_WorkBuddy与Agent平台/OpenClaw统一调用入口与委派规则",
+    "30_资料库/原始资料/未整理｜2026-11-24｜抖音分享｜把Codex调顺手的4处配置（九目AI）",
+    "40_专题知识库/AI Agent工程知识/03_生产级工程与架构/Agent系统架构模式选型：从单Agent到Graph Workflow",
+    "40_专题知识库/AI Agent工程知识/01_基础概念与术语/AI Agent专业术语词典"
+   ],
+   "backlinks": [
+    "40_专题知识库/AI Agent工程知识/03_生产级工程与架构/Agent系统架构模式选型：从单Agent到Graph Workflow.md"
+   ],
+   "desc": "上级：70知识流水线/A原始资料",
+   "wordCount": 18307
+  },
+  {
    "path": "30_资料库/原始资料/未整理｜2026-11-20｜微信公众号虎嗅APP｜一批濒临死亡机器人公司的最后挣扎.md",
    "title": "一批濒临死亡机器人公司的最后挣扎",
    "updated": "2026-11-23",
@@ -23006,7 +23042,7 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "30_资料库/原始资料/未整理｜2026-12-01｜抖音分享｜Agent开发架构怎么选：7个代表项目系统对比（AI产品千媚）.md"
+    "30_资料库/原始资料/已整理｜2026-12-01｜抖音分享｜Agent开发架构怎么选：7个代表项目系统对比（AI产品千媚）.md"
    ],
    "desc": "- 来源：抖音视频，账号「九目AI🌈」；AI 工程工具使用教程类，出镜讲解 + 代码/PPT 演示。",
    "wordCount": 6839
@@ -24520,25 +24556,6 @@ window.OBSIDIAN_DATA = {
    "wordCount": 7129
   },
   {
-   "path": "30_资料库/原始资料/未整理｜2026-12-01｜抖音分享｜Agent开发架构怎么选：7个代表项目系统对比（AI产品千媚）.md",
-   "title": "Agent 开发架构怎么选？7 个代表项目系统对比：Framework/Runtime/Harness 三阶段与 Claude Agent SDK、Deep Agents、Pi、OpenCode、OpenClaw、Hermes、DeepSeek Harness 七项目选型（AI产品千媚）",
-   "updated": "2026-12-01",
-   "updatedTime": "2026-12-01 09:21",
-   "topic": "raw",
-   "links": [
-    "70_知识流水线/A_原始资料",
-    "40_专题知识库/企业AI与智能体商业化/03_WorkBuddy与Agent平台/内部超级团队架构：WorkBuddy与平板Codex调用OpenClaw和Hermes",
-    "40_专题知识库/AI Agent工程知识/08_项目运行记录/DeepSeek Harness 插件与模式设计规范 V1.2",
-    "40_专题知识库/企业AI与智能体商业化/03_WorkBuddy与Agent平台/OpenClaw统一调用入口与委派规则",
-    "30_资料库/原始资料/未整理｜2026-11-24｜抖音分享｜把Codex调顺手的4处配置（九目AI）"
-   ],
-   "backlinks": [
-    "70_知识流水线/A_原始资料.md"
-   ],
-   "desc": "上级：70知识流水线/A原始资料",
-   "wordCount": 17179
-  },
-  {
    "path": "30_资料库/原始资料/未整理｜2026-12-01｜环曜Agent｜AI-1130-35｜付款权五道闸与企业Agent授权链.md",
    "title": "付款权要按五道闸逐级放：13 家中小企业实测未授权付款 7 次/月→0，能追全授权链 29%→94%",
    "updated": "2026-12-01",
@@ -24552,6 +24569,19 @@ window.OBSIDIAN_DATA = {
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 5214
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-01｜用户提供｜己未复盘：业务事实优先与企业AI设计顺序（ChatGPT整理稿）.md",
+   "title": "己未复盘：业务事实优先与企业 AI 设计顺序（ChatGPT 整理稿）",
+   "updated": "2026-12-01",
+   "updatedTime": "2026-12-01 10:18",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 来源：徐总于 2026-12-01 提供的 ChatGPT 对话完整文本；对话标题「己未系统设计」，conversation ID 6a9cd452-bad4-83ea-a46",
+   "wordCount": 4769
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-01｜腾讯云开发者社区｜AI-1130-34｜在DSH上做企业级私有化要补身份口径边界审计.md",
@@ -24842,7 +24872,7 @@ window.OBSIDIAN_DATA = {
      "path": "40_专题知识库/AI/02_生产级AI Agent知识体系总览：层级·特性·术语.md",
      "title": "02_生产级AI Agent知识体系总览：层级·特性·术语",
      "kind": "note",
-     "wordCount": 59383,
+     "wordCount": 59625,
      "excerpt": "生产级 AI Agent 知识体系总览：层级·特性·术语（含 Palantir Ontology 对标）一句话定义：生产级 AI Agent 不是更聪明的聊天机器人，而是把模型判断、工具执行、数据知识、记忆管理、流程编排",
      "hasBody": true
     }
@@ -24901,7 +24931,7 @@ window.OBSIDIAN_DATA = {
      "path": "40_专题知识库/AI/01_企业AI与生产级Agent总框架.md",
      "title": "01_企业AI与生产级Agent总框架",
      "kind": "note",
-     "wordCount": 17558,
+     "wordCount": 20001,
      "excerpt": "企业 AI 与生产级 Agent 总框架[!important] AI 总专题第一核心框架本页正文是企业 AI 与生产级 Agent 的主判断框架。近期 ChatGPT 对话原文统一保存在 30_资料库/原始资料/已整理",
      "hasBody": true
     },
@@ -24987,7 +25017,7 @@ window.OBSIDIAN_DATA = {
      "path": "知识库索引.md",
      "title": "知识库索引",
      "kind": "note",
-     "wordCount": 117040,
+     "wordCount": 117185,
      "excerpt": "2026-11-29｜AI 与餐饮结合行业框架：甘食记降级为案例40_专题知识库/企业AI与智能体商业化/AI与餐饮结合：行业框架与案例索引\\：新建餐饮行业专属总入口，作为企业 AI 总框架在日经营型业务上的分属展开；先",
      "hasBody": true
     },
@@ -25051,7 +25081,7 @@ window.OBSIDIAN_DATA = {
      "path": "40_专题知识库/AI/01_企业AI与生产级Agent总框架.md",
      "title": "01_企业AI与生产级Agent总框架",
      "kind": "note",
-     "wordCount": 17558,
+     "wordCount": 20001,
      "excerpt": "企业 AI 与生产级 Agent 总框架[!important] AI 总专题第一核心框架本页正文是企业 AI 与生产级 Agent 的主判断框架。近期 ChatGPT 对话原文统一保存在 30_资料库/原始资料/已整理",
      "hasBody": true
     },
@@ -25199,7 +25229,7 @@ window.OBSIDIAN_DATA = {
      "path": "40_专题知识库/AI/02_生产级AI Agent知识体系总览：层级·特性·术语.md",
      "title": "02_生产级AI Agent知识体系总览：层级·特性·术语",
      "kind": "note",
-     "wordCount": 59383,
+     "wordCount": 59625,
      "excerpt": "生产级 AI Agent 知识体系总览：层级·特性·术语（含 Palantir Ontology 对标）一句话定义：生产级 AI Agent 不是更聪明的聊天机器人，而是把模型判断、工具执行、数据知识、记忆管理、流程编排",
      "hasBody": true
     },
@@ -26184,7 +26214,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 162,
-  "fetchedAt": "2026年12月1日 10:10"
+  "fetchedAt": "2026年12月1日 12:10"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -26261,14 +26291,54 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "40_专题知识库/AI Agent工程知识/03_生产级工程与架构/Agent系统架构模式选型：从单Agent到Graph Workflow.md",
+   "title": "企业业务型 AI Agent 怎么选架构：从业务确定性到生产复杂度",
+   "updated": "2026-12-01",
+   "updatedTime": "2026-12-01 11:20",
+   "topic": "agent",
+   "topicName": "AI Agent工程知识",
+   "wordCount": 24744,
+   "desc": "上级：40专题知识库/AI Agent工程知识/AI Agent工程知识专题"
+  },
+  {
+   "path": "40_专题知识库/AI Agent工程知识/01_基础概念与术语/AI Agent专业术语词典.md",
+   "title": "AI Agent 专业术语词典",
+   "updated": "2026-12-01",
+   "updatedTime": "2026-12-01 10:50",
+   "topic": "agent",
+   "topicName": "AI Agent工程知识",
+   "wordCount": 46818,
+   "desc": "上级：AI Agent工程知识专题"
+  },
+  {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-01",
-   "updatedTime": "2026-12-01 10:09",
+   "updatedTime": "2026-12-01 10:42",
    "topic": "pipeline",
    "topicName": "知识流水线",
-   "wordCount": 117811,
+   "wordCount": 118556,
    "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "30_资料库/原始资料/已整理｜2026-12-01｜抖音分享｜Agent开发架构怎么选：7个代表项目系统对比（AI产品千媚）.md",
+   "title": "Agent 开发架构怎么选？7 个代表项目系统对比：Framework/Runtime/Harness 三阶段与 Claude Agent SDK、Deep Agents、Pi、OpenCode、OpenClaw、Hermes、DeepSeek Harness 七项目选型（AI产品千媚）",
+   "updated": "2026-12-01",
+   "updatedTime": "2026-12-01 10:38",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 18307,
+   "desc": "上级：70知识流水线/A原始资料"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-01｜用户提供｜己未复盘：业务事实优先与企业AI设计顺序（ChatGPT整理稿）.md",
+   "title": "己未复盘：业务事实优先与企业 AI 设计顺序（ChatGPT 整理稿）",
+   "updated": "2026-12-01",
+   "updatedTime": "2026-12-01 10:18",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 4769,
+   "desc": "- 来源：徐总于 2026-12-01 提供的 ChatGPT 对话完整文本；对话标题「己未系统设计」，conversation ID 6a9cd452-bad4-83ea-a46"
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-01｜环曜Agent｜AI-1130-35｜付款权五道闸与企业Agent授权链.md",
@@ -26288,16 +26358,6 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "topicName": "原始资料 / 养料",
    "wordCount": 4740,
-   "desc": "上级：70知识流水线/A原始资料"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-01｜抖音分享｜Agent开发架构怎么选：7个代表项目系统对比（AI产品千媚）.md",
-   "title": "Agent 开发架构怎么选？7 个代表项目系统对比：Framework/Runtime/Harness 三阶段与 Claude Agent SDK、Deep Agents、Pi、OpenCode、OpenClaw、Hermes、DeepSeek Harness 七项目选型（AI产品千媚）",
-   "updated": "2026-12-01",
-   "updatedTime": "2026-12-01 09:21",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 17179,
    "desc": "上级：70知识流水线/A原始资料"
   },
   {
