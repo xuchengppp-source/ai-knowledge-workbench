@@ -1,6 +1,6 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-01",
- "generatedTime": "2026-12-01 16:10",
+ "generatedTime": "2026-12-01 18:10",
  "rootTitle": "徐总的知识库",
  "weeklyPages": 39,
  "weeklyChanges": 906,
@@ -4213,7 +4213,7 @@ window.OBSIDIAN_DATA = {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未ADP试点搭建记录.md",
    "title": "己未ADP试点搭建记录",
    "updated": "2026-12-01",
-   "updatedTime": "2026-12-01 16:03",
+   "updatedTime": "2026-12-01 17:39",
    "topic": "enterprise",
    "links": [
     "40_专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题",
@@ -4291,7 +4291,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-11-30｜用户提供｜己未ADP复盘：从定制工作流到可复制企业AI资产——三层可复制性与FDE商业模式.md"
    ],
    "desc": "上级：40专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题、40专题知识库/企业AI与智能体商业化/04项目与客户落地/己未文化资料速查入口",
-   "wordCount": 215592
+   "wordCount": 220476
   },
   {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未ADP试点运行契约与验收口径.md",
@@ -26214,7 +26214,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 162,
-  "fetchedAt": "2026年12月1日 16:10"
+  "fetchedAt": "2026年12月1日 18:10"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -26294,10 +26294,10 @@ window.OBSIDIAN_DATA = {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未ADP试点搭建记录.md",
    "title": "己未ADP试点搭建记录",
    "updated": "2026-12-01",
-   "updatedTime": "2026-12-01 16:03",
+   "updatedTime": "2026-12-01 17:39",
    "topic": "enterprise",
    "topicName": "企业AI与智能体商业化",
-   "wordCount": 215592,
+   "wordCount": 220476,
    "desc": "上级：40专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题、40专题知识库/企业AI与智能体商业化/04项目与客户落地/己未文化资料速查入口"
   },
   {
