@@ -353,7 +353,8 @@ function parseMD(filePath) {
     : '';
 
   // 完整正文（MD → HTML，先脱敏）
-  const contentHtml = mdToHtml(sanitizeSecrets(body));
+  // 原始资料（/原始资料/）走「正文置顶 + 采集档案折叠」阅读优先视图；其余笔记保持原样
+  const contentHtml = /原始资料/.test(rel) ? buildRawReaderHtml(body, rel) : mdToHtml(sanitizeSecrets(body));
 
   // 字数
   const wordCount = cleanBody.replace(/\s/g, '').length;
@@ -444,6 +445,150 @@ function mdToHtml(md) {
   if (inList) html += '</ul>';
   if (inTable) html += '</tbody></table></div>';
   return html;
+}
+
+/**
+ * 原始资料（raw）阅读优先视图：
+ * 1) 「原始内容 / 通读 / 可读正文」等正文章节整体置顶为主阅读区（含其下 ASR 逐字稿，保证原文完整可见）；
+ * 2) 来源、完整性、核心要点、待蒸馏、关联、处理记录等 Agent 采集元数据，收进默认折叠的「采集档案」；
+ * 3) 正文顶层 H1 不重复渲染（详情容器已有标题，桌面 / 移动均如此）。
+ * 仅用于 /原始资料/ 路径；找不到正文主章节时回退普通 mdToHtml，避免误伤。
+ * 样式全部内联，桌面 / 移动共用同一份 contentHtml，无需改 HTML 模板。
+ */
+// ========== 网页通读稿覆盖（reader-drafts/，仅工作台编译层，不写入 Obsidian） ==========
+// 用途：raw 原始资料在网页端优先展示整理后的通顺通读稿（去时间戳、合并口语、分节成文）；
+// 原始 ASR 逐字稿与采集元数据仍完整保留在折叠档案中可溯源。Obsidian vault 源文件保持不变。
+const READER_DRAFT_DIR = path.join(__dirname, 'reader-drafts');
+let _readerDraftsCache = null;
+
+function normDraftPath(p) {
+  return String(p || '').trim().replace(/\\/g, '/').replace(/^\.\//, '').replace(/^["']|["']$/g, '');
+}
+
+function loadReaderDrafts() {
+  const byPath = new Map();
+  const byVideo = new Map();
+  if (!fs.existsSync(READER_DRAFT_DIR)) return { byPath, byVideo };
+  let files = [];
+  try {
+    files = fs.readdirSync(READER_DRAFT_DIR, { withFileTypes: true })
+      .filter(e => e.isFile() && e.name.toLowerCase().endsWith('.md'))
+      .map(e => path.join(READER_DRAFT_DIR, e.name));
+  } catch (e) {
+    console.warn('[reader-drafts] 读取目录失败：', e.message);
+    return { byPath, byVideo };
+  }
+  for (const fp of files) {
+    try {
+      const raw = fs.readFileSync(fp, 'utf-8');
+      const fm = raw.match(/^---\n([\s\S]*?)\n---/);
+      const body = fm ? raw.slice(fm[0].length) : raw;
+      const meta = fm ? fm[1] : '';
+      const get = key => {
+        const m = meta.match(new RegExp('^' + key + ':\\s*(.+)$', 'm'));
+        return m ? m[1].trim().replace(/^["']|["']$/g, '') : '';
+      };
+      const draft = {
+        file: path.basename(fp),
+        rawPath: normDraftPath(get('raw_path')),
+        videoId: get('video_id'),
+        title: get('title'),
+        body
+      };
+      if (draft.rawPath) byPath.set(draft.rawPath, draft);
+      if (draft.videoId) byVideo.set(draft.videoId, draft);
+    } catch (e) {
+      console.warn('[reader-drafts] 跳过损坏通读稿：', path.basename(fp), e.message);
+    }
+  }
+  return { byPath, byVideo };
+}
+
+function getReaderDrafts() {
+  if (!_readerDraftsCache) _readerDraftsCache = loadReaderDrafts();
+  return _readerDraftsCache;
+}
+
+function findReaderDraft(body, rel) {
+  const d = getReaderDrafts();
+  const key = normDraftPath(rel);
+  if (key && d.byPath.has(key)) return d.byPath.get(key);
+  // 兜底：从 raw 正文提取视频 ID（source_url 的 /video/<id> 或「视频 ID `...`」字段）
+  const vm = String(body || '').match(/video\/(\d{15,})/) || String(body || '').match(/视频\s*ID[`：:\s]+(\d{15,})/);
+  if (vm && d.byVideo.has(vm[1])) return d.byVideo.get(vm[1]);
+  return null;
+}
+
+function buildDraftReaderHtml(draft, originalBody) {
+  const draftHtml = mdToHtml(sanitizeSecrets(draft.body));
+  // 原始采集全文（含 ASR 时间戳）整体收进折叠档案；去掉与详情容器重复的首个顶层 H1
+  const archiveBody = String(originalBody || '').replace(/^#\s+[^\n]*\n/, '');
+  const archiveHtml = mdToHtml(sanitizeSecrets(archiveBody));
+  const banner = '<div style="margin:0 0 14px;padding:11px 14px;border:1px solid #BFDBFE;background:#EFF6FF;border-radius:12px;font-size:13px;line-height:1.7;color:#1E40AF;">'
+    + '📖 <b>网页通读版</b>：已去除时间戳、合并口语并按叙事整理成文；下方折叠区保留完整 ASR 逐字稿与采集档案，可随时溯源。'
+    + (draft.title ? '<br><span style="color:#3B5B92;">通读稿：' + draft.title + '</span>' : '')
+    + '</div>';
+  return '<div class="wb-reader">'
+    + '<section class="wb-reader-main" style="margin:0 0 10px;">' + banner + draftHtml + '</section>'
+    + '<details class="wb-reader-archive" style="margin:18px 0 8px;border:1px solid #E3E8F0;border-radius:14px;background:#F7F9FC;overflow:hidden;">'
+    + '<summary style="cursor:pointer;padding:13px 16px;font-size:14px;font-weight:700;color:#1E3A5F;user-select:none;">📂 原始采集档案（ASR 逐字稿 · 来源 · 要点 · 待蒸馏 · 关联 · 处理记录）</summary>'
+    + '<div style="padding:2px 16px 14px;">' + archiveHtml + '</div>'
+    + '</details>'
+    + '</div>';
+}
+
+function buildRawReaderHtml(body, rel) {
+  // 优先：工作台本地「网页通读稿」覆盖（reader-drafts/，不写 Obsidian）
+  const draft = findReaderDraft(body, rel);
+  if (draft) return buildDraftReaderHtml(draft, body);
+
+  const clean = sanitizeSecrets(body);
+  const lines = clean.split('\n');
+  const preamble = [];
+  const sections = [];
+  let cur = null;
+  for (const line of lines) {
+    const hm = line.match(/^##\s+(.+?)\s*$/);
+    if (hm) {
+      if (cur) sections.push(cur);
+      cur = { heading: hm[1].trim(), lines: [] };
+    } else if (cur) {
+      cur.lines.push(line);
+    } else {
+      preamble.push(line);
+    }
+  }
+  if (cur) sections.push(cur);
+
+  // 顶层主章节：原始内容 / 通读 / 可读正文；纯逐字稿章节不算主区
+  const isMainTop = h => /原始内容|通读|可读正文|^正文/.test(h) && !/逐字稿|ASR|时间戳/.test(h);
+
+  const mainBlocks = [];
+  const archiveBlocks = [];
+
+  // preamble：顶层 H1 由详情容器标题承担，不重复渲染；其余（整理结果 / 上级链接等）进档案
+  const preMeta = preamble.filter(ln => !/^#\s+/.test(ln)).join('\n').trim();
+  if (preMeta) archiveBlocks.push(preMeta);
+
+  for (const s of sections) {
+    const block = '## ' + s.heading + '\n' + s.lines.join('\n').trim();
+    // 主章节整章进主区（含 2.1 要点与 2.2 ASR 逐字稿，原文不折叠）；其余元数据章节进档案
+    if (isMainTop(s.heading)) mainBlocks.push(block);
+    else archiveBlocks.push(block);
+  }
+
+  // 非标准 raw 结构（找不到正文主章节）时不做重组，保持原渲染
+  if (!mainBlocks.length) return mdToHtml(clean);
+
+  const mainHtml = mdToHtml(mainBlocks.join('\n\n'));
+  const archiveHtml = mdToHtml(archiveBlocks.join('\n\n'));
+  return '<div class="wb-reader">'
+    + '<section class="wb-reader-main" style="margin:0 0 10px;">' + mainHtml + '</section>'
+    + '<details class="wb-reader-archive" style="margin:18px 0 8px;border:1px solid #E3E8F0;border-radius:14px;background:#F7F9FC;overflow:hidden;">'
+    + '<summary style="cursor:pointer;padding:13px 16px;font-size:14px;font-weight:700;color:#1E3A5F;user-select:none;">📂 采集档案与元信息（来源 · 完整性 · 要点 · 待蒸馏 · 关联 · 处理记录）</summary>'
+    + '<div style="padding:2px 16px 14px;">' + archiveHtml + '</div>'
+    + '</details>'
+    + '</div>';
 }
 
 function parseDailyFiles() {

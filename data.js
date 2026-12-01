@@ -1,11 +1,11 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-01",
- "generatedTime": "2026-12-01 22:11",
+ "generatedTime": "2026-12-01 23:03",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 39,
+ "weeklyPages": 40,
  "weeklyChanges": 906,
  "sourceIndex": "知识库索引.md",
- "digest": "70_知识流水线/每日学习整理/2026-11-30｜AI知识增量整理.md",
+ "digest": "70_知识流水线/每日学习整理/2026-12-01｜AI知识增量整理.md",
  "topics": [
   {
    "name": "AI Agent工程知识",
@@ -33,7 +33,7 @@ window.OBSIDIAN_DATA = {
    "key": "pipeline",
    "icon": "📚",
    "v3group": "pipeline",
-   "count": 250
+   "count": 251
   },
   {
    "name": "Codex 工作区",
@@ -4213,7 +4213,7 @@ window.OBSIDIAN_DATA = {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未ADP试点搭建记录.md",
    "title": "己未ADP试点搭建记录",
    "updated": "2026-12-01",
-   "updatedTime": "2026-12-01 22:05",
+   "updatedTime": "2026-12-01 22:21",
    "topic": "enterprise",
    "links": [
     "40_专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题",
@@ -4291,7 +4291,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-11-30｜用户提供｜己未ADP复盘：从定制工作流到可复制企业AI资产——三层可复制性与FDE商业模式.md"
    ],
    "desc": "上级：40专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题、40专题知识库/企业AI与智能体商业化/04项目与客户落地/己未文化资料速查入口",
-   "wordCount": 226479
+   "wordCount": 228546
   },
   {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未ADP试点运行契约与验收口径.md",
@@ -11995,6 +11995,17 @@ window.OBSIDIAN_DATA = {
    "backlinks": [],
    "desc": "正式层（新建 / 更新）",
    "wordCount": 4773
+  },
+  {
+   "path": "70_知识流水线/每日学习整理/2026-12-01｜AI知识增量整理.md",
+   "title": "2026-12-01｜AI知识增量整理",
+   "updated": "2026-12-01",
+   "updatedTime": "2026-12-01 23:03",
+   "topic": "pipeline",
+   "links": [],
+   "backlinks": [],
+   "desc": "正式层（新建 / 更新，当日判断）",
+   "wordCount": 5081
   },
   {
    "path": "70_知识流水线/玄学与东方智慧出海-内容策略与独立站电商体系-调研-20260811.md",
@@ -24657,11 +24668,16 @@ window.OBSIDIAN_DATA = {
   }
  ],
  "today": {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "items": [],
   "judgments": []
  },
  "dailies": [
+  {
+   "date": "2026-12-01",
+   "items": [],
+   "judgments": []
+  },
   {
    "date": "2026-11-30",
    "items": [],
@@ -24707,11 +24723,6 @@ window.OBSIDIAN_DATA = {
     "「可信 Agent」落成可对照控制面：放权边界不靠提示词，靠三件套——执行分级（自主/授权/审批，按操作不可逆性而非模型自信度）＋可审计操作留痕＋可治理业务语义层。「生成 ≠ 决策」，初稿完成度 90% 也不等于可自动批。〔跨 2 厂商综合推断〕",
     "Agent 形态判断要两分：Bot/Personal Agent 是重要产品形态（成立），但是否改变底层智能运行机制（证据不足）。民用小豆/腾讯小微仍以个人事务为重心，跨应用执行真实约束在平台风控与排他授权而非模型侧；单押一种形态深研有被下一形态抵消的沉没成本，可迁移的是判据不是产品名。〔形态主篇第十四节〕"
    ]
-  },
-  {
-   "date": "2026-11-24",
-   "items": [],
-   "judgments": []
   }
  ],
  "weeklyReview": {
@@ -26214,7 +26225,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 162,
-  "fetchedAt": "2026年12月1日 22:11"
+  "fetchedAt": "2026年12月1日 23:03"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -26291,13 +26302,23 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "70_知识流水线/每日学习整理/2026-12-01｜AI知识增量整理.md",
+   "title": "2026-12-01｜AI知识增量整理",
+   "updated": "2026-12-01",
+   "updatedTime": "2026-12-01 23:03",
+   "topic": "pipeline",
+   "topicName": "知识流水线",
+   "wordCount": 5081,
+   "desc": "正式层（新建 / 更新，当日判断）"
+  },
+  {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未ADP试点搭建记录.md",
    "title": "己未ADP试点搭建记录",
    "updated": "2026-12-01",
-   "updatedTime": "2026-12-01 22:05",
+   "updatedTime": "2026-12-01 22:21",
    "topic": "enterprise",
    "topicName": "企业AI与智能体商业化",
-   "wordCount": 226479,
+   "wordCount": 228546,
    "desc": "上级：40专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题、40专题知识库/企业AI与智能体商业化/04项目与客户落地/己未文化资料速查入口"
   },
   {
