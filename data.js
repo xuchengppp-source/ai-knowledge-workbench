@@ -1,6 +1,6 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-04",
- "generatedTime": "2026-12-04 02:16",
+ "generatedTime": "2026-12-04 04:16",
  "rootTitle": "徐总的知识库",
  "weeklyPages": 20,
  "weeklyChanges": 717,
@@ -8389,7 +8389,7 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-04",
-   "updatedTime": "2026-12-04 02:07",
+   "updatedTime": "2026-12-04 02:23",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -8457,8 +8457,8 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/已整理｜2026-12-04｜抖音截图｜七张卡截图收藏-给Agent的设计提示词\\",
     "10_个人生活与个人管理/个人能力提升/AI做界面方法论：先搭功能骨架再定UI风格",
     "30_资料库/原始资料/已整理｜2026-12-04｜抖音截图｜七张卡截图收藏-给Agent的设计提示词",
-    "30_资料库/原始资料/未整理｜2026-12-04｜抖音分享｜告别AI味：6个提升Vibe Coding质感的网站（三秋十李Sergio）\\",
-    "30_资料库/原始资料/未整理｜2026-12-04｜抖音分享｜告别AI味：6个提升Vibe Coding质感的网站（三秋十李Sergio）",
+    "30_资料库/原始资料/已整理｜2026-12-04｜抖音分享｜告别AI味：6个提升Vibe Coding质感的网站（三秋十李Sergio）\\",
+    "30_资料库/原始资料/已整理｜2026-12-04｜抖音分享｜告别AI味：6个提升Vibe Coding质感的网站（三秋十李Sergio）",
     "30_资料库/原始资料/部分回流｜2026-11-15｜用户提供｜企业级Agent与通用Agent分界线：身份授权执行审计恢复控制链与WorkBuddy×ADP权限对照（ChatGPT总结）\\",
     "40_专题知识库/企业AI与智能体商业化/02_企业AI架构与知识资产/企业AI平台架构：业务工作台、统一控制面与运行服务\\",
     "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/生产级AI Agent成熟度评估框架：八维五阶评估模型与行业适配\\",
@@ -9092,7 +9092,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-01｜腾讯云开发者社区｜AI-1130-34｜在DSH上做企业级私有化要补身份口径边界审计.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 121818
+   "wordCount": 121870
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -23799,6 +23799,21 @@ window.OBSIDIAN_DATA = {
    "wordCount": 9702
   },
   {
+   "path": "30_资料库/原始资料/已整理｜2026-12-04｜抖音分享｜告别AI味：6个提升Vibe Coding质感的网站（三秋十李Sergio）.md",
+   "title": "告别AI味：6个提升 Vibe Coding 质感的网站（三秋十李Sergio）",
+   "updated": "2026-12-04",
+   "updatedTime": "2026-12-04 02:23",
+   "topic": "raw",
+   "links": [
+    "10_个人生活与个人管理/个人能力提升/AI做界面方法论：先搭功能骨架再定UI风格"
+   ],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 来源：抖音（徐总 2026-12-04 发来短链 https://v.douyin.com/d2fc2cCkOb0/ ）",
+   "wordCount": 5955
+  },
+  {
    "path": "30_资料库/原始资料/已整理｜2026-12-04｜抖音截图｜七张卡截图收藏-给Agent的设计提示词.md",
    "title": "七张卡，截图收藏：给 Agent 的七张设计提示词",
    "updated": "2026-12-04",
@@ -25529,21 +25544,6 @@ window.OBSIDIAN_DATA = {
    "wordCount": 4740
   },
   {
-   "path": "30_资料库/原始资料/未整理｜2026-12-04｜抖音分享｜告别AI味：6个提升Vibe Coding质感的网站（三秋十李Sergio）.md",
-   "title": "告别AI味：6个提升 Vibe Coding 质感的网站（三秋十李Sergio）",
-   "updated": "2026-12-04",
-   "updatedTime": "2026-12-04 02:07",
-   "topic": "raw",
-   "links": [
-    "10_个人生活与个人管理/个人能力提升/AI做界面方法论：先搭功能骨架再定UI风格"
-   ],
-   "backlinks": [
-    "70_知识流水线/A_原始资料.md"
-   ],
-   "desc": "- 来源：抖音（徐总 2026-12-04 发来短链 https://v.douyin.com/d2fc2cCkOb0/ ）",
-   "wordCount": 5731
-  },
-  {
    "path": "30_资料库/原始资料/部分回流｜2026-11-15｜用户提供｜企业级Agent与通用Agent分界线：身份授权执行审计恢复控制链与WorkBuddy×ADP权限对照（ChatGPT总结）.md",
    "title": "企业级 Agent 与个人通用 Agent 分界线：身份—授权—执行—审计—恢复控制链与 WorkBuddy×ADP 权限对照（ChatGPT 总结）",
    "updated": "2026-12-02",
@@ -27159,7 +27159,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 168,
-  "fetchedAt": "2026年12月4日 02:16"
+  "fetchedAt": "2026年12月4日 04:16"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -27239,20 +27239,20 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-04",
-   "updatedTime": "2026-12-04 02:07",
+   "updatedTime": "2026-12-04 02:23",
    "topic": "pipeline",
    "topicName": "知识流水线",
-   "wordCount": 121818,
+   "wordCount": 121870,
    "desc": "前序：70知识流水线/00采集与发现（采集台账）"
   },
   {
-   "path": "30_资料库/原始资料/未整理｜2026-12-04｜抖音分享｜告别AI味：6个提升Vibe Coding质感的网站（三秋十李Sergio）.md",
+   "path": "30_资料库/原始资料/已整理｜2026-12-04｜抖音分享｜告别AI味：6个提升Vibe Coding质感的网站（三秋十李Sergio）.md",
    "title": "告别AI味：6个提升 Vibe Coding 质感的网站（三秋十李Sergio）",
    "updated": "2026-12-04",
-   "updatedTime": "2026-12-04 02:07",
+   "updatedTime": "2026-12-04 02:23",
    "topic": "raw",
    "topicName": "原始资料 / 养料",
-   "wordCount": 5731,
+   "wordCount": 5955,
    "desc": "- 来源：抖音（徐总 2026-12-04 发来短链 https://v.douyin.com/d2fc2cCkOb0/ ）"
   },
   {
