@@ -1,8 +1,8 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-03",
- "generatedTime": "2026-12-03 02:14",
+ "generatedTime": "2026-12-03 10:14",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 172,
+ "weeklyPages": 174,
  "weeklyChanges": 1916,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-01｜AI知识增量整理.md",
@@ -19,7 +19,7 @@ window.OBSIDIAN_DATA = {
    "key": "enterprise",
    "icon": "🏢",
    "v3group": "core",
-   "count": 201
+   "count": 203
   },
   {
    "name": "AI产业链与数字基础设施",
@@ -4187,6 +4187,28 @@ window.OBSIDIAN_DATA = {
    "backlinks": [],
    "desc": "上级：企业AI与智能体商业化专题",
    "wordCount": 4059
+  },
+  {
+   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/ChatGPT-客户星图闭环裁定-20261203.md",
+   "title": "ChatGPT 裁定：客户星球 → 客户页面 → 业务明细闭环（2026-12-03 10:05）",
+   "updated": "2026-12-03",
+   "updatedTime": "2026-12-03 10:08",
+   "topic": "enterprise",
+   "links": [],
+   "backlinks": [],
+   "desc": "设想：客户资产体系应有「星球/星链」视图，每个客户资产一个星球，聚合各表信息；信息越丰富星球越大；点进星球就是现有客户页面，形成「聚合→呈现→进入明细」闭环，有 Obsidian ",
+   "wordCount": 2353
+  },
+  {
+   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/ChatGPT-客户资产聚合机制裁定-20261203.md",
+   "title": "ChatGPT 裁定：客户资产聚合机制（2026-12-03 09:40）",
+   "updated": "2026-12-03",
+   "updatedTime": "2026-12-03 09:42",
+   "topic": "enterprise",
+   "links": [],
+   "backlinks": [],
+   "desc": "原规划是先做客户资产沉淀：客户资产总表（assetid）聚合所有表信息，聚合越丰富客户呈现越好。但实测正式库：324 条、身份已确认仅 13（4%）、关联客户档案 75（23%）、",
+   "wordCount": 2152
   },
   {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/ChatGPT-架构改造汇报与求评-20261202.md",
@@ -26981,7 +27003,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 168,
-  "fetchedAt": "2026年12月3日 02:14"
+  "fetchedAt": "2026年12月3日 10:14"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -27057,6 +27079,26 @@ window.OBSIDIAN_DATA = {
   }
  ],
  "recentUpdates": [
+  {
+   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/ChatGPT-客户星图闭环裁定-20261203.md",
+   "title": "ChatGPT 裁定：客户星球 → 客户页面 → 业务明细闭环（2026-12-03 10:05）",
+   "updated": "2026-12-03",
+   "updatedTime": "2026-12-03 10:08",
+   "topic": "enterprise",
+   "topicName": "企业AI与智能体商业化",
+   "wordCount": 2353,
+   "desc": "设想：客户资产体系应有「星球/星链」视图，每个客户资产一个星球，聚合各表信息；信息越丰富星球越大；点进星球就是现有客户页面，形成「聚合→呈现→进入明细」闭环，有 Obsidian "
+  },
+  {
+   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/ChatGPT-客户资产聚合机制裁定-20261203.md",
+   "title": "ChatGPT 裁定：客户资产聚合机制（2026-12-03 09:40）",
+   "updated": "2026-12-03",
+   "updatedTime": "2026-12-03 09:42",
+   "topic": "enterprise",
+   "topicName": "企业AI与智能体商业化",
+   "wordCount": 2152,
+   "desc": "原规划是先做客户资产沉淀：客户资产总表（assetid）聚合所有表信息，聚合越丰富客户呈现越好。但实测正式库：324 条、身份已确认仅 13（4%）、关联客户档案 75（23%）、"
+  },
   {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/CloudBase承载版搭建记录.md",
    "title": "事实驱动录入引擎 · CloudBase 承载版搭建记录",
@@ -28236,26 +28278,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "企业AI与智能体商业化",
    "wordCount": 8793,
    "desc": "上级：40专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题"
-  },
-  {
-   "path": "40_专题知识库/AI Agent工程知识/04_知识库与记忆/企业级知识基础设施架构：数据库、知识库、规则库（Ontology）与状态机.md",
-   "title": "企业级知识基础设施架构：数据库、知识库、规则库（Ontology）与状态机",
-   "updated": "2026-12-02",
-   "updatedTime": "2026-12-02 13:42",
-   "topic": "agent",
-   "topicName": "AI Agent工程知识",
-   "wordCount": 13282,
-   "desc": "上级：AI Agent工程知识专题"
-  },
-  {
-   "path": "90_系统与协作/任务面板与知识库/己未文化/20261103-口述拆分与覆盖留痕口径设计.md",
-   "title": "口述拆分 · 覆盖留痕 · 档案准入 口径设计（v1）",
-   "updated": "2026-12-02",
-   "updatedTime": "2026-12-02 13:42",
-   "topic": "taskboard",
-   "topicName": "任务面板与知识库",
-   "wordCount": 7348,
-   "desc": "日期：2026-11-03　作者：口径师　交付对象：克里斯（主幕僚长）／执行员（实现）／徐总（拍板）"
   }
  ]
 };
