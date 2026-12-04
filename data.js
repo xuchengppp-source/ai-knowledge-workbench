@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-04",
- "generatedTime": "2026-12-04 12:17",
+ "generatedTime": "2026-12-04 14:17",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 22,
- "weeklyChanges": 732,
+ "weeklyPages": 28,
+ "weeklyChanges": 744,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-01｜AI知识增量整理.md",
  "topics": [
@@ -89,7 +89,7 @@ window.OBSIDIAN_DATA = {
    "key": "law",
    "icon": "⚖️",
    "v3group": "core",
-   "count": 4
+   "count": 8
   },
   {
    "name": "徐总每日随记",
@@ -15804,13 +15804,13 @@ window.OBSIDIAN_DATA = {
   {
    "path": "90_系统与协作/任务面板与知识库/DS Bot项目台账.md",
    "title": "DS Bot 项目台账",
-   "updated": "2026-11-02",
-   "updatedTime": "2026-11-02 16:01",
+   "updated": "2026-12-04",
+   "updatedTime": "2026-12-04 13:12",
    "topic": "taskboard",
    "links": [],
    "backlinks": [],
    "desc": "1. 每项任务收尾，把\"结论 + 证据 + 卡号\"追加到下面表格。",
-   "wordCount": 1634
+   "wordCount": 2647
   },
   {
    "path": "90_系统与协作/任务面板与知识库/任务卡/AI趋势与AI泡沫持续跟踪卡.md",
@@ -18140,6 +18140,35 @@ window.OBSIDIAN_DATA = {
    "wordCount": 1801
   },
   {
+   "path": "40_专题知识库/法律/25万元给付型不当得利案：裁判、证据与检察监督.md",
+   "title": "25万元给付型不当得利案：裁判、证据与检察监督",
+   "updated": "2026-12-04",
+   "updatedTime": "2026-12-04 13:26",
+   "topic": "law",
+   "links": [
+    "法律专题",
+    "民事终审后的救济：再审申请、检察建议与抗诉",
+    "40_专题知识库/法律/个案资料（私密）/25万元不当得利案/检察监督受理通知及申请书-2026-12-04.pdf",
+    "40_专题知识库/法律/个案资料（私密）/25万元不当得利案/二审代理意见与双模型对比报告"
+   ],
+   "backlinks": [],
+   "desc": "上级：法律专题",
+   "wordCount": 5125
+  },
+  {
+   "path": "40_专题知识库/法律/个案资料（私密）/25万元不当得利案/二审代理意见与双模型对比报告.md",
+   "title": "许倬娅二审代理意见双模型法律分析对比报告",
+   "updated": "2026-12-04",
+   "updatedTime": "2026-12-04 13:26",
+   "topic": "law",
+   "links": [],
+   "backlinks": [
+    "40_专题知识库/法律/25万元给付型不当得利案：裁判、证据与检察监督.md"
+   ],
+   "desc": "案件编号：（2024）川01民终11133号",
+   "wordCount": 8540
+  },
+  {
    "path": "40_专题知识库/法律/中国立法体系总览.md",
    "title": "中国立法体系：对社会、经济、政治的影响",
    "updated": "2026-08-26",
@@ -18206,16 +18235,32 @@ window.OBSIDIAN_DATA = {
    "wordCount": 6011
   },
   {
+   "path": "40_专题知识库/法律/民事终审后的救济：再审申请、检察建议与抗诉.md",
+   "title": "民事终审后的救济：再审申请、检察建议与抗诉",
+   "updated": "2026-12-04",
+   "updatedTime": "2026-12-04 13:24",
+   "topic": "law",
+   "links": [
+    "法律专题",
+    "25万元给付型不当得利案：裁判、证据与检察监督"
+   ],
+   "backlinks": [],
+   "desc": "上级：法律专题",
+   "wordCount": 3055
+  },
+  {
    "path": "40_专题知识库/法律/法律专题.md",
    "title": "法律专题",
-   "updated": "2026-09-09",
-   "updatedTime": "2026-09-09 23:54",
+   "updated": "2026-12-04",
+   "updatedTime": "2026-12-04 13:26",
    "topic": "law",
    "links": [
     "徐总的知识库",
     "决策传导框架：法律政策的层级体系与影响预判",
     "中国立法体系总览",
-    "低空经济法律体系：按层级梳理对社会经济政治的影响"
+    "低空经济法律体系：按层级梳理对社会经济政治的影响",
+    "民事终审后的救济：再审申请、检察建议与抗诉",
+    "25万元给付型不当得利案：裁判、证据与检察监督"
    ],
    "backlinks": [
     "70_知识流水线/知识库健康巡检.md",
@@ -18224,7 +18269,18 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/政府资源配置与政策落地机制/省委专题会议支持天府新区：省级资源配置平台化案例.md"
    ],
    "desc": "上级：徐总的知识库",
-   "wordCount": 1039
+   "wordCount": 1220
+  },
+  {
+   "path": "40_专题知识库/法律/给付型不当得利案-讨论纪要-20261204.md",
+   "title": "给付型不当得利案-讨论纪要-20261204",
+   "updated": "2026-12-04",
+   "updatedTime": "2026-12-04 13:46",
+   "topic": "law",
+   "links": [],
+   "backlinks": [],
+   "desc": "- 讨论日期：2026-12-04（北京时间）",
+   "wordCount": 1252
   },
   {
    "path": "10_个人生活与个人管理/徐总每日随记/主题归档/个人想法/关键节点记录与月度总结机制.md",
@@ -25707,7 +25763,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "模型与推理",
-   "matched": 88,
+   "matched": 89,
    "status": "已形成"
   },
   {
@@ -25995,7 +26051,7 @@ window.OBSIDIAN_DATA = {
      "path": "知识库索引.md",
      "title": "知识库索引",
      "kind": "note",
-     "wordCount": 120385,
+     "wordCount": 120542,
      "excerpt": "2026-12-03｜己未客户资产星图：空间基线与增强候选40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录: approved spatial baseline/snaps",
      "hasBody": true
     },
@@ -27192,7 +27248,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 168,
-  "fetchedAt": "2026年12月4日 12:17"
+  "fetchedAt": "2026年12月4日 14:17"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -27268,6 +27324,66 @@ window.OBSIDIAN_DATA = {
   }
  ],
  "recentUpdates": [
+  {
+   "path": "40_专题知识库/法律/给付型不当得利案-讨论纪要-20261204.md",
+   "title": "给付型不当得利案-讨论纪要-20261204",
+   "updated": "2026-12-04",
+   "updatedTime": "2026-12-04 13:46",
+   "topic": "law",
+   "topicName": "法律",
+   "wordCount": 1252,
+   "desc": "- 讨论日期：2026-12-04（北京时间）"
+  },
+  {
+   "path": "40_专题知识库/法律/25万元给付型不当得利案：裁判、证据与检察监督.md",
+   "title": "25万元给付型不当得利案：裁判、证据与检察监督",
+   "updated": "2026-12-04",
+   "updatedTime": "2026-12-04 13:26",
+   "topic": "law",
+   "topicName": "法律",
+   "wordCount": 5125,
+   "desc": "上级：法律专题"
+  },
+  {
+   "path": "40_专题知识库/法律/法律专题.md",
+   "title": "法律专题",
+   "updated": "2026-12-04",
+   "updatedTime": "2026-12-04 13:26",
+   "topic": "law",
+   "topicName": "法律",
+   "wordCount": 1220,
+   "desc": "上级：徐总的知识库"
+  },
+  {
+   "path": "40_专题知识库/法律/个案资料（私密）/25万元不当得利案/二审代理意见与双模型对比报告.md",
+   "title": "许倬娅二审代理意见双模型法律分析对比报告",
+   "updated": "2026-12-04",
+   "updatedTime": "2026-12-04 13:26",
+   "topic": "law",
+   "topicName": "法律",
+   "wordCount": 8540,
+   "desc": "案件编号：（2024）川01民终11133号"
+  },
+  {
+   "path": "40_专题知识库/法律/民事终审后的救济：再审申请、检察建议与抗诉.md",
+   "title": "民事终审后的救济：再审申请、检察建议与抗诉",
+   "updated": "2026-12-04",
+   "updatedTime": "2026-12-04 13:24",
+   "topic": "law",
+   "topicName": "法律",
+   "wordCount": 3055,
+   "desc": "上级：法律专题"
+  },
+  {
+   "path": "90_系统与协作/任务面板与知识库/DS Bot项目台账.md",
+   "title": "DS Bot 项目台账",
+   "updated": "2026-12-04",
+   "updatedTime": "2026-12-04 13:12",
+   "topic": "taskboard",
+   "topicName": "任务面板与知识库",
+   "wordCount": 2647,
+   "desc": "1. 每项任务收尾，把\"结论 + 证据 + 卡号\"追加到下面表格。"
+  },
   {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
