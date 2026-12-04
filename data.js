@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-04",
- "generatedTime": "2026-12-04 20:17",
+ "generatedTime": "2026-12-04 22:17",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 32,
- "weeklyChanges": 755,
+ "weeklyPages": 33,
+ "weeklyChanges": 758,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-01｜AI知识增量整理.md",
  "topics": [
@@ -89,7 +89,7 @@ window.OBSIDIAN_DATA = {
    "key": "law",
    "icon": "⚖️",
    "v3group": "core",
-   "count": 12
+   "count": 13
   },
   {
    "name": "徐总每日随记",
@@ -18240,12 +18240,26 @@ window.OBSIDIAN_DATA = {
    "path": "40_专题知识库/法律/梁许案监督申请书分析-20261204.md",
    "title": "梁许案监督申请书分析",
    "updated": "2026-12-04",
-   "updatedTime": "2026-12-04 18:46",
+   "updatedTime": "2026-12-04 21:56",
+   "topic": "law",
+   "links": [
+    "给付型不当得利案-裁判文书核对-20261204",
+    "梁许案诉讼线梳理-20261204"
+   ],
+   "backlinks": [],
+   "desc": "这一条位于申请书第三节第一块「基本事实缺乏证据」第 2 点。",
+   "wordCount": 8703
+  },
+  {
+   "path": "40_专题知识库/法律/梁许案诉讼线梳理-20261204.md",
+   "title": "梁许案诉讼线梳理",
+   "updated": "2026-12-04",
+   "updatedTime": "2026-12-04 21:38",
    "topic": "law",
    "links": [],
    "backlinks": [],
-   "desc": "这一条位于申请书第三节第一块「基本事实缺乏证据」第 2 点。",
-   "wordCount": 7094
+   "desc": "这是 2026年12月4日晚间通话中理清的诉讼线整理，属于当时的口径记录，不是已核对的事实结论；起诉状原件仍未见。",
+   "wordCount": 427
   },
   {
    "path": "40_专题知识库/法律/民事终审后的救济：再审申请、检察建议与抗诉.md",
@@ -18265,7 +18279,7 @@ window.OBSIDIAN_DATA = {
    "path": "40_专题知识库/法律/法律专题.md",
    "title": "法律专题",
    "updated": "2026-12-04",
-   "updatedTime": "2026-12-04 19:56",
+   "updatedTime": "2026-12-04 21:38",
    "topic": "law",
    "links": [
     "徐总的知识库",
@@ -18277,7 +18291,8 @@ window.OBSIDIAN_DATA = {
     "给付型不当得利案-裁判文书核对-20261204",
     "给付型不当得利案-代为履行定性与抗诉分析-20261204",
     "梁许案监督申请书分析-20261204",
-    "诉讼文书措辞与推定风险-20261204"
+    "诉讼文书措辞与推定风险-20261204",
+    "梁许案诉讼线梳理-20261204"
    ],
    "backlinks": [
     "70_知识流水线/知识库健康巡检.md",
@@ -18286,7 +18301,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/政府资源配置与政策落地机制/省委专题会议支持天府新区：省级资源配置平台化案例.md"
    ],
    "desc": "上级：徐总的知识库",
-   "wordCount": 1621
+   "wordCount": 1830
   },
   {
    "path": "40_专题知识库/法律/给付型不当得利案-代为履行定性与抗诉分析-20261204.md",
@@ -26108,7 +26123,7 @@ window.OBSIDIAN_DATA = {
      "path": "知识库索引.md",
      "title": "知识库索引",
      "kind": "note",
-     "wordCount": 120780,
+     "wordCount": 120930,
      "excerpt": "2026-12-03｜己未客户资产星图：空间基线与增强候选40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录: approved spatial baseline/snaps",
      "hasBody": true
     },
@@ -27305,7 +27320,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 168,
-  "fetchedAt": "2026年12月4日 20:17"
+  "fetchedAt": "2026年12月4日 22:17"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -27382,13 +27397,33 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "40_专题知识库/法律/梁许案监督申请书分析-20261204.md",
+   "title": "梁许案监督申请书分析",
+   "updated": "2026-12-04",
+   "updatedTime": "2026-12-04 21:56",
+   "topic": "law",
+   "topicName": "法律",
+   "wordCount": 8703,
+   "desc": "这一条位于申请书第三节第一块「基本事实缺乏证据」第 2 点。"
+  },
+  {
+   "path": "40_专题知识库/法律/梁许案诉讼线梳理-20261204.md",
+   "title": "梁许案诉讼线梳理",
+   "updated": "2026-12-04",
+   "updatedTime": "2026-12-04 21:38",
+   "topic": "law",
+   "topicName": "法律",
+   "wordCount": 427,
+   "desc": "这是 2026年12月4日晚间通话中理清的诉讼线整理，属于当时的口径记录，不是已核对的事实结论；起诉状原件仍未见。"
+  },
+  {
    "path": "40_专题知识库/法律/法律专题.md",
    "title": "法律专题",
    "updated": "2026-12-04",
-   "updatedTime": "2026-12-04 19:56",
+   "updatedTime": "2026-12-04 21:38",
    "topic": "law",
    "topicName": "法律",
-   "wordCount": 1621,
+   "wordCount": 1830,
    "desc": "上级：徐总的知识库"
   },
   {
@@ -27400,16 +27435,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "法律",
    "wordCount": 975,
    "desc": "- 日期：2026-12-04"
-  },
-  {
-   "path": "40_专题知识库/法律/梁许案监督申请书分析-20261204.md",
-   "title": "梁许案监督申请书分析",
-   "updated": "2026-12-04",
-   "updatedTime": "2026-12-04 18:46",
-   "topic": "law",
-   "topicName": "法律",
-   "wordCount": 7094,
-   "desc": "这一条位于申请书第三节第一块「基本事实缺乏证据」第 2 点。"
   },
   {
    "path": "40_专题知识库/法律/给付型不当得利案-代为履行定性与抗诉分析-20261204.md",
