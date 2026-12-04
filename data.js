@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-04",
- "generatedTime": "2026-12-04 14:17",
+ "generatedTime": "2026-12-04 16:00",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 28,
- "weeklyChanges": 744,
+ "weeklyPages": 30,
+ "weeklyChanges": 748,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-01｜AI知识增量整理.md",
  "topics": [
@@ -89,7 +89,7 @@ window.OBSIDIAN_DATA = {
    "key": "law",
    "icon": "⚖️",
    "v3group": "core",
-   "count": 8
+   "count": 10
   },
   {
    "name": "徐总每日随记",
@@ -18252,7 +18252,7 @@ window.OBSIDIAN_DATA = {
    "path": "40_专题知识库/法律/法律专题.md",
    "title": "法律专题",
    "updated": "2026-12-04",
-   "updatedTime": "2026-12-04 13:26",
+   "updatedTime": "2026-12-04 15:02",
    "topic": "law",
    "links": [
     "徐总的知识库",
@@ -18260,7 +18260,8 @@ window.OBSIDIAN_DATA = {
     "中国立法体系总览",
     "低空经济法律体系：按层级梳理对社会经济政治的影响",
     "民事终审后的救济：再审申请、检察建议与抗诉",
-    "25万元给付型不当得利案：裁判、证据与检察监督"
+    "25万元给付型不当得利案：裁判、证据与检察监督",
+    "给付型不当得利案-裁判文书核对-20261204"
    ],
    "backlinks": [
     "70_知识流水线/知识库健康巡检.md",
@@ -18269,7 +18270,33 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/政府资源配置与政策落地机制/省委专题会议支持天府新区：省级资源配置平台化案例.md"
    ],
    "desc": "上级：徐总的知识库",
-   "wordCount": 1220
+   "wordCount": 1297
+  },
+  {
+   "path": "40_专题知识库/法律/给付型不当得利案-代为履行定性与抗诉分析-20261204.md",
+   "title": "给付型不当得利案-代为履行定性与抗诉分析-20261204",
+   "updated": "2026-12-04",
+   "updatedTime": "2026-12-04 15:44",
+   "topic": "law",
+   "links": [],
+   "backlinks": [],
+   "desc": "- 日期：2026-12-04（北京时间）",
+   "wordCount": 1765
+  },
+  {
+   "path": "40_专题知识库/法律/给付型不当得利案-裁判文书核对-20261204.md",
+   "title": "给付型不当得利案-裁判文书核对-20261204",
+   "updated": "2026-12-04",
+   "updatedTime": "2026-12-04 15:16",
+   "topic": "law",
+   "links": [
+    "法律专题",
+    "25万元给付型不当得利案：裁判、证据与检察监督",
+    "给付型不当得利案-讨论纪要-20261204"
+   ],
+   "backlinks": [],
+   "desc": "上级：法律专题",
+   "wordCount": 8877
   },
   {
    "path": "40_专题知识库/法律/给付型不当得利案-讨论纪要-20261204.md",
@@ -27248,7 +27275,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 168,
-  "fetchedAt": "2026年12月4日 14:17"
+  "fetchedAt": "2026年12月4日 16:00"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -27325,6 +27352,36 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "40_专题知识库/法律/给付型不当得利案-代为履行定性与抗诉分析-20261204.md",
+   "title": "给付型不当得利案-代为履行定性与抗诉分析-20261204",
+   "updated": "2026-12-04",
+   "updatedTime": "2026-12-04 15:44",
+   "topic": "law",
+   "topicName": "法律",
+   "wordCount": 1765,
+   "desc": "- 日期：2026-12-04（北京时间）"
+  },
+  {
+   "path": "40_专题知识库/法律/给付型不当得利案-裁判文书核对-20261204.md",
+   "title": "给付型不当得利案-裁判文书核对-20261204",
+   "updated": "2026-12-04",
+   "updatedTime": "2026-12-04 15:16",
+   "topic": "law",
+   "topicName": "法律",
+   "wordCount": 8877,
+   "desc": "上级：法律专题"
+  },
+  {
+   "path": "40_专题知识库/法律/法律专题.md",
+   "title": "法律专题",
+   "updated": "2026-12-04",
+   "updatedTime": "2026-12-04 15:02",
+   "topic": "law",
+   "topicName": "法律",
+   "wordCount": 1297,
+   "desc": "上级：徐总的知识库"
+  },
+  {
    "path": "40_专题知识库/法律/给付型不当得利案-讨论纪要-20261204.md",
    "title": "给付型不当得利案-讨论纪要-20261204",
    "updated": "2026-12-04",
@@ -27343,16 +27400,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "法律",
    "wordCount": 5125,
    "desc": "上级：法律专题"
-  },
-  {
-   "path": "40_专题知识库/法律/法律专题.md",
-   "title": "法律专题",
-   "updated": "2026-12-04",
-   "updatedTime": "2026-12-04 13:26",
-   "topic": "law",
-   "topicName": "法律",
-   "wordCount": 1220,
-   "desc": "上级：徐总的知识库"
   },
   {
    "path": "40_专题知识库/法律/个案资料（私密）/25万元不当得利案/二审代理意见与双模型对比报告.md",
