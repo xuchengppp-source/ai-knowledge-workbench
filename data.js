@@ -1,6 +1,6 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-04",
- "generatedTime": "2026-12-04 16:00",
+ "generatedTime": "2026-12-04 16:17",
  "rootTitle": "徐总的知识库",
  "weeklyPages": 30,
  "weeklyChanges": 748,
@@ -18276,12 +18276,12 @@ window.OBSIDIAN_DATA = {
    "path": "40_专题知识库/法律/给付型不当得利案-代为履行定性与抗诉分析-20261204.md",
    "title": "给付型不当得利案-代为履行定性与抗诉分析-20261204",
    "updated": "2026-12-04",
-   "updatedTime": "2026-12-04 15:44",
+   "updatedTime": "2026-12-04 16:15",
    "topic": "law",
    "links": [],
    "backlinks": [],
    "desc": "- 日期：2026-12-04（北京时间）",
-   "wordCount": 1765
+   "wordCount": 2109
   },
   {
    "path": "40_专题知识库/法律/给付型不当得利案-裁判文书核对-20261204.md",
@@ -27275,7 +27275,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 168,
-  "fetchedAt": "2026年12月4日 16:00"
+  "fetchedAt": "2026年12月4日 16:17"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -27355,10 +27355,10 @@ window.OBSIDIAN_DATA = {
    "path": "40_专题知识库/法律/给付型不当得利案-代为履行定性与抗诉分析-20261204.md",
    "title": "给付型不当得利案-代为履行定性与抗诉分析-20261204",
    "updated": "2026-12-04",
-   "updatedTime": "2026-12-04 15:44",
+   "updatedTime": "2026-12-04 16:15",
    "topic": "law",
    "topicName": "法律",
-   "wordCount": 1765,
+   "wordCount": 2109,
    "desc": "- 日期：2026-12-04（北京时间）"
   },
   {
