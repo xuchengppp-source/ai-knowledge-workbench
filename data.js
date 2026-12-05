@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
- "generatedAt": "2026-12-05",
- "generatedTime": "2026-12-05 23:54",
+ "generatedAt": "2026-12-06",
+ "generatedTime": "2026-12-06 03:54",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 43,
- "weeklyChanges": 658,
+ "weeklyPages": 26,
+ "weeklyChanges": 609,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-05｜AI知识增量整理.md",
  "topics": [
@@ -4403,8 +4403,8 @@ window.OBSIDIAN_DATA = {
   {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/CloudBase承载版搭建记录.md",
    "title": "事实驱动录入引擎 · CloudBase 承载版搭建记录",
-   "updated": "2026-12-05",
-   "updatedTime": "2026-12-05 14:39",
+   "updated": "2026-12-06",
+   "updatedTime": "2026-12-06 02:38",
    "topic": "enterprise",
    "links": [
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/交接执行清单-20261202",
@@ -4423,7 +4423,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录.md"
    ],
    "desc": "登记日期：2026-12-02",
-   "wordCount": 15682
+   "wordCount": 18066
   },
   {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/云端承载方案与执行形态裁定.md",
@@ -4601,8 +4601,8 @@ window.OBSIDIAN_DATA = {
   {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录.md",
    "title": "己未ADP试点搭建记录",
-   "updated": "2026-12-05",
-   "updatedTime": "2026-12-05 23:52",
+   "updated": "2026-12-06",
+   "updatedTime": "2026-12-06 01:57",
    "topic": "enterprise",
    "links": [
     "40_专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题",
@@ -4699,7 +4699,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-11-30｜用户提供｜己未ADP复盘：从定制工作流到可复制企业AI资产——三层可复制性与FDE商业模式.md"
    ],
    "desc": "上级：40专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题、40专题知识库/企业AI与智能体商业化/04项目与客户落地/己未文化/己未文化资料速查入口",
-   "wordCount": 255706
+   "wordCount": 256304
   },
   {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点运行契约与验收口径.md",
@@ -27548,17 +27548,10 @@ window.OBSIDIAN_DATA = {
   "summary": {
    "in_progress": 25,
    "todo": 32,
-   "in_review": 23,
-   "blocked": 2
+   "in_review": 24,
+   "blocked": 1
   },
   "recent": [
-   {
-    "id": "KP-201",
-    "title": "201 V26 防重复写：本地测试全绿，发布待 tcb 设备授权",
-    "status": "blocked",
-    "priority": "high",
-    "assignee": "Codex"
-   },
    {
     "id": "KP-115",
     "title": "DeepSeek Harness 搭建过程总结（收敛）（blocked）",
@@ -27572,6 +27565,13 @@ window.OBSIDIAN_DATA = {
     "status": "in_progress",
     "priority": "urgent",
     "assignee": "伊森"
+   },
+   {
+    "id": "KP-201",
+    "title": "201 V26 防重复写：已上线待复核，哈希/配置/入口核对通过",
+    "status": "in_review",
+    "priority": "high",
+    "assignee": "Codex"
    },
    {
     "id": "KP-202",
@@ -27596,7 +27596,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 173,
-  "fetchedAt": "2026年12月5日 23:54"
+  "fetchedAt": "2026年12月6日 03:54"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -27673,13 +27673,23 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
-   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录.md",
-   "title": "己未ADP试点搭建记录",
-   "updated": "2026-12-05",
-   "updatedTime": "2026-12-05 23:52",
+   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/CloudBase承载版搭建记录.md",
+   "title": "事实驱动录入引擎 · CloudBase 承载版搭建记录",
+   "updated": "2026-12-06",
+   "updatedTime": "2026-12-06 02:38",
    "topic": "enterprise",
    "topicName": "企业AI与智能体商业化",
-   "wordCount": 255706,
+   "wordCount": 18066,
+   "desc": "登记日期：2026-12-02"
+  },
+  {
+   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录.md",
+   "title": "己未ADP试点搭建记录",
+   "updated": "2026-12-06",
+   "updatedTime": "2026-12-06 01:57",
+   "topic": "enterprise",
+   "topicName": "企业AI与智能体商业化",
+   "wordCount": 256304,
    "desc": "上级：40专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题、40专题知识库/企业AI与智能体商业化/04项目与客户落地/己未文化/己未文化资料速查入口"
   },
   {
@@ -27691,16 +27701,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "知识流水线",
    "wordCount": 4461,
    "desc": "原始资料（今日新入库，7 份，全部 inbox/未蒸馏）"
-  },
-  {
-   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/CloudBase承载版搭建记录.md",
-   "title": "事实驱动录入引擎 · CloudBase 承载版搭建记录",
-   "updated": "2026-12-05",
-   "updatedTime": "2026-12-05 14:39",
-   "topic": "enterprise",
-   "topicName": "企业AI与智能体商业化",
-   "wordCount": 15682,
-   "desc": "登记日期：2026-12-02"
   },
   {
    "path": "70_知识流水线/A_原始资料.md",
@@ -27931,176 +27931,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "法律",
    "wordCount": 1888,
    "desc": "上级：徐总的知识库"
-  },
-  {
-   "path": "40_专题知识库/法律/二审换推理路径与辩论原则-20261204.md",
-   "title": "二审换推理路径与辩论原则",
-   "updated": "2026-12-04",
-   "updatedTime": "2026-12-04 23:22",
-   "topic": "law",
-   "topicName": "法律",
-   "wordCount": 361,
-   "desc": "这是 2026年12月4日晚间通话中理清的口径记录，不是已核对的事实结论；起诉状原件仍未见。本文与「梁许案诉讼线梳理-20261204」并列，不改动已有文件。"
-  },
-  {
-   "path": "70_知识流水线/每日学习整理/2026-12-04｜AI知识增量整理.md",
-   "title": "2026-12-04｜AI知识增量整理",
-   "updated": "2026-12-04",
-   "updatedTime": "2026-12-04 23:01",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 4542,
-   "desc": "正式层（新建，当日由豆包蒸馏落盘）"
-  },
-  {
-   "path": "40_专题知识库/法律/梁许案诉讼线梳理-20261204.md",
-   "title": "梁许案诉讼线梳理",
-   "updated": "2026-12-04",
-   "updatedTime": "2026-12-04 21:38",
-   "topic": "law",
-   "topicName": "法律",
-   "wordCount": 427,
-   "desc": "这是 2026年12月4日晚间通话中理清的诉讼线整理，属于当时的口径记录，不是已核对的事实结论；起诉状原件仍未见。"
-  },
-  {
-   "path": "40_专题知识库/法律/诉讼文书措辞与推定风险-20261204.md",
-   "title": "诉讼文书措辞与推定风险",
-   "updated": "2026-12-04",
-   "updatedTime": "2026-12-04 19:56",
-   "topic": "law",
-   "topicName": "法律",
-   "wordCount": 975,
-   "desc": "- 日期：2026-12-04"
-  },
-  {
-   "path": "40_专题知识库/法律/给付型不当得利案-代为履行定性与抗诉分析-20261204.md",
-   "title": "给付型不当得利案-代为履行定性与抗诉分析-20261204",
-   "updated": "2026-12-04",
-   "updatedTime": "2026-12-04 16:50",
-   "topic": "law",
-   "topicName": "法律",
-   "wordCount": 3480,
-   "desc": "- 日期：2026-12-04（北京时间）"
-  },
-  {
-   "path": "40_专题知识库/法律/25万元给付型不当得利案：裁判、证据与检察监督.md",
-   "title": "25万元给付型不当得利案：裁判、证据与检察监督",
-   "updated": "2026-12-04",
-   "updatedTime": "2026-12-04 16:47",
-   "topic": "law",
-   "topicName": "法律",
-   "wordCount": 5296,
-   "desc": "上级：法律专题"
-  },
-  {
-   "path": "40_专题知识库/法律/给付型不当得利案-裁判文书核对-20261204.md",
-   "title": "给付型不当得利案-裁判文书核对-20261204",
-   "updated": "2026-12-04",
-   "updatedTime": "2026-12-04 15:16",
-   "topic": "law",
-   "topicName": "法律",
-   "wordCount": 8877,
-   "desc": "上级：法律专题"
-  },
-  {
-   "path": "40_专题知识库/法律/给付型不当得利案-讨论纪要-20261204.md",
-   "title": "给付型不当得利案-讨论纪要-20261204",
-   "updated": "2026-12-04",
-   "updatedTime": "2026-12-04 13:46",
-   "topic": "law",
-   "topicName": "法律",
-   "wordCount": 1252,
-   "desc": "- 讨论日期：2026-12-04（北京时间）"
-  },
-  {
-   "path": "40_专题知识库/法律/个案资料（私密）/25万元不当得利案/二审代理意见与双模型对比报告.md",
-   "title": "许倬娅二审代理意见双模型法律分析对比报告",
-   "updated": "2026-12-04",
-   "updatedTime": "2026-12-04 13:26",
-   "topic": "law",
-   "topicName": "法律",
-   "wordCount": 8540,
-   "desc": "案件编号：（2024）川01民终11133号"
-  },
-  {
-   "path": "40_专题知识库/法律/民事终审后的救济：再审申请、检察建议与抗诉.md",
-   "title": "民事终审后的救济：再审申请、检察建议与抗诉",
-   "updated": "2026-12-04",
-   "updatedTime": "2026-12-04 13:24",
-   "topic": "law",
-   "topicName": "法律",
-   "wordCount": 3055,
-   "desc": "上级：法律专题"
-  },
-  {
-   "path": "90_系统与协作/任务面板与知识库/DS Bot项目台账.md",
-   "title": "DS Bot 项目台账",
-   "updated": "2026-12-04",
-   "updatedTime": "2026-12-04 13:12",
-   "topic": "taskboard",
-   "topicName": "任务面板与知识库",
-   "wordCount": 2647,
-   "desc": "1. 每项任务收尾，把\"结论 + 证据 + 卡号\"追加到下面表格。"
-  },
-  {
-   "path": "30_资料库/原始资料/已整理｜2026-12-04｜抖音分享｜满大街都是AI导师：怎么量化一个人用AI的真实水平（新同学95）.md",
-   "title": "满大街都是AI导师，怎么量化一个人用 AI 的真实水平（新同学95）",
-   "updated": "2026-12-04",
-   "updatedTime": "2026-12-04 12:06",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 19988,
-   "desc": "- 来源：抖音（徐总 2026-12-04 发来短链 https://v.douyin.com/wVlAqeB0NTU/ ）"
-  },
-  {
-   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未客户资产工作台-设计规格-20261203.md",
-   "title": "己未客户资产工作台 · 设计规格（2026-12-03）",
-   "updated": "2026-12-04",
-   "updatedTime": "2026-12-04 11:33",
-   "topic": "enterprise",
-   "topicName": "企业AI与智能体商业化",
-   "wordCount": 4354,
-   "desc": "---"
-  },
-  {
-   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未系统全貌.md",
-   "title": "己未系统全貌",
-   "updated": "2026-12-04",
-   "updatedTime": "2026-12-04 11:33",
-   "topic": "enterprise",
-   "topicName": "企业AI与智能体商业化",
-   "wordCount": 9623,
-   "desc": "让 CEO 看得出下一次和这个人应该聊什么；聊完能自然口述；新事实进入相应业务表，并持续沉淀回同一个客户资产。 客户资产是以人为单位的可信信息总和；客户主表与储备人员表都是来源，不"
-  },
-  {
-   "path": "30_资料库/原始资料/已整理｜2026-12-04｜抖音分享｜告别AI味：6个提升Vibe Coding质感的网站（三秋十李Sergio）.md",
-   "title": "告别AI味：6个提升 Vibe Coding 质感的网站（三秋十李Sergio）",
-   "updated": "2026-12-04",
-   "updatedTime": "2026-12-04 02:23",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 5955,
-   "desc": "- 来源：抖音（徐总 2026-12-04 发来短链 https://v.douyin.com/d2fc2cCkOb0/ ）"
-  },
-  {
-   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未客户资产页面设计搭建记录.md",
-   "title": "己未客户资产页面设计搭建记录",
-   "updated": "2026-12-04",
-   "updatedTime": "2026-12-04 01:46",
-   "topic": "enterprise",
-   "topicName": "企业AI与智能体商业化",
-   "wordCount": 4729,
-   "desc": "上级：40专题知识库/企业AI与智能体商业化/04项目与客户落地/己未文化/己未文化资料速查入口"
-  },
-  {
-   "path": "30_资料库/原始资料/已整理｜2026-12-04｜抖音截图｜七张卡截图收藏-给Agent的设计提示词.md",
-   "title": "七张卡，截图收藏：给 Agent 的七张设计提示词",
-   "updated": "2026-12-04",
-   "updatedTime": "2026-12-04 00:36",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 3517,
-   "desc": "- 渠道：抖音（徐总截图收藏，未提供原帖链接）"
   }
  ]
 };
