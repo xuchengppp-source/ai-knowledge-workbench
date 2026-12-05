@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-05",
- "generatedTime": "2026-12-05 09:53",
+ "generatedTime": "2026-12-05 11:53",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 40,
- "weeklyChanges": 647,
+ "weeklyPages": 41,
+ "weeklyChanges": 655,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-04｜AI知识增量整理.md",
  "topics": [
@@ -4403,8 +4403,8 @@ window.OBSIDIAN_DATA = {
   {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/CloudBase承载版搭建记录.md",
    "title": "事实驱动录入引擎 · CloudBase 承载版搭建记录",
-   "updated": "2026-12-03",
-   "updatedTime": "2026-12-03 10:46",
+   "updated": "2026-12-05",
+   "updatedTime": "2026-12-05 11:44",
    "topic": "enterprise",
    "links": [
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/交接执行清单-20261202",
@@ -4423,7 +4423,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录.md"
    ],
    "desc": "登记日期：2026-12-02",
-   "wordCount": 14412
+   "wordCount": 15159
   },
   {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/云端承载方案与执行形态裁定.md",
@@ -4602,7 +4602,7 @@ window.OBSIDIAN_DATA = {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录.md",
    "title": "己未ADP试点搭建记录",
    "updated": "2026-12-05",
-   "updatedTime": "2026-12-05 08:30",
+   "updatedTime": "2026-12-05 10:56",
    "topic": "enterprise",
    "links": [
     "40_专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题",
@@ -4699,7 +4699,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-11-30｜用户提供｜己未ADP复盘：从定制工作流到可复制企业AI资产——三层可复制性与FDE商业模式.md"
    ],
    "desc": "上级：40专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题、40专题知识库/企业AI与智能体商业化/04项目与客户落地/己未文化/己未文化资料速查入口",
-   "wordCount": 250860
+   "wordCount": 251759
   },
   {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点运行契约与验收口径.md",
@@ -27521,8 +27521,8 @@ window.OBSIDIAN_DATA = {
  ],
  "tasks": {
   "summary": {
-   "in_progress": 26,
-   "todo": 30,
+   "in_progress": 27,
+   "todo": 32,
    "in_review": 22,
    "blocked": 1
   },
@@ -27542,11 +27542,11 @@ window.OBSIDIAN_DATA = {
     "assignee": "伊森"
    },
    {
-    "id": "KP-203",
-    "title": "部署 v26 N4 身份匹配到腾讯云 jiwei-fact-bridge",
+    "id": "KP-206",
+    "title": "先确认当前测试会话已是 1.20.0 / fact-mcp，再补一条完整口述→表→资产→星图样例",
     "status": "todo",
     "priority": "high",
-    "assignee": "伊森"
+    "assignee": "豆包助手"
    },
    {
     "id": "KP-202",
@@ -27570,8 +27570,8 @@ window.OBSIDIAN_DATA = {
     "assignee": "Codex"
    }
   ],
-  "total": 169,
-  "fetchedAt": "2026年12月5日 09:53"
+  "total": 173,
+  "fetchedAt": "2026年12月5日 11:53"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -27647,6 +27647,26 @@ window.OBSIDIAN_DATA = {
   }
  ],
  "recentUpdates": [
+  {
+   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/CloudBase承载版搭建记录.md",
+   "title": "事实驱动录入引擎 · CloudBase 承载版搭建记录",
+   "updated": "2026-12-05",
+   "updatedTime": "2026-12-05 11:44",
+   "topic": "enterprise",
+   "topicName": "企业AI与智能体商业化",
+   "wordCount": 15159,
+   "desc": "登记日期：2026-12-02"
+  },
+  {
+   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录.md",
+   "title": "己未ADP试点搭建记录",
+   "updated": "2026-12-05",
+   "updatedTime": "2026-12-05 10:56",
+   "topic": "enterprise",
+   "topicName": "企业AI与智能体商业化",
+   "wordCount": 251759,
+   "desc": "上级：40专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题、40专题知识库/企业AI与智能体商业化/04项目与客户落地/己未文化/己未文化资料速查入口"
+  },
   {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/桌面与知识库融合说明.md",
    "title": "桌面与知识库融合说明",
@@ -27746,16 +27766,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "企业AI与智能体商业化",
    "wordCount": 3463,
    "desc": "当前阻塞：ADP 体验版 PU 耗尽（0 可用），ADP 工作流跑不通；预计 12-12 按开通日刷新，属推算不是承诺。新版录入不受此影响——CloudBase 承载版不消耗 AD"
-  },
-  {
-   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录.md",
-   "title": "己未ADP试点搭建记录",
-   "updated": "2026-12-05",
-   "updatedTime": "2026-12-05 08:30",
-   "topic": "enterprise",
-   "topicName": "企业AI与智能体商业化",
-   "wordCount": 250860,
-   "desc": "上级：40专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题、40专题知识库/企业AI与智能体商业化/04项目与客户落地/己未文化/己未文化资料速查入口"
   },
   {
    "path": "40_专题知识库/AI Agent工程知识/01_基础概念与术语/AI Agent专业术语词典.md",
