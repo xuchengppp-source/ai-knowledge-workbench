@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-05",
- "generatedTime": "2026-12-05 07:53",
+ "generatedTime": "2026-12-05 09:53",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 30,
- "weeklyChanges": 646,
+ "weeklyPages": 40,
+ "weeklyChanges": 647,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-04｜AI知识增量整理.md",
  "topics": [
@@ -19,7 +19,7 @@ window.OBSIDIAN_DATA = {
    "key": "enterprise",
    "icon": "🏢",
    "v3group": "core",
-   "count": 206
+   "count": 216
   },
   {
    "name": "AI产业链与数字基础设施",
@@ -4526,7 +4526,8 @@ window.OBSIDIAN_DATA = {
     "CloudBase承载版搭建记录"
    ],
    "backlinks": [
-    "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未系统全貌.md"
+    "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未系统全貌.md",
+    "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/过程文档与交付包入库/己未文化搭建总纲（桌面入口-20261203）.md"
    ],
    "desc": "验收判断：通过。 保留原始 26/30 结果与逐条明细，同时按 ChatGPT 修订后的业务标准复核 4 条样本，全部符合。",
    "wordCount": 4928
@@ -4600,8 +4601,8 @@ window.OBSIDIAN_DATA = {
   {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录.md",
    "title": "己未ADP试点搭建记录",
-   "updated": "2026-12-04",
-   "updatedTime": "2026-12-04 11:33",
+   "updated": "2026-12-05",
+   "updatedTime": "2026-12-05 08:30",
    "topic": "enterprise",
    "links": [
     "40_专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题",
@@ -4698,7 +4699,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-11-30｜用户提供｜己未ADP复盘：从定制工作流到可复制企业AI资产——三层可复制性与FDE商业模式.md"
    ],
    "desc": "上级：40专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题、40专题知识库/企业AI与智能体商业化/04项目与客户落地/己未文化/己未文化资料速查入口",
-   "wordCount": 248854
+   "wordCount": 250860
   },
   {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点运行契约与验收口径.md",
@@ -5163,6 +5164,118 @@ window.OBSIDIAN_DATA = {
    ],
    "desc": "让 CEO 看得出下一次和这个人应该聊什么；聊完能自然口述；新事实进入相应业务表，并持续沉淀回同一个客户资产。 客户资产是以人为单位的可信信息总和；客户主表与储备人员表都是来源，不",
    "wordCount": 9623
+  },
+  {
+   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/桌面与知识库融合说明.md",
+   "title": "桌面与知识库融合说明",
+   "updated": "2026-12-05",
+   "updatedTime": "2026-12-05 09:16",
+   "topic": "enterprise",
+   "links": [],
+   "backlinks": [],
+   "desc": "写入时间：2026-12-05（北京时间）。这是以后查阅用的说明，不是正式搭建记录里的一章，也不改写正式搭建记录、版本登记表、系统全貌的正文。",
+   "wordCount": 5135
+  },
+  {
+   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/过程文档与交付包入库/00-今日改动索引.md",
+   "title": "己未 ADP 2026-12-01 改动索引",
+   "updated": "2026-12-05",
+   "updatedTime": "2026-12-05 09:15",
+   "topic": "enterprise",
+   "links": [],
+   "backlinks": [],
+   "desc": "知识库/40专题知识库/企业AI与智能体商业化/04项目与客户落地/己未ADP试点搭建记录.md",
+   "wordCount": 6905
+  },
+  {
+   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/过程文档与交付包入库/20261130-adp-v166-sanitized-brief.md",
+   "title": "Jiwei ADP Production Workflow v166 — Sanitized System Brief",
+   "updated": "2026-12-05",
+   "updatedTime": "2026-12-05 09:15",
+   "topic": "enterprise",
+   "links": [],
+   "backlinks": [],
+   "desc": "- S1 intent: Record requests enter the write path; non-record queries receive a separate r",
+   "wordCount": 36000
+  },
+  {
+   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/过程文档与交付包入库/ADP版本现状与上线条件.md",
+   "title": "己未 ADP 版本现状与上线条件（2026-12-02 09:30 核实）",
+   "updated": "2026-12-05",
+   "updatedTime": "2026-12-05 09:15",
+   "topic": "enterprise",
+   "links": [],
+   "backlinks": [],
+   "desc": "v26 才是\"新建的版本\"，它替代 v166 的方向是新架构（事实优先、身份解耦、事件表为状态真源、L1/L2 幂等、六段回执）。v3.1 是再下一版的设计，尚未开工。",
+   "wordCount": 1383
+  },
+  {
+   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/过程文档与交付包入库/Jiwei-ADP-current-system-brief-2026-12-02.md",
+   "title": "Jiwei ADP — Current Workflow and Acceptance Brief",
+   "updated": "2026-12-05",
+   "updatedTime": "2026-12-05 09:15",
+   "topic": "enterprise",
+   "links": [],
+   "backlinks": [],
+   "desc": "- N2 is the primary LLM fact splitter. It consumes current raw text plus N1’s contextline,",
+   "wordCount": 7781
+  },
+  {
+   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/过程文档与交付包入库/交付报告-v26.md",
+   "title": "己未 ADP 第一阶段交付报告（v26）",
+   "updated": "2026-12-05",
+   "updatedTime": "2026-12-05 09:15",
+   "topic": "enterprise",
+   "links": [],
+   "backlinks": [],
+   "desc": "-- | ------------------------- | -------------------------------------- |",
+   "wordCount": 2040
+  },
+  {
+   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/过程文档与交付包入库/己未CRM-全链路现状快照-20261202.md",
+   "title": "己未 CRM 全链路现状快照（2026-12-02 12:14 CST）",
+   "updated": "2026-12-05",
+   "updatedTime": "2026-12-05 09:15",
+   "topic": "enterprise",
+   "links": [],
+   "backlinks": [],
+   "desc": "title: 己未 CRM 全链路现状快照",
+   "wordCount": 10391
+  },
+  {
+   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/过程文档与交付包入库/己未客户资产体系-搭建总纲.md",
+   "title": "己未客户资产体系 · 搭建总纲（2026-12-01）",
+   "updated": "2026-12-05",
+   "updatedTime": "2026-12-05 09:15",
+   "topic": "enterprise",
+   "links": [],
+   "backlinks": [],
+   "desc": "三表职责：储备表=来源证据、客户主表=可维护档案、资产总表=统一聚合。assetid 终身不变，独立于 customerid/reserveid；身份不清→待核实，不强行关联、不自",
+   "wordCount": 3789
+  },
+  {
+   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/过程文档与交付包入库/己未文化搭建总纲（桌面入口-20261203）.md",
+   "title": "己未文化 AI 客户经营体系 · 搭建总纲",
+   "updated": "2026-12-05",
+   "updatedTime": "2026-12-05 09:15",
+   "topic": "enterprise",
+   "links": [
+    "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/隔离库验收报告-20261202"
+   ],
+   "backlinks": [],
+   "desc": "当前阻塞：ADP 体验版 PU 耗尽（0 可用），ADP 工作流跑不通；预计 12-12 按开通日刷新，属推算不是承诺。新版录入不受此影响——CloudBase 承载版不消耗 AD",
+   "wordCount": 3463
+  },
+  {
+   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/过程文档与交付包入库/最终验收报告-v26.md",
+   "title": "己未 ADP 第一阶段最终验收报告（v26）",
+   "updated": "2026-12-05",
+   "updatedTime": "2026-12-05 09:15",
+   "topic": "enterprise",
+   "links": [],
+   "backlinks": [],
+   "desc": "1. v26 工作流冻结状态确认：隔离应用 2125625240847724096 的工作流 c9732a33… 当前 WorkflowVersion=26，画布含末版三特征（未处",
+   "wordCount": 2902
   },
   {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/文化咨询公司AI Agent主方案V4.3.md",
@@ -25978,12 +26091,12 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "数据与知识资产",
-   "matched": 232,
+   "matched": 234,
    "status": "已形成"
   },
   {
    "name": "Agent Runtime",
-   "matched": 50,
+   "matched": 53,
    "status": "已形成"
   },
   {
@@ -25993,7 +26106,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "记忆与上下文",
-   "matched": 26,
+   "matched": 27,
    "status": "已形成"
   },
   {
@@ -26008,12 +26121,12 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "业务交付与 FDE",
-   "matched": 221,
+   "matched": 223,
    "status": "已形成"
   },
   {
    "name": "商业化与组织能力",
-   "matched": 164,
+   "matched": 166,
    "status": "已形成"
   }
  ],
@@ -27409,7 +27522,7 @@ window.OBSIDIAN_DATA = {
  "tasks": {
   "summary": {
    "in_progress": 26,
-   "todo": 29,
+   "todo": 30,
    "in_review": 22,
    "blocked": 1
   },
@@ -27426,6 +27539,13 @@ window.OBSIDIAN_DATA = {
     "title": "Codex 的内部合作机制",
     "status": "in_progress",
     "priority": "urgent",
+    "assignee": "伊森"
+   },
+   {
+    "id": "KP-203",
+    "title": "部署 v26 N4 身份匹配到腾讯云 jiwei-fact-bridge",
+    "status": "todo",
+    "priority": "high",
     "assignee": "伊森"
    },
    {
@@ -27448,17 +27568,10 @@ window.OBSIDIAN_DATA = {
     "status": "in_progress",
     "priority": "high",
     "assignee": "Codex"
-   },
-   {
-    "id": "KP-198",
-    "title": "月度总结机制：每月首份复盘 + 关键节点记录清单",
-    "status": "todo",
-    "priority": "high",
-    "assignee": "伊森"
    }
   ],
-  "total": 168,
-  "fetchedAt": "2026年12月5日 07:53"
+  "total": 169,
+  "fetchedAt": "2026年12月5日 09:53"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -27534,6 +27647,116 @@ window.OBSIDIAN_DATA = {
   }
  ],
  "recentUpdates": [
+  {
+   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/桌面与知识库融合说明.md",
+   "title": "桌面与知识库融合说明",
+   "updated": "2026-12-05",
+   "updatedTime": "2026-12-05 09:16",
+   "topic": "enterprise",
+   "topicName": "企业AI与智能体商业化",
+   "wordCount": 5135,
+   "desc": "写入时间：2026-12-05（北京时间）。这是以后查阅用的说明，不是正式搭建记录里的一章，也不改写正式搭建记录、版本登记表、系统全貌的正文。"
+  },
+  {
+   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/过程文档与交付包入库/Jiwei-ADP-current-system-brief-2026-12-02.md",
+   "title": "Jiwei ADP — Current Workflow and Acceptance Brief",
+   "updated": "2026-12-05",
+   "updatedTime": "2026-12-05 09:15",
+   "topic": "enterprise",
+   "topicName": "企业AI与智能体商业化",
+   "wordCount": 7781,
+   "desc": "- N2 is the primary LLM fact splitter. It consumes current raw text plus N1’s contextline,"
+  },
+  {
+   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/过程文档与交付包入库/20261130-adp-v166-sanitized-brief.md",
+   "title": "Jiwei ADP Production Workflow v166 — Sanitized System Brief",
+   "updated": "2026-12-05",
+   "updatedTime": "2026-12-05 09:15",
+   "topic": "enterprise",
+   "topicName": "企业AI与智能体商业化",
+   "wordCount": 36000,
+   "desc": "- S1 intent: Record requests enter the write path; non-record queries receive a separate r"
+  },
+  {
+   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/过程文档与交付包入库/00-今日改动索引.md",
+   "title": "己未 ADP 2026-12-01 改动索引",
+   "updated": "2026-12-05",
+   "updatedTime": "2026-12-05 09:15",
+   "topic": "enterprise",
+   "topicName": "企业AI与智能体商业化",
+   "wordCount": 6905,
+   "desc": "知识库/40专题知识库/企业AI与智能体商业化/04项目与客户落地/己未ADP试点搭建记录.md"
+  },
+  {
+   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/过程文档与交付包入库/ADP版本现状与上线条件.md",
+   "title": "己未 ADP 版本现状与上线条件（2026-12-02 09:30 核实）",
+   "updated": "2026-12-05",
+   "updatedTime": "2026-12-05 09:15",
+   "topic": "enterprise",
+   "topicName": "企业AI与智能体商业化",
+   "wordCount": 1383,
+   "desc": "v26 才是\"新建的版本\"，它替代 v166 的方向是新架构（事实优先、身份解耦、事件表为状态真源、L1/L2 幂等、六段回执）。v3.1 是再下一版的设计，尚未开工。"
+  },
+  {
+   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/过程文档与交付包入库/交付报告-v26.md",
+   "title": "己未 ADP 第一阶段交付报告（v26）",
+   "updated": "2026-12-05",
+   "updatedTime": "2026-12-05 09:15",
+   "topic": "enterprise",
+   "topicName": "企业AI与智能体商业化",
+   "wordCount": 2040,
+   "desc": "-- | ------------------------- | -------------------------------------- |"
+  },
+  {
+   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/过程文档与交付包入库/最终验收报告-v26.md",
+   "title": "己未 ADP 第一阶段最终验收报告（v26）",
+   "updated": "2026-12-05",
+   "updatedTime": "2026-12-05 09:15",
+   "topic": "enterprise",
+   "topicName": "企业AI与智能体商业化",
+   "wordCount": 2902,
+   "desc": "1. v26 工作流冻结状态确认：隔离应用 2125625240847724096 的工作流 c9732a33… 当前 WorkflowVersion=26，画布含末版三特征（未处"
+  },
+  {
+   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/过程文档与交付包入库/己未CRM-全链路现状快照-20261202.md",
+   "title": "己未 CRM 全链路现状快照（2026-12-02 12:14 CST）",
+   "updated": "2026-12-05",
+   "updatedTime": "2026-12-05 09:15",
+   "topic": "enterprise",
+   "topicName": "企业AI与智能体商业化",
+   "wordCount": 10391,
+   "desc": "title: 己未 CRM 全链路现状快照"
+  },
+  {
+   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/过程文档与交付包入库/己未客户资产体系-搭建总纲.md",
+   "title": "己未客户资产体系 · 搭建总纲（2026-12-01）",
+   "updated": "2026-12-05",
+   "updatedTime": "2026-12-05 09:15",
+   "topic": "enterprise",
+   "topicName": "企业AI与智能体商业化",
+   "wordCount": 3789,
+   "desc": "三表职责：储备表=来源证据、客户主表=可维护档案、资产总表=统一聚合。assetid 终身不变，独立于 customerid/reserveid；身份不清→待核实，不强行关联、不自"
+  },
+  {
+   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/过程文档与交付包入库/己未文化搭建总纲（桌面入口-20261203）.md",
+   "title": "己未文化 AI 客户经营体系 · 搭建总纲",
+   "updated": "2026-12-05",
+   "updatedTime": "2026-12-05 09:15",
+   "topic": "enterprise",
+   "topicName": "企业AI与智能体商业化",
+   "wordCount": 3463,
+   "desc": "当前阻塞：ADP 体验版 PU 耗尽（0 可用），ADP 工作流跑不通；预计 12-12 按开通日刷新，属推算不是承诺。新版录入不受此影响——CloudBase 承载版不消耗 AD"
+  },
+  {
+   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录.md",
+   "title": "己未ADP试点搭建记录",
+   "updated": "2026-12-05",
+   "updatedTime": "2026-12-05 08:30",
+   "topic": "enterprise",
+   "topicName": "企业AI与智能体商业化",
+   "wordCount": 250860,
+   "desc": "上级：40专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题、40专题知识库/企业AI与智能体商业化/04项目与客户落地/己未文化/己未文化资料速查入口"
+  },
   {
    "path": "40_专题知识库/AI Agent工程知识/01_基础概念与术语/AI Agent专业术语词典.md",
    "title": "AI Agent 专业术语词典",
@@ -27763,16 +27986,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "原始资料 / 养料",
    "wordCount": 19988,
    "desc": "- 来源：抖音（徐总 2026-12-04 发来短链 https://v.douyin.com/wVlAqeB0NTU/ ）"
-  },
-  {
-   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录.md",
-   "title": "己未ADP试点搭建记录",
-   "updated": "2026-12-04",
-   "updatedTime": "2026-12-04 11:33",
-   "topic": "enterprise",
-   "topicName": "企业AI与智能体商业化",
-   "wordCount": 248854,
-   "desc": "上级：40专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题、40专题知识库/企业AI与智能体商业化/04项目与客户落地/己未文化/己未文化资料速查入口"
   },
   {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未客户资产工作台-设计规格-20261203.md",
