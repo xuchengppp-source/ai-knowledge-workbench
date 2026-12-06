@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-06",
- "generatedTime": "2026-12-06 11:55",
+ "generatedTime": "2026-12-06 12:02",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 26,
- "weeklyChanges": 609,
+ "weeklyPages": 27,
+ "weeklyChanges": 614,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-05｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 387
+   "count": 388
   }
  ],
  "nodes": [
@@ -911,11 +911,13 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI Agent工程知识/01_基础概念与术语/AI Agent发展路径：从会说到会做再到能操作业务.md",
     "40_专题知识库/AI Agent工程知识/AI Agent工程知识V3导航.md",
     "40_专题知识库/企业AI与智能体商业化/原始资料/GPT对话原稿：企业知识库与隐性经验资产化.md",
+    "70_知识流水线/A_原始资料.md",
     "70_知识流水线/候选知识与调用/候选知识卡试点｜AI Agent工程知识｜2026-09-08.md",
     "90_系统与协作/Codex工作区/Memory Guard - 多Agent上下文连续性管理.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-09.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-13.md",
-    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-07-09.md"
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-07-09.md",
+    "30_资料库/原始资料/未整理｜2026-12-06｜GitHub｜Neural Creator Dashboard：创作神经网络看板开源项目与知识库图谱参考.md"
    ],
    "desc": "上级：AI Agent工程知识专题",
    "wordCount": 5535
@@ -8513,8 +8515,8 @@ window.OBSIDIAN_DATA = {
   {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
-   "updated": "2026-12-05",
-   "updatedTime": "2026-12-05 14:19",
+   "updated": "2026-12-06",
+   "updatedTime": "2026-12-06 11:57",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -8601,6 +8603,9 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜词元经济：AI时代新生产资料革命第2集",
     "30_资料库/原始资料/未整理｜2026-12-05｜公开资料｜此时此刻人们对AI的四层认知\\",
     "30_资料库/原始资料/未整理｜2026-12-05｜公开资料｜此时此刻人们对AI的四层认知",
+    "30_资料库/原始资料/未整理｜2026-12-06｜GitHub｜Neural Creator Dashboard：创作神经网络看板开源项目与知识库图谱参考\\",
+    "40_专题知识库/AI Agent工程知识/04_知识库与记忆/生产级AI Agent记忆系统与Context调度",
+    "30_资料库/原始资料/未整理｜2026-12-06｜GitHub｜Neural Creator Dashboard：创作神经网络看板开源项目与知识库图谱参考",
     "30_资料库/原始资料/部分回流｜2026-11-15｜用户提供｜企业级Agent与通用Agent分界线：身份授权执行审计恢复控制链与WorkBuddy×ADP权限对照（ChatGPT总结）\\",
     "40_专题知识库/企业AI与智能体商业化/02_企业AI架构与知识资产/企业AI平台架构：业务工作台、统一控制面与运行服务\\",
     "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/生产级AI Agent成熟度评估框架：八维五阶评估模型与行业适配\\",
@@ -9241,7 +9246,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜读懂Token经济学：AI产业底层账本.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 124807
+   "wordCount": 125259
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -25989,6 +25994,22 @@ window.OBSIDIAN_DATA = {
    "wordCount": 11807
   },
   {
+   "path": "30_资料库/原始资料/未整理｜2026-12-06｜GitHub｜Neural Creator Dashboard：创作神经网络看板开源项目与知识库图谱参考.md",
+   "title": "Neural Creator Dashboard：创作神经网络看板开源项目与知识库图谱参考",
+   "updated": "2026-12-06",
+   "updatedTime": "2026-12-06 11:57",
+   "topic": "raw",
+   "links": [
+    "双链",
+    "40_专题知识库/AI Agent工程知识/04_知识库与记忆/生产级AI Agent记忆系统与Context调度"
+   ],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 抖音收藏视频：《代码开源｜不是万能提示词，而是15轮对话》，作者 Xuan子。",
+   "wordCount": 3594
+  },
+  {
    "path": "30_资料库/原始资料/部分回流｜2026-11-15｜用户提供｜企业级Agent与通用Agent分界线：身份授权执行审计恢复控制链与WorkBuddy×ADP权限对照（ChatGPT总结）.md",
    "title": "企业级 Agent 与个人通用 Agent 分界线：身份—授权—执行—审计—恢复控制链与 WorkBuddy×ADP 权限对照（ChatGPT 总结）",
    "updated": "2026-12-02",
@@ -26116,7 +26137,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "数据与知识资产",
-   "matched": 234,
+   "matched": 235,
    "status": "已形成"
   },
   {
@@ -27596,7 +27617,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 173,
-  "fetchedAt": "2026年12月6日 11:55"
+  "fetchedAt": "2026年12月6日 12:02"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -27673,6 +27694,26 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "70_知识流水线/A_原始资料.md",
+   "title": "A_原始资料",
+   "updated": "2026-12-06",
+   "updatedTime": "2026-12-06 11:57",
+   "topic": "pipeline",
+   "topicName": "知识流水线",
+   "wordCount": 125259,
+   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-06｜GitHub｜Neural Creator Dashboard：创作神经网络看板开源项目与知识库图谱参考.md",
+   "title": "Neural Creator Dashboard：创作神经网络看板开源项目与知识库图谱参考",
+   "updated": "2026-12-06",
+   "updatedTime": "2026-12-06 11:57",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 3594,
+   "desc": "- 抖音收藏视频：《代码开源｜不是万能提示词，而是15轮对话》，作者 Xuan子。"
+  },
+  {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/CloudBase承载版搭建记录.md",
    "title": "事实驱动录入引擎 · CloudBase 承载版搭建记录",
    "updated": "2026-12-06",
@@ -27701,16 +27742,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "知识流水线",
    "wordCount": 4461,
    "desc": "原始资料（今日新入库，7 份，全部 inbox/未蒸馏）"
-  },
-  {
-   "path": "70_知识流水线/A_原始资料.md",
-   "title": "A_原始资料",
-   "updated": "2026-12-05",
-   "updatedTime": "2026-12-05 14:19",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 124807,
-   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-05｜公开资料｜此时此刻人们对AI的四层认知.md",
