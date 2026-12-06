@@ -1,6 +1,6 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-06",
- "generatedTime": "2026-12-06 03:54",
+ "generatedTime": "2026-12-06 09:55",
  "rootTitle": "徐总的知识库",
  "weeklyPages": 26,
  "weeklyChanges": 609,
@@ -4404,7 +4404,7 @@ window.OBSIDIAN_DATA = {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/CloudBase承载版搭建记录.md",
    "title": "事实驱动录入引擎 · CloudBase 承载版搭建记录",
    "updated": "2026-12-06",
-   "updatedTime": "2026-12-06 02:38",
+   "updatedTime": "2026-12-06 09:37",
    "topic": "enterprise",
    "links": [
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/交接执行清单-20261202",
@@ -4423,7 +4423,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录.md"
    ],
    "desc": "登记日期：2026-12-02",
-   "wordCount": 18066
+   "wordCount": 18692
   },
   {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/云端承载方案与执行形态裁定.md",
@@ -27548,7 +27548,7 @@ window.OBSIDIAN_DATA = {
   "summary": {
    "in_progress": 25,
    "todo": 32,
-   "in_review": 24,
+   "in_review": 23,
    "blocked": 1
   },
   "recent": [
@@ -27565,13 +27565,6 @@ window.OBSIDIAN_DATA = {
     "status": "in_progress",
     "priority": "urgent",
     "assignee": "伊森"
-   },
-   {
-    "id": "KP-201",
-    "title": "201 V26 防重复写：已上线待复核，哈希/配置/入口核对通过",
-    "status": "in_review",
-    "priority": "high",
-    "assignee": "Codex"
    },
    {
     "id": "KP-202",
@@ -27593,10 +27586,17 @@ window.OBSIDIAN_DATA = {
     "status": "in_progress",
     "priority": "high",
     "assignee": "Codex"
+   },
+   {
+    "id": "KP-198",
+    "title": "月度总结机制：每月首份复盘 + 关键节点记录清单",
+    "status": "todo",
+    "priority": "high",
+    "assignee": "伊森"
    }
   ],
   "total": 173,
-  "fetchedAt": "2026年12月6日 03:54"
+  "fetchedAt": "2026年12月6日 09:55"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -27676,10 +27676,10 @@ window.OBSIDIAN_DATA = {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/CloudBase承载版搭建记录.md",
    "title": "事实驱动录入引擎 · CloudBase 承载版搭建记录",
    "updated": "2026-12-06",
-   "updatedTime": "2026-12-06 02:38",
+   "updatedTime": "2026-12-06 09:37",
    "topic": "enterprise",
    "topicName": "企业AI与智能体商业化",
-   "wordCount": 18066,
+   "wordCount": 18692,
    "desc": "登记日期：2026-12-02"
   },
   {
