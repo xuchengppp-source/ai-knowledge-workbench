@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-06",
- "generatedTime": "2026-12-06 12:02",
+ "generatedTime": "2026-12-06 13:55",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 27,
- "weeklyChanges": 614,
+ "weeklyPages": 32,
+ "weeklyChanges": 639,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-05｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 388
+   "count": 393
   }
  ],
  "nodes": [
@@ -911,7 +911,6 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI Agent工程知识/01_基础概念与术语/AI Agent发展路径：从会说到会做再到能操作业务.md",
     "40_专题知识库/AI Agent工程知识/AI Agent工程知识V3导航.md",
     "40_专题知识库/企业AI与智能体商业化/原始资料/GPT对话原稿：企业知识库与隐性经验资产化.md",
-    "70_知识流水线/A_原始资料.md",
     "70_知识流水线/候选知识与调用/候选知识卡试点｜AI Agent工程知识｜2026-09-08.md",
     "90_系统与协作/Codex工作区/Memory Guard - 多Agent上下文连续性管理.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-09.md",
@@ -8516,7 +8515,7 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-06",
-   "updatedTime": "2026-12-06 11:57",
+   "updatedTime": "2026-12-06 13:16",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -8604,8 +8603,17 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-05｜公开资料｜此时此刻人们对AI的四层认知\\",
     "30_资料库/原始资料/未整理｜2026-12-05｜公开资料｜此时此刻人们对AI的四层认知",
     "30_资料库/原始资料/未整理｜2026-12-06｜GitHub｜Neural Creator Dashboard：创作神经网络看板开源项目与知识库图谱参考\\",
-    "40_专题知识库/AI Agent工程知识/04_知识库与记忆/生产级AI Agent记忆系统与Context调度",
     "30_资料库/原始资料/未整理｜2026-12-06｜GitHub｜Neural Creator Dashboard：创作神经网络看板开源项目与知识库图谱参考",
+    "30_资料库/原始资料/未整理｜2026-12-06｜公开资料｜如何把 AI Agent 用到可怕地好（Greg Isenberg）\\",
+    "30_资料库/原始资料/未整理｜2026-12-06｜公开资料｜如何把 AI Agent 用到可怕地好（Greg Isenberg）",
+    "30_资料库/原始资料/未整理｜2026-12-06｜理解对照｜如何把 AI Agent 用到可怕地好（Greg Isenberg）\\",
+    "30_资料库/原始资料/未整理｜2026-12-06｜理解对照｜如何把 AI Agent 用到可怕地好（Greg Isenberg）",
+    "30_资料库/原始资料/未整理｜2026-12-06｜公开资料｜你的野心才是 Agent 的瓶颈（Addy Osmani）\\",
+    "30_资料库/原始资料/未整理｜2026-12-06｜公开资料｜你的野心才是 Agent 的瓶颈（Addy Osmani）",
+    "30_资料库/原始资料/未整理｜2026-12-06｜理解对照｜你的野心才是 Agent 的瓶颈（Addy Osmani）\\",
+    "30_资料库/原始资料/未整理｜2026-12-06｜理解对照｜你的野心才是 Agent 的瓶颈（Addy Osmani）",
+    "30_资料库/原始资料/未整理｜2026-12-06｜蒸馏｜你的野心才是 Agent 的瓶颈（Addy Osmani）\\",
+    "30_资料库/原始资料/未整理｜2026-12-06｜蒸馏｜你的野心才是 Agent 的瓶颈（Addy Osmani）",
     "30_资料库/原始资料/部分回流｜2026-11-15｜用户提供｜企业级Agent与通用Agent分界线：身份授权执行审计恢复控制链与WorkBuddy×ADP权限对照（ChatGPT总结）\\",
     "40_专题知识库/企业AI与智能体商业化/02_企业AI架构与知识资产/企业AI平台架构：业务工作台、统一控制面与运行服务\\",
     "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/生产级AI Agent成熟度评估框架：八维五阶评估模型与行业适配\\",
@@ -9246,7 +9254,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜读懂Token经济学：AI产业底层账本.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 125259
+   "wordCount": 126957
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -25997,17 +26005,111 @@ window.OBSIDIAN_DATA = {
    "path": "30_资料库/原始资料/未整理｜2026-12-06｜GitHub｜Neural Creator Dashboard：创作神经网络看板开源项目与知识库图谱参考.md",
    "title": "Neural Creator Dashboard：创作神经网络看板开源项目与知识库图谱参考",
    "updated": "2026-12-06",
-   "updatedTime": "2026-12-06 11:57",
+   "updatedTime": "2026-12-06 12:37",
    "topic": "raw",
    "links": [
     "双链",
+    "10_个人生活与个人管理/个人能力提升/AI做界面方法论：先搭功能骨架再定UI风格",
     "40_专题知识库/AI Agent工程知识/04_知识库与记忆/生产级AI Agent记忆系统与Context调度"
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md"
    ],
    "desc": "- 抖音收藏视频：《代码开源｜不是万能提示词，而是15轮对话》，作者 Xuan子。",
-   "wordCount": 3594
+   "wordCount": 5086
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-06｜公开资料｜你的野心才是 Agent 的瓶颈（Addy Osmani）.md",
+   "title": "未整理｜2026-12-06｜公开资料｜你的野心才是 Agent 的瓶颈（Addy Osmani）",
+   "updated": "2026-12-06",
+   "updatedTime": "2026-12-06 13:16",
+   "topic": "raw",
+   "links": [
+    "30_资料库/原始资料/未整理｜2026-12-06｜蒸馏｜你的野心才是 Agent 的瓶颈（Addy Osmani）",
+    "40_专题知识库/AI/01_企业AI与生产级Agent总框架"
+   ],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md",
+    "30_资料库/原始资料/未整理｜2026-12-06｜蒸馏｜你的野心才是 Agent 的瓶颈（Addy Osmani）.md"
+   ],
+   "desc": "- 作者：Addy Osmani（[X @addyosmani](https://x.com/addyosmani)），Anthropic Claude Code 团队",
+   "wordCount": 6693
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-06｜公开资料｜如何把 AI Agent 用到可怕地好（Greg Isenberg）.md",
+   "title": "未整理｜2026-12-06｜公开资料｜如何把 AI Agent 用到可怕地好（Greg Isenberg）",
+   "updated": "2026-12-06",
+   "updatedTime": "2026-12-06 13:16",
+   "topic": "raw",
+   "links": [
+    "30_资料库/原始资料/未整理｜2026-12-06｜蒸馏｜你的野心才是 Agent 的瓶颈（Addy Osmani）",
+    "40_专题知识库/AI/01_企业AI与生产级Agent总框架"
+   ],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md",
+    "30_资料库/原始资料/未整理｜2026-12-06｜蒸馏｜你的野心才是 Agent 的瓶颈（Addy Osmani）.md"
+   ],
+   "desc": "- 作者：Greg Isenberg（[X @gregisenberg](https://x.com/gregisenberg)）",
+   "wordCount": 8990
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-06｜理解对照｜你的野心才是 Agent 的瓶颈（Addy Osmani）.md",
+   "title": "理解对照｜2026-12-06｜Addy Osmani《你的野心才是 Agent 的瓶颈》",
+   "updated": "2026-12-06",
+   "updatedTime": "2026-12-06 13:16",
+   "topic": "raw",
+   "links": [
+    "30_资料库/原始资料/未整理｜2026-12-06｜蒸馏｜你的野心才是 Agent 的瓶颈（Addy Osmani）",
+    "40_专题知识库/AI/01_企业AI与生产级Agent总框架"
+   ],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md",
+    "30_资料库/原始资料/未整理｜2026-12-06｜蒸馏｜你的野心才是 Agent 的瓶颈（Addy Osmani）.md"
+   ],
+   "desc": "这篇文章要解决的问题，和「怎样把提示写得更好」不是同一层。它问的是：你交给 Agent 的目标够不够大，以及在产出变便宜之后，你有没有相应的验证、决策和淘汰机制。核心判断是：今天卡",
+   "wordCount": 2643
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-06｜理解对照｜如何把 AI Agent 用到可怕地好（Greg Isenberg）.md",
+   "title": "理解对照｜2026-12-06｜Greg Isenberg《如何把 AI Agent 用到可怕地好》",
+   "updated": "2026-12-06",
+   "updatedTime": "2026-12-06 13:16",
+   "topic": "raw",
+   "links": [
+    "30_资料库/原始资料/未整理｜2026-12-06｜蒸馏｜你的野心才是 Agent 的瓶颈（Addy Osmani）",
+    "40_专题知识库/AI/01_企业AI与生产级Agent总框架"
+   ],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md",
+    "30_资料库/原始资料/未整理｜2026-12-06｜蒸馏｜你的野心才是 Agent 的瓶颈（Addy Osmani）.md"
+   ],
+   "desc": "这篇文章把「会用 Agent」从会开聊天窗口，说成一套可以写下来、可以复用、可以检验的工作方法。核心判断是：大家用的模型差不多，差距在模型周围的设置——任务怎么交代、关于自己和业务",
+   "wordCount": 2637
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-06｜蒸馏｜你的野心才是 Agent 的瓶颈（Addy Osmani）.md",
+   "title": "未整理｜2026-12-06｜蒸馏｜你的野心才是 Agent 的瓶颈（Addy Osmani）",
+   "updated": "2026-12-06",
+   "updatedTime": "2026-12-06 13:16",
+   "topic": "raw",
+   "links": [
+    "未整理｜2026-12-06｜公开资料｜你的野心才是 Agent 的瓶颈（Addy Osmani）",
+    "未整理｜2026-12-06｜理解对照｜你的野心才是 Agent 的瓶颈（Addy Osmani）",
+    "30_资料库/原始资料/未整理｜2026-12-06｜公开资料｜如何把 AI Agent 用到可怕地好（Greg Isenberg）",
+    "30_资料库/原始资料/未整理｜2026-12-06｜理解对照｜如何把 AI Agent 用到可怕地好（Greg Isenberg）",
+    "30_资料库/原始资料/未整理｜2026-12-06｜公开资料｜你的野心才是 Agent 的瓶颈（Addy Osmani）",
+    "30_资料库/原始资料/未整理｜2026-12-06｜理解对照｜你的野心才是 Agent 的瓶颈（Addy Osmani）",
+    "40_专题知识库/AI/01_企业AI与生产级Agent总框架"
+   ],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md",
+    "30_资料库/原始资料/未整理｜2026-12-06｜公开资料｜你的野心才是 Agent 的瓶颈（Addy Osmani）.md",
+    "30_资料库/原始资料/未整理｜2026-12-06｜公开资料｜如何把 AI Agent 用到可怕地好（Greg Isenberg）.md",
+    "30_资料库/原始资料/未整理｜2026-12-06｜理解对照｜你的野心才是 Agent 的瓶颈（Addy Osmani）.md",
+    "30_资料库/原始资料/未整理｜2026-12-06｜理解对照｜如何把 AI Agent 用到可怕地好（Greg Isenberg）.md"
+   ],
+   "desc": "- 作者：Addy Osmani（[X @addyosmani](https://x.com/addyosmani)），Anthropic Claude Code 团队",
+   "wordCount": 10514
   },
   {
    "path": "30_资料库/原始资料/部分回流｜2026-11-15｜用户提供｜企业级Agent与通用Agent分界线：身份授权执行审计恢复控制链与WorkBuddy×ADP权限对照（ChatGPT总结）.md",
@@ -26132,7 +26234,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "模型与推理",
-   "matched": 95,
+   "matched": 96,
    "status": "已形成"
   },
   {
@@ -26334,7 +26436,7 @@ window.OBSIDIAN_DATA = {
      "path": "40_专题知识库/AI/01_企业AI与生产级Agent总框架.md",
      "title": "01_企业AI与生产级Agent总框架",
      "kind": "note",
-     "wordCount": 20051,
+     "wordCount": 20800,
      "excerpt": "企业 AI 与生产级 Agent 总框架[!important] AI 总专题第一核心框架本页正文是企业 AI 与生产级 Agent 的主判断框架。近期 ChatGPT 对话原文统一保存在 30_资料库/原始资料/已整理",
      "hasBody": true
     },
@@ -26484,7 +26586,7 @@ window.OBSIDIAN_DATA = {
      "path": "40_专题知识库/AI/01_企业AI与生产级Agent总框架.md",
      "title": "01_企业AI与生产级Agent总框架",
      "kind": "note",
-     "wordCount": 20051,
+     "wordCount": 20800,
      "excerpt": "企业 AI 与生产级 Agent 总框架[!important] AI 总专题第一核心框架本页正文是企业 AI 与生产级 Agent 的主判断框架。近期 ChatGPT 对话原文统一保存在 30_资料库/原始资料/已整理",
      "hasBody": true
     },
@@ -27617,7 +27719,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 173,
-  "fetchedAt": "2026年12月6日 12:02"
+  "fetchedAt": "2026年12月6日 13:55"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -27697,20 +27799,70 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-06",
-   "updatedTime": "2026-12-06 11:57",
+   "updatedTime": "2026-12-06 13:16",
    "topic": "pipeline",
    "topicName": "知识流水线",
-   "wordCount": 125259,
+   "wordCount": 126957,
    "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-06｜公开资料｜你的野心才是 Agent 的瓶颈（Addy Osmani）.md",
+   "title": "未整理｜2026-12-06｜公开资料｜你的野心才是 Agent 的瓶颈（Addy Osmani）",
+   "updated": "2026-12-06",
+   "updatedTime": "2026-12-06 13:16",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 6693,
+   "desc": "- 作者：Addy Osmani（[X @addyosmani](https://x.com/addyosmani)），Anthropic Claude Code 团队"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-06｜公开资料｜如何把 AI Agent 用到可怕地好（Greg Isenberg）.md",
+   "title": "未整理｜2026-12-06｜公开资料｜如何把 AI Agent 用到可怕地好（Greg Isenberg）",
+   "updated": "2026-12-06",
+   "updatedTime": "2026-12-06 13:16",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 8990,
+   "desc": "- 作者：Greg Isenberg（[X @gregisenberg](https://x.com/gregisenberg)）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-06｜蒸馏｜你的野心才是 Agent 的瓶颈（Addy Osmani）.md",
+   "title": "未整理｜2026-12-06｜蒸馏｜你的野心才是 Agent 的瓶颈（Addy Osmani）",
+   "updated": "2026-12-06",
+   "updatedTime": "2026-12-06 13:16",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 10514,
+   "desc": "- 作者：Addy Osmani（[X @addyosmani](https://x.com/addyosmani)），Anthropic Claude Code 团队"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-06｜理解对照｜你的野心才是 Agent 的瓶颈（Addy Osmani）.md",
+   "title": "理解对照｜2026-12-06｜Addy Osmani《你的野心才是 Agent 的瓶颈》",
+   "updated": "2026-12-06",
+   "updatedTime": "2026-12-06 13:16",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 2643,
+   "desc": "这篇文章要解决的问题，和「怎样把提示写得更好」不是同一层。它问的是：你交给 Agent 的目标够不够大，以及在产出变便宜之后，你有没有相应的验证、决策和淘汰机制。核心判断是：今天卡"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-06｜理解对照｜如何把 AI Agent 用到可怕地好（Greg Isenberg）.md",
+   "title": "理解对照｜2026-12-06｜Greg Isenberg《如何把 AI Agent 用到可怕地好》",
+   "updated": "2026-12-06",
+   "updatedTime": "2026-12-06 13:16",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 2637,
+   "desc": "这篇文章把「会用 Agent」从会开聊天窗口，说成一套可以写下来、可以复用、可以检验的工作方法。核心判断是：大家用的模型差不多，差距在模型周围的设置——任务怎么交代、关于自己和业务"
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-06｜GitHub｜Neural Creator Dashboard：创作神经网络看板开源项目与知识库图谱参考.md",
    "title": "Neural Creator Dashboard：创作神经网络看板开源项目与知识库图谱参考",
    "updated": "2026-12-06",
-   "updatedTime": "2026-12-06 11:57",
+   "updatedTime": "2026-12-06 12:37",
    "topic": "raw",
    "topicName": "原始资料 / 养料",
-   "wordCount": 3594,
+   "wordCount": 5086,
    "desc": "- 抖音收藏视频：《代码开源｜不是万能提示词，而是15轮对话》，作者 Xuan子。"
   },
   {
