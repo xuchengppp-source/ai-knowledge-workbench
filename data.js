@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-06",
- "generatedTime": "2026-12-06 15:55",
+ "generatedTime": "2026-12-06 17:56",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 35,
- "weeklyChanges": 665,
+ "weeklyPages": 38,
+ "weeklyChanges": 696,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-05｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 394
+   "count": 395
   }
  ],
  "nodes": [
@@ -194,7 +194,8 @@ window.OBSIDIAN_DATA = {
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-11.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-28.md",
     "30_资料库/原始资料/已整理｜2026-08-06｜抖音豆包｜张宇技术栈Agent系统7种架构.md",
-    "30_资料库/原始资料/已整理｜2026-12-01｜抖音分享｜Agent开发架构怎么选：7个代表项目系统对比（AI产品千媚）.md"
+    "30_资料库/原始资料/已整理｜2026-12-01｜抖音分享｜Agent开发架构怎么选：7个代表项目系统对比（AI产品千媚）.md",
+    "30_资料库/原始资料/已整理｜2026-12-06｜对话整理｜DeepSeek Harness从Agent内核到办公外围能力收口的发展判断.md"
    ],
    "desc": "上级：AI Agent工程知识专题",
    "wordCount": 47348
@@ -1443,7 +1444,8 @@ window.OBSIDIAN_DATA = {
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness 插件体系结构官方分层说明.md",
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness项目索引.md",
     "30_资料库/原始资料/已整理｜2026-08-21｜人工测试｜测试 Jarvis 四阶段工作流验证.md",
-    "30_资料库/原始资料/已整理｜2026-12-01｜抖音分享｜Agent开发架构怎么选：7个代表项目系统对比（AI产品千媚）.md"
+    "30_资料库/原始资料/已整理｜2026-12-01｜抖音分享｜Agent开发架构怎么选：7个代表项目系统对比（AI产品千媚）.md",
+    "30_资料库/原始资料/已整理｜2026-12-06｜对话整理｜DeepSeek Harness从Agent内核到办公外围能力收口的发展判断.md"
    ],
    "desc": "上级：AI Agent工程知识专题",
    "wordCount": 22089
@@ -1476,8 +1478,8 @@ window.OBSIDIAN_DATA = {
   {
    "path": "40_专题知识库/AI Agent工程知识/08_项目运行记录/DeepSeek Harness与Agent运行时增量整理（2026-08-21至08-28）.md",
    "title": "DeepSeek Harness与Agent运行时增量整理（2026-08-21至08-28）",
-   "updated": "2026-09-10",
-   "updatedTime": "2026-09-10 00:13",
+   "updated": "2026-12-06",
+   "updatedTime": "2026-12-06 16:42",
    "topic": "agent",
    "links": [
     "30_资料库/原始资料/已整理｜2026-08-21｜Qwen-UI-Agent与Harness自重启能力方向",
@@ -1488,26 +1490,29 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/已整理｜2026-08-28｜微信公众号｜DSH到底把什么做成了插件",
     "30_资料库/原始资料/已整理｜2026-08-28｜腾讯科技｜DeepSeek的Harness为何是一头黑色鲸鱼",
     "已整理｜2026-08-28｜腾讯科技｜黑鲸之后OpenAI开放Harness",
-    "30_资料库/原始资料/已整理｜2026-08-28｜蓝耘星河｜别把DSH当CodeX平替"
+    "30_资料库/原始资料/已整理｜2026-08-28｜蓝耘星河｜别把DSH当CodeX平替",
+    "30_资料库/原始资料/已整理｜2026-12-06｜对话整理｜DeepSeek Harness从Agent内核到办公外围能力收口的发展判断"
    ],
    "backlinks": [
     "40_专题知识库/AI Agent工程知识/AI Agent工程知识V3导航.md",
-    "70_知识流水线/知识库健康巡检.md"
+    "70_知识流水线/知识库健康巡检.md",
+    "30_资料库/原始资料/已整理｜2026-12-06｜对话整理｜DeepSeek Harness从Agent内核到办公外围能力收口的发展判断.md"
    ],
    "desc": "DeepSeek Harness 的核心价值不是“又一个聊天 Agent”，而是把模型、插件、Skill、Workflow、Session、权限和运行状态装配成可持续执行的 Age",
-   "wordCount": 1470
+   "wordCount": 1635
   },
   {
    "path": "40_专题知识库/AI Agent工程知识/08_项目运行记录/Deepseek Harness：框架概念与专属智能体搭建.md",
    "title": "Deepseek Harness：框架概念与专属智能体搭建",
-   "updated": "2026-09-23",
-   "updatedTime": "2026-09-23 14:45",
+   "updated": "2026-12-06",
+   "updatedTime": "2026-12-06 16:42",
    "topic": "agent",
    "links": [
     "AI Agent工程知识专题",
     "全域智能体框架总览",
     "生产级AI Agent知识体系总览：层级·特性·术语",
     "为什么做多智能体：Codex内部多线程vs跨平台多智能体",
+    "30_资料库/原始资料/已整理｜2026-12-06｜对话整理｜DeepSeek Harness从Agent内核到办公外围能力收口的发展判断",
     "DeepSeek Harness 插件与模式设计规范 V1.1",
     "已整理｜2026-08-21｜抖音DeepSeek Harness系列文案",
     "多智能体共享记忆：TencentDB Agent Memory 评估",
@@ -1522,10 +1527,11 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI Agent工程知识/08_项目运行记录/基于DeepSeek Harness的企业级Agent平台：MOVO社区版的产品增强层与多用户运行时治理.md",
     "40_专题知识库/AI Agent工程知识/AI Agent工程知识V3导航.md",
     "70_知识流水线/DeepSeek Harness官方架构与本机控制中心分层说明.md",
-    "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness项目索引.md"
+    "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness项目索引.md",
+    "30_资料库/原始资料/已整理｜2026-12-06｜对话整理｜DeepSeek Harness从Agent内核到办公外围能力收口的发展判断.md"
    ],
    "desc": "两条硬规则：",
-   "wordCount": 16701
+   "wordCount": 18319
   },
   {
    "path": "40_专题知识库/AI Agent工程知识/08_项目运行记录/基于DeepSeek Harness的企业级Agent平台：MOVO社区版的产品增强层与多用户运行时治理.md",
@@ -3913,7 +3919,8 @@ window.OBSIDIAN_DATA = {
    "backlinks": [
     "40_专题知识库/企业AI与智能体商业化/05_行业案例与外部证据/黄仁勋Harness工程论：企业AI落地的范式转移.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-15.md",
-    "30_资料库/原始资料/已整理｜2026-11-20｜抖音分享｜企业数据未治理完能否先做AI试点：任务级最小数据清单与落地顺序（火星FDE）.md"
+    "30_资料库/原始资料/已整理｜2026-11-20｜抖音分享｜企业数据未治理完能否先做AI试点：任务级最小数据清单与落地顺序（火星FDE）.md",
+    "30_资料库/原始资料/已整理｜2026-12-06｜对话整理｜DeepSeek Harness从Agent内核到办公外围能力收口的发展判断.md"
    ],
    "desc": "上级：企业AI与智能体商业化专题",
    "wordCount": 4198
@@ -8519,7 +8526,7 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-06",
-   "updatedTime": "2026-12-06 14:07",
+   "updatedTime": "2026-12-06 16:41",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -8620,6 +8627,8 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-06｜蒸馏｜你的野心才是 Agent 的瓶颈（Addy Osmani）",
     "30_资料库/原始资料/未整理｜2026-12-06｜政策文件｜工信部智赋万企通知明确前线部署工程师复合型人才培养与驻企服务模式\\",
     "30_资料库/原始资料/未整理｜2026-12-06｜政策文件｜工信部智赋万企通知明确前线部署工程师复合型人才培养与驻企服务模式",
+    "30_资料库/原始资料/已整理｜2026-12-06｜对话整理｜DeepSeek Harness从Agent内核到办公外围能力收口的发展判断\\",
+    "30_资料库/原始资料/已整理｜2026-12-06｜对话整理｜DeepSeek Harness从Agent内核到办公外围能力收口的发展判断",
     "30_资料库/原始资料/部分回流｜2026-11-15｜用户提供｜企业级Agent与通用Agent分界线：身份授权执行审计恢复控制链与WorkBuddy×ADP权限对照（ChatGPT总结）\\",
     "40_专题知识库/企业AI与智能体商业化/02_企业AI架构与知识资产/企业AI平台架构：业务工作台、统一控制面与运行服务\\",
     "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/生产级AI Agent成熟度评估框架：八维五阶评估模型与行业适配\\",
@@ -9260,7 +9269,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜读懂Token经济学：AI产业底层账本.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 127435
+   "wordCount": 127943
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -24189,6 +24198,27 @@ window.OBSIDIAN_DATA = {
    "wordCount": 3517
   },
   {
+   "path": "30_资料库/原始资料/已整理｜2026-12-06｜对话整理｜DeepSeek Harness从Agent内核到办公外围能力收口的发展判断.md",
+   "title": "DeepSeek Harness 从 Agent 内核到办公外围能力收口的发展判断",
+   "updated": "2026-12-06",
+   "updatedTime": "2026-12-06 16:41",
+   "topic": "raw",
+   "links": [
+    "40_专题知识库/AI Agent工程知识/08_项目运行记录/DeepSeek Harness与Agent运行时增量整理（2026-08-21至08-28）",
+    "40_专题知识库/AI Agent工程知识/08_项目运行记录/DeepSeek Harness 插件与模式设计规范 V1.2",
+    "40_专题知识库/企业AI与智能体商业化/03_WorkBuddy与Agent平台/WorkBuddy与MCP落地业务场景的通用失败模式与治理框架",
+    "40_专题知识库/AI Agent工程知识/01_基础概念与术语/AI Agent专业术语词典",
+    "40_专题知识库/AI Agent工程知识/08_项目运行记录/Deepseek Harness：框架概念与专属智能体搭建"
+   ],
+   "backlinks": [
+    "40_专题知识库/AI Agent工程知识/08_项目运行记录/DeepSeek Harness与Agent运行时增量整理（2026-08-21至08-28）.md",
+    "40_专题知识库/AI Agent工程知识/08_项目运行记录/Deepseek Harness：框架概念与专属智能体搭建.md",
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 对话背景：2026-12-06 围绕微信收藏文章《DeepSeek Harness 上线办公全家桶、飞书QQ能派活。下一个 WorkBuddy 来了？》展开讨论，本文保存对话形",
+   "wordCount": 2647
+  },
+  {
    "path": "30_资料库/原始资料/未整理｜2026-11-20｜微信公众号虎嗅APP｜一批濒临死亡机器人公司的最后挣扎.md",
    "title": "一批濒临死亡机器人公司的最后挣扎",
    "updated": "2026-11-23",
@@ -27745,7 +27775,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 173,
-  "fetchedAt": "2026年12月6日 15:55"
+  "fetchedAt": "2026年12月6日 17:56"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -27822,14 +27852,44 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "40_专题知识库/AI Agent工程知识/08_项目运行记录/Deepseek Harness：框架概念与专属智能体搭建.md",
+   "title": "Deepseek Harness：框架概念与专属智能体搭建",
+   "updated": "2026-12-06",
+   "updatedTime": "2026-12-06 16:42",
+   "topic": "agent",
+   "topicName": "AI Agent工程知识",
+   "wordCount": 18319,
+   "desc": "两条硬规则："
+  },
+  {
+   "path": "40_专题知识库/AI Agent工程知识/08_项目运行记录/DeepSeek Harness与Agent运行时增量整理（2026-08-21至08-28）.md",
+   "title": "DeepSeek Harness与Agent运行时增量整理（2026-08-21至08-28）",
+   "updated": "2026-12-06",
+   "updatedTime": "2026-12-06 16:42",
+   "topic": "agent",
+   "topicName": "AI Agent工程知识",
+   "wordCount": 1635,
+   "desc": "DeepSeek Harness 的核心价值不是“又一个聊天 Agent”，而是把模型、插件、Skill、Workflow、Session、权限和运行状态装配成可持续执行的 Age"
+  },
+  {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-06",
-   "updatedTime": "2026-12-06 14:07",
+   "updatedTime": "2026-12-06 16:41",
    "topic": "pipeline",
    "topicName": "知识流水线",
-   "wordCount": 127435,
+   "wordCount": 127943,
    "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "30_资料库/原始资料/已整理｜2026-12-06｜对话整理｜DeepSeek Harness从Agent内核到办公外围能力收口的发展判断.md",
+   "title": "DeepSeek Harness 从 Agent 内核到办公外围能力收口的发展判断",
+   "updated": "2026-12-06",
+   "updatedTime": "2026-12-06 16:41",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 2647,
+   "desc": "- 对话背景：2026-12-06 围绕微信收藏文章《DeepSeek Harness 上线办公全家桶、飞书QQ能派活。下一个 WorkBuddy 来了？》展开讨论，本文保存对话形"
   },
   {
    "path": "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE与AI架构师核心资产能力.md",
