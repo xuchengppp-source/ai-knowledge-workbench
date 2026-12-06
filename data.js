@@ -1,6 +1,6 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-06",
- "generatedTime": "2026-12-06 23:04",
+ "generatedTime": "2026-12-06 23:56",
  "rootTitle": "徐总的知识库",
  "weeklyPages": 39,
  "weeklyChanges": 696,
@@ -27782,7 +27782,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 173,
-  "fetchedAt": "2026年12月6日 23:04"
+  "fetchedAt": "2026年12月6日 23:56"
  },
  "knowledgeCardCenter": {
   "cards": [
