@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-07",
- "generatedTime": "2026-12-07 09:57",
+ "generatedTime": "2026-12-07 11:57",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 16,
- "weeklyChanges": 637,
+ "weeklyPages": 35,
+ "weeklyChanges": 657,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-06｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 395
+   "count": 414
   }
  ],
  "nodes": [
@@ -472,7 +472,8 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/已整理｜2026-10-04｜用户补充｜Agent责任分类与业务型架构选型边界.md",
     "30_资料库/原始资料/已整理｜2026-10-27｜用户提供｜企业AI自然语言交互与业务执行机制：把自然语言转换为有依据的业务行为.md",
     "30_资料库/原始资料/已整理｜2026-10-29｜用户提供｜己未RC16大厂逐项工程对标与企业AI生产级架构八层体系.md",
-    "30_资料库/原始资料/已整理｜2026-12-01｜抖音分享｜Agent开发架构怎么选：7个代表项目系统对比（AI产品千媚）.md"
+    "30_资料库/原始资料/已整理｜2026-12-01｜抖音分享｜Agent开发架构怎么选：7个代表项目系统对比（AI产品千媚）.md",
+    "30_资料库/原始资料/已整理｜2026-12-07｜微信公众号｜大肥鱼 Harness：基于 DeepSeek Harness 底座的企业级多人×多Agent协同系统（考拉的AI日课）.md"
    ],
    "desc": "上级：40专题知识库/AI Agent工程知识/AI Agent工程知识专题",
    "wordCount": 25877
@@ -854,7 +855,8 @@ window.OBSIDIAN_DATA = {
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-09.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-13.md",
     "10_个人生活与个人管理/徐总每日随记/当日记录/2026-07-08.md",
-    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-07-09.md"
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-07-09.md",
+    "30_资料库/原始资料/已整理｜2026-12-07｜微信公众号｜大肥鱼 Harness：基于 DeepSeek Harness 底座的企业级多人×多Agent协同系统（考拉的AI日课）.md"
    ],
    "desc": "上级：AI Agent工程知识专题",
    "wordCount": 13282
@@ -1504,8 +1506,8 @@ window.OBSIDIAN_DATA = {
   {
    "path": "40_专题知识库/AI Agent工程知识/08_项目运行记录/Deepseek Harness：框架概念与专属智能体搭建.md",
    "title": "Deepseek Harness：框架概念与专属智能体搭建",
-   "updated": "2026-12-06",
-   "updatedTime": "2026-12-06 16:42",
+   "updated": "2026-12-07",
+   "updatedTime": "2026-12-07 11:49",
    "topic": "agent",
    "links": [
     "AI Agent工程知识专题",
@@ -1513,6 +1515,10 @@ window.OBSIDIAN_DATA = {
     "生产级AI Agent知识体系总览：层级·特性·术语",
     "为什么做多智能体：Codex内部多线程vs跨平台多智能体",
     "30_资料库/原始资料/已整理｜2026-12-06｜对话整理｜DeepSeek Harness从Agent内核到办公外围能力收口的发展判断",
+    "30_资料库/原始资料/已整理｜2026-12-07｜微信公众号｜大肥鱼 Harness：基于 DeepSeek Harness 底座的企业级多人×多Agent协同系统（考拉的AI日课）",
+    "40_专题知识库/AI/01_企业AI与生产级Agent总框架",
+    "40_专题知识库/AI/02_生产级AI Agent知识体系总览：层级·特性·术语",
+    "30_资料库/原始资料/已整理｜2026-12-07｜ChatGPT｜生产级 AI Agent 框架：底座工程、业务编排与生产保障",
     "DeepSeek Harness 插件与模式设计规范 V1.1",
     "已整理｜2026-08-21｜抖音DeepSeek Harness系列文案",
     "多智能体共享记忆：TencentDB Agent Memory 评估",
@@ -1526,12 +1532,14 @@ window.OBSIDIAN_DATA = {
    "backlinks": [
     "40_专题知识库/AI Agent工程知识/08_项目运行记录/基于DeepSeek Harness的企业级Agent平台：MOVO社区版的产品增强层与多用户运行时治理.md",
     "40_专题知识库/AI Agent工程知识/AI Agent工程知识V3导航.md",
+    "70_知识流水线/A_原始资料.md",
     "70_知识流水线/DeepSeek Harness官方架构与本机控制中心分层说明.md",
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness项目索引.md",
-    "30_资料库/原始资料/已整理｜2026-12-06｜对话整理｜DeepSeek Harness从Agent内核到办公外围能力收口的发展判断.md"
+    "30_资料库/原始资料/已整理｜2026-12-06｜对话整理｜DeepSeek Harness从Agent内核到办公外围能力收口的发展判断.md",
+    "30_资料库/原始资料/已整理｜2026-12-07｜微信公众号｜大肥鱼 Harness：基于 DeepSeek Harness 底座的企业级多人×多Agent协同系统（考拉的AI日课）.md"
    ],
    "desc": "两条硬规则：",
-   "wordCount": 18319
+   "wordCount": 21287
   },
   {
    "path": "40_专题知识库/AI Agent工程知识/08_项目运行记录/基于DeepSeek Harness的企业级Agent平台：MOVO社区版的产品增强层与多用户运行时治理.md",
@@ -8525,8 +8533,8 @@ window.OBSIDIAN_DATA = {
   {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
-   "updated": "2026-12-06",
-   "updatedTime": "2026-12-06 16:41",
+   "updated": "2026-12-07",
+   "updatedTime": "2026-12-07 11:49",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -8635,6 +8643,10 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/部分回流｜2026-11-17｜用户提供｜自建Agent与Python对比腾讯ADP、零一万智万策与FDE两层复用（ChatGPT整理稿）\\",
     "30_资料库/原始资料/未整理｜2026-12-01｜用户提供｜己未复盘：业务事实优先与企业AI设计顺序（ChatGPT整理稿）.md",
     "40_专题知识库/AI/01_企业AI与生产级Agent总框架",
+    "30_资料库/原始资料/已整理｜2026-12-07｜ChatGPT｜生产级 AI Agent 框架：底座工程、业务编排与生产保障",
+    "40_专题知识库/AI/02_生产级AI Agent知识体系总览：层级·特性·术语",
+    "30_资料库/原始资料/已整理｜2026-12-07｜微信公众号｜大肥鱼 Harness：基于 DeepSeek Harness 底座的企业级多人×多Agent协同系统（考拉的AI日课）",
+    "40_专题知识库/AI Agent工程知识/08_项目运行记录/Deepseek Harness：框架概念与专属智能体搭建",
     "30_资料库/原始资料/已整理｜2026-12-03｜对话整理稿｜从AI研究者到用AI的经营者：交易优先路径B优先与商业闭环",
     "40_专题知识库/企业AI与智能体商业化/战略判断：从AI研究者到用AI的经营者——交易优先、路径B优先与商业闭环",
     "30_资料库/原始资料/已整理｜2026-12-03｜网页文章｜FDE视角企业知识库怎么做：入企诊断、知识分层、Skill解耦与经营验收",
@@ -8662,7 +8674,6 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/已整理｜2026-11-18｜公众号｜基于DeepSeek Harness构建，MOVO社区版｜开箱即用、私有化企业Agent平台\\",
     "40_专题知识库/AI Agent工程知识/08_项目运行记录/基于DeepSeek Harness的企业级Agent平台：MOVO社区版的产品增强层与多用户运行时治理",
     "30_资料库/原始资料/已整理｜2026-11-18｜公众号｜基于DeepSeek Harness构建的企业级Agent，如何让几百人同时使用？\\",
-    "40_专题知识库/AI/02_生产级AI Agent知识体系总览：层级·特性·术语",
     "30_资料库/原始资料/已整理｜2026-11-16｜财新网｜特稿·马兴瑞家族腐败案探解：旧改项目背后的政商关系网\\",
     "40_专题知识库/政府资源配置与政策落地机制/央企名号与旧改资源套利：中信置业—桦盛系政商交易链条（马兴瑞案）\\",
     "40_专题知识库/政府资源配置与政策落地机制/政府资源配置与政策落地机制专题",
@@ -9061,7 +9072,9 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/已整理｜2026-12-01｜虎嗅｜AI-1201-01｜FDE在中国：很热、很早、很乱.md",
     "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE中国市场现状：报价区间、信任门槛与三种交付陷阱",
     "30_资料库/原始资料/已整理｜2026-12-01｜虎嗅｜AI-1201-02｜虎嗅13年来的潜规则，被AI看穿了.md",
-    "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/AI进入组织的三个前置条件：虎嗅FM节67天实录的规则生成、口径统一与授权边界"
+    "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/AI进入组织的三个前置条件：虎嗅FM节67天实录的规则生成、口径统一与授权边界",
+    "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第00章-前言.md｜《从零开始构建智能体》教程正文归档（HA-00～16，全 17 篇）",
+    "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第00章-前言.md"
    ],
    "backlinks": [
     "40_专题知识库/企业AI与智能体商业化/02_企业AI架构与知识资产/企业AI专题轻量编译流程.md",
@@ -9269,7 +9282,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜读懂Token经济学：AI产业底层账本.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 127943
+   "wordCount": 130124
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -20080,6 +20093,198 @@ window.OBSIDIAN_DATA = {
    "wordCount": 3115
   },
   {
+   "path": "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第00章-前言.md",
+   "title": "前言",
+   "updated": "2026-12-07",
+   "updatedTime": "2026-12-07 11:45",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "自 2022 年底以来，以 ChatGPT 为代表的大语言模型（Large Language Model, LLM）如同一场技术海啸，彻底改变了我们与人工智能交互的方式。LLM 强",
+   "wordCount": 1859
+  },
+  {
+   "path": "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第01章-初识智能体.md",
+   "title": "一章 初识智能体.md",
+   "updated": "2026-12-07",
+   "updatedTime": "2026-12-07 11:45",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [],
+   "desc": "欢迎来到智能体的世界！在人工智能浪潮席卷全球的今天，<strong>智能体（Agent）</strong>已成为驱动技术变革与应用创新的核心概念之一。无论你的志向是成为 AI 领域",
+   "wordCount": 24764
+  },
+  {
+   "path": "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第02章-智能体发展史.md",
+   "title": "二章 智能体发展史.md",
+   "updated": "2026-12-07",
+   "updatedTime": "2026-12-07 11:45",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [],
+   "desc": "为了深刻理解现代智能体为何呈现出如今的形态，以及其核心设计思想的由来，本章将回溯历史：从人工智能领域的古典时代出发，探寻最早的“智能”如何在逻辑与符号的规则体系中被定义；继而见证从",
+   "wordCount": 25785
+  },
+  {
+   "path": "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第03章-大语言模型基础.md",
+   "title": "三章 大语言模型基础.md",
+   "updated": "2026-12-07",
+   "updatedTime": "2026-12-07 11:45",
+   "topic": "raw",
+   "links": [
+    "151644, 8948, 198, 2610, 525, 264,  10950, 17847, 13,151645, 198, 151644, 872, 198, 108386, 37945, 100157, 107828,1773, 151645, 198, 151644, 77091, 198",
+    "1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1"
+   ],
+   "backlinks": [],
+   "desc": "前两章分别介绍了智能体的定义和发展历史，本章将完全聚焦于大语言模型本身解答一个关键问题：现代智能体是如何工作的？我们将从语言模型的基本定义出发，通过对这些原理的学习，为理解LLM如",
+   "wordCount": 38956
+  },
+  {
+   "path": "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第04章-智能体经典范式构建.md",
+   "title": "四章 智能体经典范式构建.md",
+   "updated": "2026-12-07",
+   "updatedTime": "2026-12-07 11:45",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [],
+   "desc": "在上一章中，我们深入探讨了作为现代智能体“大脑”的大语言模型。我们了解了其内部的Transformer架构、与之交互的方法，以及它的能力边界。现在，是时候将这些理论知识转化为实践，",
+   "wordCount": 35281
+  },
+  {
+   "path": "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第05章-基于低代码平台的智能体搭建.md",
+   "title": "五章 基于低代码平台的智能体搭建.md",
+   "updated": "2026-12-07",
+   "updatedTime": "2026-12-07 11:45",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [],
+   "desc": "在前一章中，通过编写 Python 代码，从零开始实现了 ReAct、Plan-and-Solve 和 Reflection 多种经典的智能体工作流。这个过程为我们打下了坚实的技术",
+   "wordCount": 45847
+  },
+  {
+   "path": "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第06章-框架开发实践.md",
+   "title": "六章 框架开发实践.md",
+   "updated": "2026-12-07",
+   "updatedTime": "2026-12-07 11:45",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [],
+   "desc": "在第四章中，我们通过编写原生代码，实现了 ReAct、Plan-and-Solve 和 Reflection 这几种智能体的核心工作流。这个过程让我们对智能体的内在执行逻辑有了理解",
+   "wordCount": 39824
+  },
+  {
+   "path": "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第07章-构建你的Agent框架.md",
+   "title": "七章 构建你的Agent框架.md",
+   "updated": "2026-12-07",
+   "updatedTime": "2026-12-07 11:45",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [],
+   "desc": "在前面的章节中，我们讲解了智能体的基础知识，并体验了主流框架带来的开发便利。从本章开始，我们将进入一个更具挑战也更有价值的阶段：从零开始，逐步构建一个智能体框架——HelloAge",
+   "wordCount": 50302
+  },
+  {
+   "path": "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第08章-记忆与检索.md",
+   "title": "八章 记忆与检索.md",
+   "updated": "2026-12-07",
+   "updatedTime": "2026-12-07 11:45",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [],
+   "desc": "在前面的章节中，我们构建了HelloAgents框架的基础架构，实现了多种智能体范式和工具系统。不过，我们的框架还缺少一个关键能力：<strong>记忆</strong>。如果智能",
+   "wordCount": 51666
+  },
+  {
+   "path": "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第09章-上下文工程.md",
+   "title": "九章 上下文工程.md",
+   "updated": "2026-12-07",
+   "updatedTime": "2026-12-07 11:45",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [],
+   "desc": "在前面的章节中，我们已经为智能体引入了记忆系统与RAG。然而，要让智能体在真实复杂场景中稳定地“思考”与“行动”，仅有记忆与检索还不够——我们需要一套工程化方法，持续、系统地为模型",
+   "wordCount": 53445
+  },
+  {
+   "path": "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第10章-智能体通信协议.md",
+   "title": "十章 智能体通信协议.md",
+   "updated": "2026-12-07",
+   "updatedTime": "2026-12-07 11:45",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [],
+   "desc": "在前面的章节中，我们构建了功能完备的单体智能体，它们具备推理、工具调用和记忆能力。然而，当我们尝试构建更复杂的 AI 系统时，自然会有疑问：<strong>如何让智能体与外部世界高",
+   "wordCount": 53952
+  },
+  {
+   "path": "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第11章-Agentic-RL.md",
+   "title": "十一章 Agentic-RL.md",
+   "updated": "2026-12-07",
+   "updatedTime": "2026-12-07 11:45",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [],
+   "desc": "在前面的章节中，我们实现了多种智能体范式和通信协议。不过智能体处理更复杂的任务时表现不佳，自然会有疑问:<strong>如何让智能体具备更强的推理能力?如何让智能体学会更好地使用工",
+   "wordCount": 64432
+  },
+  {
+   "path": "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第12章-智能体性能评估.md",
+   "title": "十二章 智能体性能评估.md",
+   "updated": "2026-12-07",
+   "updatedTime": "2026-12-07 11:45",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [],
+   "desc": "在前面的章节中，我们构建了 HelloAgents 框架的核心功能，实现了多种智能体范式、工具系统、记忆机制和强化学习训练等。在构建智能体系统时，我们还需要解决一个核心问题：<st",
+   "wordCount": 65131
+  },
+  {
+   "path": "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第13章-智能旅行助手.md",
+   "title": "十三章 智能旅行助手.md",
+   "updated": "2026-12-07",
+   "updatedTime": "2026-12-07 11:45",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [],
+   "desc": "在前面的章节中，我们从零开始构建了 HelloAgents 框架，实现了多种智能体范式、工具系统、记忆机制、协议通信和性能评估等核心功能。从本章开始，我们将进入一个全新的阶段：<s",
+   "wordCount": 39544
+  },
+  {
+   "path": "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第14章-自动化深度研究智能体.md",
+   "title": "十四章 自动化深度研究智能体.md",
+   "updated": "2026-12-07",
+   "updatedTime": "2026-12-07 11:45",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [],
+   "desc": "在第十三章的旅行助手项目中，我们体验了如何将 HelloAgents 应用于一个多智能体产品。本章我们继续向前，聚焦「知识密集型应用」：<strong>构建一个能够自动化执行深度研",
+   "wordCount": 40958
+  },
+  {
+   "path": "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第15章-构建赛博小镇.md",
+   "title": "十五章 构建赛博小镇.md",
+   "updated": "2026-12-07",
+   "updatedTime": "2026-12-07 11:45",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [],
+   "desc": "这一章，我们将探索一个全新的方向：<strong>将智能体技术与游戏引擎结合，构建一个充满生命力的 AI 小镇</strong>。",
+   "wordCount": 46836
+  },
+  {
+   "path": "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第16章-毕业设计.md",
+   "title": "十六章 毕业设计.md",
+   "updated": "2026-12-07",
+   "updatedTime": "2026-12-07 11:45",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [],
+   "desc": "恭喜你来到 Hello-Agents 教程的最后一章！在前面的 15 章中，我们从零开始构建了 HelloAgents 框架，学习了智能体的核心概念、多种范式、工具系统、记忆机制、",
+   "wordCount": 16132
+  },
+  {
    "path": "30_资料库/原始资料/已整理｜2026-07-21｜用户直接指令｜Obsidian六步收口规则原文.md",
    "title": "原始资料｜Obsidian新增更新内容强制收口协作规则（用户原文）",
    "updated": "2026-09-10",
@@ -24224,10 +24429,50 @@ window.OBSIDIAN_DATA = {
    "backlinks": [
     "40_专题知识库/AI Agent工程知识/08_项目运行记录/DeepSeek Harness与Agent运行时增量整理（2026-08-21至08-28）.md",
     "40_专题知识库/AI Agent工程知识/08_项目运行记录/Deepseek Harness：框架概念与专属智能体搭建.md",
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "30_资料库/原始资料/已整理｜2026-12-07｜微信公众号｜大肥鱼 Harness：基于 DeepSeek Harness 底座的企业级多人×多Agent协同系统（考拉的AI日课）.md"
    ],
    "desc": "- 对话背景：2026-12-06 围绕微信收藏文章《DeepSeek Harness 上线办公全家桶、飞书QQ能派活。下一个 WorkBuddy 来了？》展开讨论，本文保存对话形",
    "wordCount": 2647
+  },
+  {
+   "path": "30_资料库/原始资料/已整理｜2026-12-07｜ChatGPT｜生产级 AI Agent 框架：底座工程、业务编排与生产保障.md",
+   "title": "生产级 AI Agent 框架：底座工程、业务编排与生产保障",
+   "updated": "2026-12-07",
+   "updatedTime": "2026-12-07 10:17",
+   "topic": "raw",
+   "links": [
+    "40_专题知识库/AI/01_企业AI与生产级Agent总框架",
+    "40_专题知识库/AI/02_生产级AI Agent知识体系总览：层级·特性·术语"
+   ],
+   "backlinks": [
+    "40_专题知识库/AI Agent工程知识/08_项目运行记录/Deepseek Harness：框架概念与专属智能体搭建.md",
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 范围：ChatGPT「生产级AI agent 框架」2026-12-06 至 12-07（成都时间）本主题连续六轮，保存双方可读取的逐轮文字，不是整个历史对话。平台未导出的交互",
+   "wordCount": 18821
+  },
+  {
+   "path": "30_资料库/原始资料/已整理｜2026-12-07｜微信公众号｜大肥鱼 Harness：基于 DeepSeek Harness 底座的企业级多人×多Agent协同系统（考拉的AI日课）.md",
+   "title": "大肥鱼 Harness：基于 DeepSeek Harness 底座的企业级多人×多Agent协同系统（考拉的AI日课）",
+   "updated": "2026-12-07",
+   "updatedTime": "2026-12-07 11:49",
+   "topic": "raw",
+   "links": [
+    "40_专题知识库/AI/01_企业AI与生产级Agent总框架",
+    "40_专题知识库/AI/02_生产级AI Agent知识体系总览：层级·特性·术语",
+    "40_专题知识库/AI Agent工程知识/04_知识库与记忆/企业级知识基础设施架构：数据库、知识库、规则库（Ontology）与状态机",
+    "40_专题知识库/AI Agent工程知识/03_生产级工程与架构/Agent系统架构模式选型：从单Agent到Graph Workflow",
+    "40_专题知识库/AI Agent工程知识/08_项目运行记录/Deepseek Harness：框架概念与专属智能体搭建",
+    "30_资料库/原始资料/已整理｜2026-12-06｜对话整理｜DeepSeek Harness从Agent内核到办公外围能力收口的发展判断",
+    "30_资料库/原始资料/未整理｜2026-12-06｜政策文件｜工信部智赋万企通知明确前线部署工程师复合型人才培养与驻企服务模式"
+   ],
+   "backlinks": [
+    "40_专题知识库/AI Agent工程知识/08_项目运行记录/Deepseek Harness：框架概念与专属智能体搭建.md",
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 获取方式：2026-12-07 经平板 ADB 连接微信，从公众号收藏夹进入文章正文，逐屏滚动截图（共 39 屏）后 OCR 摘出全文要点；非网页原文抓取。",
+   "wordCount": 13737
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-11-20｜微信公众号虎嗅APP｜一批濒临死亡机器人公司的最后挣扎.md",
@@ -26114,7 +26359,8 @@ window.OBSIDIAN_DATA = {
    "backlinks": [
     "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE与AI架构师核心资产能力.md",
     "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE四项核心工程能力：从做出智能体到做出生产级系统.md",
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "30_资料库/原始资料/已整理｜2026-12-07｜微信公众号｜大肥鱼 Harness：基于 DeepSeek Harness 底座的企业级多人×多Agent协同系统（考拉的AI日课）.md"
    ],
    "desc": "- 通知名称：工业和信息化部办公厅关于开展“智赋万企”人工智能赋能中小企业全国行活动的通知",
    "wordCount": 1772
@@ -26297,12 +26543,12 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "模型与推理",
-   "matched": 96,
+   "matched": 103,
    "status": "已形成"
   },
   {
    "name": "数据与知识资产",
-   "matched": 235,
+   "matched": 236,
    "status": "已形成"
   },
   {
@@ -26312,12 +26558,12 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "工具与协议",
-   "matched": 22,
+   "matched": 23,
    "status": "已形成"
   },
   {
    "name": "记忆与上下文",
-   "matched": 27,
+   "matched": 33,
    "status": "已形成"
   },
   {
@@ -26440,7 +26686,7 @@ window.OBSIDIAN_DATA = {
      "path": "40_专题知识库/AI/02_生产级AI Agent知识体系总览：层级·特性·术语.md",
      "title": "02_生产级AI Agent知识体系总览：层级·特性·术语",
      "kind": "note",
-     "wordCount": 59625,
+     "wordCount": 60589,
      "excerpt": "生产级 AI Agent 知识体系总览：层级·特性·术语（含 Palantir Ontology 对标）一句话定义：生产级 AI Agent 不是更聪明的聊天机器人，而是把模型判断、工具执行、数据知识、记忆管理、流程编排",
      "hasBody": true
     }
@@ -26499,7 +26745,7 @@ window.OBSIDIAN_DATA = {
      "path": "40_专题知识库/AI/01_企业AI与生产级Agent总框架.md",
      "title": "01_企业AI与生产级Agent总框架",
      "kind": "note",
-     "wordCount": 20800,
+     "wordCount": 23314,
      "excerpt": "企业 AI 与生产级 Agent 总框架[!important] AI 总专题第一核心框架本页正文是企业 AI 与生产级 Agent 的主判断框架。近期 ChatGPT 对话原文统一保存在 30_资料库/原始资料/已整理",
      "hasBody": true
     },
@@ -26585,7 +26831,7 @@ window.OBSIDIAN_DATA = {
      "path": "知识库索引.md",
      "title": "知识库索引",
      "kind": "note",
-     "wordCount": 120931,
+     "wordCount": 121061,
      "excerpt": "2026-12-03｜己未客户资产星图：空间基线与增强候选40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录: approved spatial baseline/snaps",
      "hasBody": true
     },
@@ -26649,7 +26895,7 @@ window.OBSIDIAN_DATA = {
      "path": "40_专题知识库/AI/01_企业AI与生产级Agent总框架.md",
      "title": "01_企业AI与生产级Agent总框架",
      "kind": "note",
-     "wordCount": 20800,
+     "wordCount": 23314,
      "excerpt": "企业 AI 与生产级 Agent 总框架[!important] AI 总专题第一核心框架本页正文是企业 AI 与生产级 Agent 的主判断框架。近期 ChatGPT 对话原文统一保存在 30_资料库/原始资料/已整理",
      "hasBody": true
     },
@@ -26797,7 +27043,7 @@ window.OBSIDIAN_DATA = {
      "path": "40_专题知识库/AI/02_生产级AI Agent知识体系总览：层级·特性·术语.md",
      "title": "02_生产级AI Agent知识体系总览：层级·特性·术语",
      "kind": "note",
-     "wordCount": 59625,
+     "wordCount": 60589,
      "excerpt": "生产级 AI Agent 知识体系总览：层级·特性·术语（含 Palantir Ontology 对标）一句话定义：生产级 AI Agent 不是更聪明的聊天机器人，而是把模型判断、工具执行、数据知识、记忆管理、流程编排",
      "hasBody": true
     },
@@ -27782,7 +28028,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 173,
-  "fetchedAt": "2026年12月7日 09:57"
+  "fetchedAt": "2026年12月7日 11:57"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -27859,6 +28105,216 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "70_知识流水线/A_原始资料.md",
+   "title": "A_原始资料",
+   "updated": "2026-12-07",
+   "updatedTime": "2026-12-07 11:49",
+   "topic": "pipeline",
+   "topicName": "知识流水线",
+   "wordCount": 130124,
+   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "40_专题知识库/AI Agent工程知识/08_项目运行记录/Deepseek Harness：框架概念与专属智能体搭建.md",
+   "title": "Deepseek Harness：框架概念与专属智能体搭建",
+   "updated": "2026-12-07",
+   "updatedTime": "2026-12-07 11:49",
+   "topic": "agent",
+   "topicName": "AI Agent工程知识",
+   "wordCount": 21287,
+   "desc": "两条硬规则："
+  },
+  {
+   "path": "30_资料库/原始资料/已整理｜2026-12-07｜微信公众号｜大肥鱼 Harness：基于 DeepSeek Harness 底座的企业级多人×多Agent协同系统（考拉的AI日课）.md",
+   "title": "大肥鱼 Harness：基于 DeepSeek Harness 底座的企业级多人×多Agent协同系统（考拉的AI日课）",
+   "updated": "2026-12-07",
+   "updatedTime": "2026-12-07 11:49",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 13737,
+   "desc": "- 获取方式：2026-12-07 经平板 ADB 连接微信，从公众号收藏夹进入文章正文，逐屏滚动截图（共 39 屏）后 OCR 摘出全文要点；非网页原文抓取。"
+  },
+  {
+   "path": "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第01章-初识智能体.md",
+   "title": "一章 初识智能体.md",
+   "updated": "2026-12-07",
+   "updatedTime": "2026-12-07 11:45",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 24764,
+   "desc": "欢迎来到智能体的世界！在人工智能浪潮席卷全球的今天，<strong>智能体（Agent）</strong>已成为驱动技术变革与应用创新的核心概念之一。无论你的志向是成为 AI 领域"
+  },
+  {
+   "path": "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第07章-构建你的Agent框架.md",
+   "title": "七章 构建你的Agent框架.md",
+   "updated": "2026-12-07",
+   "updatedTime": "2026-12-07 11:45",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 50302,
+   "desc": "在前面的章节中，我们讲解了智能体的基础知识，并体验了主流框架带来的开发便利。从本章开始，我们将进入一个更具挑战也更有价值的阶段：从零开始，逐步构建一个智能体框架——HelloAge"
+  },
+  {
+   "path": "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第03章-大语言模型基础.md",
+   "title": "三章 大语言模型基础.md",
+   "updated": "2026-12-07",
+   "updatedTime": "2026-12-07 11:45",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 38956,
+   "desc": "前两章分别介绍了智能体的定义和发展历史，本章将完全聚焦于大语言模型本身解答一个关键问题：现代智能体是如何工作的？我们将从语言模型的基本定义出发，通过对这些原理的学习，为理解LLM如"
+  },
+  {
+   "path": "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第09章-上下文工程.md",
+   "title": "九章 上下文工程.md",
+   "updated": "2026-12-07",
+   "updatedTime": "2026-12-07 11:45",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 53445,
+   "desc": "在前面的章节中，我们已经为智能体引入了记忆系统与RAG。然而，要让智能体在真实复杂场景中稳定地“思考”与“行动”，仅有记忆与检索还不够——我们需要一套工程化方法，持续、系统地为模型"
+  },
+  {
+   "path": "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第02章-智能体发展史.md",
+   "title": "二章 智能体发展史.md",
+   "updated": "2026-12-07",
+   "updatedTime": "2026-12-07 11:45",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 25785,
+   "desc": "为了深刻理解现代智能体为何呈现出如今的形态，以及其核心设计思想的由来，本章将回溯历史：从人工智能领域的古典时代出发，探寻最早的“智能”如何在逻辑与符号的规则体系中被定义；继而见证从"
+  },
+  {
+   "path": "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第05章-基于低代码平台的智能体搭建.md",
+   "title": "五章 基于低代码平台的智能体搭建.md",
+   "updated": "2026-12-07",
+   "updatedTime": "2026-12-07 11:45",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 45847,
+   "desc": "在前一章中，通过编写 Python 代码，从零开始实现了 ReAct、Plan-and-Solve 和 Reflection 多种经典的智能体工作流。这个过程为我们打下了坚实的技术"
+  },
+  {
+   "path": "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第08章-记忆与检索.md",
+   "title": "八章 记忆与检索.md",
+   "updated": "2026-12-07",
+   "updatedTime": "2026-12-07 11:45",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 51666,
+   "desc": "在前面的章节中，我们构建了HelloAgents框架的基础架构，实现了多种智能体范式和工具系统。不过，我们的框架还缺少一个关键能力：<strong>记忆</strong>。如果智能"
+  },
+  {
+   "path": "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第06章-框架开发实践.md",
+   "title": "六章 框架开发实践.md",
+   "updated": "2026-12-07",
+   "updatedTime": "2026-12-07 11:45",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 39824,
+   "desc": "在第四章中，我们通过编写原生代码，实现了 ReAct、Plan-and-Solve 和 Reflection 这几种智能体的核心工作流。这个过程让我们对智能体的内在执行逻辑有了理解"
+  },
+  {
+   "path": "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第00章-前言.md",
+   "title": "前言",
+   "updated": "2026-12-07",
+   "updatedTime": "2026-12-07 11:45",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 1859,
+   "desc": "自 2022 年底以来，以 ChatGPT 为代表的大语言模型（Large Language Model, LLM）如同一场技术海啸，彻底改变了我们与人工智能交互的方式。LLM 强"
+  },
+  {
+   "path": "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第11章-Agentic-RL.md",
+   "title": "十一章 Agentic-RL.md",
+   "updated": "2026-12-07",
+   "updatedTime": "2026-12-07 11:45",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 64432,
+   "desc": "在前面的章节中，我们实现了多种智能体范式和通信协议。不过智能体处理更复杂的任务时表现不佳，自然会有疑问:<strong>如何让智能体具备更强的推理能力?如何让智能体学会更好地使用工"
+  },
+  {
+   "path": "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第13章-智能旅行助手.md",
+   "title": "十三章 智能旅行助手.md",
+   "updated": "2026-12-07",
+   "updatedTime": "2026-12-07 11:45",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 39544,
+   "desc": "在前面的章节中，我们从零开始构建了 HelloAgents 框架，实现了多种智能体范式、工具系统、记忆机制、协议通信和性能评估等核心功能。从本章开始，我们将进入一个全新的阶段：<s"
+  },
+  {
+   "path": "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第12章-智能体性能评估.md",
+   "title": "十二章 智能体性能评估.md",
+   "updated": "2026-12-07",
+   "updatedTime": "2026-12-07 11:45",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 65131,
+   "desc": "在前面的章节中，我们构建了 HelloAgents 框架的核心功能，实现了多种智能体范式、工具系统、记忆机制和强化学习训练等。在构建智能体系统时，我们还需要解决一个核心问题：<st"
+  },
+  {
+   "path": "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第15章-构建赛博小镇.md",
+   "title": "十五章 构建赛博小镇.md",
+   "updated": "2026-12-07",
+   "updatedTime": "2026-12-07 11:45",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 46836,
+   "desc": "这一章，我们将探索一个全新的方向：<strong>将智能体技术与游戏引擎结合，构建一个充满生命力的 AI 小镇</strong>。"
+  },
+  {
+   "path": "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第16章-毕业设计.md",
+   "title": "十六章 毕业设计.md",
+   "updated": "2026-12-07",
+   "updatedTime": "2026-12-07 11:45",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 16132,
+   "desc": "恭喜你来到 Hello-Agents 教程的最后一章！在前面的 15 章中，我们从零开始构建了 HelloAgents 框架，学习了智能体的核心概念、多种范式、工具系统、记忆机制、"
+  },
+  {
+   "path": "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第14章-自动化深度研究智能体.md",
+   "title": "十四章 自动化深度研究智能体.md",
+   "updated": "2026-12-07",
+   "updatedTime": "2026-12-07 11:45",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 40958,
+   "desc": "在第十三章的旅行助手项目中，我们体验了如何将 HelloAgents 应用于一个多智能体产品。本章我们继续向前，聚焦「知识密集型应用」：<strong>构建一个能够自动化执行深度研"
+  },
+  {
+   "path": "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第10章-智能体通信协议.md",
+   "title": "十章 智能体通信协议.md",
+   "updated": "2026-12-07",
+   "updatedTime": "2026-12-07 11:45",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 53952,
+   "desc": "在前面的章节中，我们构建了功能完备的单体智能体，它们具备推理、工具调用和记忆能力。然而，当我们尝试构建更复杂的 AI 系统时，自然会有疑问：<strong>如何让智能体与外部世界高"
+  },
+  {
+   "path": "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第04章-智能体经典范式构建.md",
+   "title": "四章 智能体经典范式构建.md",
+   "updated": "2026-12-07",
+   "updatedTime": "2026-12-07 11:45",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 35281,
+   "desc": "在上一章中，我们深入探讨了作为现代智能体“大脑”的大语言模型。我们了解了其内部的Transformer架构、与之交互的方法，以及它的能力边界。现在，是时候将这些理论知识转化为实践，"
+  },
+  {
+   "path": "30_资料库/原始资料/已整理｜2026-12-07｜ChatGPT｜生产级 AI Agent 框架：底座工程、业务编排与生产保障.md",
+   "title": "生产级 AI Agent 框架：底座工程、业务编排与生产保障",
+   "updated": "2026-12-07",
+   "updatedTime": "2026-12-07 10:17",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 18821,
+   "desc": "- 范围：ChatGPT「生产级AI agent 框架」2026-12-06 至 12-07（成都时间）本主题连续六轮，保存双方可读取的逐轮文字，不是整个历史对话。平台未导出的交互"
+  },
+  {
    "path": "70_知识流水线/每日学习整理/2026-12-06｜AI知识增量整理.md",
    "title": "2026-12-06｜AI知识增量整理",
    "updated": "2026-12-06",
@@ -27869,16 +28325,6 @@ window.OBSIDIAN_DATA = {
    "desc": "- 日期：2026-12-06（周日）"
   },
   {
-   "path": "40_专题知识库/AI Agent工程知识/08_项目运行记录/Deepseek Harness：框架概念与专属智能体搭建.md",
-   "title": "Deepseek Harness：框架概念与专属智能体搭建",
-   "updated": "2026-12-06",
-   "updatedTime": "2026-12-06 16:42",
-   "topic": "agent",
-   "topicName": "AI Agent工程知识",
-   "wordCount": 18319,
-   "desc": "两条硬规则："
-  },
-  {
    "path": "40_专题知识库/AI Agent工程知识/08_项目运行记录/DeepSeek Harness与Agent运行时增量整理（2026-08-21至08-28）.md",
    "title": "DeepSeek Harness与Agent运行时增量整理（2026-08-21至08-28）",
    "updated": "2026-12-06",
@@ -27887,16 +28333,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "AI Agent工程知识",
    "wordCount": 1635,
    "desc": "DeepSeek Harness 的核心价值不是“又一个聊天 Agent”，而是把模型、插件、Skill、Workflow、Session、权限和运行状态装配成可持续执行的 Age"
-  },
-  {
-   "path": "70_知识流水线/A_原始资料.md",
-   "title": "A_原始资料",
-   "updated": "2026-12-06",
-   "updatedTime": "2026-12-06 16:41",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 127943,
-   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
   },
   {
    "path": "30_资料库/原始资料/已整理｜2026-12-06｜对话整理｜DeepSeek Harness从Agent内核到办公外围能力收口的发展判断.md",
