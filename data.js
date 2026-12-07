@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
- "generatedAt": "2026-12-07",
- "generatedTime": "2026-12-07 23:59",
+ "generatedAt": "2026-12-08",
+ "generatedTime": "2026-12-08 07:59",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 47,
- "weeklyChanges": 928,
+ "weeklyPages": 36,
+ "weeklyChanges": 855,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-07｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 420
+   "count": 421
   }
  ],
  "nodes": [
@@ -383,6 +383,7 @@ window.OBSIDIAN_DATA = {
    "backlinks": [
     "40_专题知识库/AI Agent工程知识/01_基础概念与术语/AI Agent专业术语词典.md",
     "40_专题知识库/AI Agent工程知识/01_基础概念与术语/AI Agent发展路径：从会说到会做再到能操作业务.md",
+    "40_专题知识库/AI Agent工程知识/02_业务语义与Ontology/Palantir式Ontology的真实价值：从业务语义到可执行系统.md",
     "40_专题知识库/AI Agent工程知识/AI Agent工程知识V3导航.md",
     "40_专题知识库/AI Agent工程知识/AI Agent工程知识专题.md",
     "40_专题知识库/企业AI与智能体商业化/02_企业AI架构与知识资产/Palantir Ontology Pipeline商业模式与甘食记框架融合.md",
@@ -396,7 +397,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/知识库架构判断原则：从资料到概念、方法论、案例与专题归属.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-08.md",
     "30_资料库/原始资料/已整理｜2026-08-08｜抖音豆包｜用本体重塑企业AI语义基座.md",
-    "30_资料库/原始资料/已整理｜2026-12-07｜抖音分享｜蔚来NIO IN科技日：CBU经营对象与AI原生组织转型解读.md"
+    "30_资料库/原始资料/已整理｜2026-12-07｜抖音分享｜蔚来NIO IN科技日：CBU经营对象与AI原生组织转型解读.md",
+    "30_资料库/原始资料/已整理｜2026-12-08｜抖音分享｜Ontology+Agent+Harness：电动自行车电池退货四智能体触发链路.md"
    ],
    "desc": "上级：40专题知识库/AI Agent工程知识/AI Agent工程知识专题",
    "wordCount": 5896
@@ -404,20 +406,28 @@ window.OBSIDIAN_DATA = {
   {
    "path": "40_专题知识库/AI Agent工程知识/02_业务语义与Ontology/Palantir式Ontology的真实价值：从业务语义到可执行系统.md",
    "title": "Palantir式Ontology的真实价值：从业务语义到可执行系统",
-   "updated": "2026-09-10",
-   "updatedTime": "2026-09-10 00:30",
+   "updated": "2026-12-08",
+   "updatedTime": "2026-12-08 06:17",
    "topic": "agent",
    "links": [
+    "30_资料库/原始资料/已整理｜2026-12-08｜抖音分享｜Ontology+Agent+Harness：电动自行车电池退货四智能体触发链路",
+    "40_专题知识库/AI Agent工程知识/02_业务语义与Ontology/Ontology基础概念：从本体论到企业业务对象",
+    "40_专题知识库/AI/01_企业AI与生产级Agent总框架",
+    "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未引擎命名与版本登记表",
+    "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/CloudBase承载版搭建记录",
+    "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/架构说明",
     "30_资料库/原始资料/已整理｜2026-09-04｜微信公众号｜万字长文Palantir式本体对AI的真实价值",
     "60_问题与洞察/徐总问题专题库/02_企业AI与商业化/2026-08-31_腾讯FDE报告与生产级Agent横纵轴判断"
    ],
    "backlinks": [
     "40_专题知识库/AI Agent工程知识/AI Agent工程知识V3导航.md",
+    "70_知识流水线/A_原始资料.md",
     "70_知识流水线/候选知识与调用/候选知识卡试点｜AI Agent工程知识｜2026-09-08.md",
-    "70_知识流水线/每日学习整理/2026-09-07｜AI知识增量整理.md"
+    "70_知识流水线/每日学习整理/2026-09-07｜AI知识增量整理.md",
+    "30_资料库/原始资料/已整理｜2026-12-08｜抖音分享｜Ontology+Agent+Harness：电动自行车电池退货四智能体触发链路.md"
    ],
    "desc": "Ontology 的价值不在于给数据换一套术语，而在于把企业中的业务对象、关系、状态、规则、动作和责任统一表达，使 AI 能从“查到数据”走向“理解业务并在边界内执行”。",
-   "wordCount": 562
+   "wordCount": 4200
   },
   {
    "path": "40_专题知识库/AI Agent工程知识/03_生产级工程与架构/AI Agent后端工程化能力框架：分布式、异步、状态与可运维.md",
@@ -4463,6 +4473,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未系统代码资产与运行形态总表"
    ],
    "backlinks": [
+    "40_专题知识库/AI Agent工程知识/02_业务语义与Ontology/Palantir式Ontology的真实价值：从业务语义到可执行系统.md",
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/30条回归报告-20261202.md",
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/云端承载方案与执行形态裁定.md",
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/交接执行清单-20261202.md",
@@ -4541,6 +4552,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录"
    ],
    "backlinks": [
+    "40_专题知识库/AI Agent工程知识/02_业务语义与Ontology/Palantir式Ontology的真实价值：从业务语义到可执行系统.md",
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/CloudBase承载版搭建记录.md",
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/云端承载方案与执行形态裁定.md",
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/本地执行版搭建记录.md",
@@ -4873,6 +4885,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未文化系统全周期演进脉络：从首谈口述到ADP直连与事实引擎（2026-08～2026-12）"
    ],
    "backlinks": [
+    "40_专题知识库/AI Agent工程知识/02_业务语义与Ontology/Palantir式Ontology的真实价值：从业务语义到可执行系统.md",
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/CloudBase承载版搭建记录.md",
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/云端承载方案与执行形态裁定.md",
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/本地执行版搭建记录.md",
@@ -8587,8 +8600,8 @@ window.OBSIDIAN_DATA = {
   {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
-   "updated": "2026-12-07",
-   "updatedTime": "2026-12-07 22:46",
+   "updated": "2026-12-08",
+   "updatedTime": "2026-12-08 06:19",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -8705,6 +8718,8 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/部分回流｜2026-11-17｜用户提供｜自建Agent与Python对比腾讯ADP、零一万智万策与FDE两层复用（ChatGPT整理稿）\\",
     "30_资料库/原始资料/未整理｜2026-12-01｜用户提供｜己未复盘：业务事实优先与企业AI设计顺序（ChatGPT整理稿）.md",
     "40_专题知识库/AI/01_企业AI与生产级Agent总框架",
+    "30_资料库/原始资料/已整理｜2026-12-08｜抖音分享｜Ontology+Agent+Harness：电动自行车电池退货四智能体触发链路",
+    "40_专题知识库/AI Agent工程知识/02_业务语义与Ontology/Palantir式Ontology的真实价值：从业务语义到可执行系统",
     "30_资料库/原始资料/已整理｜2026-12-07｜抖音分享｜蔚来NIO IN科技日：CBU经营对象与AI原生组织转型解读",
     "40_专题知识库/企业AI与智能体商业化/05_行业案例与外部证据/制造企业案例：蔚来——CBU经营对象驱动的AI原生组织整体转型",
     "30_资料库/原始资料/已整理｜2026-12-07｜对话整理｜模型参数权重与预训练微调推理概念澄清",
@@ -9348,7 +9363,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜读懂Token经济学：AI产业底层账本.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 132097
+   "wordCount": 132608
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -24593,6 +24608,24 @@ window.OBSIDIAN_DATA = {
    "wordCount": 27137
   },
   {
+   "path": "30_资料库/原始资料/已整理｜2026-12-08｜抖音分享｜Ontology+Agent+Harness：电动自行车电池退货四智能体触发链路.md",
+   "title": "Ontology+Agent+Harness：电动自行车电池退货四智能体触发链路",
+   "updated": "2026-12-08",
+   "updatedTime": "2026-12-08 06:17",
+   "topic": "raw",
+   "links": [
+    "40_专题知识库/AI Agent工程知识/02_业务语义与Ontology/Palantir式Ontology的真实价值：从业务语义到可执行系统",
+    "40_专题知识库/AI Agent工程知识/02_业务语义与Ontology/Ontology基础概念：从本体论到企业业务对象",
+    "40_专题知识库/AI/01_企业AI与生产级Agent总框架"
+   ],
+   "backlinks": [
+    "40_专题知识库/AI Agent工程知识/02_业务语义与Ontology/Palantir式Ontology的真实价值：从业务语义到可执行系统.md",
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 来源：抖音收藏视频，作者 KennyAI（签名：AI 参谋、CAIO 顾问、AI 原生组织；Palantir Ontology 方法论与产品创新；AI-ERP 智能体架构设计规",
+   "wordCount": 3298
+  },
+  {
    "path": "30_资料库/原始资料/未整理｜2026-11-20｜微信公众号虎嗅APP｜一批濒临死亡机器人公司的最后挣扎.md",
    "title": "一批濒临死亡机器人公司的最后挣扎",
    "updated": "2026-11-23",
@@ -26778,12 +26811,12 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "业务交付与 FDE",
-   "matched": 224,
+   "matched": 225,
    "status": "已形成"
   },
   {
    "name": "商业化与组织能力",
-   "matched": 169,
+   "matched": 170,
    "status": "已形成"
   }
  ],
@@ -27103,7 +27136,7 @@ window.OBSIDIAN_DATA = {
      "path": "40_专题知识库/AI Agent工程知识/02_业务语义与Ontology/Palantir式Ontology的真实价值：从业务语义到可执行系统.md",
      "title": "Palantir式Ontology的真实价值：从业务语义到可执行系统",
      "kind": "note",
-     "wordCount": 545,
+     "wordCount": 3960,
      "excerpt": "Palantir 式 Ontology 的真实价值Ontology 的价值不在于给数据换一套术语，而在于把企业中的业务对象、关系、状态、规则、动作和责任统一表达，使 AI 能从“查到数据”走向“理解业务并在边界内执行”。",
      "hasBody": true
     },
@@ -28228,7 +28261,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 173,
-  "fetchedAt": "2026年12月7日 23:59"
+  "fetchedAt": "2026年12月8日 07:59"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -28305,6 +28338,36 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "70_知识流水线/A_原始资料.md",
+   "title": "A_原始资料",
+   "updated": "2026-12-08",
+   "updatedTime": "2026-12-08 06:19",
+   "topic": "pipeline",
+   "topicName": "知识流水线",
+   "wordCount": 132608,
+   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "30_资料库/原始资料/已整理｜2026-12-08｜抖音分享｜Ontology+Agent+Harness：电动自行车电池退货四智能体触发链路.md",
+   "title": "Ontology+Agent+Harness：电动自行车电池退货四智能体触发链路",
+   "updated": "2026-12-08",
+   "updatedTime": "2026-12-08 06:17",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 3298,
+   "desc": "- 来源：抖音收藏视频，作者 KennyAI（签名：AI 参谋、CAIO 顾问、AI 原生组织；Palantir Ontology 方法论与产品创新；AI-ERP 智能体架构设计规"
+  },
+  {
+   "path": "40_专题知识库/AI Agent工程知识/02_业务语义与Ontology/Palantir式Ontology的真实价值：从业务语义到可执行系统.md",
+   "title": "Palantir式Ontology的真实价值：从业务语义到可执行系统",
+   "updated": "2026-12-08",
+   "updatedTime": "2026-12-08 06:17",
+   "topic": "agent",
+   "topicName": "AI Agent工程知识",
+   "wordCount": 4200,
+   "desc": "Ontology 的价值不在于给数据换一套术语，而在于把企业中的业务对象、关系、状态、规则、动作和责任统一表达，使 AI 能从“查到数据”走向“理解业务并在边界内执行”。"
+  },
+  {
    "path": "70_知识流水线/每日学习整理/2026-12-07｜AI知识增量整理.md",
    "title": "2026-12-07｜AI知识增量整理",
    "updated": "2026-12-07",
@@ -28313,16 +28376,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "知识流水线",
    "wordCount": 5584,
    "desc": "- 日期：2026-12-07（周一）"
-  },
-  {
-   "path": "70_知识流水线/A_原始资料.md",
-   "title": "A_原始资料",
-   "updated": "2026-12-07",
-   "updatedTime": "2026-12-07 22:46",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 132097,
-   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
   },
   {
    "path": "40_专题知识库/AI Agent工程知识/01_基础概念与术语/AI Agent专业术语词典.md",
@@ -28643,136 +28696,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "原始资料 / 养料",
    "wordCount": 35281,
    "desc": "在上一章中，我们深入探讨了作为现代智能体“大脑”的大语言模型。我们了解了其内部的Transformer架构、与之交互的方法，以及它的能力边界。现在，是时候将这些理论知识转化为实践，"
-  },
-  {
-   "path": "70_知识流水线/每日学习整理/2026-12-06｜AI知识增量整理.md",
-   "title": "2026-12-06｜AI知识增量整理",
-   "updated": "2026-12-06",
-   "updatedTime": "2026-12-06 23:04",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 4963,
-   "desc": "- 日期：2026-12-06（周日）"
-  },
-  {
-   "path": "40_专题知识库/AI Agent工程知识/08_项目运行记录/DeepSeek Harness与Agent运行时增量整理（2026-08-21至08-28）.md",
-   "title": "DeepSeek Harness与Agent运行时增量整理（2026-08-21至08-28）",
-   "updated": "2026-12-06",
-   "updatedTime": "2026-12-06 16:42",
-   "topic": "agent",
-   "topicName": "AI Agent工程知识",
-   "wordCount": 1635,
-   "desc": "DeepSeek Harness 的核心价值不是“又一个聊天 Agent”，而是把模型、插件、Skill、Workflow、Session、权限和运行状态装配成可持续执行的 Age"
-  },
-  {
-   "path": "30_资料库/原始资料/已整理｜2026-12-06｜对话整理｜DeepSeek Harness从Agent内核到办公外围能力收口的发展判断.md",
-   "title": "DeepSeek Harness 从 Agent 内核到办公外围能力收口的发展判断",
-   "updated": "2026-12-06",
-   "updatedTime": "2026-12-06 16:41",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 2647,
-   "desc": "- 对话背景：2026-12-06 围绕微信收藏文章《DeepSeek Harness 上线办公全家桶、飞书QQ能派活。下一个 WorkBuddy 来了？》展开讨论，本文保存对话形"
-  },
-  {
-   "path": "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE与AI架构师核心资产能力.md",
-   "title": "FDE与AI架构师核心资产能力",
-   "updated": "2026-12-06",
-   "updatedTime": "2026-12-06 14:07",
-   "topic": "enterprise",
-   "topicName": "企业AI与智能体商业化",
-   "wordCount": 3015,
-   "desc": "上级：40专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题"
-  },
-  {
-   "path": "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE四项核心工程能力：从做出智能体到做出生产级系统.md",
-   "title": "FDE四项核心工程能力：从做出智能体到做出生产级系统",
-   "updated": "2026-12-06",
-   "updatedTime": "2026-12-06 14:07",
-   "topic": "enterprise",
-   "topicName": "企业AI与智能体商业化",
-   "wordCount": 3568,
-   "desc": "上级：企业AI与智能体商业化专题、FDE企业真实落地案例库：按行业分类的企业AI落地实战"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-06｜公开资料｜你的野心才是 Agent 的瓶颈（Addy Osmani）.md",
-   "title": "未整理｜2026-12-06｜公开资料｜你的野心才是 Agent 的瓶颈（Addy Osmani）",
-   "updated": "2026-12-06",
-   "updatedTime": "2026-12-06 13:16",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 6693,
-   "desc": "- 作者：Addy Osmani（[X @addyosmani](https://x.com/addyosmani)），Anthropic Claude Code 团队"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-06｜公开资料｜如何把 AI Agent 用到可怕地好（Greg Isenberg）.md",
-   "title": "未整理｜2026-12-06｜公开资料｜如何把 AI Agent 用到可怕地好（Greg Isenberg）",
-   "updated": "2026-12-06",
-   "updatedTime": "2026-12-06 13:16",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 8990,
-   "desc": "- 作者：Greg Isenberg（[X @gregisenberg](https://x.com/gregisenberg)）"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-06｜蒸馏｜你的野心才是 Agent 的瓶颈（Addy Osmani）.md",
-   "title": "未整理｜2026-12-06｜蒸馏｜你的野心才是 Agent 的瓶颈（Addy Osmani）",
-   "updated": "2026-12-06",
-   "updatedTime": "2026-12-06 13:16",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 10514,
-   "desc": "- 作者：Addy Osmani（[X @addyosmani](https://x.com/addyosmani)），Anthropic Claude Code 团队"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-06｜理解对照｜你的野心才是 Agent 的瓶颈（Addy Osmani）.md",
-   "title": "理解对照｜2026-12-06｜Addy Osmani《你的野心才是 Agent 的瓶颈》",
-   "updated": "2026-12-06",
-   "updatedTime": "2026-12-06 13:16",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 2643,
-   "desc": "这篇文章要解决的问题，和「怎样把提示写得更好」不是同一层。它问的是：你交给 Agent 的目标够不够大，以及在产出变便宜之后，你有没有相应的验证、决策和淘汰机制。核心判断是：今天卡"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-06｜理解对照｜如何把 AI Agent 用到可怕地好（Greg Isenberg）.md",
-   "title": "理解对照｜2026-12-06｜Greg Isenberg《如何把 AI Agent 用到可怕地好》",
-   "updated": "2026-12-06",
-   "updatedTime": "2026-12-06 13:16",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 2637,
-   "desc": "这篇文章把「会用 Agent」从会开聊天窗口，说成一套可以写下来、可以复用、可以检验的工作方法。核心判断是：大家用的模型差不多，差距在模型周围的设置——任务怎么交代、关于自己和业务"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-06｜GitHub｜Neural Creator Dashboard：创作神经网络看板开源项目与知识库图谱参考.md",
-   "title": "Neural Creator Dashboard：创作神经网络看板开源项目与知识库图谱参考",
-   "updated": "2026-12-06",
-   "updatedTime": "2026-12-06 12:37",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 5086,
-   "desc": "- 抖音收藏视频：《代码开源｜不是万能提示词，而是15轮对话》，作者 Xuan子。"
-  },
-  {
-   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/CloudBase承载版搭建记录.md",
-   "title": "事实驱动录入引擎 · CloudBase 承载版搭建记录",
-   "updated": "2026-12-06",
-   "updatedTime": "2026-12-06 09:37",
-   "topic": "enterprise",
-   "topicName": "企业AI与智能体商业化",
-   "wordCount": 18692,
-   "desc": "登记日期：2026-12-02"
-  },
-  {
-   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录.md",
-   "title": "己未ADP试点搭建记录",
-   "updated": "2026-12-06",
-   "updatedTime": "2026-12-06 01:57",
-   "topic": "enterprise",
-   "topicName": "企业AI与智能体商业化",
-   "wordCount": 256304,
-   "desc": "上级：40专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题、40专题知识库/企业AI与智能体商业化/04项目与客户落地/己未文化/己未文化资料速查入口"
   }
  ]
 };
