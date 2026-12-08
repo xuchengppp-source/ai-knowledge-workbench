@@ -1,11 +1,11 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-08",
- "generatedTime": "2026-12-08 22:01",
+ "generatedTime": "2026-12-08 23:03",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 50,
+ "weeklyPages": 51,
  "weeklyChanges": 984,
  "sourceIndex": "知识库索引.md",
- "digest": "70_知识流水线/每日学习整理/2026-12-07｜AI知识增量整理.md",
+ "digest": "70_知识流水线/每日学习整理/2026-12-08｜AI知识增量整理.md",
  "topics": [
   {
    "name": "AI Agent工程知识",
@@ -33,7 +33,7 @@ window.OBSIDIAN_DATA = {
    "key": "pipeline",
    "icon": "📚",
    "v3group": "pipeline",
-   "count": 255
+   "count": 256
   },
   {
    "name": "Codex 工作区",
@@ -13070,6 +13070,17 @@ window.OBSIDIAN_DATA = {
    "backlinks": [],
    "desc": "- 日期：2026-12-07（周一）",
    "wordCount": 5584
+  },
+  {
+   "path": "70_知识流水线/每日学习整理/2026-12-08｜AI知识增量整理.md",
+   "title": "2026-12-08｜AI知识增量整理",
+   "updated": "2026-12-08",
+   "updatedTime": "2026-12-08 23:03",
+   "topic": "pipeline",
+   "links": [],
+   "backlinks": [],
+   "desc": "- 日期：2026-12-08（周二）",
+   "wordCount": 6347
   },
   {
    "path": "70_知识流水线/玄学与东方智慧出海-内容策略与独立站电商体系-调研-20260811.md",
@@ -26938,11 +26949,16 @@ window.OBSIDIAN_DATA = {
   }
  ],
  "today": {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "items": [],
   "judgments": []
  },
  "dailies": [
+  {
+   "date": "2026-12-08",
+   "items": [],
+   "judgments": []
+  },
   {
    "date": "2026-12-07",
    "items": [],
@@ -26970,11 +26986,6 @@ window.OBSIDIAN_DATA = {
   },
   {
    "date": "2026-11-30",
-   "items": [],
-   "judgments": []
-  },
-  {
-   "date": "2026-11-29",
    "items": [],
    "judgments": []
   }
@@ -28479,7 +28490,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 174,
-  "fetchedAt": "2026年12月8日 22:01"
+  "fetchedAt": "2026年12月8日 23:03"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -28555,6 +28566,16 @@ window.OBSIDIAN_DATA = {
   }
  ],
  "recentUpdates": [
+  {
+   "path": "70_知识流水线/每日学习整理/2026-12-08｜AI知识增量整理.md",
+   "title": "2026-12-08｜AI知识增量整理",
+   "updated": "2026-12-08",
+   "updatedTime": "2026-12-08 23:03",
+   "topic": "pipeline",
+   "topicName": "知识流水线",
+   "wordCount": 6347,
+   "desc": "- 日期：2026-12-08（周二）"
+  },
   {
    "path": "40_专题知识库/AI产业链与数字基础设施/AI时代演进史与数字基础设施总纲.md",
    "title": "AI时代演进史与数字基础设施总纲",
