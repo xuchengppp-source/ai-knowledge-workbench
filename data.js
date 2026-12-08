@@ -1,8 +1,8 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-08",
- "generatedTime": "2026-12-08 16:00",
+ "generatedTime": "2026-12-08 18:00",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 47,
+ "weeklyPages": 48,
  "weeklyChanges": 971,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-07｜AI知识增量整理.md",
@@ -54,7 +54,7 @@ window.OBSIDIAN_DATA = {
    "key": "multiagent",
    "icon": "🕸",
    "v3group": "project",
-   "count": 8
+   "count": 9
   },
   {
    "name": "任务面板与知识库",
@@ -16074,6 +16074,17 @@ window.OBSIDIAN_DATA = {
    "wordCount": 4202
   },
   {
+   "path": "20_工作与项目/多智能体协作任务/KNOWLEDGEPIP-208-AI办公三家资料盘点与客户选型框架.md",
+   "title": "KNOWLEDGEPIP-208 AI 办公三家资料盘点与客户选型衡量框架",
+   "updated": "2026-12-08",
+   "updatedTime": "2026-12-08 16:35",
+   "topic": "multiagent",
+   "links": [],
+   "backlinks": [],
+   "desc": "Task link：KNOWLEDGEPIP-208（面板 todo / high）　·　主文件（跨会话共用，子任务按章节区分，不另建文件）",
+   "wordCount": 9276
+  },
+  {
    "path": "20_工作与项目/多智能体协作任务/多智能体协作任务专题.md",
    "title": "多智能体协作任务专题",
    "updated": "2026-09-10",
@@ -28376,7 +28387,7 @@ window.OBSIDIAN_DATA = {
  ],
  "tasks": {
   "summary": {
-   "in_progress": 25,
+   "in_progress": 26,
    "todo": 32,
    "in_review": 23,
    "blocked": 1
@@ -28395,6 +28406,13 @@ window.OBSIDIAN_DATA = {
     "status": "in_progress",
     "priority": "urgent",
     "assignee": "伊森"
+   },
+   {
+    "id": "KP-208",
+    "title": "AI 办公三家（WorkBuddy／豆包工作／千问办公）资料盘点与客户选型衡量框架",
+    "status": "in_progress",
+    "priority": "high",
+    "assignee": "Oliver"
    },
    {
     "id": "KP-202",
@@ -28416,17 +28434,10 @@ window.OBSIDIAN_DATA = {
     "status": "in_progress",
     "priority": "high",
     "assignee": "Codex"
-   },
-   {
-    "id": "KP-198",
-    "title": "月度总结机制：每月首份复盘 + 关键节点记录清单",
-    "status": "todo",
-    "priority": "high",
-    "assignee": "伊森"
    }
   ],
-  "total": 173,
-  "fetchedAt": "2026年12月8日 16:00"
+  "total": 174,
+  "fetchedAt": "2026年12月8日 18:00"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -28502,6 +28513,16 @@ window.OBSIDIAN_DATA = {
   }
  ],
  "recentUpdates": [
+  {
+   "path": "20_工作与项目/多智能体协作任务/KNOWLEDGEPIP-208-AI办公三家资料盘点与客户选型框架.md",
+   "title": "KNOWLEDGEPIP-208 AI 办公三家资料盘点与客户选型衡量框架",
+   "updated": "2026-12-08",
+   "updatedTime": "2026-12-08 16:35",
+   "topic": "multiagent",
+   "topicName": "多智能体协作",
+   "wordCount": 9276,
+   "desc": "Task link：KNOWLEDGEPIP-208（面板 todo / high）　·　主文件（跨会话共用，子任务按章节区分，不另建文件）"
+  },
   {
    "path": "40_专题知识库/企业AI与智能体商业化/02_企业AI架构与知识资产/企业级办公Agent：从个人提效到对经营结果负责（2026年11月行业观察）.md",
    "title": "企业级办公 Agent：从个人提效到对经营结果负责（2026 年 11 月行业观察）",
