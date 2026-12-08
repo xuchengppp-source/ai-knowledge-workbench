@@ -1,6 +1,6 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-08",
- "generatedTime": "2026-12-08 07:59",
+ "generatedTime": "2026-12-08 09:59",
  "rootTitle": "徐总的知识库",
  "weeklyPages": 36,
  "weeklyChanges": 855,
@@ -407,7 +407,7 @@ window.OBSIDIAN_DATA = {
    "path": "40_专题知识库/AI Agent工程知识/02_业务语义与Ontology/Palantir式Ontology的真实价值：从业务语义到可执行系统.md",
    "title": "Palantir式Ontology的真实价值：从业务语义到可执行系统",
    "updated": "2026-12-08",
-   "updatedTime": "2026-12-08 06:17",
+   "updatedTime": "2026-12-08 09:51",
    "topic": "agent",
    "links": [
     "30_资料库/原始资料/已整理｜2026-12-08｜抖音分享｜Ontology+Agent+Harness：电动自行车电池退货四智能体触发链路",
@@ -427,7 +427,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/已整理｜2026-12-08｜抖音分享｜Ontology+Agent+Harness：电动自行车电池退货四智能体触发链路.md"
    ],
    "desc": "Ontology 的价值不在于给数据换一套术语，而在于把企业中的业务对象、关系、状态、规则、动作和责任统一表达，使 AI 能从“查到数据”走向“理解业务并在边界内执行”。",
-   "wordCount": 4200
+   "wordCount": 4304
   },
   {
    "path": "40_专题知识库/AI Agent工程知识/03_生产级工程与架构/AI Agent后端工程化能力框架：分布式、异步、状态与可运维.md",
@@ -27136,7 +27136,7 @@ window.OBSIDIAN_DATA = {
      "path": "40_专题知识库/AI Agent工程知识/02_业务语义与Ontology/Palantir式Ontology的真实价值：从业务语义到可执行系统.md",
      "title": "Palantir式Ontology的真实价值：从业务语义到可执行系统",
      "kind": "note",
-     "wordCount": 3960,
+     "wordCount": 4063,
      "excerpt": "Palantir 式 Ontology 的真实价值Ontology 的价值不在于给数据换一套术语，而在于把企业中的业务对象、关系、状态、规则、动作和责任统一表达，使 AI 能从“查到数据”走向“理解业务并在边界内执行”。",
      "hasBody": true
     },
@@ -28261,7 +28261,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 173,
-  "fetchedAt": "2026年12月8日 07:59"
+  "fetchedAt": "2026年12月8日 10:00"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -28338,6 +28338,16 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "40_专题知识库/AI Agent工程知识/02_业务语义与Ontology/Palantir式Ontology的真实价值：从业务语义到可执行系统.md",
+   "title": "Palantir式Ontology的真实价值：从业务语义到可执行系统",
+   "updated": "2026-12-08",
+   "updatedTime": "2026-12-08 09:51",
+   "topic": "agent",
+   "topicName": "AI Agent工程知识",
+   "wordCount": 4304,
+   "desc": "Ontology 的价值不在于给数据换一套术语，而在于把企业中的业务对象、关系、状态、规则、动作和责任统一表达，使 AI 能从“查到数据”走向“理解业务并在边界内执行”。"
+  },
+  {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-08",
@@ -28356,16 +28366,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "原始资料 / 养料",
    "wordCount": 3298,
    "desc": "- 来源：抖音收藏视频，作者 KennyAI（签名：AI 参谋、CAIO 顾问、AI 原生组织；Palantir Ontology 方法论与产品创新；AI-ERP 智能体架构设计规"
-  },
-  {
-   "path": "40_专题知识库/AI Agent工程知识/02_业务语义与Ontology/Palantir式Ontology的真实价值：从业务语义到可执行系统.md",
-   "title": "Palantir式Ontology的真实价值：从业务语义到可执行系统",
-   "updated": "2026-12-08",
-   "updatedTime": "2026-12-08 06:17",
-   "topic": "agent",
-   "topicName": "AI Agent工程知识",
-   "wordCount": 4200,
-   "desc": "Ontology 的价值不在于给数据换一套术语，而在于把企业中的业务对象、关系、状态、规则、动作和责任统一表达，使 AI 能从“查到数据”走向“理解业务并在边界内执行”。"
   },
   {
    "path": "70_知识流水线/每日学习整理/2026-12-07｜AI知识增量整理.md",
