@@ -1,6 +1,6 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-09",
- "generatedTime": "2026-12-09 20:03",
+ "generatedTime": "2026-12-09 22:03",
  "rootTitle": "徐总的知识库",
  "weeklyPages": 37,
  "weeklyChanges": 1073,
@@ -19680,8 +19680,8 @@ window.OBSIDIAN_DATA = {
   {
    "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-08.md",
    "title": "2026-12-08",
-   "updated": "2026-12-08",
-   "updatedTime": "2026-12-08 23:47",
+   "updated": "2026-12-09",
+   "updatedTime": "2026-12-09 21:48",
    "topic": "notes",
    "links": [
     "10_个人生活与个人管理/徐总每日随记/徐总每日随记"
@@ -19691,7 +19691,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/已整理｜2026-12-08｜用户提供｜长沙代运营内训观察：线下人工堆人头与实体商家获客三件套.md"
    ],
    "desc": "- 类型：个人想法 / 商业案例观察 / 待跟进事项",
-   "wordCount": 2610
+   "wordCount": 2607
   },
   {
    "path": "10_个人生活与个人管理/徐总每日随记/当日记录/当日记录说明.md",
@@ -28820,7 +28820,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 175,
-  "fetchedAt": "2026年12月9日 20:03"
+  "fetchedAt": "2026年12月9日 22:03"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -28896,6 +28896,16 @@ window.OBSIDIAN_DATA = {
   }
  ],
  "recentUpdates": [
+  {
+   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-08.md",
+   "title": "2026-12-08",
+   "updated": "2026-12-09",
+   "updatedTime": "2026-12-09 21:48",
+   "topic": "notes",
+   "topicName": "徐总每日随记",
+   "wordCount": 2607,
+   "desc": "- 类型：个人想法 / 商业案例观察 / 待跟进事项"
+  },
   {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
@@ -29105,16 +29115,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "企业AI与智能体商业化",
    "wordCount": 2933,
    "desc": "迈富时把 FDE 定义为贯穿交付全程的方法论，而不是单一招聘头衔。五步顺序对应从场景选择到资产沉淀的完整链路："
-  },
-  {
-   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-08.md",
-   "title": "2026-12-08",
-   "updated": "2026-12-08",
-   "updatedTime": "2026-12-08 23:47",
-   "topic": "notes",
-   "topicName": "徐总每日随记",
-   "wordCount": 2610,
-   "desc": "- 类型：个人想法 / 商业案例观察 / 待跟进事项"
   },
   {
    "path": "70_知识流水线/每日学习整理/2026-12-08｜AI知识增量整理.md",
