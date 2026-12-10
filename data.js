@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-10",
- "generatedTime": "2026-12-10 02:03",
+ "generatedTime": "2026-12-10 10:04",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 28,
- "weeklyChanges": 1009,
+ "weeklyPages": 29,
+ "weeklyChanges": 1010,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-09｜AI知识增量整理.md",
  "topics": [
@@ -19,7 +19,7 @@ window.OBSIDIAN_DATA = {
    "key": "enterprise",
    "icon": "🏢",
    "v3group": "core",
-   "count": 220
+   "count": 221
   },
   {
    "name": "AI产业链与数字基础设施",
@@ -4503,7 +4503,7 @@ window.OBSIDIAN_DATA = {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/CloudBase承载版搭建记录.md",
    "title": "事实驱动录入引擎 · CloudBase 承载版搭建记录",
    "updated": "2026-12-10",
-   "updatedTime": "2026-12-10 00:20",
+   "updatedTime": "2026-12-10 09:49",
    "topic": "enterprise",
    "links": [
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/交接执行清单-20261202",
@@ -4515,7 +4515,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未引擎命名与版本登记表",
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未系统代码资产与运行形态总表",
     "V26-全量批量复核-正式流程图.png",
-    "V26 写前纠错闭环-定向复核设计稿.png"
+    "V26 写前纠错闭环-定向复核设计稿.png",
+    "己未V27-Agentic-Workflow-实验设计"
    ],
    "backlinks": [
     "40_专题知识库/AI Agent工程知识/02_业务语义与Ontology/Palantir式Ontology的真实价值：从业务语义到可执行系统.md",
@@ -4525,7 +4526,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录.md"
    ],
    "desc": "登记日期：2026-12-02",
-   "wordCount": 20273
+   "wordCount": 20954
   },
   {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/云端承载方案与执行形态裁定.md",
@@ -4567,6 +4568,17 @@ window.OBSIDIAN_DATA = {
    ],
    "desc": "不要动的东西：functions/nodes/ 六段节点代码必须与 functions/skeleton-canvas.json 保持逐字一致；~/.workbuddy/skill",
    "wordCount": 6347
+  },
+  {
+   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/己未V27-Agentic-Workflow-实验设计.md",
+   "title": "己未 V27｜独立 Agentic Workflow 实验设计",
+   "updated": "2026-12-10",
+   "updatedTime": "2026-12-10 09:49",
+   "topic": "enterprise",
+   "links": [],
+   "backlinks": [],
+   "desc": "只提交设计，不实施、不部署。 V27 是独立实验名，不替换正式 V26。正式云函数、前端 Skill、飞书正式 Base、客户资产汇聚和星萃均不改。后续实验先用模拟 Base；若再",
+   "wordCount": 7219
   },
   {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/本地执行版搭建记录.md",
@@ -27433,7 +27445,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "Agent Runtime",
-   "matched": 53,
+   "matched": 54,
    "status": "已形成"
   },
   {
@@ -28908,7 +28920,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 175,
-  "fetchedAt": "2026年12月10日 02:03"
+  "fetchedAt": "2026年12月10日 10:04"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -28985,6 +28997,26 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/CloudBase承载版搭建记录.md",
+   "title": "事实驱动录入引擎 · CloudBase 承载版搭建记录",
+   "updated": "2026-12-10",
+   "updatedTime": "2026-12-10 09:49",
+   "topic": "enterprise",
+   "topicName": "企业AI与智能体商业化",
+   "wordCount": 20954,
+   "desc": "登记日期：2026-12-02"
+  },
+  {
+   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/己未V27-Agentic-Workflow-实验设计.md",
+   "title": "己未 V27｜独立 Agentic Workflow 实验设计",
+   "updated": "2026-12-10",
+   "updatedTime": "2026-12-10 09:49",
+   "topic": "enterprise",
+   "topicName": "企业AI与智能体商业化",
+   "wordCount": 7219,
+   "desc": "只提交设计，不实施、不部署。 V27 是独立实验名，不替换正式 V26。正式云函数、前端 Skill、飞书正式 Base、客户资产汇聚和星萃均不改。后续实验先用模拟 Base；若再"
+  },
+  {
    "path": "40_专题知识库/企业AI与智能体商业化/2026年AI商业化生态认知框架：从六种形态到三条路径的商业判断.md",
    "title": "2026年AI商业化生态认知框架：从六种形态到三条路径的商业判断",
    "updated": "2026-12-10",
@@ -29043,16 +29075,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "知识流水线",
    "wordCount": 4844,
    "desc": "- 日期：2026-12-09（周三）"
-  },
-  {
-   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/CloudBase承载版搭建记录.md",
-   "title": "事实驱动录入引擎 · CloudBase 承载版搭建记录",
-   "updated": "2026-12-10",
-   "updatedTime": "2026-12-10 00:20",
-   "topic": "enterprise",
-   "topicName": "企业AI与智能体商业化",
-   "wordCount": 20273,
-   "desc": "登记日期：2026-12-02"
   },
   {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未引擎命名与版本登记表.md",
