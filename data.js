@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-10",
- "generatedTime": "2026-12-10 10:04",
+ "generatedTime": "2026-12-10 12:04",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 29,
- "weeklyChanges": 1010,
+ "weeklyPages": 30,
+ "weeklyChanges": 1011,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-09｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 433
+   "count": 434
   }
  ],
  "nodes": [
@@ -27321,6 +27321,19 @@ window.OBSIDIAN_DATA = {
    "wordCount": 1989
   },
   {
+   "path": "30_资料库/原始资料/未整理｜2026-12-10｜X｜下一个大风口，是一人内容工作室（雪踏乌云）.md",
+   "title": "下一个大风口，是一人内容工作室",
+   "updated": "2026-12-10",
+   "updatedTime": "2026-12-10 12:04",
+   "topic": "raw",
+   "links": [
+    "40_专题知识库/电商与跨境电商与AI/电商与跨境电商与AI专题"
+   ],
+   "backlinks": [],
+   "desc": "- 作者：雪踏乌云（[X @Pluvio9yte](https://x.com/Pluvio9yte)）",
+   "wordCount": 3208
+  },
+  {
    "path": "30_资料库/原始资料/部分回流｜2026-11-15｜用户提供｜企业级Agent与通用Agent分界线：身份授权执行审计恢复控制链与WorkBuddy×ADP权限对照（ChatGPT总结）.md",
    "title": "企业级 Agent 与个人通用 Agent 分界线：身份—授权—执行—审计—恢复控制链与 WorkBuddy×ADP 权限对照（ChatGPT 总结）",
    "updated": "2026-12-02",
@@ -28920,7 +28933,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 175,
-  "fetchedAt": "2026年12月10日 10:04"
+  "fetchedAt": "2026年12月10日 12:04"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -28996,6 +29009,16 @@ window.OBSIDIAN_DATA = {
   }
  ],
  "recentUpdates": [
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-10｜X｜下一个大风口，是一人内容工作室（雪踏乌云）.md",
+   "title": "下一个大风口，是一人内容工作室",
+   "updated": "2026-12-10",
+   "updatedTime": "2026-12-10 12:04",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 3208,
+   "desc": "- 作者：雪踏乌云（[X @Pluvio9yte](https://x.com/Pluvio9yte)）"
+  },
   {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/CloudBase承载版搭建记录.md",
    "title": "事实驱动录入引擎 · CloudBase 承载版搭建记录",
