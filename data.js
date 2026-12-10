@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
- "generatedAt": "2026-12-10",
- "generatedTime": "2026-12-10 22:06",
+ "generatedAt": "2026-12-11",
+ "generatedTime": "2026-12-11 00:06",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 47,
- "weeklyChanges": 1201,
+ "weeklyPages": 27,
+ "weeklyChanges": 819,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-09｜AI知识增量整理.md",
  "topics": [
@@ -4518,8 +4518,8 @@ window.OBSIDIAN_DATA = {
   {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/CloudBase承载版搭建记录.md",
    "title": "事实驱动录入引擎 · CloudBase 承载版搭建记录",
-   "updated": "2026-12-10",
-   "updatedTime": "2026-12-10 19:01",
+   "updated": "2026-12-11",
+   "updatedTime": "2026-12-11 00:05",
    "topic": "enterprise",
    "links": [
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/交接执行清单-20261202",
@@ -4536,7 +4536,8 @@ window.OBSIDIAN_DATA = {
     "腾讯云 ADP 与 WorkBuddy Managed Agents：选型和搭建对照",
     "己未文化CRM演进复盘：从V1模型直写Base到V4异步Worker架构的四阶段工程演进",
     "己未ADP试点搭建记录",
-    "云端承载方案与执行形态裁定"
+    "云端承载方案与执行形态裁定",
+    "己未客户资产跨表关系与数据映射矩阵"
    ],
    "backlinks": [
     "40_专题知识库/AI Agent工程知识/02_业务语义与Ontology/Palantir式Ontology的真实价值：从业务语义到可执行系统.md",
@@ -4546,7 +4547,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录.md"
    ],
    "desc": "登记日期：2026-12-02",
-   "wordCount": 46334
+   "wordCount": 49988
   },
   {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/云端承载方案与执行形态裁定.md",
@@ -29097,7 +29098,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 175,
-  "fetchedAt": "2026年12月10日 22:06"
+  "fetchedAt": "2026年12月11日 00:06"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -29176,11 +29177,11 @@ window.OBSIDIAN_DATA = {
   {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/CloudBase承载版搭建记录.md",
    "title": "事实驱动录入引擎 · CloudBase 承载版搭建记录",
-   "updated": "2026-12-10",
-   "updatedTime": "2026-12-10 19:01",
+   "updated": "2026-12-11",
+   "updatedTime": "2026-12-11 00:05",
    "topic": "enterprise",
    "topicName": "企业AI与智能体商业化",
-   "wordCount": 46334,
+   "wordCount": 49988,
    "desc": "登记日期：2026-12-02"
   },
   {
@@ -29442,206 +29443,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "知识流水线",
    "wordCount": 4844,
    "desc": "- 日期：2026-12-09（周三）"
-  },
-  {
-   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-08.md",
-   "title": "2026-12-08",
-   "updated": "2026-12-09",
-   "updatedTime": "2026-12-09 22:22",
-   "topic": "notes",
-   "topicName": "徐总每日随记",
-   "wordCount": 2664,
-   "desc": "- 类型：个人想法 / 商业案例观察 / 待跟进事项"
-  },
-  {
-   "path": "60_问题与洞察/我的洞察/AI趋势判断框架：从能力出现到真正被采用.md",
-   "title": "AI 趋势判断框架：从能力出现到真正被采用",
-   "updated": "2026-12-09",
-   "updatedTime": "2026-12-09 16:24",
-   "topic": "myinsights",
-   "topicName": "我的洞察",
-   "wordCount": 3281,
-   "desc": "上级：60问题与洞察/我的洞察/README。框架落点：40专题知识库/AI产业链与数字基础设施/AI时代演进史与数字基础设施总纲。起点：30资料库/原始资料/已整理｜2026-1"
-  },
-  {
-   "path": "40_专题知识库/AI产业链与数字基础设施/AI时代演进史与数字基础设施总纲.md",
-   "title": "AI时代演进史与数字基础设施总纲",
-   "updated": "2026-12-09",
-   "updatedTime": "2026-12-09 16:24",
-   "topic": "infrastructure",
-   "topicName": "AI产业链与数字基础设施",
-   "wordCount": 18977,
-   "desc": "上级：40专题知识库/AI产业链与数字基础设施/AI产业链与数字基础设施专题"
-  },
-  {
-   "path": "90_系统与协作/任务面板与知识库/任务卡/AI趋势与AI泡沫持续跟踪卡.md",
-   "title": "AI趋势方向与AI泡沫持续跟踪卡",
-   "updated": "2026-12-09",
-   "updatedTime": "2026-12-09 16:24",
-   "topic": "taskboard",
-   "topicName": "任务面板与知识库",
-   "wordCount": 5681,
-   "desc": "常用命令（Mac）："
-  },
-  {
-   "path": "30_资料库/原始资料/已整理｜2026-12-09｜ChatGPT｜Bot未来的发展：个人AI入口与三端协作.md",
-   "title": "Bot 未来的发展：个人 AI 入口与三端协作",
-   "updated": "2026-12-09",
-   "updatedTime": "2026-12-09 16:24",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 8166,
-   "desc": "来源：ChatGPT《Bot 未来的发展。》，2026-12-09 15:49–15:50（北京时间）。[徐总原话](https://chatgpt.com/c/6ae8680a-"
-  },
-  {
-   "path": "60_问题与洞察/我的洞察/会话洞察/2026-12-09-Personal Bot：从接应用到替人接住事情.md",
-   "title": "Personal Bot：面向高端个人客户的私人 AI 助理交付",
-   "updated": "2026-12-09",
-   "updatedTime": "2026-12-09 16:24",
-   "topic": "myinsights",
-   "topicName": "我的洞察",
-   "wordCount": 2656,
-   "desc": "上级：60问题与洞察/我的洞察/README。来源：30资料库/原始资料/已整理｜2026-12-09｜ChatGPT｜Bot未来的发展：个人AI入口与三端协作。趋势正文：40专题"
-  },
-  {
-   "path": "70_知识流水线/知识库健康巡检.md",
-   "title": "知识库健康巡检",
-   "updated": "2026-12-09",
-   "updatedTime": "2026-12-09 16:24",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 57297,
-   "desc": "- 原话归 30资料库/原始资料/已整理｜2026-12-09｜ChatGPT｜Bot未来的发展：个人AI入口与三端协作；趋势判断进 40专题知识库/AI产业链与数字基础设施/AI"
-  },
-  {
-   "path": "60_问题与洞察/我的洞察/README.md",
-   "title": "我的洞察",
-   "updated": "2026-12-09",
-   "updatedTime": "2026-12-09 16:18",
-   "topic": "myinsights",
-   "topicName": "我的洞察",
-   "wordCount": 1994,
-   "desc": "跨专题洞察和主体研究线入口。"
-  },
-  {
-   "path": "40_专题知识库/企业AI与智能体商业化/企业AI专题索引.md",
-   "title": "企业AI专题索引（快速查找版）",
-   "updated": "2026-12-09",
-   "updatedTime": "2026-12-09 11:53",
-   "topic": "enterprise",
-   "topicName": "企业AI与智能体商业化",
-   "wordCount": 43279,
-   "desc": "- 40专题知识库/企业AI与智能体商业化/2026年AI商业化生态认知框架：从六种形态到三条路径的商业判断 §六增量观察：「教老板用 AI vs 替老板用 AI」——客户付费意愿"
-  },
-  {
-   "path": "30_资料库/原始资料/已整理｜2026-12-08｜用户提供｜长沙代运营内训观察：线下人工堆人头与实体商家获客三件套.md",
-   "title": "长沙代运营内训观察：线下人工堆人头与实体商家获客三件套",
-   "updated": "2026-12-09",
-   "updatedTime": "2026-12-09 11:51",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 2138,
-   "desc": "- 来源：对话直录（通道 B，不经 WorkBuddy feed，无 AI- 牌号）；徐总在聊天中直接贴入的一段内训后口述"
-  },
-  {
-   "path": "60_问题与洞察/我的洞察/AI商业化生态研究线：从六种形态到三条路径的商业判断.md",
-   "title": "AI商业化生态研究线：从六种形态到三条路径的商业判断",
-   "updated": "2026-12-09",
-   "updatedTime": "2026-12-09 11:50",
-   "topic": "myinsights",
-   "topicName": "我的洞察",
-   "wordCount": 10549,
-   "desc": "------|------|------|"
-  },
-  {
-   "path": "60_问题与洞察/我的洞察/会话洞察/2026-12-08-线下实体商家获客：AI渗透差与到店转化三件套.md",
-   "title": "线下实体商家获客：AI渗透差与到店转化三件套",
-   "updated": "2026-12-09",
-   "updatedTime": "2026-12-09 11:50",
-   "topic": "myinsights",
-   "topicName": "我的洞察",
-   "wordCount": 1558,
-   "desc": "上级：60问题与洞察/我的洞察/README。"
-  },
-  {
-   "path": "30_资料库/原始资料/已整理｜2026-12-08｜用户提供｜代运营：AI时代替老板用AI是更大的生意.md",
-   "title": "代运营：AI时代替老板用AI是更大的生意",
-   "updated": "2026-12-09",
-   "updatedTime": "2026-12-09 11:16",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1432,
-   "desc": "- 来源：对话直录（通道 B，不经 WorkBuddy feed，无 AI- 牌号）；徐总在聊天中直接贴入的一段口播/推文转述稿"
-  },
-  {
-   "path": "60_问题与洞察/我的洞察/会话洞察/2026-12-08-代运营：教老板用AI与替老板用AI的路线判断.md",
-   "title": "代运营：教老板用AI与替老板用AI的路线判断",
-   "updated": "2026-12-09",
-   "updatedTime": "2026-12-09 11:16",
-   "topic": "myinsights",
-   "topicName": "我的洞察",
-   "wordCount": 947,
-   "desc": "上级：60问题与洞察/我的洞察/README。"
-  },
-  {
-   "path": "60_问题与洞察/我的洞察/会话洞察/2026-12-08-GEO与AI信源建设：品牌数据资产进入AI消费决策链.md",
-   "title": "GEO与AI信源建设：品牌数据资产进入AI消费决策链",
-   "updated": "2026-12-09",
-   "updatedTime": "2026-12-09 11:12",
-   "topic": "myinsights",
-   "topicName": "我的洞察",
-   "wordCount": 954,
-   "desc": "上级：60问题与洞察/我的洞察/README。"
-  },
-  {
-   "path": "30_资料库/原始资料/已整理｜2026-12-08｜网页文章｜人民信源平台上线与GEO行业洗牌：信源可信化、品牌数据资产与AI电商.md",
-   "title": "人民信源平台上线与GEO行业洗牌：信源可信化、品牌数据资产与AI电商",
-   "updated": "2026-12-09",
-   "updatedTime": "2026-12-09 11:12",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 3986,
-   "desc": "- 来源：X（Twitter）帖子配图链接，正文为中文口播/推文转述稿；通道 B 对话直录（不经 WorkBuddy feed，无 AI- 牌号）"
-  },
-  {
-   "path": "40_专题知识库/企业AI与智能体商业化/05_行业案例与外部证据/行业研究：GEO与AI信源建设——从内容铺量到品牌数据资产与AI电商决策链.md",
-   "title": "行业研究：GEO与AI信源建设——从内容铺量到品牌数据资产与AI电商决策链",
-   "updated": "2026-12-09",
-   "updatedTime": "2026-12-09 11:12",
-   "topic": "enterprise",
-   "topicName": "企业AI与智能体商业化",
-   "wordCount": 3661,
-   "desc": "- 研究问题：当消费入口从搜索引擎、短视频推荐流转向 AI 问答与 AI 购物推荐，品牌被 AI 准确识别、引用、推荐靠什么建设？第三方 GEO 服务商的价值链条是否正在从\"铺渠道"
-  },
-  {
-   "path": "40_专题知识库/企业AI与智能体商业化/企业AI与智能体商业化V3导航.md",
-   "title": "企业AI与智能体商业化V3导航",
-   "updated": "2026-12-09",
-   "updatedTime": "2026-12-09 11:11",
-   "topic": "enterprise",
-   "topicName": "企业AI与智能体商业化",
-   "wordCount": 5604,
-   "desc": "上级：00入口与导航/知识库V3逻辑导航、40专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题"
-  },
-  {
-   "path": "60_问题与洞察/我的洞察/徐总口述/FDE（前线部署工程师）学习与研究.md",
-   "title": "FDE（前线部署工程师）学习与研究",
-   "updated": "2026-12-09",
-   "updatedTime": "2026-12-09 09:23",
-   "topic": "myinsights",
-   "topicName": "我的洞察",
-   "wordCount": 1867,
-   "desc": "FDE不是凭空冒出来的新职业，它是基础模型能力趋同之后，把模型变成可托付产品的关键角色。FDE是连接政策资金、技术能力和真实业务场景的翻译器和执行者。"
-  },
-  {
-   "path": "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/迈富时FDE落地框架拆解：五步闭环与三门一表权责治理.md",
-   "title": "迈富时FDE落地框架拆解：五步闭环与三门一表权责治理",
-   "updated": "2026-12-09",
-   "updatedTime": "2026-12-09 09:23",
-   "topic": "enterprise",
-   "topicName": "企业AI与智能体商业化",
-   "wordCount": 2933,
-   "desc": "迈富时把 FDE 定义为贯穿交付全程的方法论，而不是单一招聘头衔。五步顺序对应从场景选择到资产沉淀的完整链路："
   }
  ]
 };
