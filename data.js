@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-11",
- "generatedTime": "2026-12-11 10:07",
+ "generatedTime": "2026-12-11 12:03",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 31,
- "weeklyChanges": 838,
+ "weeklyPages": 32,
+ "weeklyChanges": 849,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-09｜AI知识增量整理.md",
  "topics": [
@@ -61,7 +61,7 @@ window.OBSIDIAN_DATA = {
    "key": "taskboard",
    "icon": "🧭",
    "v3group": "system",
-   "count": 97
+   "count": 98
   },
   {
    "name": "政府资源配置与政策落地",
@@ -1776,6 +1776,7 @@ window.OBSIDIAN_DATA = {
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-28.md",
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness 官方资源与插件开发指南.md",
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness项目记录.md",
+    "90_系统与协作/任务面板与知识库/任务卡/AI专题WeKnora元数据标签落地卡.md",
     "30_资料库/原始资料/已整理｜2026-08-06｜抖音豆包｜张宇技术栈Agent系统7种架构.md",
     "30_资料库/原始资料/已整理｜2026-10-04｜ChatGPT｜企业AI Agent架构选型：业务确定性到生产复杂度.md",
     "30_资料库/原始资料/已整理｜2026-10-04｜用户上传｜Agent系统架构模式选型原稿.md",
@@ -4521,7 +4522,7 @@ window.OBSIDIAN_DATA = {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/CloudBase承载版搭建记录.md",
    "title": "事实驱动录入引擎 · CloudBase 承载版搭建记录",
    "updated": "2026-12-11",
-   "updatedTime": "2026-12-11 09:54",
+   "updatedTime": "2026-12-11 12:00",
    "topic": "enterprise",
    "links": [
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/交接执行清单-20261202",
@@ -4549,7 +4550,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录.md"
    ],
    "desc": "登记日期：2026-12-02",
-   "wordCount": 54301
+   "wordCount": 59656
   },
   {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/云端承载方案与执行形态裁定.md",
@@ -7092,6 +7093,7 @@ window.OBSIDIAN_DATA = {
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-11.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-12.md",
     "90_系统与协作/Codex工作区/飞书多智能体会议流程：群协同与Obsidian拍板机制.md",
+    "90_系统与协作/任务面板与知识库/任务卡/AI专题WeKnora元数据标签落地卡.md",
     "40_专题知识库/政府资源配置与政策落地机制/政府推动产业发展的政策传导与招商逻辑.md",
     "40_专题知识库/政府资源配置与政策落地机制/政府资源配置与政策落地机制专题.md",
     "30_资料库/原始资料/已整理｜2026-08-03｜抖音豆包｜电网数字化是腐败重灾区.md",
@@ -7832,6 +7834,7 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/知识库健康巡检执行规范.md",
     "70_知识流水线/知识库架构判断原则：从资料到概念、方法论、案例与专题归属.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-28.md",
+    "90_系统与协作/任务面板与知识库/任务卡/AI专题WeKnora元数据标签落地卡.md",
     "90_系统与协作/任务面板与知识库/任务卡/AI趋势与AI泡沫持续跟踪卡.md",
     "40_专题知识库/政府资源配置与政策落地机制/政府资源配置与政策落地机制专题.md",
     "30_资料库/原始资料/已整理｜2026-08-02｜抖音豆包衍生｜福建token工厂落地厦门.md",
@@ -8731,6 +8734,7 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/D_输出成果.md",
     "70_知识流水线/Obsidian知识底座治理与知识自主生长方案.md",
     "70_知识流水线/知识流水线V3导航.md",
+    "90_系统与协作/任务面板与知识库/任务卡/AI专题WeKnora元数据标签落地卡.md",
     "50_资产库/AI工具与自动化资产/2026-11-28-Obsidian官方Agent连接器技能包.md"
    ],
    "desc": "真正的 AI 知识系统不是高级收藏夹，而是一条可循环的生产链：",
@@ -13278,7 +13282,7 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/知识卡片与Agent调用标准.md",
    "title": "知识卡片与 Agent 调用标准",
    "updated": "2026-12-11",
-   "updatedTime": "2026-12-11 09:31",
+   "updatedTime": "2026-12-11 10:35",
    "topic": "pipeline",
    "links": [
     "70_知识流水线/知识流水线",
@@ -13286,6 +13290,7 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/知识卡片与Agent调用标准",
     "知识库索引",
     "全局记忆/13_Obsidian新增更新内容强制收口协作规则",
+    "90_系统与协作/任务面板与知识库/任务卡/AI专题WeKnora元数据标签落地卡",
     "70_知识流水线/候选知识与调用/候选知识卡试点｜AI Agent工程知识｜2026-09-08",
     "70_知识流水线/候选知识与调用/候选知识卡真实调用评估记录｜2026-09-08｜AI Agent工程知识"
    ],
@@ -13293,10 +13298,11 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI Agent工程知识/知识管理与认知内化：从收藏癖到主动提取的知识库建设哲学.md",
     "70_知识流水线/Obsidian知识底座治理与知识自主生长方案.md",
     "70_知识流水线/候选知识与调用/候选知识卡试点｜AI Agent工程知识｜2026-09-08.md",
-    "70_知识流水线/候选知识与调用/候选知识卡调用测试记录｜2026-09-08｜豆包Skill v0.1.md"
+    "70_知识流水线/候选知识与调用/候选知识卡调用测试记录｜2026-09-08｜豆包Skill v0.1.md",
+    "90_系统与协作/任务面板与知识库/任务卡/AI专题WeKnora元数据标签落地卡.md"
    ],
    "desc": "上级：70知识流水线/知识流水线",
-   "wordCount": 5375
+   "wordCount": 5612
   },
   {
    "path": "70_知识流水线/知识库Skills统一入口与分层.md",
@@ -16381,6 +16387,30 @@ window.OBSIDIAN_DATA = {
    "backlinks": [],
    "desc": "1. 每项任务收尾，把\"结论 + 证据 + 卡号\"追加到下面表格。",
    "wordCount": 2647
+  },
+  {
+   "path": "90_系统与协作/任务面板与知识库/任务卡/AI专题WeKnora元数据标签落地卡.md",
+   "title": "AI专题WeKnora元数据标签落地卡",
+   "updated": "2026-12-11",
+   "updatedTime": "2026-12-11 10:37",
+   "topic": "taskboard",
+   "links": [
+    "40_专题知识库/AI/00_AI专题总览",
+    "40_专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题",
+    "40_专题知识库/AI Agent工程知识/AI Agent工程知识专题",
+    "40_专题知识库/AI产业链与数字基础设施/AI产业链与数字基础设施专题",
+    "40_专题知识库/AI技术哲学与未来展望/AI技术哲学与未来展望专题导航",
+    "40_专题知识库/AI政策与服务商生态/00_专题索引｜AI政策与服务商生态",
+    "40_专题知识库/Personal Agents个人智能体/Personal Agents个人智能体专题导航",
+    "90_系统与协作/任务面板与知识库/任务卡/AI专题WeKnora元数据标签落地卡",
+    "70_知识流水线/知识卡片与Agent调用标准",
+    "70_知识流水线/AI知识系统：从原始资料到可调用知识与反馈循环"
+   ],
+   "backlinks": [
+    "70_知识流水线/知识卡片与Agent调用标准.md"
+   ],
+   "desc": "常用命令（Mac）：",
+   "wordCount": 3739
   },
   {
    "path": "90_系统与协作/任务面板与知识库/任务卡/AI趋势与AI泡沫持续跟踪卡.md",
@@ -27642,7 +27672,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "数据与知识资产",
-   "matched": 246,
+   "matched": 247,
    "status": "已形成"
   },
   {
@@ -29073,7 +29103,7 @@ window.OBSIDIAN_DATA = {
  "tasks": {
   "summary": {
    "in_progress": 26,
-   "todo": 33,
+   "todo": 35,
    "in_review": 23,
    "blocked": 1
   },
@@ -29091,6 +29121,13 @@ window.OBSIDIAN_DATA = {
     "status": "in_progress",
     "priority": "urgent",
     "assignee": "伊森"
+   },
+   {
+    "id": "KP-211",
+    "title": "AI专题WeKnora元数据标签落地",
+    "status": "todo",
+    "priority": "high",
+    "assignee": "豆包助手"
    },
    {
     "id": "KP-208",
@@ -29112,17 +29149,10 @@ window.OBSIDIAN_DATA = {
     "status": "todo",
     "priority": "high",
     "assignee": "豆包助手"
-   },
-   {
-    "id": "KP-200",
-    "title": "己未事实版 v26 搭建与最终验收",
-    "status": "in_progress",
-    "priority": "high",
-    "assignee": "Codex"
    }
   ],
-  "total": 175,
-  "fetchedAt": "2026年12月11日 10:07"
+  "total": 177,
+  "fetchedAt": "2026年12月11日 12:03"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -29140,7 +29170,7 @@ window.OBSIDIAN_DATA = {
     "path": "70_知识流水线/知识卡片与Agent调用标准.md",
     "title": "知识卡片与 Agent 调用标准",
     "updated": "2026-12-11",
-    "wordCount": 5375,
+    "wordCount": 5612,
     "desc": "上级：70知识流水线/知识流水线"
    }
   ],
@@ -29202,11 +29232,31 @@ window.OBSIDIAN_DATA = {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/CloudBase承载版搭建记录.md",
    "title": "事实驱动录入引擎 · CloudBase 承载版搭建记录",
    "updated": "2026-12-11",
-   "updatedTime": "2026-12-11 09:54",
+   "updatedTime": "2026-12-11 12:00",
    "topic": "enterprise",
    "topicName": "企业AI与智能体商业化",
-   "wordCount": 54301,
+   "wordCount": 59656,
    "desc": "登记日期：2026-12-02"
+  },
+  {
+   "path": "90_系统与协作/任务面板与知识库/任务卡/AI专题WeKnora元数据标签落地卡.md",
+   "title": "AI专题WeKnora元数据标签落地卡",
+   "updated": "2026-12-11",
+   "updatedTime": "2026-12-11 10:37",
+   "topic": "taskboard",
+   "topicName": "任务面板与知识库",
+   "wordCount": 3739,
+   "desc": "常用命令（Mac）："
+  },
+  {
+   "path": "70_知识流水线/知识卡片与Agent调用标准.md",
+   "title": "知识卡片与 Agent 调用标准",
+   "updated": "2026-12-11",
+   "updatedTime": "2026-12-11 10:35",
+   "topic": "pipeline",
+   "topicName": "知识流水线",
+   "wordCount": 5612,
+   "desc": "上级：70知识流水线/知识流水线"
   },
   {
    "path": "60_问题与洞察/我的洞察/AI趋势判断框架：从能力出现到真正被采用.md",
@@ -29217,16 +29267,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "我的洞察",
    "wordCount": 3281,
    "desc": "上级：60问题与洞察/我的洞察/README。框架落点：40专题知识库/AI产业链与数字基础设施/AI时代演进史与数字基础设施总纲。起点：30资料库/原始资料/已整理｜2026-1"
-  },
-  {
-   "path": "70_知识流水线/知识卡片与Agent调用标准.md",
-   "title": "知识卡片与 Agent 调用标准",
-   "updated": "2026-12-11",
-   "updatedTime": "2026-12-11 09:31",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 5375,
-   "desc": "上级：70知识流水线/知识流水线"
   },
   {
    "path": "70_知识流水线/A_原始资料.md",
