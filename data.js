@@ -1,11 +1,11 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-11",
- "generatedTime": "2026-12-11 22:08",
+ "generatedTime": "2026-12-11 23:03",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 33,
+ "weeklyPages": 34,
  "weeklyChanges": 855,
  "sourceIndex": "知识库索引.md",
- "digest": "70_知识流水线/每日学习整理/2026-12-09｜AI知识增量整理.md",
+ "digest": "70_知识流水线/每日学习整理/2026-12-11｜AI知识增量整理.md",
  "topics": [
   {
    "name": "AI Agent工程知识",
@@ -33,7 +33,7 @@ window.OBSIDIAN_DATA = {
    "key": "pipeline",
    "icon": "📚",
    "v3group": "pipeline",
-   "count": 257
+   "count": 258
   },
   {
    "name": "Codex 工作区",
@@ -4523,7 +4523,7 @@ window.OBSIDIAN_DATA = {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/CloudBase承载版搭建记录.md",
    "title": "事实驱动录入引擎 · CloudBase 承载版搭建记录",
    "updated": "2026-12-11",
-   "updatedTime": "2026-12-11 21:54",
+   "updatedTime": "2026-12-11 22:45",
    "topic": "enterprise",
    "links": [
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/交接执行清单-20261202",
@@ -4551,7 +4551,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录.md"
    ],
    "desc": "登记日期：2026-12-02",
-   "wordCount": 65337
+   "wordCount": 66495
   },
   {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/云端承载方案与执行形态裁定.md",
@@ -13259,6 +13259,17 @@ window.OBSIDIAN_DATA = {
    "backlinks": [],
    "desc": "- 日期：2026-12-09（周三）",
    "wordCount": 4844
+  },
+  {
+   "path": "70_知识流水线/每日学习整理/2026-12-11｜AI知识增量整理.md",
+   "title": "2026-12-11｜AI知识增量整理",
+   "updated": "2026-12-11",
+   "updatedTime": "2026-12-11 23:03",
+   "topic": "pipeline",
+   "links": [],
+   "backlinks": [],
+   "desc": "- 日期：2026-12-11（周五）",
+   "wordCount": 4166
   },
   {
    "path": "70_知识流水线/玄学与东方智慧出海-内容策略与独立站电商体系-调研-20260811.md",
@@ -27633,11 +27644,16 @@ window.OBSIDIAN_DATA = {
   }
  ],
  "today": {
-  "date": "2026-12-09",
+  "date": "2026-12-11",
   "items": [],
   "judgments": []
  },
  "dailies": [
+  {
+   "date": "2026-12-11",
+   "items": [],
+   "judgments": []
+  },
   {
    "date": "2026-12-09",
    "items": [],
@@ -27665,11 +27681,6 @@ window.OBSIDIAN_DATA = {
   },
   {
    "date": "2026-12-04",
-   "items": [],
-   "judgments": []
-  },
-  {
-   "date": "2026-12-01",
    "items": [],
    "judgments": []
   }
@@ -29174,7 +29185,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 177,
-  "fetchedAt": "2026年12月11日 22:08"
+  "fetchedAt": "2026年12月11日 23:03"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -29251,13 +29262,23 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "70_知识流水线/每日学习整理/2026-12-11｜AI知识增量整理.md",
+   "title": "2026-12-11｜AI知识增量整理",
+   "updated": "2026-12-11",
+   "updatedTime": "2026-12-11 23:03",
+   "topic": "pipeline",
+   "topicName": "知识流水线",
+   "wordCount": 4166,
+   "desc": "- 日期：2026-12-11（周五）"
+  },
+  {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/CloudBase承载版搭建记录.md",
    "title": "事实驱动录入引擎 · CloudBase 承载版搭建记录",
    "updated": "2026-12-11",
-   "updatedTime": "2026-12-11 21:54",
+   "updatedTime": "2026-12-11 22:45",
    "topic": "enterprise",
    "topicName": "企业AI与智能体商业化",
-   "wordCount": 65337,
+   "wordCount": 66495,
    "desc": "登记日期：2026-12-02"
   },
   {
