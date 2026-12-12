@@ -1,6 +1,6 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-12",
- "generatedTime": "2026-12-12 10:09",
+ "generatedTime": "2026-12-12 12:05",
  "rootTitle": "徐总的知识库",
  "weeklyPages": 9,
  "weeklyChanges": 639,
@@ -4522,8 +4522,8 @@ window.OBSIDIAN_DATA = {
   {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/CloudBase承载版搭建记录.md",
    "title": "事实驱动录入引擎 · CloudBase 承载版搭建记录",
-   "updated": "2026-12-11",
-   "updatedTime": "2026-12-11 22:45",
+   "updated": "2026-12-12",
+   "updatedTime": "2026-12-12 11:53",
    "topic": "enterprise",
    "links": [
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/交接执行清单-20261202",
@@ -4551,7 +4551,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录.md"
    ],
    "desc": "登记日期：2026-12-02",
-   "wordCount": 66495
+   "wordCount": 69509
   },
   {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/云端承载方案与执行形态裁定.md",
@@ -29185,7 +29185,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 177,
-  "fetchedAt": "2026年12月12日 10:09"
+  "fetchedAt": "2026年12月12日 12:05"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -29262,6 +29262,16 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/CloudBase承载版搭建记录.md",
+   "title": "事实驱动录入引擎 · CloudBase 承载版搭建记录",
+   "updated": "2026-12-12",
+   "updatedTime": "2026-12-12 11:53",
+   "topic": "enterprise",
+   "topicName": "企业AI与智能体商业化",
+   "wordCount": 69509,
+   "desc": "登记日期：2026-12-02"
+  },
+  {
    "path": "70_知识流水线/每日学习整理/2026-12-11｜AI知识增量整理.md",
    "title": "2026-12-11｜AI知识增量整理",
    "updated": "2026-12-11",
@@ -29270,16 +29280,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "知识流水线",
    "wordCount": 4166,
    "desc": "- 日期：2026-12-11（周五）"
-  },
-  {
-   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/CloudBase承载版搭建记录.md",
-   "title": "事实驱动录入引擎 · CloudBase 承载版搭建记录",
-   "updated": "2026-12-11",
-   "updatedTime": "2026-12-11 22:45",
-   "topic": "enterprise",
-   "topicName": "企业AI与智能体商业化",
-   "wordCount": 66495,
-   "desc": "登记日期：2026-12-02"
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-11｜抖音分享｜EP04我给自己做了一个AI工作台（小张冲刺FDE）.md",
