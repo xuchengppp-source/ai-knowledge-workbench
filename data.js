@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-13",
- "generatedTime": "2026-12-13 10:12",
+ "generatedTime": "2026-12-13 12:03",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 11,
- "weeklyChanges": 679,
+ "weeklyPages": 13,
+ "weeklyChanges": 681,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-11｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 448
+   "count": 450
   }
  ],
  "nodes": [
@@ -2422,7 +2422,7 @@ window.OBSIDIAN_DATA = {
    "path": "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE生产级AI Agent五阶段方法论与AI基建协同.md",
    "title": "FDE生产级AI Agent五阶段方法论与AI基建协同",
    "updated": "2026-12-13",
-   "updatedTime": "2026-12-13 09:53",
+   "updatedTime": "2026-12-13 11:15",
    "topic": "enterprise",
    "links": [
     "企业AI与智能体商业化专题",
@@ -2469,7 +2469,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-11-30｜用户提供｜己未ADP复盘：从定制工作流到可复制企业AI资产——三层可复制性与FDE商业模式.md"
    ],
    "desc": "上级：企业AI与智能体商业化专题",
-   "wordCount": 11160
+   "wordCount": 11288
   },
   {
    "path": "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE立项与验收的硬门槛：从要不要上到留下什么.md",
@@ -2684,7 +2684,7 @@ window.OBSIDIAN_DATA = {
    "path": "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/垂直深耕与交付壁垒：个人小团队FDE与小型软件公司的可行出路.md",
    "title": "垂直深耕与交付壁垒：个人/小团队FDE与小型软件公司的可行出路",
    "updated": "2026-12-13",
-   "updatedTime": "2026-12-13 09:53",
+   "updatedTime": "2026-12-13 11:15",
    "topic": "enterprise",
    "links": [
     "40_专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题",
@@ -2714,7 +2714,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-11-28｜抖音分享｜教会AI然后裁掉我：FDE访谈曲率出逃谈企业AI落地与内部机制（锐驰说RICHTALK）.md"
    ],
    "desc": "上级：40专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题",
-   "wordCount": 7509
+   "wordCount": 7611
   },
   {
    "path": "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/外贸公司扫楼陌拜案例：卖家讲概念vs买家有认知——FDE销售沟通的反面教材.md",
@@ -4529,7 +4529,7 @@ window.OBSIDIAN_DATA = {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/CloudBase承载版搭建记录.md",
    "title": "事实驱动录入引擎 · CloudBase 承载版搭建记录",
    "updated": "2026-12-13",
-   "updatedTime": "2026-12-13 10:08",
+   "updatedTime": "2026-12-13 11:15",
    "topic": "enterprise",
    "links": [
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/交接执行清单-20261202",
@@ -4557,7 +4557,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录.md"
    ],
    "desc": "登记日期：2026-12-02",
-   "wordCount": 103519
+   "wordCount": 105104
   },
   {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/云端承载方案与执行形态裁定.md",
@@ -8809,7 +8809,7 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-13",
-   "updatedTime": "2026-12-13 09:53",
+   "updatedTime": "2026-12-13 11:15",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -9616,7 +9616,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜读懂Token经济学：AI产业底层账本.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 141647
+   "wordCount": 141679
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -25571,10 +25571,11 @@ window.OBSIDIAN_DATA = {
    "path": "30_资料库/原始资料/已整理｜2026-12-13｜微信公众号｜FDE走进央国企！一个三年AI项目的落地复盘.md",
    "title": "FDE走进央国企！一个三年AI项目的落地复盘",
    "updated": "2026-12-13",
-   "updatedTime": "2026-12-13 09:53",
+   "updatedTime": "2026-12-13 11:18",
    "topic": "raw",
    "links": [
-    "垂直深耕与交付壁垒：个人/小团队FDE与小型软件公司的可行出路",
+    "30_资料库/原始资料/附件/raw-20261213-003/OCR截图转写.md",
+    "垂直深耕与交付壁垒：个人小团队FDE与小型软件公司的可行出路",
     "央国企AI落地组织体系：四层协作、场景选择与人的获得感",
     "FDE售前商务与销售推进：信任建立、需求翻译、定价回款与责任保密"
    ],
@@ -25583,16 +25584,17 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料.md"
    ],
    "desc": "- 来源：平板微信收藏夹逐屏截图采集；公众号账号为 Datawhale，首屏标注「原创」。",
-   "wordCount": 3244
+   "wordCount": 3850
   },
   {
    "path": "30_资料库/原始资料/已整理｜2026-12-13｜微信公众号｜重磅！Anthropic公开企业Agent落地手册.md",
    "title": "重磅！Anthropic公开企业Agent落地手册",
    "updated": "2026-12-13",
-   "updatedTime": "2026-12-13 09:53",
+   "updatedTime": "2026-12-13 11:18",
    "topic": "raw",
    "links": [
     "30_资料库/原始资料/已整理｜2026-12-13｜官网｜Anthropic官方FDE交付手册：五阶段十三步从Agent原型到生产运营",
+    "30_资料库/原始资料/附件/raw-20261213-004/OCR截图转写.md",
     "FDE生产级AI Agent五阶段方法论与AI基建协同",
     "FDE立项与验收的硬门槛：从要不要上到留下什么",
     "FDE四项核心工程能力：从做出智能体到做出生产级系统"
@@ -25602,7 +25604,7 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料.md"
    ],
    "desc": "- 来源：平板微信收藏夹逐屏截图采集；公众号账号为 Datawhale，首屏标注「原创」。",
-   "wordCount": 2846
+   "wordCount": 3473
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-11-20｜微信公众号虎嗅APP｜一批濒临死亡机器人公司的最后挣扎.md",
@@ -27749,6 +27751,32 @@ window.OBSIDIAN_DATA = {
    ],
    "desc": "- 来源：用户 2026-11-25 口述的个人研究复盘，由豆包整理成结构化记录；非公开文章逐字稿，属对话总结（summaryonly）。",
    "wordCount": 5512
+  },
+  {
+   "path": "30_资料库/原始资料/附件/raw-20261213-003/OCR截图转写.md",
+   "title": "raw-20261213-003 ADB 截图 Vision OCR 原始转写",
+   "updated": "2026-12-13",
+   "updatedTime": "2026-12-13 11:14",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "30_资料库/原始资料/已整理｜2026-12-13｜微信公众号｜FDE走进央国企！一个三年AI项目的落地复盘.md"
+   ],
+   "desc": "text",
+   "wordCount": 13089
+  },
+  {
+   "path": "30_资料库/原始资料/附件/raw-20261213-004/OCR截图转写.md",
+   "title": "raw-20261213-004 ADB 截图 Vision OCR 原始转写",
+   "updated": "2026-12-13",
+   "updatedTime": "2026-12-13 11:14",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "30_资料库/原始资料/已整理｜2026-12-13｜微信公众号｜重磅！Anthropic公开企业Agent落地手册.md"
+   ],
+   "desc": "text",
+   "wordCount": 15322
   }
  ],
  "today": {
@@ -28316,7 +28344,7 @@ window.OBSIDIAN_DATA = {
      "path": "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE生产级AI Agent五阶段方法论与AI基建协同.md",
      "title": "FDE生产级AI Agent五阶段方法论与AI基建协同",
      "kind": "note",
-     "wordCount": 10453,
+     "wordCount": 10580,
      "excerpt": "FDE生产级AI Agent五阶段方法论与AI基建协同上级：企业AI与智能体商业化专题关联：FDE交付方法论与甘食记案例、FDE与AI架构师核心资产能力、FDE商业级智能体交付框架、40_专题知识库/AI产业链与数字基础",
      "hasBody": true
     },
@@ -29293,7 +29321,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 178,
-  "fetchedAt": "2026年12月13日 10:12"
+  "fetchedAt": "2026年12月13日 12:03"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -29370,64 +29398,84 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
-   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/CloudBase承载版搭建记录.md",
-   "title": "事实驱动录入引擎 · CloudBase 承载版搭建记录",
+   "path": "30_资料库/原始资料/已整理｜2026-12-13｜微信公众号｜FDE走进央国企！一个三年AI项目的落地复盘.md",
+   "title": "FDE走进央国企！一个三年AI项目的落地复盘",
    "updated": "2026-12-13",
-   "updatedTime": "2026-12-13 10:08",
-   "topic": "enterprise",
-   "topicName": "企业AI与智能体商业化",
-   "wordCount": 103519,
-   "desc": "登记日期：2026-12-02"
+   "updatedTime": "2026-12-13 11:18",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 3850,
+   "desc": "- 来源：平板微信收藏夹逐屏截图采集；公众号账号为 Datawhale，首屏标注「原创」。"
+  },
+  {
+   "path": "30_资料库/原始资料/已整理｜2026-12-13｜微信公众号｜重磅！Anthropic公开企业Agent落地手册.md",
+   "title": "重磅！Anthropic公开企业Agent落地手册",
+   "updated": "2026-12-13",
+   "updatedTime": "2026-12-13 11:18",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 3473,
+   "desc": "- 来源：平板微信收藏夹逐屏截图采集；公众号账号为 Datawhale，首屏标注「原创」。"
   },
   {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-13",
-   "updatedTime": "2026-12-13 09:53",
+   "updatedTime": "2026-12-13 11:15",
    "topic": "pipeline",
    "topicName": "知识流水线",
-   "wordCount": 141647,
+   "wordCount": 141679,
    "desc": "前序：70知识流水线/00采集与发现（采集台账）"
   },
   {
    "path": "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE生产级AI Agent五阶段方法论与AI基建协同.md",
    "title": "FDE生产级AI Agent五阶段方法论与AI基建协同",
    "updated": "2026-12-13",
-   "updatedTime": "2026-12-13 09:53",
+   "updatedTime": "2026-12-13 11:15",
    "topic": "enterprise",
    "topicName": "企业AI与智能体商业化",
-   "wordCount": 11160,
+   "wordCount": 11288,
    "desc": "上级：企业AI与智能体商业化专题"
   },
   {
-   "path": "30_资料库/原始资料/已整理｜2026-12-13｜微信公众号｜FDE走进央国企！一个三年AI项目的落地复盘.md",
-   "title": "FDE走进央国企！一个三年AI项目的落地复盘",
+   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/CloudBase承载版搭建记录.md",
+   "title": "事实驱动录入引擎 · CloudBase 承载版搭建记录",
    "updated": "2026-12-13",
-   "updatedTime": "2026-12-13 09:53",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 3244,
-   "desc": "- 来源：平板微信收藏夹逐屏截图采集；公众号账号为 Datawhale，首屏标注「原创」。"
+   "updatedTime": "2026-12-13 11:15",
+   "topic": "enterprise",
+   "topicName": "企业AI与智能体商业化",
+   "wordCount": 105104,
+   "desc": "登记日期：2026-12-02"
   },
   {
    "path": "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/垂直深耕与交付壁垒：个人小团队FDE与小型软件公司的可行出路.md",
    "title": "垂直深耕与交付壁垒：个人/小团队FDE与小型软件公司的可行出路",
    "updated": "2026-12-13",
-   "updatedTime": "2026-12-13 09:53",
+   "updatedTime": "2026-12-13 11:15",
    "topic": "enterprise",
    "topicName": "企业AI与智能体商业化",
-   "wordCount": 7509,
+   "wordCount": 7611,
    "desc": "上级：40专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题"
   },
   {
-   "path": "30_资料库/原始资料/已整理｜2026-12-13｜微信公众号｜重磅！Anthropic公开企业Agent落地手册.md",
-   "title": "重磅！Anthropic公开企业Agent落地手册",
+   "path": "30_资料库/原始资料/附件/raw-20261213-003/OCR截图转写.md",
+   "title": "raw-20261213-003 ADB 截图 Vision OCR 原始转写",
    "updated": "2026-12-13",
-   "updatedTime": "2026-12-13 09:53",
+   "updatedTime": "2026-12-13 11:14",
    "topic": "raw",
    "topicName": "原始资料 / 养料",
-   "wordCount": 2846,
-   "desc": "- 来源：平板微信收藏夹逐屏截图采集；公众号账号为 Datawhale，首屏标注「原创」。"
+   "wordCount": 13089,
+   "desc": "text"
+  },
+  {
+   "path": "30_资料库/原始资料/附件/raw-20261213-004/OCR截图转写.md",
+   "title": "raw-20261213-004 ADB 截图 Vision OCR 原始转写",
+   "updated": "2026-12-13",
+   "updatedTime": "2026-12-13 11:14",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 15322,
+   "desc": "text"
   },
   {
    "path": "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/AI时代的FDE变体：从Palantir驻场模式到Agent工厂.md",
