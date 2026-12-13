@@ -1,8 +1,8 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-13",
- "generatedTime": "2026-12-13 12:12",
+ "generatedTime": "2026-12-13 14:12",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 13,
+ "weeklyPages": 14,
  "weeklyChanges": 681,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-11｜AI知识增量整理.md",
@@ -96,7 +96,7 @@ window.OBSIDIAN_DATA = {
    "key": "notes",
    "icon": "📝",
    "v3group": "personal",
-   "count": 62
+   "count": 63
   },
   {
    "name": "豆包工作区",
@@ -4529,7 +4529,7 @@ window.OBSIDIAN_DATA = {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/CloudBase承载版搭建记录.md",
    "title": "事实驱动录入引擎 · CloudBase 承载版搭建记录",
    "updated": "2026-12-13",
-   "updatedTime": "2026-12-13 11:15",
+   "updatedTime": "2026-12-13 13:24",
    "topic": "enterprise",
    "links": [
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/交接执行清单-20261202",
@@ -4557,7 +4557,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录.md"
    ],
    "desc": "登记日期：2026-12-02",
-   "wordCount": 105104
+   "wordCount": 107021
   },
   {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/云端承载方案与执行形态裁定.md",
@@ -5493,8 +5493,8 @@ window.OBSIDIAN_DATA = {
   {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/游戏公司AI组织落地：从流程提效到生产方式重构.md",
    "title": "游戏公司 AI 组织落地：从流程提效到生产方式重构",
-   "updated": "2026-12-12",
-   "updatedTime": "2026-12-12 23:31",
+   "updated": "2026-12-13",
+   "updatedTime": "2026-12-13 12:21",
    "topic": "enterprise",
    "links": [
     "40_专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题",
@@ -5519,7 +5519,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/已整理｜2026-12-12｜微信对话｜Tim讨论游戏行业AI结合与老师傅经验Agent化.md"
    ],
    "desc": "上级：40专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题",
-   "wordCount": 13086
+   "wordCount": 14180
   },
   {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/游戏公司AI落地通用执行框架：从生产侧库到组织记忆.md",
@@ -8809,7 +8809,7 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-13",
-   "updatedTime": "2026-12-13 11:15",
+   "updatedTime": "2026-12-13 12:21",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -19886,6 +19886,17 @@ window.OBSIDIAN_DATA = {
    "wordCount": 637
   },
   {
+   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-12.md",
+   "title": "2026-12-12",
+   "updated": "2026-12-13",
+   "updatedTime": "2026-12-13 12:25",
+   "topic": "notes",
+   "links": [],
+   "backlinks": [],
+   "desc": "- 类型：外部事务 / 协助整理。与徐总本人无直接关系，按随记归档，不单建专题。",
+   "wordCount": 1879
+  },
+  {
    "path": "10_个人生活与个人管理/徐总每日随记/当日记录/当日记录说明.md",
    "title": "当日记录说明",
    "updated": "2026-09-09",
@@ -25515,8 +25526,8 @@ window.OBSIDIAN_DATA = {
   {
    "path": "30_资料库/原始资料/已整理｜2026-12-12｜微信对话｜Tim讨论游戏行业AI结合与老师傅经验Agent化.md",
    "title": "Tim 讨论游戏行业 AI 结合与老师傅经验 Agent 化",
-   "updated": "2026-12-12",
-   "updatedTime": "2026-12-12 23:31",
+   "updated": "2026-12-13",
+   "updatedTime": "2026-12-13 12:21",
    "topic": "raw",
    "links": [
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/游戏公司AI组织落地：从流程提效到生产方式重构",
@@ -25527,7 +25538,7 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料.md"
    ],
    "desc": "- 来源：本机微信本地库提取的 2026-12-12 对话；聊天窗口时间为 14:40:10–20:16:23，共 186 条消息。",
-   "wordCount": 4659
+   "wordCount": 4746
   },
   {
    "path": "30_资料库/原始资料/已整理｜2026-12-13｜官网｜Anthropic Claude Frontier Academy：FDE驻留培养计划与人才供给模型.md",
@@ -28046,7 +28057,7 @@ window.OBSIDIAN_DATA = {
      "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/游戏公司AI组织落地：从流程提效到生产方式重构.md",
      "title": "游戏公司AI组织落地：从流程提效到生产方式重构",
      "kind": "note",
-     "wordCount": 12527,
+     "wordCount": 13548,
      "excerpt": "游戏公司 AI 组织落地：从流程提效到生产方式重构上级：40_专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题关联：30_资料库/原始资料/已整理｜2026-08-11｜走访｜游戏公司AI组织落地、40_专",
      "hasBody": true
     },
@@ -28454,7 +28465,7 @@ window.OBSIDIAN_DATA = {
      "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/游戏公司AI组织落地：从流程提效到生产方式重构.md",
      "title": "游戏公司AI组织落地：从流程提效到生产方式重构",
      "kind": "note",
-     "wordCount": 12527,
+     "wordCount": 13548,
      "excerpt": "游戏公司 AI 组织落地：从流程提效到生产方式重构上级：40_专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题关联：30_资料库/原始资料/已整理｜2026-08-11｜走访｜游戏公司AI组织落地、40_专",
      "hasBody": true
     },
@@ -28649,7 +28660,7 @@ window.OBSIDIAN_DATA = {
      "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/游戏公司AI组织落地：从流程提效到生产方式重构.md",
      "title": "游戏公司AI组织落地：从流程提效到生产方式重构",
      "kind": "note",
-     "wordCount": 12527,
+     "wordCount": 13548,
      "excerpt": "游戏公司 AI 组织落地：从流程提效到生产方式重构上级：40_专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题关联：30_资料库/原始资料/已整理｜2026-08-11｜走访｜游戏公司AI组织落地、40_专",
      "hasBody": true
     },
@@ -29321,7 +29332,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 178,
-  "fetchedAt": "2026年12月13日 12:12"
+  "fetchedAt": "2026年12月13日 14:12"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -29398,6 +29409,56 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/CloudBase承载版搭建记录.md",
+   "title": "事实驱动录入引擎 · CloudBase 承载版搭建记录",
+   "updated": "2026-12-13",
+   "updatedTime": "2026-12-13 13:24",
+   "topic": "enterprise",
+   "topicName": "企业AI与智能体商业化",
+   "wordCount": 107021,
+   "desc": "登记日期：2026-12-02"
+  },
+  {
+   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-12.md",
+   "title": "2026-12-12",
+   "updated": "2026-12-13",
+   "updatedTime": "2026-12-13 12:25",
+   "topic": "notes",
+   "topicName": "徐总每日随记",
+   "wordCount": 1879,
+   "desc": "- 类型：外部事务 / 协助整理。与徐总本人无直接关系，按随记归档，不单建专题。"
+  },
+  {
+   "path": "70_知识流水线/A_原始资料.md",
+   "title": "A_原始资料",
+   "updated": "2026-12-13",
+   "updatedTime": "2026-12-13 12:21",
+   "topic": "pipeline",
+   "topicName": "知识流水线",
+   "wordCount": 141679,
+   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "30_资料库/原始资料/已整理｜2026-12-12｜微信对话｜Tim讨论游戏行业AI结合与老师傅经验Agent化.md",
+   "title": "Tim 讨论游戏行业 AI 结合与老师傅经验 Agent 化",
+   "updated": "2026-12-13",
+   "updatedTime": "2026-12-13 12:21",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 4746,
+   "desc": "- 来源：本机微信本地库提取的 2026-12-12 对话；聊天窗口时间为 14:40:10–20:16:23，共 186 条消息。"
+  },
+  {
+   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/游戏公司AI组织落地：从流程提效到生产方式重构.md",
+   "title": "游戏公司 AI 组织落地：从流程提效到生产方式重构",
+   "updated": "2026-12-13",
+   "updatedTime": "2026-12-13 12:21",
+   "topic": "enterprise",
+   "topicName": "企业AI与智能体商业化",
+   "wordCount": 14180,
+   "desc": "上级：40专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题"
+  },
+  {
    "path": "30_资料库/原始资料/已整理｜2026-12-13｜微信公众号｜FDE走进央国企！一个三年AI项目的落地复盘.md",
    "title": "FDE走进央国企！一个三年AI项目的落地复盘",
    "updated": "2026-12-13",
@@ -29418,16 +29479,6 @@ window.OBSIDIAN_DATA = {
    "desc": "- 来源：平板微信收藏夹逐屏截图采集；公众号账号为 Datawhale，首屏标注「原创」。"
   },
   {
-   "path": "70_知识流水线/A_原始资料.md",
-   "title": "A_原始资料",
-   "updated": "2026-12-13",
-   "updatedTime": "2026-12-13 11:15",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 141679,
-   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
-  },
-  {
    "path": "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE生产级AI Agent五阶段方法论与AI基建协同.md",
    "title": "FDE生产级AI Agent五阶段方法论与AI基建协同",
    "updated": "2026-12-13",
@@ -29436,16 +29487,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "企业AI与智能体商业化",
    "wordCount": 11288,
    "desc": "上级：企业AI与智能体商业化专题"
-  },
-  {
-   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/CloudBase承载版搭建记录.md",
-   "title": "事实驱动录入引擎 · CloudBase 承载版搭建记录",
-   "updated": "2026-12-13",
-   "updatedTime": "2026-12-13 11:15",
-   "topic": "enterprise",
-   "topicName": "企业AI与智能体商业化",
-   "wordCount": 105104,
-   "desc": "登记日期：2026-12-02"
   },
   {
    "path": "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/垂直深耕与交付壁垒：个人小团队FDE与小型软件公司的可行出路.md",
@@ -29506,26 +29547,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "原始资料 / 养料",
    "wordCount": 6849,
    "desc": "- 来源：Anthropic / Claude 官方 Resources，Best practices，Product: Claude Platform。"
-  },
-  {
-   "path": "30_资料库/原始资料/已整理｜2026-12-12｜微信对话｜Tim讨论游戏行业AI结合与老师傅经验Agent化.md",
-   "title": "Tim 讨论游戏行业 AI 结合与老师傅经验 Agent 化",
-   "updated": "2026-12-12",
-   "updatedTime": "2026-12-12 23:31",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 4659,
-   "desc": "- 来源：本机微信本地库提取的 2026-12-12 对话；聊天窗口时间为 14:40:10–20:16:23，共 186 条消息。"
-  },
-  {
-   "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/游戏公司AI组织落地：从流程提效到生产方式重构.md",
-   "title": "游戏公司 AI 组织落地：从流程提效到生产方式重构",
-   "updated": "2026-12-12",
-   "updatedTime": "2026-12-12 23:31",
-   "topic": "enterprise",
-   "topicName": "企业AI与智能体商业化",
-   "wordCount": 13086,
-   "desc": "上级：40专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题"
   }
  ]
 };
