@@ -1,6 +1,6 @@
 window.OBSIDIAN_DATA = {
- "generatedAt": "2026-12-13",
- "generatedTime": "2026-12-13 23:02",
+ "generatedAt": "2026-12-14",
+ "generatedTime": "2026-12-14 00:14",
  "rootTitle": "徐总的知识库",
  "weeklyPages": 515,
  "weeklyChanges": 3075,
@@ -11375,12 +11375,12 @@ window.OBSIDIAN_DATA = {
    "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-12.md",
    "title": "2026-12-12",
    "updated": "2026-12-13",
-   "updatedTime": "2026-12-13 18:23",
+   "updatedTime": "2026-12-13 23:38",
    "topic": "notes",
    "links": [],
    "backlinks": [],
    "desc": "- 类型：外部事务 / 协助整理。与徐总本人无直接关系，按随记归档，不单建专题。",
-   "wordCount": 2929
+   "wordCount": 3364
   },
   {
    "path": "10_个人生活与个人管理/徐总每日随记/当日记录/当日记录说明.md",
@@ -20481,7 +20481,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 178,
-  "fetchedAt": "2026年12月13日 23:02"
+  "fetchedAt": "2026年12月14日 00:14"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -20557,6 +20557,16 @@ window.OBSIDIAN_DATA = {
   }
  ],
  "recentUpdates": [
+  {
+   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-12.md",
+   "title": "2026-12-12",
+   "updated": "2026-12-13",
+   "updatedTime": "2026-12-13 23:38",
+   "topic": "notes",
+   "topicName": "徐总每日随记",
+   "wordCount": 3364,
+   "desc": "- 类型：外部事务 / 协助整理。与徐总本人无直接关系，按随记归档，不单建专题。"
+  },
   {
    "path": "70_知识流水线/每日学习整理/2026-12-13｜AI知识增量整理.md",
    "title": "2026-12-13｜AI知识增量整理",
@@ -21746,16 +21756,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "知识流水线",
    "wordCount": 8161,
    "desc": "本次不是新建，而是用源稿校正与补强蒸馏版。目标专题 40专题知识库/AI/AI产业链与数字基础设施/Token工厂完整产业链洞察：六个加工动作、网络护城河与三层包装 本身就是从源稿"
-  },
-  {
-   "path": "70_知识流水线/增量整理/2026-09-22｜乌兰察布东数西算与算电协同｜增量整理.md",
-   "title": "2026-09-22｜乌兰察布东数西算与算电协同｜增量整理",
-   "updated": "2026-12-13",
-   "updatedTime": "2026-12-13 22:33",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 6491,
-   "desc": "1. 乌兰察布的可复制性来自三个条件同时成立，而不是单一优势：年均气温 4.3℃ 让自然冷却可用近 10 个月，风光资源换来约 0.35 元/度的到户电价（约北上广深工业电价的一半"
   }
  ]
 };
