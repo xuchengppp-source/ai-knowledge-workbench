@@ -1,6 +1,6 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-13",
- "generatedTime": "2026-12-13 16:13",
+ "generatedTime": "2026-12-13 18:13",
  "rootTitle": "徐总的知识库",
  "weeklyPages": 14,
  "weeklyChanges": 681,
@@ -4529,7 +4529,7 @@ window.OBSIDIAN_DATA = {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/CloudBase承载版搭建记录.md",
    "title": "事实驱动录入引擎 · CloudBase 承载版搭建记录",
    "updated": "2026-12-13",
-   "updatedTime": "2026-12-13 16:12",
+   "updatedTime": "2026-12-13 17:32",
    "topic": "enterprise",
    "links": [
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/交接执行清单-20261202",
@@ -4557,7 +4557,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录.md"
    ],
    "desc": "登记日期：2026-12-02",
-   "wordCount": 108403
+   "wordCount": 110385
   },
   {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/云端承载方案与执行形态裁定.md",
@@ -29332,7 +29332,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 178,
-  "fetchedAt": "2026年12月13日 16:13"
+  "fetchedAt": "2026年12月13日 18:13"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -29412,10 +29412,10 @@ window.OBSIDIAN_DATA = {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/CloudBase承载版搭建记录.md",
    "title": "事实驱动录入引擎 · CloudBase 承载版搭建记录",
    "updated": "2026-12-13",
-   "updatedTime": "2026-12-13 16:12",
+   "updatedTime": "2026-12-13 17:32",
    "topic": "enterprise",
    "topicName": "企业AI与智能体商业化",
-   "wordCount": 108403,
+   "wordCount": 110385,
    "desc": "登记日期：2026-12-02"
   },
   {
