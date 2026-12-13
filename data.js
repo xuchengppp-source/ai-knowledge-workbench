@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-13",
- "generatedTime": "2026-12-13 08:11",
+ "generatedTime": "2026-12-13 10:12",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 4,
- "weeklyChanges": 618,
+ "weeklyPages": 11,
+ "weeklyChanges": 679,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-11｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 444
+   "count": 448
   }
  ],
  "nodes": [
@@ -1852,8 +1852,8 @@ window.OBSIDIAN_DATA = {
   {
    "path": "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/AI时代的FDE变体：从Palantir驻场模式到Agent工厂.md",
    "title": "AI时代的FDE变体：从Palantir驻场模式到Agent工厂",
-   "updated": "2026-09-10",
-   "updatedTime": "2026-09-10 00:30",
+   "updated": "2026-12-13",
+   "updatedTime": "2026-12-13 09:27",
    "topic": "enterprise",
    "links": [
     "企业AI与智能体商业化专题",
@@ -1868,13 +1868,15 @@ window.OBSIDIAN_DATA = {
     "行业视频原稿：交付结果而非交付工具，Vibe Coding打开企业付费意愿",
     "60_问题与洞察/徐总问题专题库/03_跨专题综合/2026-08-05_AI智能体的工程化与前端交付的困难度",
     "FDE业务需求访谈SOP",
-    "FDE商业级智能体交付框架"
+    "FDE商业级智能体交付框架",
+    "30_资料库/原始资料/已整理｜2026-12-13｜官网｜Anthropic Claude Frontier Academy：FDE驻留培养计划与人才供给模型"
    ],
    "backlinks": [
     "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/零一万物FDE与企业AI落地模式.md",
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/游戏公司AI组织落地：从流程提效到生产方式重构.md",
     "40_专题知识库/企业AI与智能体商业化/05_行业案例与外部证据/零一万物企业AI落地专题.md",
     "40_专题知识库/AI产业链与数字基础设施/AI时代演进史与数字基础设施总纲.md",
+    "70_知识流水线/A_原始资料.md",
     "70_知识流水线/每日学习整理/2026-08-05｜AI知识增量整理.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-22.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-24.md",
@@ -1883,7 +1885,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-11-26｜抖音分享｜中国特色FDE：客户分层与定核双基判断框架（JKame）.md"
    ],
    "desc": "上级：企业AI与智能体商业化专题",
-   "wordCount": 5436
+   "wordCount": 6629
   },
   {
    "path": "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/AI进入组织的三个前置条件：虎嗅FM节67天实录的规则生成、口径统一与授权边界.md",
@@ -2419,8 +2421,8 @@ window.OBSIDIAN_DATA = {
   {
    "path": "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE生产级AI Agent五阶段方法论与AI基建协同.md",
    "title": "FDE生产级AI Agent五阶段方法论与AI基建协同",
-   "updated": "2026-11-18",
-   "updatedTime": "2026-11-18 01:08",
+   "updated": "2026-12-13",
+   "updatedTime": "2026-12-13 09:53",
    "topic": "enterprise",
    "links": [
     "企业AI与智能体商业化专题",
@@ -2434,6 +2436,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/企业AI与智能体商业化/02_企业AI架构与知识资产/企业智能体架构层次：框架、服务器、模型平台与业务系统",
     "40_专题知识库/AI产业链与数字基础设施/甘肃庆阳AI算力产业崛起与Token工厂",
     "00_入口与导航/企业AI与生产级Agent总框架关系图",
+    "30_资料库/原始资料/已整理｜2026-12-13｜官网｜Anthropic官方FDE交付手册：五阶段十三步从Agent原型到生产运营",
+    "30_资料库/原始资料/已整理｜2026-12-13｜微信公众号｜重磅！Anthropic公开企业Agent落地手册",
     "FDE业务需求访谈SOP",
     "AI时代的FDE变体：从Palantir驻场模式到Agent工厂"
    ],
@@ -2465,7 +2469,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-11-30｜用户提供｜己未ADP复盘：从定制工作流到可复制企业AI资产——三层可复制性与FDE商业模式.md"
    ],
    "desc": "上级：企业AI与智能体商业化专题",
-   "wordCount": 7975
+   "wordCount": 11160
   },
   {
    "path": "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE立项与验收的硬门槛：从要不要上到留下什么.md",
@@ -2679,8 +2683,8 @@ window.OBSIDIAN_DATA = {
   {
    "path": "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/垂直深耕与交付壁垒：个人小团队FDE与小型软件公司的可行出路.md",
    "title": "垂直深耕与交付壁垒：个人/小团队FDE与小型软件公司的可行出路",
-   "updated": "2026-11-24",
-   "updatedTime": "2026-11-24 00:30",
+   "updated": "2026-12-13",
+   "updatedTime": "2026-12-13 09:53",
    "topic": "enterprise",
    "links": [
     "40_专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题",
@@ -2693,7 +2697,8 @@ window.OBSIDIAN_DATA = {
     "工信部414号文：人工智能应用服务商培育与FDE中间层机会",
     "AI交付行业观察：走访7个团队后的困境机会与危机",
     "AI 原生企业管理系统：隐性知识飞轮（AI 从工具到老师傅的进化）",
-    "FDE四项核心工程能力：从做出智能体到做出生产级系统"
+    "FDE四项核心工程能力：从做出智能体到做出生产级系统",
+    "30_资料库/原始资料/已整理｜2026-12-13｜微信公众号｜FDE走进央国企！一个三年AI项目的落地复盘"
    ],
    "backlinks": [
     "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE中国市场现状：报价区间、信任门槛与三种交付陷阱.md",
@@ -2702,13 +2707,14 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/企业AI与智能体商业化/02_企业AI架构与知识资产/企业Agent可信执行控制面：三级授权操作留痕与业务语义层.md",
     "40_专题知识库/企业AI与智能体商业化/战略判断：从AI研究者到用AI的经营者——交易优先、路径B优先与商业闭环.md",
     "70_知识流水线/01_选题缺口台账.md",
+    "70_知识流水线/A_原始资料.md",
     "30_资料库/原始资料/已整理｜2026-12-03｜对话整理稿｜从AI研究者到用AI的经营者：交易优先路径B优先与商业闭环.md",
     "30_资料库/原始资料/未整理｜2026-11-26｜Founden｜AI-1126-21｜一人公司AI运营与成本.md",
     "30_资料库/原始资料/未整理｜2026-11-28｜抖音分享｜4天完成一家企业AI部署客户成了合伙人：制造业AI工作台报价画图排产实战（菲戈传输）.md",
     "30_资料库/原始资料/未整理｜2026-11-28｜抖音分享｜教会AI然后裁掉我：FDE访谈曲率出逃谈企业AI落地与内部机制（锐驰说RICHTALK）.md"
    ],
    "desc": "上级：40专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题",
-   "wordCount": 7222
+   "wordCount": 7509
   },
   {
    "path": "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/外贸公司扫楼陌拜案例：卖家讲概念vs买家有认知——FDE销售沟通的反面教材.md",
@@ -4523,7 +4529,7 @@ window.OBSIDIAN_DATA = {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/CloudBase承载版搭建记录.md",
    "title": "事实驱动录入引擎 · CloudBase 承载版搭建记录",
    "updated": "2026-12-13",
-   "updatedTime": "2026-12-13 01:46",
+   "updatedTime": "2026-12-13 10:08",
    "topic": "enterprise",
    "links": [
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/交接执行清单-20261202",
@@ -4551,7 +4557,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录.md"
    ],
    "desc": "登记日期：2026-12-02",
-   "wordCount": 95766
+   "wordCount": 103519
   },
   {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/云端承载方案与执行形态裁定.md",
@@ -8802,8 +8808,8 @@ window.OBSIDIAN_DATA = {
   {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
-   "updated": "2026-12-12",
-   "updatedTime": "2026-12-12 23:31",
+   "updated": "2026-12-13",
+   "updatedTime": "2026-12-13 09:53",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -8936,6 +8942,13 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/部分回流｜2026-11-17｜用户提供｜自建Agent与Python对比腾讯ADP、零一万智万策与FDE两层复用（ChatGPT整理稿）\\",
     "30_资料库/原始资料/未整理｜2026-12-01｜用户提供｜己未复盘：业务事实优先与企业AI设计顺序（ChatGPT整理稿）.md",
     "40_专题知识库/AI/01_企业AI与生产级Agent总框架",
+    "30_资料库/原始资料/已整理｜2026-12-13｜官网｜Anthropic官方FDE交付手册：五阶段十三步从Agent原型到生产运营",
+    "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE生产级AI Agent五阶段方法论与AI基建协同",
+    "30_资料库/原始资料/已整理｜2026-12-13｜官网｜Anthropic Claude Frontier Academy：FDE驻留培养计划与人才供给模型",
+    "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/AI时代的FDE变体：从Palantir驻场模式到Agent工厂",
+    "30_资料库/原始资料/已整理｜2026-12-13｜微信公众号｜FDE走进央国企！一个三年AI项目的落地复盘",
+    "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/垂直深耕与交付壁垒：个人小团队FDE与小型软件公司的可行出路",
+    "30_资料库/原始资料/已整理｜2026-12-13｜微信公众号｜重磅！Anthropic公开企业Agent落地手册",
     "30_资料库/原始资料/已整理｜2026-12-11｜微信公众号｜第二大脑系统开源思考：不变的语料上下文与三类知识资产架构（黄有璨）",
     "40_专题知识库/企业AI与智能体商业化/黄有璨AI认知全景：三个AI化、三个杠杆与临界点判断",
     "30_资料库/原始资料/已整理｜2026-12-10｜X｜下一个大风口，是一人内容工作室（雪踏乌云）",
@@ -9193,7 +9206,6 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI Agent工程知识/05_多Agent与运行治理/多Agent协作架构-豆包助手WorkBuddyFridayCodex全链路",
     "40_专题知识库/AI Agent工程知识/08_项目运行记录/DeepSeek Harness 飞书 IM 接入搭建与运行记录",
     "30_资料库/原始资料/已整理｜2026-08-30｜ChatGPT｜DeepSeekHarness专属智能体与多Agent控制层讨论",
-    "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE生产级AI Agent五阶段方法论与AI基建协同",
     "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE 访谈到业务关系模型的编译方法",
     "30_资料库/原始资料/已整理｜2026-08-25｜微信公众号·远川研究所｜办公Agent大战重点不是Agent（上下文才是护城河）",
     "70_知识流水线/Jarvis知识增长工作流总规则-整理草稿.md",
@@ -9604,7 +9616,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜读懂Token经济学：AI产业底层账本.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 140473
+   "wordCount": 141647
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -25518,6 +25530,81 @@ window.OBSIDIAN_DATA = {
    "wordCount": 4659
   },
   {
+   "path": "30_资料库/原始资料/已整理｜2026-12-13｜官网｜Anthropic Claude Frontier Academy：FDE驻留培养计划与人才供给模型.md",
+   "title": "Anthropic Claude Frontier Academy：FDE驻留培养计划与人才供给模型",
+   "updated": "2026-12-13",
+   "updatedTime": "2026-12-13 09:25",
+   "topic": "raw",
+   "links": [
+    "AI时代的FDE变体：从Palantir驻场模式到Agent工厂",
+    "FDE生产级AI Agent五阶段方法论与AI基建协同",
+    "FDE与AI架构师核心资产能力"
+   ],
+   "backlinks": [
+    "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/AI时代的FDE变体：从Palantir驻场模式到Agent工厂.md",
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 来源：Anthropic 官方 News / Announcements，Topics: Education、Funding、Partnerships、Claude for E",
+   "wordCount": 3120
+  },
+  {
+   "path": "30_资料库/原始资料/已整理｜2026-12-13｜官网｜Anthropic官方FDE交付手册：五阶段十三步从Agent原型到生产运营.md",
+   "title": "Anthropic官方FDE交付手册：五阶段十三步从Agent原型到生产运营",
+   "updated": "2026-12-13",
+   "updatedTime": "2026-12-13 09:25",
+   "topic": "raw",
+   "links": [
+    "FDE生产级AI Agent五阶段方法论与AI基建协同",
+    "FDE立项与验收的硬门槛：从要不要上到留下什么",
+    "FDE四项核心工程能力：从做出智能体到做出生产级系统",
+    "企业生产级Agent判断与交付顺序：从业务切片到控制面"
+   ],
+   "backlinks": [
+    "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE生产级AI Agent五阶段方法论与AI基建协同.md",
+    "70_知识流水线/A_原始资料.md",
+    "30_资料库/原始资料/已整理｜2026-12-13｜微信公众号｜重磅！Anthropic公开企业Agent落地手册.md"
+   ],
+   "desc": "- 来源：Anthropic / Claude 官方 Resources，Best practices，Product: Claude Platform。",
+   "wordCount": 6849
+  },
+  {
+   "path": "30_资料库/原始资料/已整理｜2026-12-13｜微信公众号｜FDE走进央国企！一个三年AI项目的落地复盘.md",
+   "title": "FDE走进央国企！一个三年AI项目的落地复盘",
+   "updated": "2026-12-13",
+   "updatedTime": "2026-12-13 09:53",
+   "topic": "raw",
+   "links": [
+    "垂直深耕与交付壁垒：个人/小团队FDE与小型软件公司的可行出路",
+    "央国企AI落地组织体系：四层协作、场景选择与人的获得感",
+    "FDE售前商务与销售推进：信任建立、需求翻译、定价回款与责任保密"
+   ],
+   "backlinks": [
+    "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/垂直深耕与交付壁垒：个人小团队FDE与小型软件公司的可行出路.md",
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 来源：平板微信收藏夹逐屏截图采集；公众号账号为 Datawhale，首屏标注「原创」。",
+   "wordCount": 3244
+  },
+  {
+   "path": "30_资料库/原始资料/已整理｜2026-12-13｜微信公众号｜重磅！Anthropic公开企业Agent落地手册.md",
+   "title": "重磅！Anthropic公开企业Agent落地手册",
+   "updated": "2026-12-13",
+   "updatedTime": "2026-12-13 09:53",
+   "topic": "raw",
+   "links": [
+    "30_资料库/原始资料/已整理｜2026-12-13｜官网｜Anthropic官方FDE交付手册：五阶段十三步从Agent原型到生产运营",
+    "FDE生产级AI Agent五阶段方法论与AI基建协同",
+    "FDE立项与验收的硬门槛：从要不要上到留下什么",
+    "FDE四项核心工程能力：从做出智能体到做出生产级系统"
+   ],
+   "backlinks": [
+    "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE生产级AI Agent五阶段方法论与AI基建协同.md",
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 来源：平板微信收藏夹逐屏截图采集；公众号账号为 Datawhale，首屏标注「原创」。",
+   "wordCount": 2846
+  },
+  {
    "path": "30_资料库/原始资料/未整理｜2026-11-20｜微信公众号虎嗅APP｜一批濒临死亡机器人公司的最后挣扎.md",
    "title": "一批濒临死亡机器人公司的最后挣扎",
    "updated": "2026-11-23",
@@ -27721,7 +27808,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "模型与推理",
-   "matched": 107,
+   "matched": 108,
    "status": "已形成"
   },
   {
@@ -27756,7 +27843,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "业务交付与 FDE",
-   "matched": 231,
+   "matched": 234,
    "status": "已形成"
   },
   {
@@ -27816,7 +27903,7 @@ window.OBSIDIAN_DATA = {
      "path": "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/AI时代的FDE变体：从Palantir驻场模式到Agent工厂.md",
      "title": "AI时代的FDE变体：从Palantir驻场模式到Agent工厂",
      "kind": "note",
-     "wordCount": 4831,
+     "wordCount": 5986,
      "excerpt": "AI时代的FDE变体：从Palantir驻场模式到Agent工厂上级：企业AI与智能体商业化专题关系图：00_入口与导航/企业AI与生产级Agent总框架关系图关联：FDE交付方法论与甘食记案例FDE与AI架构师核心资产",
      "hasBody": true
     },
@@ -28229,7 +28316,7 @@ window.OBSIDIAN_DATA = {
      "path": "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE生产级AI Agent五阶段方法论与AI基建协同.md",
      "title": "FDE生产级AI Agent五阶段方法论与AI基建协同",
      "kind": "note",
-     "wordCount": 7395,
+     "wordCount": 10453,
      "excerpt": "FDE生产级AI Agent五阶段方法论与AI基建协同上级：企业AI与智能体商业化专题关联：FDE交付方法论与甘食记案例、FDE与AI架构师核心资产能力、FDE商业级智能体交付框架、40_专题知识库/AI产业链与数字基础",
      "hasBody": true
     },
@@ -29206,7 +29293,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 178,
-  "fetchedAt": "2026年12月13日 08:11"
+  "fetchedAt": "2026年12月13日 10:12"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -29286,21 +29373,91 @@ window.OBSIDIAN_DATA = {
    "path": "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/CloudBase承载版搭建记录.md",
    "title": "事实驱动录入引擎 · CloudBase 承载版搭建记录",
    "updated": "2026-12-13",
-   "updatedTime": "2026-12-13 01:46",
+   "updatedTime": "2026-12-13 10:08",
    "topic": "enterprise",
    "topicName": "企业AI与智能体商业化",
-   "wordCount": 95766,
+   "wordCount": 103519,
    "desc": "登记日期：2026-12-02"
   },
   {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
-   "updated": "2026-12-12",
-   "updatedTime": "2026-12-12 23:31",
+   "updated": "2026-12-13",
+   "updatedTime": "2026-12-13 09:53",
    "topic": "pipeline",
    "topicName": "知识流水线",
-   "wordCount": 140473,
+   "wordCount": 141647,
    "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE生产级AI Agent五阶段方法论与AI基建协同.md",
+   "title": "FDE生产级AI Agent五阶段方法论与AI基建协同",
+   "updated": "2026-12-13",
+   "updatedTime": "2026-12-13 09:53",
+   "topic": "enterprise",
+   "topicName": "企业AI与智能体商业化",
+   "wordCount": 11160,
+   "desc": "上级：企业AI与智能体商业化专题"
+  },
+  {
+   "path": "30_资料库/原始资料/已整理｜2026-12-13｜微信公众号｜FDE走进央国企！一个三年AI项目的落地复盘.md",
+   "title": "FDE走进央国企！一个三年AI项目的落地复盘",
+   "updated": "2026-12-13",
+   "updatedTime": "2026-12-13 09:53",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 3244,
+   "desc": "- 来源：平板微信收藏夹逐屏截图采集；公众号账号为 Datawhale，首屏标注「原创」。"
+  },
+  {
+   "path": "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/垂直深耕与交付壁垒：个人小团队FDE与小型软件公司的可行出路.md",
+   "title": "垂直深耕与交付壁垒：个人/小团队FDE与小型软件公司的可行出路",
+   "updated": "2026-12-13",
+   "updatedTime": "2026-12-13 09:53",
+   "topic": "enterprise",
+   "topicName": "企业AI与智能体商业化",
+   "wordCount": 7509,
+   "desc": "上级：40专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题"
+  },
+  {
+   "path": "30_资料库/原始资料/已整理｜2026-12-13｜微信公众号｜重磅！Anthropic公开企业Agent落地手册.md",
+   "title": "重磅！Anthropic公开企业Agent落地手册",
+   "updated": "2026-12-13",
+   "updatedTime": "2026-12-13 09:53",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 2846,
+   "desc": "- 来源：平板微信收藏夹逐屏截图采集；公众号账号为 Datawhale，首屏标注「原创」。"
+  },
+  {
+   "path": "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/AI时代的FDE变体：从Palantir驻场模式到Agent工厂.md",
+   "title": "AI时代的FDE变体：从Palantir驻场模式到Agent工厂",
+   "updated": "2026-12-13",
+   "updatedTime": "2026-12-13 09:27",
+   "topic": "enterprise",
+   "topicName": "企业AI与智能体商业化",
+   "wordCount": 6629,
+   "desc": "上级：企业AI与智能体商业化专题"
+  },
+  {
+   "path": "30_资料库/原始资料/已整理｜2026-12-13｜官网｜Anthropic Claude Frontier Academy：FDE驻留培养计划与人才供给模型.md",
+   "title": "Anthropic Claude Frontier Academy：FDE驻留培养计划与人才供给模型",
+   "updated": "2026-12-13",
+   "updatedTime": "2026-12-13 09:25",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 3120,
+   "desc": "- 来源：Anthropic 官方 News / Announcements，Topics: Education、Funding、Partnerships、Claude for E"
+  },
+  {
+   "path": "30_资料库/原始资料/已整理｜2026-12-13｜官网｜Anthropic官方FDE交付手册：五阶段十三步从Agent原型到生产运营.md",
+   "title": "Anthropic官方FDE交付手册：五阶段十三步从Agent原型到生产运营",
+   "updated": "2026-12-13",
+   "updatedTime": "2026-12-13 09:25",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 6849,
+   "desc": "- 来源：Anthropic / Claude 官方 Resources，Best practices，Product: Claude Platform。"
   },
   {
    "path": "30_资料库/原始资料/已整理｜2026-12-12｜微信对话｜Tim讨论游戏行业AI结合与老师傅经验Agent化.md",
