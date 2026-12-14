@@ -1,8 +1,8 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-14",
- "generatedTime": "2026-12-14 16:15",
+ "generatedTime": "2026-12-14 20:15",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 519,
+ "weeklyPages": 520,
  "weeklyChanges": 3093,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-13｜AI知识增量整理.md",
@@ -96,7 +96,7 @@ window.OBSIDIAN_DATA = {
    "key": "notes",
    "icon": "📝",
    "v3group": "personal",
-   "count": 63
+   "count": 64
   },
   {
    "name": "豆包工作区",
@@ -11392,6 +11392,17 @@ window.OBSIDIAN_DATA = {
    "wordCount": 3364
   },
   {
+   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-14.md",
+   "title": "2026-12-14",
+   "updated": "2026-12-14",
+   "updatedTime": "2026-12-14 18:54",
+   "topic": "notes",
+   "links": [],
+   "backlinks": [],
+   "desc": "- 类型：生活事件 / 消费财务风险观察 / 人际关系（陪朋友）",
+   "wordCount": 1737
+  },
+  {
    "path": "10_个人生活与个人管理/徐总每日随记/当日记录/当日记录说明.md",
    "title": "当日记录说明",
    "updated": "2026-09-09",
@@ -20560,7 +20571,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 178,
-  "fetchedAt": "2026年12月14日 16:15"
+  "fetchedAt": "2026年12月14日 20:15"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -20636,6 +20647,16 @@ window.OBSIDIAN_DATA = {
   }
  ],
  "recentUpdates": [
+  {
+   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-14.md",
+   "title": "2026-12-14",
+   "updated": "2026-12-14",
+   "updatedTime": "2026-12-14 18:54",
+   "topic": "notes",
+   "topicName": "徐总每日随记",
+   "wordCount": 1737,
+   "desc": "- 类型：生活事件 / 消费财务风险观察 / 人际关系（陪朋友）"
+  },
   {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
@@ -21825,16 +21846,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "知识流水线",
    "wordCount": 3651,
    "desc": "---|--------|---------|---------|"
-  },
-  {
-   "path": "70_知识流水线/每日学习整理/2026-09-12｜AI知识增量整理.md",
-   "title": "2026-09-12｜AI 知识增量整理",
-   "updated": "2026-12-13",
-   "updatedTime": "2026-12-13 22:33",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 3509,
-   "desc": "- 扫描窗口：2026-09-11 23:00 → 2026-09-12 23:00"
   }
  ]
 };
