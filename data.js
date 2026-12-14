@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-14",
- "generatedTime": "2026-12-14 20:15",
+ "generatedTime": "2026-12-14 22:15",
  "rootTitle": "徐总的知识库",
  "weeklyPages": 520,
- "weeklyChanges": 3093,
+ "weeklyChanges": 3094,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-13｜AI知识增量整理.md",
  "topics": [
@@ -11395,12 +11395,14 @@ window.OBSIDIAN_DATA = {
    "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-14.md",
    "title": "2026-12-14",
    "updated": "2026-12-14",
-   "updatedTime": "2026-12-14 18:54",
+   "updatedTime": "2026-12-14 21:33",
    "topic": "notes",
-   "links": [],
+   "links": [
+    "40_专题知识库/房地产与城市财政/案例复盘：成都招商玺业主沟通会——降价担忧、交付品质谈判与合同约束边界"
+   ],
    "backlinks": [],
    "desc": "- 类型：生活事件 / 消费财务风险观察 / 人际关系（陪朋友）",
-   "wordCount": 1737
+   "wordCount": 6018
   },
   {
    "path": "10_个人生活与个人管理/徐总每日随记/当日记录/当日记录说明.md",
@@ -19374,7 +19376,7 @@ window.OBSIDIAN_DATA = {
      "path": "知识库索引.md",
      "title": "知识库索引",
      "kind": "note",
-     "wordCount": 123436,
+     "wordCount": 123537,
      "excerpt": "2026-12-03｜己未客户资产星图：空间基线与增强候选40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录: approved spatial baseline/sn",
      "hasBody": true
     },
@@ -20571,7 +20573,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 178,
-  "fetchedAt": "2026年12月14日 20:15"
+  "fetchedAt": "2026年12月14日 22:15"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -20651,10 +20653,10 @@ window.OBSIDIAN_DATA = {
    "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-14.md",
    "title": "2026-12-14",
    "updated": "2026-12-14",
-   "updatedTime": "2026-12-14 18:54",
+   "updatedTime": "2026-12-14 21:33",
    "topic": "notes",
    "topicName": "徐总每日随记",
-   "wordCount": 1737,
+   "wordCount": 6018,
    "desc": "- 类型：生活事件 / 消费财务风险观察 / 人际关系（陪朋友）"
   },
   {
