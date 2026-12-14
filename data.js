@@ -1,6 +1,6 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-15",
- "generatedTime": "2026-12-15 00:16",
+ "generatedTime": "2026-12-15 02:16",
  "rootTitle": "徐总的知识库",
  "weeklyPages": 7,
  "weeklyChanges": 619,
@@ -20538,7 +20538,7 @@ window.OBSIDIAN_DATA = {
  ],
  "tasks": {
   "summary": {
-   "in_progress": 27,
+   "in_progress": 26,
    "todo": 35,
    "in_review": 24,
    "blocked": 1
@@ -20557,13 +20557,6 @@ window.OBSIDIAN_DATA = {
     "status": "in_progress",
     "priority": "urgent",
     "assignee": "伊森"
-   },
-   {
-    "id": "KP-214",
-    "title": "己未星萃 0.2：真实数据与交付展示验收",
-    "status": "in_progress",
-    "priority": "high",
-    "assignee": "贾维斯"
    },
    {
     "id": "KP-211",
@@ -20585,10 +20578,17 @@ window.OBSIDIAN_DATA = {
     "status": "in_review",
     "priority": "high",
     "assignee": "Codex"
+   },
+   {
+    "id": "KP-206",
+    "title": "先确认当前测试会话已是 1.20.0 / fact-mcp，再补一条完整口述→表→资产→星图样例",
+    "status": "todo",
+    "priority": "high",
+    "assignee": "豆包助手"
    }
   ],
   "total": 180,
-  "fetchedAt": "2026年12月15日 00:16"
+  "fetchedAt": "2026年12月15日 02:16"
  },
  "knowledgeCardCenter": {
   "cards": [
