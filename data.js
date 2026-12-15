@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-15",
- "generatedTime": "2026-12-15 14:17",
+ "generatedTime": "2026-12-15 16:17",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 12,
- "weeklyChanges": 674,
+ "weeklyPages": 15,
+ "weeklyChanges": 684,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-14｜AI知识增量整理.md",
  "topics": [
@@ -117,7 +117,7 @@ window.OBSIDIAN_DATA = {
    "key": "aitools",
    "icon": "📖",
    "v3group": "asset",
-   "count": 6
+   "count": 7
   },
   {
    "name": "我的洞察",
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 432
+   "count": 433
   }
  ],
  "nodes": [
@@ -344,7 +344,7 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-15",
-   "updatedTime": "2026-12-15 11:52",
+   "updatedTime": "2026-12-15 15:25",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -484,6 +484,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/电商与跨境电商与AI/电商与跨境电商与AI专题",
     "40_专题知识库/AI/企业AI与智能体商业化/2026年AI商业化生态认知框架：从六种形态到三条路径的商业判断",
     "60_问题与洞察/我的洞察/会话洞察/2026-12-14-跨境独立站一人AI作战室：四系统编排与人机边界",
+    "30_资料库/原始资料/未整理｜2026-12-15｜网页文章｜电子烟独立站案例：01年女生投流与支付收单跑通单日300单\\",
+    "30_资料库/原始资料/未整理｜2026-12-15｜网页文章｜电子烟独立站案例：01年女生投流与支付收单跑通单日300单",
     "30_资料库/原始资料/部分回流｜2026-11-15｜用户提供｜企业级Agent与通用Agent分界线：身份授权执行审计恢复控制链与WorkBuddy×ADP权限对照（ChatGPT总结）\\",
     "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/企业AI平台架构：业务工作台、统一控制面与运行服务\\",
     "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/生产级AI Agent成熟度评估框架：八维五阶评估模型与行业适配\\",
@@ -1160,7 +1162,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜读懂Token经济学：AI产业底层账本.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 144526
+   "wordCount": 145035
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -4847,7 +4849,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未文化 AI Agent 项目实施流程：客户录入MCP与WorkBuddy专家团"
    ],
    "backlinks": [
-    "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-12.md"
+    "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-12.md",
+    "30_资料库/原始资料/未整理｜2026-12-15｜网页文章｜电子烟独立站案例：01年女生投流与支付收单跑通单日300单.md"
    ],
    "desc": "如果要找“文化咨询公司视频账号分析”“己未文化 YouTube 账号”“持蓉易見频道”“玄学出海”“东方智慧出海”“己未易学堂出海内容”，都指向本页。",
    "wordCount": 7694
@@ -11692,21 +11695,33 @@ window.OBSIDIAN_DATA = {
    "wordCount": 1466
   },
   {
+   "path": "50_资产库/AI工具与自动化资产/2026-12-15-飞书多维表格模板案例库入口.md",
+   "title": "飞书多维表格模板案例库入口",
+   "updated": "2026-12-15",
+   "updatedTime": "2026-12-15 15:29",
+   "topic": "aitools",
+   "links": [],
+   "backlinks": [],
+   "desc": "- 入口：https://www.feishu.cn/practicetemplate",
+   "wordCount": 450
+  },
+  {
    "path": "50_资产库/AI工具与自动化资产/README.md",
    "title": "50_资产库/AI工具与自动化资产",
-   "updated": "2026-11-28",
-   "updatedTime": "2026-11-28 13:19",
+   "updated": "2026-12-15",
+   "updatedTime": "2026-12-15 15:30",
    "topic": "aitools",
    "links": [
     "2026-11-28-Obsidian官方Agent连接器技能包",
     "2026-08-08-飞书妙记工作流整合",
     "2026-10-30-重要问题客观答案四段式提示词",
     "2026-10-31-AI判断阅读守则：把回答当证据不当结论",
-    "2026-11-03-腾讯位置服务（LBS）接入与Key配置"
+    "2026-11-03-腾讯位置服务（LBS）接入与Key配置",
+    "2026-12-15-飞书多维表格模板案例库入口"
    ],
    "backlinks": [],
    "desc": "- 2026-11-28-Obsidian官方Agent连接器技能包 — Obsidian 官方 7 项 Agent Skills；Mac Codex 已安装并启用 v1.2.0，",
-   "wordCount": 692
+   "wordCount": 795
   },
   {
    "path": "60_问题与洞察/我的洞察/AGI认知研究线：从定义分歧到技术范式局限.md",
@@ -19011,6 +19026,22 @@ window.OBSIDIAN_DATA = {
    "wordCount": 2226
   },
   {
+   "path": "30_资料库/原始资料/未整理｜2026-12-15｜网页文章｜电子烟独立站案例：01年女生投流与支付收单跑通单日300单.md",
+   "title": "电子烟独立站案例：01年女生投流与支付收单跑通单日300单",
+   "updated": "2026-12-15",
+   "updatedTime": "2026-12-15 15:25",
+   "topic": "raw",
+   "links": [
+    "70_知识流水线/玄学与东方智慧出海-内容策略与独立站电商体系-调研-20260811",
+    "40_专题知识库/AI/电商与跨境电商与AI/电商与跨境电商与AI专题"
+   ],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 来源：X（Twitter）账号 Jason091 发布的独立站案例分享文章；录入方式为对话直录（通道 B，不发 WorkBuddy 牌号）。",
+   "wordCount": 7148
+  },
+  {
    "path": "30_资料库/原始资料/部分回流｜2026-11-15｜用户提供｜企业级Agent与通用Agent分界线：身份授权执行审计恢复控制链与WorkBuddy×ADP权限对照（ChatGPT总结）.md",
    "title": "企业级 Agent 与个人通用 Agent 分界线：身份—授权—执行—审计—恢复控制链与 WorkBuddy×ADP 权限对照（ChatGPT 总结）",
    "updated": "2026-12-13",
@@ -20641,7 +20672,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 180,
-  "fetchedAt": "2026年12月15日 14:17"
+  "fetchedAt": "2026年12月15日 16:17"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -20718,6 +20749,46 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "50_资产库/AI工具与自动化资产/README.md",
+   "title": "50_资产库/AI工具与自动化资产",
+   "updated": "2026-12-15",
+   "updatedTime": "2026-12-15 15:30",
+   "topic": "aitools",
+   "topicName": "AI 工具操作手册",
+   "wordCount": 795,
+   "desc": "- 2026-11-28-Obsidian官方Agent连接器技能包 — Obsidian 官方 7 项 Agent Skills；Mac Codex 已安装并启用 v1.2.0，"
+  },
+  {
+   "path": "50_资产库/AI工具与自动化资产/2026-12-15-飞书多维表格模板案例库入口.md",
+   "title": "飞书多维表格模板案例库入口",
+   "updated": "2026-12-15",
+   "updatedTime": "2026-12-15 15:29",
+   "topic": "aitools",
+   "topicName": "AI 工具操作手册",
+   "wordCount": 450,
+   "desc": "- 入口：https://www.feishu.cn/practicetemplate"
+  },
+  {
+   "path": "70_知识流水线/A_原始资料.md",
+   "title": "A_原始资料",
+   "updated": "2026-12-15",
+   "updatedTime": "2026-12-15 15:25",
+   "topic": "pipeline",
+   "topicName": "知识流水线",
+   "wordCount": 145035,
+   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-15｜网页文章｜电子烟独立站案例：01年女生投流与支付收单跑通单日300单.md",
+   "title": "电子烟独立站案例：01年女生投流与支付收单跑通单日300单",
+   "updated": "2026-12-15",
+   "updatedTime": "2026-12-15 15:25",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 7148,
+   "desc": "- 来源：X（Twitter）账号 Jason091 发布的独立站案例分享文章；录入方式为对话直录（通道 B，不发 WorkBuddy 牌号）。"
+  },
+  {
    "path": "60_问题与洞察/我的洞察/会话洞察/2026-12-13-个人AI轻资产：一人代理商技能文件夹与反订阅买断微软件.md",
    "title": "个人AI轻资产：一人代理商技能文件夹与反订阅买断微软件",
    "updated": "2026-12-15",
@@ -20726,16 +20797,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "我的洞察",
    "wordCount": 2223,
    "desc": "上级：60问题与洞察/我的洞察/README。"
-  },
-  {
-   "path": "70_知识流水线/A_原始资料.md",
-   "title": "A_原始资料",
-   "updated": "2026-12-15",
-   "updatedTime": "2026-12-15 11:52",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 144526,
-   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
   },
   {
    "path": "60_问题与洞察/我的洞察/会话洞察/2026-12-14-跨境独立站一人AI作战室：四系统编排与人机边界.md",
