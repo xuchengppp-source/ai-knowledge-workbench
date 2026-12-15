@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-16",
- "generatedTime": "2026-12-16 00:18",
+ "generatedTime": "2026-12-16 02:18",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 11,
- "weeklyChanges": 682,
+ "weeklyPages": 13,
+ "weeklyChanges": 694,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-15｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 434
+   "count": 436
   }
  ],
  "nodes": [
@@ -343,8 +343,8 @@ window.OBSIDIAN_DATA = {
   {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
-   "updated": "2026-12-15",
-   "updatedTime": "2026-12-15 16:51",
+   "updated": "2026-12-16",
+   "updatedTime": "2026-12-16 01:30",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -489,6 +489,11 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/已整理｜2026-12-15｜微信公众号｜十余家金租踩同一雷：算力租赁金融化范式、残值风险与资金端博弈.md\\",
     "40_专题知识库/AI/AI产业链与数字基础设施/算力成为新一代房产——Token贷算力贷与算力金融化的中美双线观察",
     "40_专题知识库/金融体系与资本市场/02_银行体系与货币政策/产业金融与融资租赁：蜀道集团案例集",
+    "30_资料库/原始资料/已整理｜2026-12-16｜网页文章｜阿里云百炼跨层定位：MaaS、Agent开发治理与托管运行对照WMA\\",
+    "40_专题知识库/AI/AI Agent工程知识/03_生产级工程与架构/企业生产级AI体系框架：从基础设施到智能体与业务应用",
+    "40_专题知识库/AI/企业AI与智能体商业化/03_WorkBuddy与Agent平台/WorkBuddy调用百炼Agent与Workflow的组合打法",
+    "30_资料库/原始资料/已整理｜2026-12-16｜网页文章｜成都智算中心双点位分工与云厂商分层服务：阿里云基地、天府云产业园与WMA层级判断\\",
+    "40_专题知识库/AI/AI产业链与数字基础设施/AI基础设施发展路径：从服务器到智算中心再到AI算力网络",
     "30_资料库/原始资料/部分回流｜2026-11-15｜用户提供｜企业级Agent与通用Agent分界线：身份授权执行审计恢复控制链与WorkBuddy×ADP权限对照（ChatGPT总结）\\",
     "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/企业AI平台架构：业务工作台、统一控制面与运行服务\\",
     "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/生产级AI Agent成熟度评估框架：八维五阶评估模型与行业适配\\",
@@ -648,7 +653,6 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/已整理｜2026-10-05｜用户确认｜统一骨架与跨行业AI工程判断洞察",
     "60_问题与洞察/我的洞察/会话洞察/2026-10-05-统一骨架如何形成跨行业AI架构识别与生产判断力",
     "30_资料库/原始资料/已整理｜2026-10-05｜ChatGPT与用户确认｜企业AI体系框架相关片段与服务层级骨架",
-    "40_专题知识库/AI/AI Agent工程知识/03_生产级工程与架构/企业生产级AI体系框架：从基础设施到智能体与业务应用",
     "30_资料库/原始资料/已整理｜2026-10-05｜对话整理｜企业级MaaS架构与落地路径：从六个案例看AI控制面的具象化",
     "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/企业级MaaS架构与落地路径：从六个案例看AI控制面的具象化",
     "平台型AI与定制Agent选型判断：数字员工还是AI生产线",
@@ -1165,7 +1169,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜读懂Token经济学：AI产业底层账本.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 145566
+   "wordCount": 146687
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -16921,6 +16925,42 @@ window.OBSIDIAN_DATA = {
    "wordCount": 7113
   },
   {
+   "path": "30_资料库/原始资料/已整理｜2026-12-16｜网页文章｜成都智算中心双点位分工与云厂商分层服务：阿里云基地、天府云产业园与WMA层级判断.md",
+   "title": "成都智算中心双点位分工与云厂商 IaaS/PaaS/MaaS 服务分层——阿里云基地、天府云产业园与 WMA 层级判断",
+   "updated": "2026-12-16",
+   "updatedTime": "2026-12-16 01:28",
+   "topic": "raw",
+   "links": [
+    "30_资料库/原始资料/已整理｜2026-12-16｜网页文章｜阿里云百炼跨层定位：MaaS、Agent开发治理与托管运行对照WMA",
+    "40_专题知识库/AI/AI Agent工程知识/03_生产级工程与架构/企业生产级AI体系框架：从基础设施到智能体与业务应用",
+    "40_专题知识库/AI/AI产业链与数字基础设施/AI基础设施发展路径：从服务器到智算中心再到AI算力网络"
+   ],
+   "backlinks": [
+    "30_资料库/原始资料/已整理｜2026-12-16｜网页文章｜阿里云百炼跨层定位：MaaS、Agent开发治理与托管运行对照WMA.md"
+   ],
+   "desc": "- 来源：ima 对话分享页（https://ima.qq.com/share//ai-chat/YWgFojmC5，分享 ID YWgFojmC5）；通道 B 对话直录，不发 W",
+   "wordCount": 8552
+  },
+  {
+   "path": "30_资料库/原始资料/已整理｜2026-12-16｜网页文章｜阿里云百炼跨层定位：MaaS、Agent开发治理与托管运行对照WMA.md",
+   "title": "阿里云百炼跨层定位：MaaS、Agent开发治理与托管运行对照 WMA",
+   "updated": "2026-12-16",
+   "updatedTime": "2026-12-16 01:29",
+   "topic": "raw",
+   "links": [
+    "40_专题知识库/AI/AI Agent工程知识/03_生产级工程与架构/企业生产级AI体系框架：从基础设施到智能体与业务应用",
+    "40_专题知识库/AI/企业AI与智能体商业化/03_WorkBuddy与Agent平台/WorkBuddy调用百炼Agent与Workflow的组合打法",
+    "40_专题知识库/AI/企业AI与智能体商业化/08_智能体Harness搭建/阿里云百炼与FDE智能体项目沉淀索引",
+    "40_专题知识库/AI/AI产业链与数字基础设施/AI基础设施发展路径：从服务器到智算中心再到AI算力网络",
+    "30_资料库/原始资料/已整理｜2026-12-16｜网页文章｜成都智算中心双点位分工与云厂商分层服务：阿里云基地、天府云产业园与WMA层级判断"
+   ],
+   "backlinks": [
+    "30_资料库/原始资料/已整理｜2026-12-16｜网页文章｜成都智算中心双点位分工与云厂商分层服务：阿里云基地、天府云产业园与WMA层级判断.md"
+   ],
+   "desc": "- 来源：ima 对话分享页（https://ima.qq.com/share//ai-chat/YWg9GXn38，分享 ID YWg9GXn38）；通道 B 对话直录，不发 W",
+   "wordCount": 5192
+  },
+  {
    "path": "30_资料库/原始资料/未整理｜2026-11-20｜微信公众号虎嗅APP｜一批濒临死亡机器人公司的最后挣扎.md",
    "title": "一批濒临死亡机器人公司的最后挣扎",
    "updated": "2026-11-23",
@@ -19217,7 +19257,7 @@ window.OBSIDIAN_DATA = {
  "architectureLayers": [
   {
    "name": "能源与算力",
-   "matched": 40,
+   "matched": 41,
    "status": "已形成"
   },
   {
@@ -19247,7 +19287,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "安全、权限与治理",
-   "matched": 37,
+   "matched": 38,
    "status": "已形成"
   },
   {
@@ -19542,7 +19582,7 @@ window.OBSIDIAN_DATA = {
      "path": "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/任务闭环与业务闭环分离：数字岗位Agent与经营Agent的两条路线.md",
      "title": "任务闭环与业务闭环分离：数字岗位Agent与经营Agent的两条路线",
      "kind": "note",
-     "wordCount": 2398,
+     "wordCount": 3064,
      "excerpt": "任务闭环与业务闭环分离：数字岗位 Agent 与经营 Agent 的两条路线上级：40_专题知识库/AI/企业AI与智能体商业化/企业AI与智能体商业化专题在总框架中的位置：本页展开 40_专题知识库/AI/01_企业A",
      "hasBody": true
     },
@@ -19730,7 +19770,7 @@ window.OBSIDIAN_DATA = {
      "path": "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE生产级AI Agent五阶段方法论与AI基建协同.md",
      "title": "FDE生产级AI Agent五阶段方法论与AI基建协同",
      "kind": "note",
-     "wordCount": 10610,
+     "wordCount": 12297,
      "excerpt": "FDE生产级AI Agent五阶段方法论与AI基建协同上级：企业AI与智能体商业化专题关联：FDE交付方法论与甘食记案例、FDE与AI架构师核心资产能力、FDE商业级智能体交付框架、40_专题知识库/AI/AI产业链与数",
      "hasBody": true
     },
@@ -19949,7 +19989,7 @@ window.OBSIDIAN_DATA = {
      "path": "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/任务闭环与业务闭环分离：数字岗位Agent与经营Agent的两条路线.md",
      "title": "任务闭环与业务闭环分离：数字岗位Agent与经营Agent的两条路线",
      "kind": "note",
-     "wordCount": 2398,
+     "wordCount": 3064,
      "excerpt": "任务闭环与业务闭环分离：数字岗位 Agent 与经营 Agent 的两条路线上级：40_专题知识库/AI/企业AI与智能体商业化/企业AI与智能体商业化专题在总框架中的位置：本页展开 40_专题知识库/AI/01_企业A",
      "hasBody": true
     },
@@ -20083,7 +20123,7 @@ window.OBSIDIAN_DATA = {
      "path": "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/任务闭环与业务闭环分离：数字岗位Agent与经营Agent的两条路线.md",
      "title": "任务闭环与业务闭环分离：数字岗位Agent与经营Agent的两条路线",
      "kind": "note",
-     "wordCount": 2398,
+     "wordCount": 3064,
      "excerpt": "任务闭环与业务闭环分离：数字岗位 Agent 与经营 Agent 的两条路线上级：40_专题知识库/AI/企业AI与智能体商业化/企业AI与智能体商业化专题在总框架中的位置：本页展开 40_专题知识库/AI/01_企业A",
      "hasBody": true
     },
@@ -20262,7 +20302,7 @@ window.OBSIDIAN_DATA = {
      "path": "40_专题知识库/AI/AI产业链与数字基础设施/AI基础设施发展路径：从服务器到智算中心再到AI算力网络.md",
      "title": "AI基础设施发展路径：从服务器到智算中心再到AI算力网络",
      "kind": "note",
-     "wordCount": 11237,
+     "wordCount": 13091,
      "excerpt": "AI基础设施发展路径：从服务器到智算中心再到AI算力网络上级：40_专题知识库/AI/AI产业链与数字基础设施/AI产业链与数字基础设施专题、40_专题知识库/AI/AI产业链与数字基础设施/AI时代演进史与数字基础设施",
      "hasBody": true
     },
@@ -20359,7 +20399,7 @@ window.OBSIDIAN_DATA = {
      "path": "40_专题知识库/AI/AI产业链与数字基础设施/AI基础设施发展路径：从服务器到智算中心再到AI算力网络.md",
      "title": "AI基础设施发展路径：从服务器到智算中心再到AI算力网络",
      "kind": "note",
-     "wordCount": 11237,
+     "wordCount": 13091,
      "excerpt": "AI基础设施发展路径：从服务器到智算中心再到AI算力网络上级：40_专题知识库/AI/AI产业链与数字基础设施/AI产业链与数字基础设施专题、40_专题知识库/AI/AI产业链与数字基础设施/AI时代演进史与数字基础设施",
      "hasBody": true
     },
@@ -20456,7 +20496,7 @@ window.OBSIDIAN_DATA = {
      "path": "40_专题知识库/AI/AI产业链与数字基础设施/AI基础设施发展路径：从服务器到智算中心再到AI算力网络.md",
      "title": "AI基础设施发展路径：从服务器到智算中心再到AI算力网络",
      "kind": "note",
-     "wordCount": 11237,
+     "wordCount": 13091,
      "excerpt": "AI基础设施发展路径：从服务器到智算中心再到AI算力网络上级：40_专题知识库/AI/AI产业链与数字基础设施/AI产业链与数字基础设施专题、40_专题知识库/AI/AI产业链与数字基础设施/AI时代演进史与数字基础设施",
      "hasBody": true
     },
@@ -20551,7 +20591,7 @@ window.OBSIDIAN_DATA = {
      "path": "40_专题知识库/AI/AI产业链与数字基础设施/AI基础设施发展路径：从服务器到智算中心再到AI算力网络.md",
      "title": "AI基础设施发展路径：从服务器到智算中心再到AI算力网络",
      "kind": "note",
-     "wordCount": 11237,
+     "wordCount": 13091,
      "excerpt": "AI基础设施发展路径：从服务器到智算中心再到AI算力网络上级：40_专题知识库/AI/AI产业链与数字基础设施/AI产业链与数字基础设施专题、40_专题知识库/AI/AI产业链与数字基础设施/AI时代演进史与数字基础设施",
      "hasBody": true
     },
@@ -20707,7 +20747,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 180,
-  "fetchedAt": "2026年12月16日 00:18"
+  "fetchedAt": "2026年12月16日 02:18"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -20784,6 +20824,36 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "70_知识流水线/A_原始资料.md",
+   "title": "A_原始资料",
+   "updated": "2026-12-16",
+   "updatedTime": "2026-12-16 01:30",
+   "topic": "pipeline",
+   "topicName": "知识流水线",
+   "wordCount": 146687,
+   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "30_资料库/原始资料/已整理｜2026-12-16｜网页文章｜阿里云百炼跨层定位：MaaS、Agent开发治理与托管运行对照WMA.md",
+   "title": "阿里云百炼跨层定位：MaaS、Agent开发治理与托管运行对照 WMA",
+   "updated": "2026-12-16",
+   "updatedTime": "2026-12-16 01:29",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 5192,
+   "desc": "- 来源：ima 对话分享页（https://ima.qq.com/share//ai-chat/YWg9GXn38，分享 ID YWg9GXn38）；通道 B 对话直录，不发 W"
+  },
+  {
+   "path": "30_资料库/原始资料/已整理｜2026-12-16｜网页文章｜成都智算中心双点位分工与云厂商分层服务：阿里云基地、天府云产业园与WMA层级判断.md",
+   "title": "成都智算中心双点位分工与云厂商 IaaS/PaaS/MaaS 服务分层——阿里云基地、天府云产业园与 WMA 层级判断",
+   "updated": "2026-12-16",
+   "updatedTime": "2026-12-16 01:28",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 8552,
+   "desc": "- 来源：ima 对话分享页（https://ima.qq.com/share//ai-chat/YWgFojmC5，分享 ID YWgFojmC5）；通道 B 对话直录，不发 W"
+  },
+  {
    "path": "70_知识流水线/每日学习整理/2026-12-15｜AI知识增量整理.md",
    "title": "2026-12-15｜AI知识增量整理",
    "updated": "2026-12-15",
@@ -20792,16 +20862,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "知识流水线",
    "wordCount": 3909,
    "desc": "- 日期：2026-12-15（周二）"
-  },
-  {
-   "path": "70_知识流水线/A_原始资料.md",
-   "title": "A_原始资料",
-   "updated": "2026-12-15",
-   "updatedTime": "2026-12-15 16:51",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 145566,
-   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
   },
   {
    "path": "30_资料库/原始资料/已整理｜2026-12-15｜微信公众号｜十余家金租踩同一雷：算力租赁金融化范式、残值风险与资金端博弈.md",
