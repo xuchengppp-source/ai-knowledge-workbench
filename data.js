@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
- "generatedAt": "2026-12-15",
- "generatedTime": "2026-12-15 23:03",
+ "generatedAt": "2026-12-16",
+ "generatedTime": "2026-12-16 00:18",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 17,
- "weeklyChanges": 692,
+ "weeklyPages": 11,
+ "weeklyChanges": 682,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-15｜AI知识增量整理.md",
  "topics": [
@@ -20707,7 +20707,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 180,
-  "fetchedAt": "2026年12月15日 23:03"
+  "fetchedAt": "2026年12月16日 00:18"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -20892,66 +20892,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "我的洞察",
    "wordCount": 2495,
    "desc": "跨专题洞察和主体研究线入口。"
-  },
-  {
-   "path": "70_知识流水线/每日学习整理/2026-12-14｜AI知识增量整理.md",
-   "title": "2026-12-14｜AI知识增量整理",
-   "updated": "2026-12-14",
-   "updatedTime": "2026-12-14 23:02",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 3836,
-   "desc": "- 日期：2026-12-14（周一）"
-  },
-  {
-   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-14.md",
-   "title": "2026-12-14",
-   "updated": "2026-12-14",
-   "updatedTime": "2026-12-14 21:33",
-   "topic": "notes",
-   "topicName": "徐总每日随记",
-   "wordCount": 6018,
-   "desc": "- 类型：生活事件 / 消费财务风险观察 / 人际关系（陪朋友）"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-14｜微信公众号｜Agent持续做好一件事的目标工程实操指南.md",
-   "title": "Agent持续做好一件事的目标工程实操指南",
-   "updated": "2026-12-14",
-   "updatedTime": "2026-12-14 10:10",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 7487,
-   "desc": "- 来源：平板微信「我 → 收藏 → 链接」收藏夹，公众号文章。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-14｜抖音分享｜4个UI Skill实测网页是否更好看.md",
-   "title": "4个UI Skill实测网页是否更好看",
-   "updated": "2026-12-14",
-   "updatedTime": "2026-12-14 00:32",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 3038,
-   "desc": "- 来源：抖音收藏视频（通道 B 对话直录，不发 WorkBuddy feed 牌号）。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-14｜抖音分享｜AI审美提升的5个网页质感宝藏网站.md",
-   "title": "AI审美提升的5个网页质感宝藏网站",
-   "updated": "2026-12-14",
-   "updatedTime": "2026-12-14 00:18",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 2355,
-   "desc": "- 来源：抖音收藏视频（通道 B 对话直录，不发 WorkBuddy feed 牌号）。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-14｜抖音分享｜Vibecoding界面美观的6个组件库.md",
-   "title": "Vibecoding界面美观的6个组件库",
-   "updated": "2026-12-14",
-   "updatedTime": "2026-12-14 00:18",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 2226,
-   "desc": "- 来源：抖音收藏视频（通道 B 对话直录，不发 WorkBuddy feed 牌号）。"
   }
  ]
 };
