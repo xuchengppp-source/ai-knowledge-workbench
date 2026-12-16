@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
- "generatedAt": "2026-12-16",
- "generatedTime": "2026-12-16 23:02",
+ "generatedAt": "2026-12-17",
+ "generatedTime": "2026-12-17 00:20",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 19,
- "weeklyChanges": 735,
+ "weeklyPages": 9,
+ "weeklyChanges": 669,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-16｜AI知识增量整理.md",
  "topics": [
@@ -20810,7 +20810,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 180,
-  "fetchedAt": "2026年12月16日 23:02"
+  "fetchedAt": "2026年12月17日 00:20"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -20975,106 +20975,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "原始资料 / 养料",
    "wordCount": 8552,
    "desc": "- 来源：ima 对话分享页（https://ima.qq.com/share//ai-chat/YWgFojmC5，分享 ID YWgFojmC5）；通道 B 对话直录，不发 W"
-  },
-  {
-   "path": "70_知识流水线/每日学习整理/2026-12-15｜AI知识增量整理.md",
-   "title": "2026-12-15｜AI知识增量整理",
-   "updated": "2026-12-15",
-   "updatedTime": "2026-12-15 23:03",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 3909,
-   "desc": "- 日期：2026-12-15（周二）"
-  },
-  {
-   "path": "30_资料库/原始资料/已整理｜2026-12-15｜微信公众号｜十余家金租踩同一雷：算力租赁金融化范式、残值风险与资金端博弈.md",
-   "title": "十余家金租踩同一雷：算力租赁金融化范式、残值风险与资金端博弈",
-   "updated": "2026-12-15",
-   "updatedTime": "2026-12-15 16:51",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 7113,
-   "desc": "- 来源：微信公众号「租赁观察员」（原创，2026-12-15 15:06，上海）；2026-12-15 通过平板微信收藏夹 ADB 逐屏截图采集，共 10 屏；无公开分享链接留存"
-  },
-  {
-   "path": "50_资产库/AI工具与自动化资产/README.md",
-   "title": "50_资产库/AI工具与自动化资产",
-   "updated": "2026-12-15",
-   "updatedTime": "2026-12-15 15:30",
-   "topic": "aitools",
-   "topicName": "AI 工具操作手册",
-   "wordCount": 795,
-   "desc": "- 2026-11-28-Obsidian官方Agent连接器技能包 — Obsidian 官方 7 项 Agent Skills；Mac Codex 已安装并启用 v1.2.0，"
-  },
-  {
-   "path": "50_资产库/AI工具与自动化资产/2026-12-15-飞书多维表格模板案例库入口.md",
-   "title": "飞书多维表格模板案例库入口",
-   "updated": "2026-12-15",
-   "updatedTime": "2026-12-15 15:29",
-   "topic": "aitools",
-   "topicName": "AI 工具操作手册",
-   "wordCount": 450,
-   "desc": "- 入口：https://www.feishu.cn/practicetemplate"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-15｜网页文章｜电子烟独立站案例：01年女生投流与支付收单跑通单日300单.md",
-   "title": "电子烟独立站案例：01年女生投流与支付收单跑通单日300单",
-   "updated": "2026-12-15",
-   "updatedTime": "2026-12-15 15:25",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 7148,
-   "desc": "- 来源：X（Twitter）账号 Jason091 发布的独立站案例分享文章；录入方式为对话直录（通道 B，不发 WorkBuddy 牌号）。"
-  },
-  {
-   "path": "60_问题与洞察/我的洞察/会话洞察/2026-12-13-个人AI轻资产：一人代理商技能文件夹与反订阅买断微软件.md",
-   "title": "个人AI轻资产：一人代理商技能文件夹与反订阅买断微软件",
-   "updated": "2026-12-15",
-   "updatedTime": "2026-12-15 11:53",
-   "topic": "myinsights",
-   "topicName": "我的洞察",
-   "wordCount": 2223,
-   "desc": "上级：60问题与洞察/我的洞察/README。"
-  },
-  {
-   "path": "60_问题与洞察/我的洞察/会话洞察/2026-12-14-跨境独立站一人AI作战室：四系统编排与人机边界.md",
-   "title": "跨境独立站一人AI作战室：四系统编排与人机边界",
-   "updated": "2026-12-15",
-   "updatedTime": "2026-12-15 11:52",
-   "topic": "myinsights",
-   "topicName": "我的洞察",
-   "wordCount": 2055,
-   "desc": "上级：60问题与洞察/我的洞察/README。"
-  },
-  {
-   "path": "30_资料库/原始资料/已整理｜2026-12-14｜网页文章｜跨境独立站AI一人作战系统：四大作战系统与三条保命底线.md",
-   "title": "跨境独立站AI一人作战系统：四大作战系统与三条保命底线",
-   "updated": "2026-12-15",
-   "updatedTime": "2026-12-15 11:50",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 8151,
-   "desc": "- 来源：对话直录（通道 B，不经 WorkBuddy feed，无 AI- 牌号）；徐总贴入的一篇 X 文章，作者 Stanley（@Stanleysobest）"
-  },
-  {
-   "path": "60_问题与洞察/我的洞察/AI商业化生态研究线：从六种形态到三条路径的商业判断.md",
-   "title": "AI商业化生态研究线：从六种形态到三条路径的商业判断",
-   "updated": "2026-12-15",
-   "updatedTime": "2026-12-15 11:49",
-   "topic": "myinsights",
-   "topicName": "我的洞察",
-   "wordCount": 11175,
-   "desc": "------|------|------|"
-  },
-  {
-   "path": "60_问题与洞察/我的洞察/README.md",
-   "title": "我的洞察",
-   "updated": "2026-12-15",
-   "updatedTime": "2026-12-15 11:49",
-   "topic": "myinsights",
-   "topicName": "我的洞察",
-   "wordCount": 2495,
-   "desc": "跨专题洞察和主体研究线入口。"
   }
  ]
 };
