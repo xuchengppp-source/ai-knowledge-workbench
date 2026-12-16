@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-16",
- "generatedTime": "2026-12-16 02:18",
+ "generatedTime": "2026-12-16 10:19",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 13,
- "weeklyChanges": 694,
+ "weeklyPages": 14,
+ "weeklyChanges": 698,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-15｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 436
+   "count": 437
   }
  ],
  "nodes": [
@@ -344,7 +344,7 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-16",
-   "updatedTime": "2026-12-16 01:30",
+   "updatedTime": "2026-12-16 09:45",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -494,6 +494,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/企业AI与智能体商业化/03_WorkBuddy与Agent平台/WorkBuddy调用百炼Agent与Workflow的组合打法",
     "30_资料库/原始资料/已整理｜2026-12-16｜网页文章｜成都智算中心双点位分工与云厂商分层服务：阿里云基地、天府云产业园与WMA层级判断\\",
     "40_专题知识库/AI/AI产业链与数字基础设施/AI基础设施发展路径：从服务器到智算中心再到AI算力网络",
+    "30_资料库/原始资料/已整理｜2026-12-16｜网页文章｜PaaS客户分层与模型自主程度阶梯：PAI工具链、MaaS微调边界与自建分界\\",
     "30_资料库/原始资料/部分回流｜2026-11-15｜用户提供｜企业级Agent与通用Agent分界线：身份授权执行审计恢复控制链与WorkBuddy×ADP权限对照（ChatGPT总结）\\",
     "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/企业AI平台架构：业务工作台、统一控制面与运行服务\\",
     "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/生产级AI Agent成熟度评估框架：八维五阶评估模型与行业适配\\",
@@ -1169,7 +1170,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜读懂Token经济学：AI产业底层账本.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 146687
+   "wordCount": 147229
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -16925,6 +16926,21 @@ window.OBSIDIAN_DATA = {
    "wordCount": 7113
   },
   {
+   "path": "30_资料库/原始资料/已整理｜2026-12-16｜网页文章｜PaaS客户分层与模型自主程度阶梯：PAI工具链、MaaS微调边界与自建分界.md",
+   "title": "PaaS客户分层与模型自主程度阶梯——PAI工具链、MaaS微调边界与自建分界",
+   "updated": "2026-12-16",
+   "updatedTime": "2026-12-16 09:43",
+   "topic": "raw",
+   "links": [
+    "40_专题知识库/AI/AI Agent工程知识/03_生产级工程与架构/企业生产级AI体系框架：从基础设施到智能体与业务应用",
+    "30_资料库/原始资料/已整理｜2026-12-16｜网页文章｜阿里云百炼跨层定位：MaaS、Agent开发治理与托管运行对照WMA",
+    "30_资料库/原始资料/已整理｜2026-12-16｜网页文章｜成都智算中心双点位分工与云厂商分层服务：阿里云基地、天府云产业园与WMA层级判断"
+   ],
+   "backlinks": [],
+   "desc": "- 来源：ima 对话分享页（https://ima.qq.com/share//ai-chat/YWiRr8fsT，分享 ID YWiRr8fsT）；通道 B 对话直录，不发 W",
+   "wordCount": 14024
+  },
+  {
    "path": "30_资料库/原始资料/已整理｜2026-12-16｜网页文章｜成都智算中心双点位分工与云厂商分层服务：阿里云基地、天府云产业园与WMA层级判断.md",
    "title": "成都智算中心双点位分工与云厂商 IaaS/PaaS/MaaS 服务分层——阿里云基地、天府云产业园与 WMA 层级判断",
    "updated": "2026-12-16",
@@ -16936,6 +16952,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI产业链与数字基础设施/AI基础设施发展路径：从服务器到智算中心再到AI算力网络"
    ],
    "backlinks": [
+    "30_资料库/原始资料/已整理｜2026-12-16｜网页文章｜PaaS客户分层与模型自主程度阶梯：PAI工具链、MaaS微调边界与自建分界.md",
     "30_资料库/原始资料/已整理｜2026-12-16｜网页文章｜阿里云百炼跨层定位：MaaS、Agent开发治理与托管运行对照WMA.md"
    ],
    "desc": "- 来源：ima 对话分享页（https://ima.qq.com/share//ai-chat/YWgFojmC5，分享 ID YWgFojmC5）；通道 B 对话直录，不发 W",
@@ -16955,6 +16972,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/已整理｜2026-12-16｜网页文章｜成都智算中心双点位分工与云厂商分层服务：阿里云基地、天府云产业园与WMA层级判断"
    ],
    "backlinks": [
+    "30_资料库/原始资料/已整理｜2026-12-16｜网页文章｜PaaS客户分层与模型自主程度阶梯：PAI工具链、MaaS微调边界与自建分界.md",
     "30_资料库/原始资料/已整理｜2026-12-16｜网页文章｜成都智算中心双点位分工与云厂商分层服务：阿里云基地、天府云产业园与WMA层级判断.md"
    ],
    "desc": "- 来源：ima 对话分享页（https://ima.qq.com/share//ai-chat/YWg9GXn38，分享 ID YWg9GXn38）；通道 B 对话直录，不发 W",
@@ -19262,7 +19280,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "模型与推理",
-   "matched": 84,
+   "matched": 85,
    "status": "已形成"
   },
   {
@@ -19550,7 +19568,7 @@ window.OBSIDIAN_DATA = {
      "path": "知识库索引.md",
      "title": "知识库索引",
      "kind": "note",
-     "wordCount": 123537,
+     "wordCount": 123598,
      "excerpt": "2026-12-03｜己未客户资产星图：空间基线与增强候选40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录: approved spatial baseline/sn",
      "hasBody": true
     },
@@ -20747,7 +20765,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 180,
-  "fetchedAt": "2026年12月16日 02:18"
+  "fetchedAt": "2026年12月16日 10:19"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -20827,11 +20845,21 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-16",
-   "updatedTime": "2026-12-16 01:30",
+   "updatedTime": "2026-12-16 09:45",
    "topic": "pipeline",
    "topicName": "知识流水线",
-   "wordCount": 146687,
+   "wordCount": 147229,
    "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "30_资料库/原始资料/已整理｜2026-12-16｜网页文章｜PaaS客户分层与模型自主程度阶梯：PAI工具链、MaaS微调边界与自建分界.md",
+   "title": "PaaS客户分层与模型自主程度阶梯——PAI工具链、MaaS微调边界与自建分界",
+   "updated": "2026-12-16",
+   "updatedTime": "2026-12-16 09:43",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 14024,
+   "desc": "- 来源：ima 对话分享页（https://ima.qq.com/share//ai-chat/YWiRr8fsT，分享 ID YWiRr8fsT）；通道 B 对话直录，不发 W"
   },
   {
    "path": "30_资料库/原始资料/已整理｜2026-12-16｜网页文章｜阿里云百炼跨层定位：MaaS、Agent开发治理与托管运行对照WMA.md",
