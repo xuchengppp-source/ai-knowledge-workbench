@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-16",
- "generatedTime": "2026-12-16 16:20",
+ "generatedTime": "2026-12-16 18:20",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 16,
- "weeklyChanges": 708,
+ "weeklyPages": 18,
+ "weeklyChanges": 735,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-15｜AI知识增量整理.md",
  "topics": [
@@ -5549,8 +5549,8 @@ window.OBSIDIAN_DATA = {
   {
    "path": "90_系统与协作/Codex工作区/Codex工作区.md",
    "title": "Codex 工作区",
-   "updated": "2026-12-13",
-   "updatedTime": "2026-12-13 22:39",
+   "updated": "2026-12-16",
+   "updatedTime": "2026-12-16 16:27",
    "topic": "codex",
    "links": [
     "徐总的知识库",
@@ -5607,7 +5607,7 @@ window.OBSIDIAN_DATA = {
     "90_系统与协作/豆包工作区/豆包工作区.md"
    ],
    "desc": "上级：徐总的知识库",
-   "wordCount": 3765
+   "wordCount": 3843
   },
   {
    "path": "90_系统与协作/Codex工作区/Codex的内部合作机制.md",
@@ -6048,8 +6048,8 @@ window.OBSIDIAN_DATA = {
   {
    "path": "90_系统与协作/Codex工作区/智能体设备接入SOP：电脑连接手机和平板.md",
    "title": "智能体设备接入 SOP：电脑连接手机和平板",
-   "updated": "2026-11-09",
-   "updatedTime": "2026-11-09 21:55",
+   "updated": "2026-12-16",
+   "updatedTime": "2026-12-16 17:44",
    "topic": "codex",
    "links": [
     "Codex工作区",
@@ -6061,7 +6061,7 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/知识库健康巡检.md"
    ],
    "desc": "上级：Codex工作区",
-   "wordCount": 6656
+   "wordCount": 9326
   },
   {
    "path": "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-09.md",
@@ -20803,7 +20803,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 180,
-  "fetchedAt": "2026年12月16日 16:20"
+  "fetchedAt": "2026年12月16日 18:20"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -20879,6 +20879,26 @@ window.OBSIDIAN_DATA = {
   }
  ],
  "recentUpdates": [
+  {
+   "path": "90_系统与协作/Codex工作区/智能体设备接入SOP：电脑连接手机和平板.md",
+   "title": "智能体设备接入 SOP：电脑连接手机和平板",
+   "updated": "2026-12-16",
+   "updatedTime": "2026-12-16 17:44",
+   "topic": "codex",
+   "topicName": "Codex 工作区",
+   "wordCount": 9326,
+   "desc": "上级：Codex工作区"
+  },
+  {
+   "path": "90_系统与协作/Codex工作区/Codex工作区.md",
+   "title": "Codex 工作区",
+   "updated": "2026-12-16",
+   "updatedTime": "2026-12-16 16:27",
+   "topic": "codex",
+   "topicName": "Codex 工作区",
+   "wordCount": 3843,
+   "desc": "上级：徐总的知识库"
+  },
   {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
