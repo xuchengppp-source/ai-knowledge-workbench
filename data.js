@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
- "generatedAt": "2026-12-17",
- "generatedTime": "2026-12-17 23:01",
+ "generatedAt": "2026-12-18",
+ "generatedTime": "2026-12-18 00:44",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 10,
- "weeklyChanges": 669,
+ "weeklyPages": 1,
+ "weeklyChanges": 0,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-17｜AI知识增量整理.md",
  "topics": [
@@ -20821,7 +20821,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 180,
-  "fetchedAt": "2026年12月17日 23:01"
+  "fetchedAt": "2026年12月18日 00:44"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -20906,96 +20906,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "知识流水线",
    "wordCount": 2366,
    "desc": "- 日期：2026-12-17（周四）。"
-  },
-  {
-   "path": "70_知识流水线/每日学习整理/2026-12-16｜AI知识增量整理.md",
-   "title": "2026-12-16｜AI知识增量整理",
-   "updated": "2026-12-16",
-   "updatedTime": "2026-12-16 23:02",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 3877,
-   "desc": "- 日期：2026-12-16（周三）。"
-  },
-  {
-   "path": "90_系统与协作/Codex工作区/智能体设备接入SOP：电脑连接手机和平板.md",
-   "title": "智能体设备接入 SOP：电脑连接手机和平板",
-   "updated": "2026-12-16",
-   "updatedTime": "2026-12-16 17:44",
-   "topic": "codex",
-   "topicName": "Codex 工作区",
-   "wordCount": 9326,
-   "desc": "上级：Codex工作区"
-  },
-  {
-   "path": "90_系统与协作/Codex工作区/Codex工作区.md",
-   "title": "Codex 工作区",
-   "updated": "2026-12-16",
-   "updatedTime": "2026-12-16 16:27",
-   "topic": "codex",
-   "topicName": "Codex 工作区",
-   "wordCount": 3843,
-   "desc": "上级：徐总的知识库"
-  },
-  {
-   "path": "70_知识流水线/A_原始资料.md",
-   "title": "A_原始资料",
-   "updated": "2026-12-16",
-   "updatedTime": "2026-12-16 11:33",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 148288,
-   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
-  },
-  {
-   "path": "30_资料库/原始资料/已整理｜2026-12-16｜抖音分享｜AI原生组织实践：全员上下文共享与多Agent协作.md",
-   "title": "AI原生组织实践：全员上下文共享与多Agent协作",
-   "updated": "2026-12-16",
-   "updatedTime": "2026-12-16 11:32",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 5513,
-   "desc": "- 来源：抖音账号「程泓宁宇宙ebike（少年感中登）」发布的视频；对话直录（通道 B，不发 WorkBuddy 牌号）。"
-  },
-  {
-   "path": "30_资料库/原始资料/已整理｜2026-12-16｜微信对话｜中资海外项目融资：政策性银行出海、EPC打包、担保保险结构与汇率风险（波鹰微信对话）.md",
-   "title": "中资海外项目融资：政策性银行出海、EPC打包、担保保险结构与汇率风险（波鹰微信对话）",
-   "updated": "2026-12-16",
-   "updatedTime": "2026-12-16 10:36",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 12228,
-   "desc": "- 来源：本机 macOS 微信本地库（wx-cli 解密读取），对话对象联系人「波鹰」（wxid shenboying），对话日期 2026-12-16。"
-  },
-  {
-   "path": "30_资料库/原始资料/已整理｜2026-12-16｜网页文章｜PaaS客户分层与模型自主程度阶梯：PAI工具链、MaaS微调边界与自建分界.md",
-   "title": "PaaS客户分层与模型自主程度阶梯——PAI工具链、MaaS微调边界与自建分界",
-   "updated": "2026-12-16",
-   "updatedTime": "2026-12-16 09:43",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 14024,
-   "desc": "- 来源：ima 对话分享页（https://ima.qq.com/share//ai-chat/YWiRr8fsT，分享 ID YWiRr8fsT）；通道 B 对话直录，不发 W"
-  },
-  {
-   "path": "30_资料库/原始资料/已整理｜2026-12-16｜网页文章｜阿里云百炼跨层定位：MaaS、Agent开发治理与托管运行对照WMA.md",
-   "title": "阿里云百炼跨层定位：MaaS、Agent开发治理与托管运行对照 WMA",
-   "updated": "2026-12-16",
-   "updatedTime": "2026-12-16 01:29",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 5192,
-   "desc": "- 来源：ima 对话分享页（https://ima.qq.com/share//ai-chat/YWg9GXn38，分享 ID YWg9GXn38）；通道 B 对话直录，不发 W"
-  },
-  {
-   "path": "30_资料库/原始资料/已整理｜2026-12-16｜网页文章｜成都智算中心双点位分工与云厂商分层服务：阿里云基地、天府云产业园与WMA层级判断.md",
-   "title": "成都智算中心双点位分工与云厂商 IaaS/PaaS/MaaS 服务分层——阿里云基地、天府云产业园与 WMA 层级判断",
-   "updated": "2026-12-16",
-   "updatedTime": "2026-12-16 01:28",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 8552,
-   "desc": "- 来源：ima 对话分享页（https://ima.qq.com/share//ai-chat/YWgFojmC5，分享 ID YWgFojmC5）；通道 B 对话直录，不发 W"
   }
  ]
 };
