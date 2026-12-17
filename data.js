@@ -1,11 +1,11 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-17",
- "generatedTime": "2026-12-17 22:43",
+ "generatedTime": "2026-12-17 23:01",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 9,
+ "weeklyPages": 10,
  "weeklyChanges": 669,
  "sourceIndex": "知识库索引.md",
- "digest": "70_知识流水线/每日学习整理/2026-12-16｜AI知识增量整理.md",
+ "digest": "70_知识流水线/每日学习整理/2026-12-17｜AI知识增量整理.md",
  "topics": [
   {
    "name": "AI Agent工程知识",
@@ -33,7 +33,7 @@ window.OBSIDIAN_DATA = {
    "key": "pipeline",
    "icon": "📚",
    "v3group": "pipeline",
-   "count": 262
+   "count": 263
   },
   {
    "name": "Codex 工作区",
@@ -4870,6 +4870,17 @@ window.OBSIDIAN_DATA = {
    "backlinks": [],
    "desc": "- 日期：2026-12-16（周三）。",
    "wordCount": 3877
+  },
+  {
+   "path": "70_知识流水线/每日学习整理/2026-12-17｜AI知识增量整理.md",
+   "title": "2026-12-17｜AI知识增量整理",
+   "updated": "2026-12-17",
+   "updatedTime": "2026-12-17 23:01",
+   "topic": "pipeline",
+   "links": [],
+   "backlinks": [],
+   "desc": "- 日期：2026-12-17（周四）。",
+   "wordCount": 2366
   },
   {
    "path": "70_知识流水线/玄学与东方智慧出海-内容策略与独立站电商体系-调研-20260811.md",
@@ -19257,11 +19268,16 @@ window.OBSIDIAN_DATA = {
   }
  ],
  "today": {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "items": [],
   "judgments": []
  },
  "dailies": [
+  {
+   "date": "2026-12-17",
+   "items": [],
+   "judgments": []
+  },
   {
    "date": "2026-12-16",
    "items": [],
@@ -19301,11 +19317,6 @@ window.OBSIDIAN_DATA = {
   },
   {
    "date": "2026-12-09",
-   "items": [],
-   "judgments": []
-  },
-  {
-   "date": "2026-12-08",
    "items": [],
    "judgments": []
   }
@@ -20810,7 +20821,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 180,
-  "fetchedAt": "2026年12月17日 22:43"
+  "fetchedAt": "2026年12月17日 23:01"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -20886,6 +20897,16 @@ window.OBSIDIAN_DATA = {
   }
  ],
  "recentUpdates": [
+  {
+   "path": "70_知识流水线/每日学习整理/2026-12-17｜AI知识增量整理.md",
+   "title": "2026-12-17｜AI知识增量整理",
+   "updated": "2026-12-17",
+   "updatedTime": "2026-12-17 23:01",
+   "topic": "pipeline",
+   "topicName": "知识流水线",
+   "wordCount": 2366,
+   "desc": "- 日期：2026-12-17（周四）。"
+  },
   {
    "path": "70_知识流水线/每日学习整理/2026-12-16｜AI知识增量整理.md",
    "title": "2026-12-16｜AI知识增量整理",
