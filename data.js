@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-19",
- "generatedTime": "2026-12-19 00:47",
+ "generatedTime": "2026-12-19 06:47",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 129,
- "weeklyChanges": 856,
+ "weeklyPages": 130,
+ "weeklyChanges": 857,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-18｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 554
+   "count": 555
   }
  ],
  "nodes": [
@@ -343,8 +343,8 @@ window.OBSIDIAN_DATA = {
   {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 15:45",
+   "updated": "2026-12-19",
+   "updatedTime": "2026-12-19 06:41",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -1010,7 +1010,8 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-14｜P1证据摘记｜上银基金按结果付费：愿付溢价与预算超支并存",
     "30_资料库/原始资料/未整理｜2026-12-14｜P1证据摘记｜明略科技折价配售：智能体收入增605%但整体由盈转亏",
     "30_资料库/原始资料/未整理｜2026-12-16｜P1证据摘记｜高瓴DVC英湃FDE实践：分货Agent取消周会与提案提效九成",
-    "30_资料库/原始资料/未整理｜2026-12-17｜P1证据摘记｜Helport 300自主AI催收单元：按实际回款计费的托管结果服务"
+    "30_资料库/原始资料/未整理｜2026-12-17｜P1证据摘记｜Helport 300自主AI催收单元：按实际回款计费的托管结果服务",
+    "30_资料库/原始资料/未整理｜2026-12-19｜P1证据摘记｜平安AI经营账本：Token成本、单位成功任务成本与经营价值归因"
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
@@ -1213,7 +1214,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜读懂Token经济学：AI产业底层账本.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 156178
+   "wordCount": 156370
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -21121,6 +21122,19 @@ window.OBSIDIAN_DATA = {
    "wordCount": 230
   },
   {
+   "path": "30_资料库/原始资料/未整理｜2026-12-19｜P1证据摘记｜平安AI经营账本：Token成本、单位成功任务成本与经营价值归因.md",
+   "title": "平安AI经营账本：Token成本、单位成功任务成本与经营价值归因",
+   "updated": "2026-12-19",
+   "updatedTime": "2026-12-19 06:41",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- [主来源](<https://www.cnstock.com/commonDetail/844543>)；中国证券网·上海证券报，2026-12-18 14:18；记者/署名稿",
+   "wordCount": 1334
+  },
+  {
    "path": "30_资料库/原始资料/部分回流｜2026-11-15｜用户提供｜企业级Agent与通用Agent分界线：身份授权执行审计恢复控制链与WorkBuddy×ADP权限对照（ChatGPT总结）.md",
    "title": "企业级 Agent 与个人通用 Agent 分界线：身份—授权—执行—审计—恢复控制链与 WorkBuddy×ADP 权限对照（ChatGPT 总结）",
    "updated": "2026-12-13",
@@ -21266,7 +21280,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "模型与推理",
-   "matched": 96,
+   "matched": 97,
    "status": "已形成"
   },
   {
@@ -21306,7 +21320,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "商业化与组织能力",
-   "matched": 70,
+   "matched": 71,
    "status": "已形成"
   }
  ],
@@ -22751,7 +22765,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 180,
-  "fetchedAt": "2026年12月19日 00:47"
+  "fetchedAt": "2026年12月19日 06:47"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -22827,6 +22841,26 @@ window.OBSIDIAN_DATA = {
   }
  ],
  "recentUpdates": [
+  {
+   "path": "70_知识流水线/A_原始资料.md",
+   "title": "A_原始资料",
+   "updated": "2026-12-19",
+   "updatedTime": "2026-12-19 06:41",
+   "topic": "pipeline",
+   "topicName": "知识流水线",
+   "wordCount": 156370,
+   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-19｜P1证据摘记｜平安AI经营账本：Token成本、单位成功任务成本与经营价值归因.md",
+   "title": "平安AI经营账本：Token成本、单位成功任务成本与经营价值归因",
+   "updated": "2026-12-19",
+   "updatedTime": "2026-12-19 06:41",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 1334,
+   "desc": "- [主来源](<https://www.cnstock.com/commonDetail/844543>)；中国证券网·上海证券报，2026-12-18 14:18；记者/署名稿"
+  },
   {
    "path": "70_知识流水线/每日学习整理/2026-12-18｜AI知识增量整理.md",
    "title": "2026-12-18｜AI知识增量整理",
@@ -22936,16 +22970,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "我的洞察",
    "wordCount": 754,
    "desc": "日历提醒是为了准时，个人助理交付的是到时不必重新找上下文就能行动。 新的验收问题不是「又接了几个 App」，而是「打开这条提醒，能否直接接上商量好的那一步」。"
-  },
-  {
-   "path": "70_知识流水线/A_原始资料.md",
-   "title": "A_原始资料",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 15:45",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 156178,
-   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
   },
   {
    "path": "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
@@ -24016,16 +24040,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "原始资料 / 养料",
    "wordCount": 257,
    "desc": "- [主来源](<https://www.163.com/dy/article/LDLIU60F05568W0Apdya11y.html>)；扫描：2026-12-09 / 其他渠"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-08｜P1证据摘记｜营销 Agent 三类收费：内容产能、投放过程、成交结果.md",
-   "title": "营销 Agent 三类收费：内容产能、投放过程、成交结果",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 314,
-   "desc": "- [主来源](<https://www.163.com/dy/article/LDKGD90A0556DR95.html>)；扫描：2026-12-08 / 其他渠道 / B12"
   }
  ]
 };
