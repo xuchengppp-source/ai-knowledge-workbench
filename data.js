@@ -1,8 +1,8 @@
 window.OBSIDIAN_DATA = {
- "generatedAt": "2026-12-18",
- "generatedTime": "2026-12-18 23:02",
+ "generatedAt": "2026-12-19",
+ "generatedTime": "2026-12-19 00:47",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 130,
+ "weeklyPages": 129,
  "weeklyChanges": 856,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-18｜AI知识增量整理.md",
@@ -22751,7 +22751,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 180,
-  "fetchedAt": "2026年12月18日 23:02"
+  "fetchedAt": "2026年12月19日 00:47"
  },
  "knowledgeCardCenter": {
   "cards": [
