@@ -1,11 +1,11 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-18",
- "generatedTime": "2026-12-18 22:46",
+ "generatedTime": "2026-12-18 23:02",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 129,
+ "weeklyPages": 130,
  "weeklyChanges": 856,
  "sourceIndex": "知识库索引.md",
- "digest": "70_知识流水线/每日学习整理/2026-12-17｜AI知识增量整理.md",
+ "digest": "70_知识流水线/每日学习整理/2026-12-18｜AI知识增量整理.md",
  "topics": [
   {
    "name": "AI Agent工程知识",
@@ -33,7 +33,7 @@ window.OBSIDIAN_DATA = {
    "key": "pipeline",
    "icon": "📚",
    "v3group": "pipeline",
-   "count": 264
+   "count": 265
   },
   {
    "name": "Codex 工作区",
@@ -5036,6 +5036,17 @@ window.OBSIDIAN_DATA = {
    "backlinks": [],
    "desc": "- 日期：2026-12-17（周四）。",
    "wordCount": 2366
+  },
+  {
+   "path": "70_知识流水线/每日学习整理/2026-12-18｜AI知识增量整理.md",
+   "title": "2026-12-18｜AI知识增量整理",
+   "updated": "2026-12-18",
+   "updatedTime": "2026-12-18 23:02",
+   "topic": "pipeline",
+   "links": [],
+   "backlinks": [],
+   "desc": "- 日期：2026-12-18（周五）。",
+   "wordCount": 4017
   },
   {
    "path": "70_知识流水线/玄学与东方智慧出海-内容策略与独立站电商体系-调研-20260811.md",
@@ -21187,11 +21198,16 @@ window.OBSIDIAN_DATA = {
   }
  ],
  "today": {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "items": [],
   "judgments": []
  },
  "dailies": [
+  {
+   "date": "2026-12-18",
+   "items": [],
+   "judgments": []
+  },
   {
    "date": "2026-12-17",
    "items": [],
@@ -21231,11 +21247,6 @@ window.OBSIDIAN_DATA = {
   },
   {
    "date": "2026-12-11",
-   "items": [],
-   "judgments": []
-  },
-  {
-   "date": "2026-12-09",
    "items": [],
    "judgments": []
   }
@@ -22740,7 +22751,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 180,
-  "fetchedAt": "2026年12月18日 22:46"
+  "fetchedAt": "2026年12月18日 23:02"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -22816,6 +22827,16 @@ window.OBSIDIAN_DATA = {
   }
  ],
  "recentUpdates": [
+  {
+   "path": "70_知识流水线/每日学习整理/2026-12-18｜AI知识增量整理.md",
+   "title": "2026-12-18｜AI知识增量整理",
+   "updated": "2026-12-18",
+   "updatedTime": "2026-12-18 23:02",
+   "topic": "pipeline",
+   "topicName": "知识流水线",
+   "wordCount": 4017,
+   "desc": "- 日期：2026-12-18（周五）。"
+  },
   {
    "path": "60_问题与洞察/我的洞察/AI趋势判断框架：从能力出现到真正被采用.md",
    "title": "AI 趋势判断框架：从能力出现到真正被采用",
@@ -24005,16 +24026,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "原始资料 / 养料",
    "wordCount": 314,
    "desc": "- [主来源](<https://www.163.com/dy/article/LDKGD90A0556DR95.html>)；扫描：2026-12-08 / 其他渠道 / B12"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-14｜P1证据摘记｜蚂蚁数科研发：局部加速以后瓶颈向下游转移.md",
-   "title": "蚂蚁数科研发：局部加速以后瓶颈向下游转移",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 242,
-   "desc": "- [主来源](<https://www.163.com/dy/article/LE439L430511805E.html>)；扫描：2026-12-14 / 其他渠道 / B12"
   }
  ]
 };
