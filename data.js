@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-20",
- "generatedTime": "2026-12-20 00:49",
+ "generatedTime": "2026-12-20 02:49",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 4,
- "weeklyChanges": 674,
+ "weeklyPages": 6,
+ "weeklyChanges": 683,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-18｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 557
+   "count": 558
   }
  ],
  "nodes": [
@@ -344,7 +344,7 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-20",
-   "updatedTime": "2026-12-20 00:45",
+   "updatedTime": "2026-12-20 01:03",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -501,6 +501,8 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/已整理｜2026-12-16｜抖音分享｜AI原生组织实践：全员上下文共享与多Agent协作\\",
     "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/ANC方法论：FDE如何用AI原生组织承接企业落地",
     "30_资料库/原始资料/已整理｜2026-12-16｜抖音分享｜AI原生组织实践：全员上下文共享与多Agent协作",
+    "已整理｜2026-12-20｜抖音分享｜Antigravity反重力三篇上手教程合集：登录排障模型分工编排权限规则与迁移\\",
+    "40_专题知识库/AI/Codex/技术分析：Google Antigravity 编码Agent——模型分工编排、权限规则与跨工具迁移（对照 Codex 与 Claude Code）",
     "30_资料库/原始资料/部分回流｜2026-11-15｜用户提供｜企业级Agent与通用Agent分界线：身份授权执行审计恢复控制链与WorkBuddy×ADP权限对照（ChatGPT总结）\\",
     "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/企业AI平台架构：业务工作台、统一控制面与运行服务\\",
     "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/生产级AI Agent成熟度评估框架：八维五阶评估模型与行业适配\\",
@@ -1138,6 +1140,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/已整理｜2026-11-29｜公众号｜餐饮分析也能“生产线化”：WorkBuddy打造自动化经营分析Skill.md",
     "30_资料库/原始资料/已整理｜2026-11-30｜抖音分享｜AI泡沫要爆了吗：AI泡沫产业债务股市三层拆解与传导（黄大圣叨叨叨）.md",
     "30_资料库/原始资料/已整理｜2026-12-01｜抖音分享｜Agent开发架构怎么选：7个代表项目系统对比（AI产品千媚）.md",
+    "30_资料库/原始资料/已整理｜2026-12-20｜抖音分享｜Antigravity反重力三篇上手教程合集：登录排障模型分工编排权限规则与迁移.md",
     "30_资料库/原始资料/未整理｜2026-11-24｜36氪｜AI-1124-21｜FDE火了先查它的主数据.md",
     "30_资料库/原始资料/未整理｜2026-11-24｜Concret｜AI-1124-19｜FDE不是万能药老岗位新经济.md",
     "30_资料库/原始资料/未整理｜2026-11-24｜GlobeNewswire｜AI-1124-09｜Levenza企业个人Agent.md",
@@ -1217,7 +1220,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜读懂Token经济学：AI产业底层账本.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 157052
+   "wordCount": 157671
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -8818,8 +8821,8 @@ window.OBSIDIAN_DATA = {
   {
    "path": "90_系统与协作/任务面板与知识库/智能体协作-任务面板操作手册.md",
    "title": "给智能体：任务面板（Taskboard）操作手册",
-   "updated": "2026-12-13",
-   "updatedTime": "2026-12-13 22:33",
+   "updated": "2026-12-20",
+   "updatedTime": "2026-12-20 01:27",
    "topic": "taskboard",
    "links": [
     "90_系统与协作/任务面板与知识库/任务面板与Obsidian同步",
@@ -8840,7 +8843,7 @@ window.OBSIDIAN_DATA = {
     "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-09-09.md"
    ],
    "desc": "先记住这条，所有动作都不跑偏：",
-   "wordCount": 17132
+   "wordCount": 17170
   },
   {
    "path": "90_系统与协作/任务面板与知识库/智能体协作共享问答.md",
@@ -17436,6 +17439,22 @@ window.OBSIDIAN_DATA = {
    "wordCount": 3855
   },
   {
+   "path": "30_资料库/原始资料/已整理｜2026-12-20｜抖音分享｜Antigravity反重力三篇上手教程合集：登录排障模型分工编排权限规则与迁移.md",
+   "title": "Antigravity反重力三篇上手教程合集：登录排障、模型分工编排、权限规则与工具迁移",
+   "updated": "2026-12-20",
+   "updatedTime": "2026-12-20 01:03",
+   "topic": "raw",
+   "links": [
+    "70_知识流水线/A_原始资料",
+    "40_专题知识库/AI/Codex/技术分析：Google Antigravity 编码Agent——模型分工编排、权限规则与跨工具迁移（对照 Codex 与 Claude Code）",
+    "40_专题知识库/AI/AI Agent工程知识/05_多Agent与运行治理/多智能体协作闭环方法：主控-规划-执行-验收",
+    "40_专题知识库/AI/AI Agent工程知识/03_生产级工程与架构/企业生产级AI体系框架：从基础设施到智能体与业务应用"
+   ],
+   "backlinks": [],
+   "desc": "- 合集说明：三篇抖音收藏教程同属谷歌 Antigravity（反重力）上手主题，按用户 2026-12-20 指令合并为一条原始记录；分节保留各视频原文，观点与口径归属到具体视频",
+   "wordCount": 11791
+  },
+  {
    "path": "30_资料库/原始资料/未整理｜2026-10-15｜P1证据摘记｜影刀1500个Agent踩坑：从Agent数量转向真实岗位.md",
    "title": "影刀1500个Agent踩坑：从Agent数量转向真实岗位",
    "updated": "2026-12-18",
@@ -21315,7 +21334,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "模型与推理",
-   "matched": 98,
+   "matched": 99,
    "status": "已形成"
   },
   {
@@ -21340,7 +21359,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "安全、权限与治理",
-   "matched": 48,
+   "matched": 49,
    "status": "已形成"
   },
   {
@@ -22811,7 +22830,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 180,
-  "fetchedAt": "2026年12月20日 00:49"
+  "fetchedAt": "2026年12月20日 02:49"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -22888,14 +22907,34 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "90_系统与协作/任务面板与知识库/智能体协作-任务面板操作手册.md",
+   "title": "给智能体：任务面板（Taskboard）操作手册",
+   "updated": "2026-12-20",
+   "updatedTime": "2026-12-20 01:27",
+   "topic": "taskboard",
+   "topicName": "任务面板与知识库",
+   "wordCount": 17170,
+   "desc": "先记住这条，所有动作都不跑偏："
+  },
+  {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-20",
-   "updatedTime": "2026-12-20 00:45",
+   "updatedTime": "2026-12-20 01:03",
    "topic": "pipeline",
    "topicName": "知识流水线",
-   "wordCount": 157052,
+   "wordCount": 157671,
    "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "30_资料库/原始资料/已整理｜2026-12-20｜抖音分享｜Antigravity反重力三篇上手教程合集：登录排障模型分工编排权限规则与迁移.md",
+   "title": "Antigravity反重力三篇上手教程合集：登录排障、模型分工编排、权限规则与工具迁移",
+   "updated": "2026-12-20",
+   "updatedTime": "2026-12-20 01:03",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 11791,
+   "desc": "- 合集说明：三篇抖音收藏教程同属谷歌 Antigravity（反重力）上手主题，按用户 2026-12-20 指令合并为一条原始记录；分节保留各视频原文，观点与口径归属到具体视频"
   },
   {
    "path": "30_资料库/原始资料/部分回流｜2026-12-20｜网页文章｜Agent落地安全与可审计边界：混合云架构、切入条件与基本面估值区分.md",

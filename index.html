@@ -788,6 +788,12 @@
     .cf-ex { font-size:12px; color:var(--dim); line-height:1.5; margin-top:3px; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
     .cf-sub { font-size:13px; font-weight:700; color:var(--ink); margin:14px 0 6px; padding-left:9px; border-left:3px solid var(--amber, #d9a13b); }
 </style>
+<style id="daily-insights-style">
+.di-wrap{max-width:1130px;margin:0 auto 76px;padding:20px 18px 8px;color:#16283c}
+.di-toolbar{margin-bottom:16px}.di-toolbar a,.di-card button{display:inline-block;padding:10px 15px;margin:0 8px 8px 0;border:1px solid #c9d7e8;border-radius:10px;background:#fff;color:#1a467b;font-family:inherit;font-size:15px;font-weight:600;line-height:1.25;text-decoration:none;cursor:pointer}
+.di-heading{padding:22px 26px;border-radius:18px;background:#17395d;color:#fff;margin-bottom:14px}.di-heading h2{font-size:32px;margin:4px 0 6px;line-height:1.25}.di-heading p{margin:0;color:#dae9f7;font-size:16px}
+.di-card{background:#fff;border:1px solid #d9e3ef;border-radius:17px;margin:0 0 13px;padding:17px 22px;box-shadow:0 4px 16px rgba(24,52,84,.08)}.di-card h3{font-size:24px;line-height:1.3;margin:5px 0 7px}.di-card p{margin:7px 0;line-height:1.5;font-size:17px}.di-card button{margin-top:7px;margin-bottom:0}.di-topic{color:#35628e;font-size:14px;font-weight:700}.di-watch{color:#475f7a}.di-sources{margin:10px 0 0;padding-left:24px}.di-sources li{margin-bottom:12px}.di-sources a{color:#17538c;font-weight:700}.di-sources small{display:block;color:#475f7a;font-size:14px;margin-top:4px}.di-wrap [hidden]{display:none!important}
+</style>
 </head>
 <body class="desktop-app">
 
@@ -1190,9 +1196,10 @@
   <div id="live-body" class="app-body"></div>
 </div>
 
-<script src="data.js?v=202612200049"></script>
-<script src="collected.js?v=202612200049"></script>
-<script src="docs.js?v=202612200049" defer></script>
+<script src="docs-daily-insights.js"></script>
+<script src="data.js?v=202612200249"></script>
+<script src="collected.js?v=202612200249"></script>
+<script src="docs.js?v=202612200249" defer></script>
 <script>
 /* 悬浮式底部控制条浏览器（华为/UC/夸克/小米/百度等）会覆盖页面底部，给 html 打标记以便上抬底部栏 */
 (function () {
@@ -1203,7 +1210,7 @@
   if (hasFloating) document.documentElement.className += ' has-floating-bar';
 })();
 var OBSIDIAN_GRAPH = window.OBSIDIAN_DATA || { generatedAt:"", sourceIndex:"", digest:"", topics:[], nodes:[] };
-if (window.innerWidth < 700 && !/[?&]desktop=1\b/.test(window.location.search)) {
+if (window.innerWidth < 700 && !/[?&](?:desktop|tv)=1\b/.test(window.location.search)) {
   window.location.replace('mobile.html' + window.location.search + window.location.hash);
 }
 
@@ -2512,6 +2519,32 @@ function historyBack(){
   switchTab('today');
 }
 
+function dailyInsightsRender(){
+  var e=window.AI_DAILY_INSIGHTS||{}, rows=e.cards||[];
+  var h='<section class="di-wrap" aria-label="每日 AI 洞察"><div class="di-heading"><h2>每日 AI 洞察</h2><p>'+escapeHtml(e.updated||'')+(e.edition?' · '+escapeHtml(e.edition):'')+' · 先看判断，来源按需展开</p></div>';
+  h+='<div class="di-toolbar"><a href="?view=articles'+(dailyInsightsTV?'&amp;tv=1':'')+'">查看文章</a><a href="my-insights.html'+(dailyInsightsTV?'?tv=1':'')+'">我的洞察</a></div>';
+  if(!rows.length) h+='<article class="di-card"><p>暂无有足够证据的新判断，不用文章摘要凑数。</p></article>';
+  rows.forEach(function(c,i){
+    var target='di-sources-'+i;
+    h+='<article class="di-card"><div class="di-topic">'+escapeHtml(c.topic)+'</div><h3>'+escapeHtml(c.title)+'</h3><p>'+escapeHtml(c.why)+'</p><p class="di-watch"><b>接着看：</b>'+escapeHtml(c.watch)+'</p><button type="button" aria-expanded="false" aria-controls="'+target+'" onclick="dailyInsightsToggle(this)">查看 '+c.sources.length+' 条来源</button><ul class="di-sources" id="'+target+'" hidden>';
+    c.sources.forEach(function(a){
+      if(!/^https:\/\//i.test(a.url)) return;
+      h+='<li><a href="'+escapeHtml(a.url)+'" target="_blank" rel="noopener noreferrer">'+escapeHtml(a.title)+'</a><small>'+escapeHtml((a.priority?a.priority+' · ':'')+a.note)+'</small></li>';
+    });
+    h+='</ul></article>';
+  });
+  return h+'</section>';
+}
+function dailyInsightsToggle(button){
+  var block=document.getElementById(button.getAttribute('aria-controls'));
+  if(!block) return;
+  var open=block.hasAttribute('hidden');
+  if(open) block.removeAttribute('hidden'); else block.setAttribute('hidden','');
+  button.setAttribute('aria-expanded',String(open));
+}
+var dailyInsightsTV=/(?:^|[?&])tv=1(?:&|$)/.test(window.location.search);
+var dailyInsightsStart=/(?:^|[?&])view=insights(?:&|$)/.test(window.location.search)||(dailyInsightsTV&&!/(?:^|[?&])view=articles(?:&|$)/.test(window.location.search));
+
 var currentTab = 'today';
 function switchTab(tab){
   currentTab = tab;
@@ -2519,7 +2552,8 @@ function switchTab(tab){
   var body = document.getElementById('live-body');
   var tabs = document.querySelectorAll('#live-tabbar .t');
   tabs.forEach(function(t){ t.className = 't' + (t.getAttribute('data-tab')===tab ? ' on' : ''); });
-  if(tab==='today') body.innerHTML = renderDesktopToday();
+  if(tab==='insights') body.innerHTML = dailyInsightsRender();
+  else if(tab==='today') body.innerHTML = renderDesktopToday();
   else if(tab==='question'){ body.innerHTML = ''; showQuestionHub(); return; }
   else if(tab==='topic') body.innerHTML = renderTopic();
   else if(tab==='fav') body.innerHTML = renderFav();
@@ -2543,7 +2577,7 @@ var _now = new Date();
 document.querySelectorAll('.sb-date').forEach(function(el){ el.textContent = fmtDate(_now); });
 
 
-switchTab('today');
+switchTab(dailyInsightsStart?'insights':'today');
 </script>
 
 <div style="position:fixed;bottom:24px;right:24px;z-index:9999;display:flex;gap:10px;flex-direction:row-reverse;">
@@ -2556,6 +2590,8 @@ switchTab('today');
 <!-- AI_FUTURE_TRENDS_ENTRY:START -->
 <a class="ai-future-trends-entry" href="http://192.168.31.27:8788/dashboard.html" style="display:flex;align-items:center;justify-content:center;margin:0 4px;padding:12px 20px;background:linear-gradient(135deg,#1463d8,#12b7d4,#6b75ff);color:#fff;border-radius:24px;text-decoration:none;font-size:14px;font-weight:700;box-shadow:0 4px 20px rgba(36,132,224,0.34);white-space:nowrap;" title="电视与 Mac 需连接同一家庭网络" aria-label="打开 AI 未来发展趋势工作台">📡 AI 未来发展趋势</a>
 <!-- AI_FUTURE_TRENDS_ENTRY:END -->
+<a href="?view=insights" class="ai-daily-insights-entry" style="display:flex;align-items:center;padding:12px 20px;background:#17395d;color:#fff;border-radius:24px;text-decoration:none;font-size:14px;font-weight:700;white-space:nowrap">每日 AI 洞察</a>
+
 
 
 
@@ -2840,6 +2876,7 @@ switchTab('today');
 
 
 </div>
+
 
 
 
