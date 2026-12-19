@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-19",
- "generatedTime": "2026-12-19 18:48",
+ "generatedTime": "2026-12-19 22:48",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 130,
- "weeklyChanges": 857,
+ "weeklyPages": 131,
+ "weeklyChanges": 860,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-18｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 555
+   "count": 556
   }
  ],
  "nodes": [
@@ -344,7 +344,7 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-19",
-   "updatedTime": "2026-12-19 06:41",
+   "updatedTime": "2026-12-19 22:01",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -1011,7 +1011,8 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-14｜P1证据摘记｜明略科技折价配售：智能体收入增605%但整体由盈转亏",
     "30_资料库/原始资料/未整理｜2026-12-16｜P1证据摘记｜高瓴DVC英湃FDE实践：分货Agent取消周会与提案提效九成",
     "30_资料库/原始资料/未整理｜2026-12-17｜P1证据摘记｜Helport 300自主AI催收单元：按实际回款计费的托管结果服务",
-    "30_资料库/原始资料/未整理｜2026-12-19｜P1证据摘记｜平安AI经营账本：Token成本、单位成功任务成本与经营价值归因"
+    "30_资料库/原始资料/未整理｜2026-12-19｜P1证据摘记｜平安AI经营账本：Token成本、单位成功任务成本与经营价值归因",
+    "30_资料库/原始资料/已整理｜2026-12-19｜微信公众号｜1年14万亿Token，TCL把AI落地的焦虑搞没了"
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
@@ -1214,7 +1215,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜读懂Token经济学：AI产业底层账本.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 156370
+   "wordCount": 156564
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -17417,6 +17418,22 @@ window.OBSIDIAN_DATA = {
    "wordCount": 5192
   },
   {
+   "path": "30_资料库/原始资料/已整理｜2026-12-19｜微信公众号｜1年14万亿Token，TCL把AI落地的焦虑搞没了.md",
+   "title": "1年14万亿Token，TCL把AI落地的焦虑搞没了",
+   "updated": "2026-12-19",
+   "updatedTime": "2026-12-19 21:59",
+   "topic": "raw",
+   "links": [
+    "40_专题知识库/AI/企业AI与智能体商业化/05_行业案例与外部证据/制造企业案例：TCL——AI全流程落地、硅基员工与产业新基建定位",
+    "40_专题知识库/AI/AI产业链与数字基础设施/APEC 2026 亚太工商领袖的AI判断：原话与产业含义"
+   ],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 来源：微信公众号「钛媒体」（署名「原创 科技指北 钛媒体」），文章首发于钛媒体 APP。",
+   "wordCount": 3855
+  },
+  {
    "path": "30_资料库/原始资料/未整理｜2026-10-15｜P1证据摘记｜影刀1500个Agent踩坑：从Agent数量转向真实岗位.md",
    "title": "影刀1500个Agent踩坑：从Agent数量转向真实岗位",
    "updated": "2026-12-18",
@@ -21280,7 +21297,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "模型与推理",
-   "matched": 97,
+   "matched": 98,
    "status": "已形成"
   },
   {
@@ -22189,7 +22206,7 @@ window.OBSIDIAN_DATA = {
      "path": "40_专题知识库/AI/企业AI与智能体商业化/企业AI与智能体商业化专题.md",
      "title": "企业AI与智能体商业化专题",
      "kind": "note",
-     "wordCount": 23304,
+     "wordCount": 23466,
      "excerpt": "企业 AI 与智能体商业化专题上级：40_专题知识库/AI/00_AI专题总览认知总入口：40_专题知识库/AI/01_企业AI与生产级Agent总框架。本专题是总框架在商业交付、FDE 方法和案例上的展开，不另定义第二",
      "hasBody": true
     }
@@ -22765,7 +22782,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 180,
-  "fetchedAt": "2026年12月19日 18:48"
+  "fetchedAt": "2026年12月19日 22:48"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -22845,11 +22862,21 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-19",
-   "updatedTime": "2026-12-19 06:41",
+   "updatedTime": "2026-12-19 22:01",
    "topic": "pipeline",
    "topicName": "知识流水线",
-   "wordCount": 156370,
+   "wordCount": 156564,
    "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "30_资料库/原始资料/已整理｜2026-12-19｜微信公众号｜1年14万亿Token，TCL把AI落地的焦虑搞没了.md",
+   "title": "1年14万亿Token，TCL把AI落地的焦虑搞没了",
+   "updated": "2026-12-19",
+   "updatedTime": "2026-12-19 21:59",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 3855,
+   "desc": "- 来源：微信公众号「钛媒体」（署名「原创 科技指北 钛媒体」），文章首发于钛媒体 APP。"
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-19｜P1证据摘记｜平安AI经营账本：Token成本、单位成功任务成本与经营价值归因.md",
@@ -24030,16 +24057,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "原始资料 / 养料",
    "wordCount": 223,
    "desc": "- [主来源](<https://aitest123.com/news/kj3ygd>)；扫描：2026-12-13 / 其他渠道 / B1213-02。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-09｜P1证据摘记｜苏宁：大岗位定制，小部门复用方法.md",
-   "title": "苏宁：大岗位定制，小部门复用方法",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 257,
-   "desc": "- [主来源](<https://www.163.com/dy/article/LDLIU60F05568W0Apdya11y.html>)；扫描：2026-12-09 / 其他渠"
   }
  ]
 };
