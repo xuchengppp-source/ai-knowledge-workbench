@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
- "generatedAt": "2026-12-19",
- "generatedTime": "2026-12-19 22:48",
+ "generatedAt": "2026-12-20",
+ "generatedTime": "2026-12-20 00:49",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 131,
- "weeklyChanges": 860,
+ "weeklyPages": 4,
+ "weeklyChanges": 674,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-18｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 556
+   "count": 557
   }
  ],
  "nodes": [
@@ -343,8 +343,8 @@ window.OBSIDIAN_DATA = {
   {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
-   "updated": "2026-12-19",
-   "updatedTime": "2026-12-19 22:01",
+   "updated": "2026-12-20",
+   "updatedTime": "2026-12-20 00:45",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -507,6 +507,8 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/部分回流｜2026-11-17｜用户提供｜自建Agent与Python对比腾讯ADP、零一万智万策与FDE两层复用（ChatGPT整理稿）\\",
     "30_资料库/原始资料/未整理｜2026-12-01｜用户提供｜己未复盘：业务事实优先与企业AI设计顺序（ChatGPT整理稿）.md",
     "40_专题知识库/AI/01_企业AI与生产级Agent总框架",
+    "30_资料库/原始资料/部分回流｜2026-12-20｜网页文章｜Agent落地安全与可审计边界：混合云架构、切入条件与基本面估值区分\\",
+    "60_问题与洞察/徐总问题专题库/01_AI产业链与基础设施/2026-09-08_算力紧张与AI泡沫：同一个硬币的两面——供给约束与需求真实性的交叉判断",
     "30_资料库/原始资料/已整理｜2026-12-13｜官网｜Anthropic官方FDE交付手册：五阶段十三步从Agent原型到生产运营",
     "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE生产级AI Agent五阶段方法论与AI基建协同",
     "30_资料库/原始资料/已整理｜2026-12-13｜官网｜Anthropic Claude Frontier Academy：FDE驻留培养计划与人才供给模型",
@@ -1215,7 +1217,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜读懂Token经济学：AI产业底层账本.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 156564
+   "wordCount": 157052
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -21202,6 +21204,22 @@ window.OBSIDIAN_DATA = {
    "wordCount": 5521
   },
   {
+   "path": "30_资料库/原始资料/部分回流｜2026-12-20｜网页文章｜Agent落地安全与可审计边界：混合云架构、切入条件与基本面估值区分.md",
+   "title": "Agent落地安全与可审计边界：混合云架构、切入条件与基本面估值区分",
+   "updated": "2026-12-20",
+   "updatedTime": "2026-12-20 00:44",
+   "topic": "raw",
+   "links": [
+    "30_资料库/原始资料/附件/raw-20261220-001-agentic-ai-infra-hybrid-cloud-architecture.jpeg",
+    "30_资料库/原始资料/附件/raw-20261220-001-governance-terminal-cloud.jpeg",
+    "40_专题知识库/AI/AI Agent工程知识/03_生产级工程与架构/企业生产级AI体系框架：从基础设施到智能体与业务应用",
+    "60_问题与洞察/徐总问题专题库/01_AI产业链与基础设施/2026-09-08_算力紧张与AI泡沫：同一个硬币的两面——供给约束与需求真实性的交叉判断"
+   ],
+   "backlinks": [],
+   "desc": "- 文章标题：AI泡沫为何体感犹在，这场圆桌对话给出最新产业判断（虎嗅转载；原始出处为微信公众号「和讯」，作者康嘉林）。",
+   "wordCount": 7540
+  },
+  {
    "path": "30_资料库/原始资料/附件/raw-20261213-003/OCR截图转写.md",
    "title": "raw-20261213-003 ADB 截图 Vision OCR 原始转写",
    "updated": "2026-12-13",
@@ -21322,7 +21340,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "安全、权限与治理",
-   "matched": 47,
+   "matched": 48,
    "status": "已形成"
   },
   {
@@ -22262,7 +22280,7 @@ window.OBSIDIAN_DATA = {
    "path": "60_问题与洞察/徐总问题专题库/01_AI产业链与基础设施/2026-09-08_算力紧张与AI泡沫：同一个硬币的两面——供给约束与需求真实性的交叉判断.md",
    "title": "算力紧张与AI泡沫：同一个硬币的两面——供给约束与需求真实性的交叉判断",
    "date": "2026-09-08",
-   "updated": "2026-12-13",
+   "updated": "2026-12-20",
    "category": "徐总问题专题库",
    "status": "已回答 → 已入库",
    "questionType": "",
@@ -22270,7 +22288,7 @@ window.OBSIDIAN_DATA = {
    "direction": "徐总这句话真正在问的不是两个独立问题，而是一个交叉判断： 如果算力真的紧张到\"买不起\"，说明AI需求是真实的，不是泡沫；但如果算力建设过度、利用率不足、资本囤积GPU空转，那就是泡沫。 这两个问题必须放在一起看，单独看任何一个都会得出片面结论： 只看\"算力紧张\"→ 会得出AI需求爆发、长期看好的结论，但忽略了可能的过度建设和利用率不足 只看\"AI泡沫\"→ 会得出估值过高、资本过热的结论，但忽略了真实的物理供给约束和需求增长 抽象到的层面：AI产业的供给约束（算力/电力/材料）与需求真实性（Token消耗/企业采用/",
    "directionHtml": "<p style=\"font-size:14.5px;line-height:1.85;color:#47536B;margin-bottom:12px;\">徐总这句话真正在问的不是两个独立问题，而是一个交叉判断：</p><p style=\"font-size:14.5px;line-height:1.85;color:#47536B;margin-bottom:12px;\"><b>如果算力真的紧张到\"买不起\"，说明AI需求是真实的，不是泡沫；但如果算力建设过度、利用率不足、资本囤积GPU空转，那就是泡沫。</b></p><p style=\"font-size:14.5px;line-height:1.85;color:#47536B;margin-bottom:12px;\">这两个问题必须放在一起看，单独看任何一个都会得出片面结论：</p><ul style=\"margin:10px 0 14px;padding-left:20px;\"><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\">只看\"算力紧张\"→ 会得出AI需求爆发、长期看好的结论，但忽略了可能的过度建设和利用率不足</li><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\">只看\"AI泡沫\"→ 会得出估值过高、资本过热的结论，但忽略了真实的物理供给约束和需求增长</li></ul><p style=\"font-size:14.5px;line-height:1.85;color:#47536B;margin-bottom:12px;\">抽象到的层面：<b>AI产业的供给约束（算力/电力/材料）与需求真实性（Token消耗/企业采用/Agent执行）之间的动态平衡判断</b>。</p>",
    "summary": "核心结论 算力紧张和AI泡沫不是非此即彼的二选一，而是同时存在、动态博弈的两个力量。判断的关键不是\"是不是泡沫\"，而是\"在哪个环节、什么时间点、以什么形态存在泡沫\"。 具体来说： 1. 物理供给侧确实紧张——晶圆、电力、铜材、HVAC施工能力都有硬约束，这不是泡沫，是物理现实 2. 但资本配置侧可能有泡沫——部分GPU被资本囤积空转、部分智算中心利用率不足、",
-   "answerHtml": "<h2 style=\"font-size:16px;font-weight:700;margin:22px 0 10px;color:#1E3A5F;\">核心结论</h2><p style=\"font-size:14.5px;line-height:1.85;color:#47536B;margin-bottom:12px;\"><b>算力紧张和AI泡沫不是非此即彼的二选一，而是同时存在、动态博弈的两个力量。判断的关键不是\"是不是泡沫\"，而是\"在哪个环节、什么时间点、以什么形态存在泡沫\"。</b></p><p style=\"font-size:14.5px;line-height:1.85;color:#47536B;margin-bottom:12px;\">具体来说：</p><ul style=\"margin:10px 0 14px;padding-left:20px;\"><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\"><b>物理供给侧确实紧张</b>——晶圆、电力、铜材、HVAC施工能力都有硬约束，这不是泡沫，是物理现实</li><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\"><b>但资本配置侧可能有泡沫</b>——部分GPU被资本囤积空转、部分智算中心利用率不足、部分公司为了\"AI叙事\"过度采购</li><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\"><b>需求侧正在从\"对话\"转向\"自动执行\"</b>——Token消耗呈指数级增长（重度工程师100倍，Atreides 5个月100倍），这是真实需求</li><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\"><b>判断泡沫的关键指标是利用率</b>——不是看建了多少算力，而是看MFU（模型浮点利用率）和商业利用率（实际产生收入的算力占比）</li><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\"><b>最终会出现结构性分化</b>——优质算力（靠近需求、高利用率、有客户锁定）持续紧缺，劣质算力（偏远地区、无客户、低利用率）会成为泡沫</li></ul><h2 style=\"font-size:16px;font-weight:700;margin:22px 0 10px;color:#1E3A5F;\">关键判断 / 框架</h2><h3 style=\"font-size:15px;font-weight:700;margin:20px 0 8px;color:#1E3A5F;\">框架一：三层判断法——物理层、资本层、需求层</h3><p style=\"font-size:14.5px;line-height:1.85;color:#47536B;margin-bottom:12px;\">把\"算力紧张vs AI泡沫\"拆成三层分别判断，不要混在一起：</p><div style=\"overflow-x:auto;margin:14px 0;\"><table style=\"width:100%;border-collapse:collapse;font-size:12.5px;\"><tbody><tr><td style=\"border:1px solid #E3E8F0;padding:6px 10px;color:#47536B;line-height:1.6;\">层级</td><td style=\"border:1px solid #E3E8F0;padding:6px 10px;color:#47536B;line-height:1.6;\">判断问题</td><td style=\"border:1px solid #E3E8F0;padding:6px 10px;color:#47536B;line-height:1.6;\">当前状态</td><td style=\"border:1px solid #E3E8F0;padding:6px 10px;color:#47536B;line-height:1.6;\">是不是泡沫</td></tr><tr><td style=\"border:1px solid #E3E8F0;padding:6px 10px;color:#47536B;line-height:1.6;\"><b>物理层</b></td><td style=\"border:1px solid #E3E8F0;padding:6px 10px;color:#47536B;line-height:1.6;\">晶圆/电力/铜材/HVAC施工能力能不能跟上？</td><td style=\"border:1px solid #E3E8F0;padding:6px 10px;color:#47536B;line-height:1.6;\">紧张，有硬约束，2028年前产能已十分紧张</td><td style=\"border:1px solid #E3E8F0;padding:6px 10px;color:#47536B;line-height:1.6;\">❌ 不是泡沫，是物理现实</td></tr><tr><td style=\"border:1px solid #E3E8F0;padding:6px 10px;color:#47536B;line-height:1.6;\"><b>资本层</b></td><td style=\"border:1px solid #E3E8F0;padding:6px 10px;color:#47536B;line-height:1.6;\">谁在买算力？为什么买？买了用不用？</td><td style=\"border:1px solid #E3E8F0;padding:6px 10px;color:#47536B;line-height:1.6;\">部分真实需求，部分资本囤积，部分为了AI叙事</td><td style=\"border:1px solid #E3E8F0;padding:6px 10px;color:#47536B;line-height:1.6;\">⚠️ 有泡沫成分，需看利用率</td></tr><tr><td style=\"border:1px solid #E3E8F0;padding:6px 10px;color:#47536B;line-height:1.6;\"><b>需求层</b></td><td style=\"border:1px solid #E3E8F0;padding:6px 10px;color:#47536B;line-height:1.6;\">Token消耗是不是真实增长？企业是不是真在用？</td><td style=\"border:1px solid #E3E8F0;padding:6px 10px;color:#47536B;line-height:1.6;\">从对话转向自动执行，Token消耗指数级增长，企业采用加速</td><td style=\"border:1px solid #E3E8F0;padding:6px 10px;color:#47536B;line-height:1.6;\">❌ 不是泡沫，是真实需求，但增速可能波动</td></tr></tbody></table></div><p style=\"font-size:14.5px;line-height:1.85;color:#47536B;margin-bottom:12px;\"><b>关键洞察</b>：物理层紧张≠没有泡沫；需求层真实≠所有投资都合理。泡沫只存在于\"资本层中利用率不足的部分\"。</p><h3 style=\"font-size:15px;font-weight:700;margin:20px 0 8px;color:#1E3A5F;\">框架二：利用率双指标——MFU vs 商业利用率</h3><p style=\"font-size:14.5px;line-height:1.85;color:#47536B;margin-bottom:12px;\">判断一个算力项目是不是泡沫，不要看\"建了多少GW\"，要看两个利用率指标：</p><ul style=\"margin:10px 0 14px;padding-left:20px;\"><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\"><b>MFU（Model FLOPs Utilization，模型浮点利用率）</b>：GPU实际用于计算的时间占比。行业平均可能只有30-40%，优秀的能到50%+。MFU低说明算力在空转。</li><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\"><b>商业利用率</b>：实际产生收入/价值的算力占总算力的比例。很多智算中心建好了但没有客户，商业利用率可能只有10-20%。</li></ul><p style=\"font-size:14.5px;line-height:1.85;color:#47536B;margin-bottom:12px;\"><b>泡沫判断公式</b>：</p><ul style=\"margin:10px 0 14px;padding-left:20px;\"><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\">高MFU + 高商业利用率 = 真实紧缺，不是泡沫</li><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\">高MFU + 低商业利用率 = 内部使用（如前沿实验室训练），不是泡沫但不产生外部收入</li><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\">低MFU + 高商业利用率 = 运营效率低，可能有管理问题但不是泡沫</li><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\">低MFU + 低商业利用率 = <b>泡沫</b>，资本囤积空转</li></ul><h3 style=\"font-size:15px;font-weight:700;margin:20px 0 8px;color:#1E3A5F;\">框架三：时间维度——短期泡沫vs长期紧缺</h3><ul style=\"margin:10px 0 14px;padding-left:20px;\"><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\"><b>短期（1-2年）</b>：可能出现阶段性过剩——2024-2025年大量建设的算力集中上线，但企业采用和Agent执行还没完全跟上，部分地区/部分类型算力可能利用率不足</li><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\"><b>中期（2-3年）</b>：供需重新平衡——Agent执行爆发带来Token消耗指数级增长，消化过剩产能，同时物理供给约束开始显现</li><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\"><b>长期（3-5年）</b>：结构性紧缺——物理约束（电力、材料、施工）成为硬天花板，优质算力持续紧缺，劣质算力被淘汰，\"算力不平等\"加剧</li></ul><p style=\"font-size:14.5px;line-height:1.85;color:#47536B;margin-bottom:12px;\"><b>Gavin Baker的判断</b>：直到2028年前后，计划中的产能已经十分紧张，审批和政治阻力会进一步拖慢交付。</p><p style=\"font-size:14.5px;line-height:1.85;color:#47536B;margin-bottom:12px;\"><b>吉姆·查诺斯的判断</b>：AI技术价值和投资回报分离，部分公司的AI投资不会产生对应回报。</p><p style=\"font-size:14.5px;line-height:1.85;color:#47536B;margin-bottom:12px;\"><b>两者都对</b>：Baker说的是物理层和需求层的长期紧缺，查诺斯说的是资本层的短期错配。不是矛盾，是不同层级、不同时间维度的判断。</p><h2 style=\"font-size:16px;font-weight:700;margin:22px 0 10px;color:#1E3A5F;\">重要数据 / 引证</h2><h3 style=\"font-size:15px;font-weight:700;margin:20px 0 8px;color:#1E3A5F;\">算力紧张侧（Gavin Baker / Atreides）</h3><ul style=\"margin:10px 0 14px;padding-left:20px;\"><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\">当前重度付费AI用户不足1000万，全球知识工作者约15亿——现在几百万人就让算力吃紧</li><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\">重度工程师Token消耗暴增倍数可达100倍</li><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\">Atreides从3月到8月Token支出增长了100倍，随后仅两人开始使用，预计月度支出还会增加10-20倍</li><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\">建设1GW数据中心需要500亿美元，部分项目9-10个月回收期</li><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\">10GW算力：8推理+2训练=年收入4800亿美元；2推理+8训练=年收入1200亿美元——巨头愿牺牲3600亿年收入换下一代模型领先</li><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\">供给瓶颈：晶圆产能与精炼铜材、并网许可与表后发电、HVAC与现场布线能力</li><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\">轨道计算方向：地面基础设施成本150亿美元（30%）vs 星舰复用后发射费&lt;10亿美元，宇宙自带无限太阳能和真空冷却</li></ul><h3 style=\"font-size:15px;font-weight:700;margin:20px 0 8px;color:#1E3A5F;\">AI泡沫侧（吉姆·查诺斯 / 空头视角）</h3><ul style=\"margin:10px 0 14px;padding-left:20px;\"><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\">AI技术价值与投资回报分离——技术确实有价值，但投资不一定有回报</li><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\">部分公司为了\"AI叙事\"过度采购GPU，实际利用率不足</li><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\">历史类比：1990年代互联网泡沫，光纤过度建设，最后大量暗光纤，但互联网本身确实改变了世界——AI可能重演：算力过度建设，但AI本身确实改变世界</li></ul><h3 style=\"font-size:15px;font-weight:700;margin:20px 0 8px;color:#1E3A5F;\">利用率侧（智算中心核验清单）</h3><ul style=\"margin:10px 0 14px;padding-left:20px;\"><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\">MFU（模型浮点利用率）：行业平均30-40%，优秀50%+</li><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\">商业利用率：实际产生收入的算力占比，部分智算中心仅10-20%</li><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\">有效算力≠名义算力：标称100P的算力，实际有效可能只有30-40P</li></ul><h3 style=\"font-size:15px;font-weight:700;margin:20px 0 8px;color:#1E3A5F;\">需求侧（李开复 / 企业采用）</h3><ul style=\"margin:10px 0 14px;padding-left:20px;\"><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\">AI从\"对话\"转向\"自动执行\"，单次指令引发计算量连锁爆炸</li><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\">企业AI落地从\"试点\"转向\"生产级\"，Agent进入企业生产流程</li><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\">基座大模型 commoditize，企业竞争转向\"一号位工程\"和专有数据</li></ul>",
+   "answerHtml": "<h2 style=\"font-size:16px;font-weight:700;margin:22px 0 10px;color:#1E3A5F;\">核心结论</h2><p style=\"font-size:14.5px;line-height:1.85;color:#47536B;margin-bottom:12px;\"><b>算力紧张和AI泡沫不是非此即彼的二选一，而是同时存在、动态博弈的两个力量。判断的关键不是\"是不是泡沫\"，而是\"在哪个环节、什么时间点、以什么形态存在泡沫\"。</b></p><p style=\"font-size:14.5px;line-height:1.85;color:#47536B;margin-bottom:12px;\">具体来说：</p><ul style=\"margin:10px 0 14px;padding-left:20px;\"><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\"><b>物理供给侧确实紧张</b>——晶圆、电力、铜材、HVAC施工能力都有硬约束，这不是泡沫，是物理现实</li><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\"><b>但资本配置侧可能有泡沫</b>——部分GPU被资本囤积空转、部分智算中心利用率不足、部分公司为了\"AI叙事\"过度采购</li><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\"><b>需求侧正在从\"对话\"转向\"自动执行\"</b>——Token消耗呈指数级增长（重度工程师100倍，Atreides 5个月100倍），这是真实需求</li><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\"><b>判断泡沫的关键指标是利用率</b>——不是看建了多少算力，而是看MFU（模型浮点利用率）和商业利用率（实际产生收入的算力占比）</li><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\"><b>最终会出现结构性分化</b>——优质算力（靠近需求、高利用率、有客户锁定）持续紧缺，劣质算力（偏远地区、无客户、低利用率）会成为泡沫</li></ul><h2 style=\"font-size:16px;font-weight:700;margin:22px 0 10px;color:#1E3A5F;\">关键判断 / 框架</h2><h3 style=\"font-size:15px;font-weight:700;margin:20px 0 8px;color:#1E3A5F;\">框架一：三层判断法——物理层、资本层、需求层</h3><p style=\"font-size:14.5px;line-height:1.85;color:#47536B;margin-bottom:12px;\">把\"算力紧张vs AI泡沫\"拆成三层分别判断，不要混在一起：</p><div style=\"overflow-x:auto;margin:14px 0;\"><table style=\"width:100%;border-collapse:collapse;font-size:12.5px;\"><tbody><tr><td style=\"border:1px solid #E3E8F0;padding:6px 10px;color:#47536B;line-height:1.6;\">层级</td><td style=\"border:1px solid #E3E8F0;padding:6px 10px;color:#47536B;line-height:1.6;\">判断问题</td><td style=\"border:1px solid #E3E8F0;padding:6px 10px;color:#47536B;line-height:1.6;\">当前状态</td><td style=\"border:1px solid #E3E8F0;padding:6px 10px;color:#47536B;line-height:1.6;\">是不是泡沫</td></tr><tr><td style=\"border:1px solid #E3E8F0;padding:6px 10px;color:#47536B;line-height:1.6;\"><b>物理层</b></td><td style=\"border:1px solid #E3E8F0;padding:6px 10px;color:#47536B;line-height:1.6;\">晶圆/电力/铜材/HVAC施工能力能不能跟上？</td><td style=\"border:1px solid #E3E8F0;padding:6px 10px;color:#47536B;line-height:1.6;\">紧张，有硬约束，2028年前产能已十分紧张</td><td style=\"border:1px solid #E3E8F0;padding:6px 10px;color:#47536B;line-height:1.6;\">❌ 不是泡沫，是物理现实</td></tr><tr><td style=\"border:1px solid #E3E8F0;padding:6px 10px;color:#47536B;line-height:1.6;\"><b>资本层</b></td><td style=\"border:1px solid #E3E8F0;padding:6px 10px;color:#47536B;line-height:1.6;\">谁在买算力？为什么买？买了用不用？</td><td style=\"border:1px solid #E3E8F0;padding:6px 10px;color:#47536B;line-height:1.6;\">部分真实需求，部分资本囤积，部分为了AI叙事</td><td style=\"border:1px solid #E3E8F0;padding:6px 10px;color:#47536B;line-height:1.6;\">⚠️ 有泡沫成分，需看利用率</td></tr><tr><td style=\"border:1px solid #E3E8F0;padding:6px 10px;color:#47536B;line-height:1.6;\"><b>需求层</b></td><td style=\"border:1px solid #E3E8F0;padding:6px 10px;color:#47536B;line-height:1.6;\">Token消耗是不是真实增长？企业是不是真在用？</td><td style=\"border:1px solid #E3E8F0;padding:6px 10px;color:#47536B;line-height:1.6;\">从对话转向自动执行，Token消耗指数级增长，企业采用加速</td><td style=\"border:1px solid #E3E8F0;padding:6px 10px;color:#47536B;line-height:1.6;\">❌ 不是泡沫，是真实需求，但增速可能波动</td></tr></tbody></table></div><p style=\"font-size:14.5px;line-height:1.85;color:#47536B;margin-bottom:12px;\"><b>关键洞察</b>：物理层紧张≠没有泡沫；需求层真实≠所有投资都合理。泡沫只存在于\"资本层中利用率不足的部分\"。</p><h3 style=\"font-size:15px;font-weight:700;margin:20px 0 8px;color:#1E3A5F;\">框架二：利用率双指标——MFU vs 商业利用率</h3><p style=\"font-size:14.5px;line-height:1.85;color:#47536B;margin-bottom:12px;\">判断一个算力项目是不是泡沫，不要看\"建了多少GW\"，要看两个利用率指标：</p><ul style=\"margin:10px 0 14px;padding-left:20px;\"><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\"><b>MFU（Model FLOPs Utilization，模型浮点利用率）</b>：GPU实际用于计算的时间占比。行业平均可能只有30-40%，优秀的能到50%+。MFU低说明算力在空转。</li><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\"><b>商业利用率</b>：实际产生收入/价值的算力占总算力的比例。很多智算中心建好了但没有客户，商业利用率可能只有10-20%。</li></ul><p style=\"font-size:14.5px;line-height:1.85;color:#47536B;margin-bottom:12px;\"><b>泡沫判断公式</b>：</p><ul style=\"margin:10px 0 14px;padding-left:20px;\"><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\">高MFU + 高商业利用率 = 真实紧缺，不是泡沫</li><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\">高MFU + 低商业利用率 = 内部使用（如前沿实验室训练），不是泡沫但不产生外部收入</li><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\">低MFU + 高商业利用率 = 运营效率低，可能有管理问题但不是泡沫</li><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\">低MFU + 低商业利用率 = <b>泡沫</b>，资本囤积空转</li></ul><h3 style=\"font-size:15px;font-weight:700;margin:20px 0 8px;color:#1E3A5F;\">框架三：时间维度——短期泡沫vs长期紧缺</h3><ul style=\"margin:10px 0 14px;padding-left:20px;\"><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\"><b>短期（1-2年）</b>：可能出现阶段性过剩——2024-2025年大量建设的算力集中上线，但企业采用和Agent执行还没完全跟上，部分地区/部分类型算力可能利用率不足</li><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\"><b>中期（2-3年）</b>：供需重新平衡——Agent执行爆发带来Token消耗指数级增长，消化过剩产能，同时物理供给约束开始显现</li><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\"><b>长期（3-5年）</b>：结构性紧缺——物理约束（电力、材料、施工）成为硬天花板，优质算力持续紧缺，劣质算力被淘汰，\"算力不平等\"加剧</li></ul><p style=\"font-size:14.5px;line-height:1.85;color:#47536B;margin-bottom:12px;\"><b>Gavin Baker的判断</b>：直到2028年前后，计划中的产能已经十分紧张，审批和政治阻力会进一步拖慢交付。</p><p style=\"font-size:14.5px;line-height:1.85;color:#47536B;margin-bottom:12px;\"><b>吉姆·查诺斯的判断</b>：AI技术价值和投资回报分离，部分公司的AI投资不会产生对应回报。</p><p style=\"font-size:14.5px;line-height:1.85;color:#47536B;margin-bottom:12px;\"><b>两者都对</b>：Baker说的是物理层和需求层的长期紧缺，查诺斯说的是资本层的短期错配。不是矛盾，是不同层级、不同时间维度的判断。</p><h2 style=\"font-size:16px;font-weight:700;margin:22px 0 10px;color:#1E3A5F;\">重要数据 / 引证</h2><h3 style=\"font-size:15px;font-weight:700;margin:20px 0 8px;color:#1E3A5F;\">算力紧张侧（Gavin Baker / Atreides）</h3><ul style=\"margin:10px 0 14px;padding-left:20px;\"><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\">当前重度付费AI用户不足1000万，全球知识工作者约15亿——现在几百万人就让算力吃紧</li><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\">重度工程师Token消耗暴增倍数可达100倍</li><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\">Atreides从3月到8月Token支出增长了100倍，随后仅两人开始使用，预计月度支出还会增加10-20倍</li><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\">建设1GW数据中心需要500亿美元，部分项目9-10个月回收期</li><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\">10GW算力：8推理+2训练=年收入4800亿美元；2推理+8训练=年收入1200亿美元——巨头愿牺牲3600亿年收入换下一代模型领先</li><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\">供给瓶颈：晶圆产能与精炼铜材、并网许可与表后发电、HVAC与现场布线能力</li><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\">轨道计算方向：地面基础设施成本150亿美元（30%）vs 星舰复用后发射费&lt;10亿美元，宇宙自带无限太阳能和真空冷却</li></ul><h3 style=\"font-size:15px;font-weight:700;margin:20px 0 8px;color:#1E3A5F;\">AI泡沫侧（吉姆·查诺斯 / 空头视角）</h3><ul style=\"margin:10px 0 14px;padding-left:20px;\"><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\">AI技术价值与投资回报分离——技术确实有价值，但投资不一定有回报</li><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\">部分公司为了\"AI叙事\"过度采购GPU，实际利用率不足</li><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\">历史类比：1990年代互联网泡沫，光纤过度建设，最后大量暗光纤，但互联网本身确实改变了世界——AI可能重演：算力过度建设，但AI本身确实改变世界</li></ul><h3 style=\"font-size:15px;font-weight:700;margin:20px 0 8px;color:#1E3A5F;\">利用率侧（智算中心核验清单）</h3><ul style=\"margin:10px 0 14px;padding-left:20px;\"><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\">MFU（模型浮点利用率）：行业平均30-40%，优秀50%+</li><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\">商业利用率：实际产生收入的算力占比，部分智算中心仅10-20%</li><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\">有效算力≠名义算力：标称100P的算力，实际有效可能只有30-40P</li></ul><h3 style=\"font-size:15px;font-weight:700;margin:20px 0 8px;color:#1E3A5F;\">需求侧（李开复 / 企业采用）</h3><ul style=\"margin:10px 0 14px;padding-left:20px;\"><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\">AI从\"对话\"转向\"自动执行\"，单次指令引发计算量连锁爆炸</li><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\">企业AI落地从\"试点\"转向\"生产级\"，Agent进入企业生产流程</li><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\">基座大模型 commoditize，企业竞争转向\"一号位工程\"和专有数据</li></ul><h3 style=\"font-size:15px;font-weight:700;margin:20px 0 8px;color:#1E3A5F;\">Agent 赛道基本面与估值（财经中国2026年会圆桌报道，raw-20261220-001，excerpt，2026-12-17）</h3><ul style=\"margin:10px 0 14px;padding-left:20px;\"><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\"><b>武超则（中信建投）：基本面与估值分开看</b>。不能把产业趋势和股票估值混为一谈；AI 中长期是技术革命，短期股价波动不等于产业证伪。泡沫体感的成因：巨量资本开支带来短期回报预期差；资本市场对大产业变革容易线性外推，而 AI 产业发展本身是非线性的；算力链和硬件分走产业过多利润，也会放大股价波动。</li><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\"><b>宋宇（瑞银证券）：波动是新技术的正常询价过程</b>。看起来很大的投资数字不一定过度；资产价格一路看多反而说明判断持续有偏差。同时要避免过度投资、过度估值风险，也要避免落入“看起来没有风险、但也没有发展”的 K 型局面。</li><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\"><b>落地真实性口径（姚航、俞海斌）</b>：Agent 先进入目标清晰、数据可用、流程可审计的环节；工业 AI 以是否进入生产闭环、能否跑出可量化 ROI 为价值判据，Demo、建议、问答与报表展示不计入闭环成效。</li><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\"><b>文章背景数据（报道口径，未回原始出处核验）</b>：英伟达股价较历史高点累跌超 42%，算力租赁价格首次环比下跌；兰德公司 2026-08 报告基于 1181 家 AI 企业，美国 61% 为纯软件模式、中国 26%；国产开源模型 API 价格降至海外闭源的 1/40；全国大模型日均调用总量突破 500 万亿次。</li><li style=\"font-size:14px;line-height:1.85;color:#47536B;margin-bottom:6px;\">与本框架的衔接：基本面核验对应需求层的真实采用与利用率（商业利用率、单位成功任务成本、回款与续费）；短期估值波动对应资本层错配。上述嘉宾观点属圆桌讨论口径，文章数据未独立核验，不能作为已验证的泡沫或非泡沫结论；落地条件与闭环判据可作为需求侧真实性的场景筛选口径。</li></ul>",
    "formalNotes": [
     "40_专题知识库/AI/AI产业链与数字基础设施/吉姆查诺斯AI投资泡沫论：技术价值与投资回报的分离",
     "40_专题知识库/AI/AI产业链与数字基础设施/算力成为新一代房产——Token贷算力贷与算力金融化的中美双线观察",
@@ -22283,7 +22301,9 @@ window.OBSIDIAN_DATA = {
    "rawMaterials": [
     "30_资料库/原始资料/已整理｜2026-09-07｜抖音分享｜智能的物理重量：为什么未来我们可能买不起算力",
     "30_资料库/原始资料/已整理｜2026-08-07｜抖音豆包｜超哥奇点世界GPU空转泡沫AI资本囤积游戏",
-    "30_资料库/原始资料/已整理｜2026-08-11｜访谈｜李开复AI现状与未来深度对话"
+    "30_资料库/原始资料/已整理｜2026-08-11｜访谈｜李开复AI现状与未来深度对话",
+    "30_资料库/原始资料/部分回流｜2026-12-20｜网页文章｜Agent落地安全与可审计边界：混合云架构、切入条件与基本面估值区分|raw-20261220-001",
+    "30_资料库/原始资料/部分回流｜2026-12-20｜网页文章｜Agent落地安全与可审计边界：混合云架构、切入条件与基本面估值区分"
    ],
    "distillItems": [],
    "nextQuestions": [],
@@ -22297,9 +22317,10 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/企业AI与智能体商业化/05_行业案例与外部证据/李开复企业AI认知：从基座大模型到一号位工程",
     "30_资料库/原始资料/已整理｜2026-09-07｜抖音分享｜智能的物理重量：为什么未来我们可能买不起算力",
     "30_资料库/原始资料/已整理｜2026-08-07｜抖音豆包｜超哥奇点世界GPU空转泡沫AI资本囤积游戏",
-    "30_资料库/原始资料/已整理｜2026-08-11｜访谈｜李开复AI现状与未来深度对话"
+    "30_资料库/原始资料/已整理｜2026-08-11｜访谈｜李开复AI现状与未来深度对话",
+    "30_资料库/原始资料/部分回流｜2026-12-20｜网页文章｜Agent落地安全与可审计边界：混合云架构、切入条件与基本面估值区分"
    ],
-   "wordCount": 11061,
+   "wordCount": 11938,
    "linkedNotes": [
     {
      "path": "40_专题知识库/AI/AI产业链与数字基础设施/吉姆查诺斯AI投资泡沫论：技术价值与投资回报的分离.md",
@@ -22380,9 +22401,17 @@ window.OBSIDIAN_DATA = {
      "wordCount": 32397,
      "excerpt": "李开复 AI 现状与未来深度对话上级：70_知识流水线/A_原始资料整理结果：40_专题知识库/AI/企业AI与智能体商业化/05_行业案例与外部证据/李开复企业AI认知：从基座大模型到一号位工程资料索引：30_资料库/",
      "hasBody": true
+    },
+    {
+     "path": "30_资料库/原始资料/部分回流｜2026-12-20｜网页文章｜Agent落地安全与可审计边界：混合云架构、切入条件与基本面估值区分.md",
+     "title": "部分回流｜2026-12-20｜网页文章｜Agent落地安全与可审计边界：混合云架构、切入条件与基本面估值区分",
+     "kind": "raw",
+     "wordCount": 7323,
+     "excerpt": "Agent落地安全与可审计边界：混合云架构、切入条件与基本面估值区分一、来源与完整性说明文章标题：AI泡沫为何体感犹在，这场圆桌对话给出最新产业判断（虎嗅转载；原始出处为微信公众号「和讯」，作者康嘉林）。来源链接：[虎嗅",
+     "hasBody": true
     }
    ],
-   "linkedCount": 10
+   "linkedCount": 11
   },
   {
    "path": "60_问题与洞察/徐总问题专题库/01_AI产业链与基础设施/2026-08-06_远景乌兰察布算力基地分析.md",
@@ -22782,7 +22811,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 180,
-  "fetchedAt": "2026年12月19日 22:48"
+  "fetchedAt": "2026年12月20日 00:49"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -22861,12 +22890,31 @@ window.OBSIDIAN_DATA = {
   {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
-   "updated": "2026-12-19",
-   "updatedTime": "2026-12-19 22:01",
+   "updated": "2026-12-20",
+   "updatedTime": "2026-12-20 00:45",
    "topic": "pipeline",
    "topicName": "知识流水线",
-   "wordCount": 156564,
+   "wordCount": 157052,
    "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "30_资料库/原始资料/部分回流｜2026-12-20｜网页文章｜Agent落地安全与可审计边界：混合云架构、切入条件与基本面估值区分.md",
+   "title": "Agent落地安全与可审计边界：混合云架构、切入条件与基本面估值区分",
+   "updated": "2026-12-20",
+   "updatedTime": "2026-12-20 00:44",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 7540,
+   "desc": "- 文章标题：AI泡沫为何体感犹在，这场圆桌对话给出最新产业判断（虎嗅转载；原始出处为微信公众号「和讯」，作者康嘉林）。"
+  },
+  {
+   "path": "60_问题与洞察/徐总问题专题库/01_AI产业链与基础设施/2026-09-08_算力紧张与AI泡沫：同一个硬币的两面——供给约束与需求真实性的交叉判断.md",
+   "title": "算力紧张与AI泡沫：同一个硬币的两面——供给约束与需求真实性的交叉判断",
+   "updated": "2026-12-20",
+   "topic": "question",
+   "topicName": "问题专题库",
+   "wordCount": 11938,
+   "desc": ""
   },
   {
    "path": "30_资料库/原始资料/已整理｜2026-12-19｜微信公众号｜1年14万亿Token，TCL把AI落地的焦虑搞没了.md",
@@ -22887,1176 +22935,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "原始资料 / 养料",
    "wordCount": 1334,
    "desc": "- [主来源](<https://www.cnstock.com/commonDetail/844543>)；中国证券网·上海证券报，2026-12-18 14:18；记者/署名稿"
-  },
-  {
-   "path": "70_知识流水线/每日学习整理/2026-12-18｜AI知识增量整理.md",
-   "title": "2026-12-18｜AI知识增量整理",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 23:02",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 4017,
-   "desc": "- 日期：2026-12-18（周五）。"
-  },
-  {
-   "path": "60_问题与洞察/我的洞察/AI趋势判断框架：从能力出现到真正被采用.md",
-   "title": "AI 趋势判断框架：从能力出现到真正被采用",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 19:34",
-   "topic": "myinsights",
-   "topicName": "我的洞察",
-   "wordCount": 5685,
-   "desc": "上级：60问题与洞察/我的洞察/README。框架落点：40专题知识库/AI/AI产业链与数字基础设施/AI时代演进史与数字基础设施总纲。起点：30资料库/原始资料/已整理｜202"
-  },
-  {
-   "path": "60_问题与洞察/我的洞察/README.md",
-   "title": "我的洞察",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 19:34",
-   "topic": "myinsights",
-   "topicName": "我的洞察",
-   "wordCount": 3258,
-   "desc": "跨专题洞察和主体研究线入口。"
-  },
-  {
-   "path": "60_问题与洞察/我的洞察/2026-12-18｜AI 导购先当新渠道试，不先做整套系统.md",
-   "title": "AI 导购先当新渠道试，不先做整套系统",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 19:26",
-   "topic": "myinsights",
-   "topicName": "我的洞察",
-   "wordCount": 632,
-   "desc": "核心判断： 能被 AI 推荐只是曝光；商家值得投钱的是能产生额外净订单的渠道。入口做自己的还是开放给外部代理，取决于谁能贡献新客，而不是谁的聊天框更好看。"
-  },
-  {
-   "path": "60_问题与洞察/我的洞察/2026-12-18｜AI 降低生成成本后，游戏资产要按可过审交付算账.md",
-   "title": "AI 降低生成成本后，游戏资产要按可过审交付算账",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 19:26",
-   "topic": "myinsights",
-   "topicName": "我的洞察",
-   "wordCount": 473,
-   "desc": "核心判断： 便宜的是候选，不一定是可用资产。生成越便宜，筛选、角色一致性和返工越可能吃掉省下来的钱。真正的竞争力是更少轮次交出能给下游用的东西。"
-  },
-  {
-   "path": "60_问题与洞察/我的洞察/2026-12-18｜局部提速后，经营收益取决于下一个瓶颈.md",
-   "title": "局部提速后，经营收益取决于下一个瓶颈",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 19:26",
-   "topic": "myinsights",
-   "topicName": "我的洞察",
-   "wordCount": 556,
-   "desc": "核心判断： 节省工时不是交付收益。一个环节变快后，原来吃得下的审核、材料补齐或发布队列，可能变成新的瓶颈。立项时要指定释放的时间准备换成什么，不然只能得到一张漂亮的提效报表。"
-  },
-  {
-   "path": "60_问题与洞察/我的洞察/2026-12-18｜按结果报价，先挑自己能控制的结果.md",
-   "title": "按结果报价，先挑自己能控制的结果",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 19:26",
-   "topic": "myinsights",
-   "topicName": "我的洞察",
-   "wordCount": 571,
-   "desc": "核心判断： 可对账的结果未必是可承诺的结果。即使客户能看到成交，若价格、客户响应或审批归别人控制，把全部收入押在成交上，就是替客户承担你控制不了的波动。"
-  },
-  {
-   "path": "60_问题与洞察/我的洞察/2026-12-18｜经营工作台先统一计算口径，再让 Agent 解读.md",
-   "title": "经营工作台先统一计算口径，再让 Agent 解读",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 19:26",
-   "topic": "myinsights",
-   "topicName": "我的洞察",
-   "wordCount": 547,
-   "desc": "核心判断： 数据治理第一步不是换数据库，而是让页面、业务人员和 Agent 回答同一个经营问题时，用同一份事实、同一口径，且能解释差额。"
-  },
-  {
-   "path": "60_问题与洞察/我的洞察/2026-12-18｜脚手架可以简化，写入护栏不能一起减.md",
-   "title": "脚手架可以简化，写入护栏不能一起减",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 19:26",
-   "topic": "myinsights",
-   "topicName": "我的洞察",
-   "wordCount": 559,
-   "desc": "核心判断： 把帮模型思考的提示、岗位和交接，与保障业务结果的权限、防重、写后回读分开。前一类要用业务表现决定去留；后一类不依赖模型变强。"
-  },
-  {
-   "path": "60_问题与洞察/我的洞察/2026-12-18｜FDE 的第二次验收：客户能自己改一条业务口径.md",
-   "title": "FDE 的第二次验收：客户能自己改一条业务口径",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 19:15",
-   "topic": "myinsights",
-   "topicName": "我的洞察",
-   "wordCount": 874,
-   "desc": "首轮验收看 Agent 能否按现行口径办事；第二次验收看客户能否在不找交付方的情况下安全改一条口径。 这比交一套文档更能区分持续交付能力和长期驻场依赖。也不是让业务方直接改 Pro"
-  },
-  {
-   "path": "60_问题与洞察/我的洞察/2026-12-18｜个人助理不只准时提醒，还要把下一件事接上.md",
-   "title": "个人助理不只准时提醒，还要把下一件事接上",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 19:15",
-   "topic": "myinsights",
-   "topicName": "我的洞察",
-   "wordCount": 754,
-   "desc": "日历提醒是为了准时，个人助理交付的是到时不必重新找上下文就能行动。 新的验收问题不是「又接了几个 App」，而是「打开这条提醒，能否直接接上商量好的那一步」。"
-  },
-  {
-   "path": "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
-   "title": "P1扫描与原始资料对账",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 15:45",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 45899,
-   "desc": "对账范围：2026-11-26 至 2026-12-18，公众号星标与其他渠道共 207 条 P1 标记录，不是独立文章数。对照原始资料目录共 427 个 Markdown 文件。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-08｜P1证据摘记｜AI短剧出海：产能翻7倍但爆款率与ROI崩塌.md",
-   "title": "AI短剧出海：产能翻7倍但爆款率与ROI崩塌",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 15:44",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1128,
-   "desc": "- [主来源](<https://www.36kr.com/p/4103481047074305>)；36氪·深氪，作者王毓婵、兰杰，编辑乔芊、杨轩，来源 36氪未来消费。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-10-15｜P1证据摘记｜影刀1500个Agent踩坑：从Agent数量转向真实岗位.md",
-   "title": "影刀1500个Agent踩坑：从Agent数量转向真实岗位",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 15:44",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 789,
-   "desc": "- [主来源](<https://www.163.com/dy/article/LDJ9DFQI05118PFV.html>)；网易转笔记侠，据 2026-10-15~18 杭州【"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-10｜P1证据摘记｜微软AI安全白皮书：禁neuralese与2027立法五项建议.md",
-   "title": "微软AI安全白皮书：禁neuralese与2027立法五项建议",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 15:44",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1694,
-   "desc": "- [原发白皮书](<https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/doc"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-11-25｜P1证据摘记｜民航局无人机操控员新规：执照重构与运行等级签注.md",
-   "title": "民航局无人机操控员新规：执照重构与运行等级签注",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 15:44",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1115,
-   "desc": "- [主来源](<https://app.caac.gov.cn/PHONE/HDJL/YJZJ/202611/t20261126232134.html>)；中国民航局，民航局低空"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-10｜P1证据摘记｜TTC猎头200人带8000Agent：重复劳动外包信任留给人.md",
-   "title": "TTC猎头200人带8000Agent：重复劳动外包信任留给人",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 15:43",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1286,
-   "desc": "- [主来源](<https://www.163.com/dy/article/LDQG3OAI0550ANUU.html>)；网易转《中国企业家》杂志，记者孙欣，2026-12-"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-09｜P1证据摘记｜上海资讯周报涉外服务：分布式数字身份互通互认规定2027施行.md",
-   "title": "上海资讯周报涉外服务：分布式数字身份互通互认规定2027施行",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 15:43",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 858,
-   "desc": "- [主来源](<https://wsb.sh.gov.cn/ztzl/shzxzb/20261209/5f7669e6dadb481f9dd3f2fa5599c35e.html>"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-14｜P1证据摘记｜上银基金按结果付费：愿付溢价与预算超支并存.md",
-   "title": "上银基金按结果付费：愿付溢价与预算超支并存",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 15:43",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1220,
-   "desc": "- [主来源](<https://www.163.com/dy/article/LE4DKCEF05568W0A.html>)；网易转上银基金《一周早知道》，作者徐能煊（权益投研部"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-09｜P1证据摘记｜公安部网安局大模型监督检查：底层备案不免应用层责任.md",
-   "title": "公安部网安局大模型监督检查：底层备案不免应用层责任",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 15:43",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1019,
-   "desc": "- [主来源](<https://wztv.66wz.com/system/2026/12/09/105886716.shtml>)；温州网/E 路动态，2026-12-09 15"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-17｜P1证据摘记｜Helport 300自主AI催收单元：按实际回款计费的托管结果服务.md",
-   "title": "Helport 300自主AI催收单元：按实际回款计费的托管结果服务",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 15:40",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1494,
-   "desc": "- [主来源](<https://ir.helport.ai/news-releases/news-release-details/helport-ai-deploys-over-"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-14｜P1证据摘记｜明略科技折价配售：智能体收入增605%但整体由盈转亏.md",
-   "title": "明略科技折价配售：智能体收入增605%但整体由盈转亏",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 15:40",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1156,
-   "desc": "- [主来源](<https://www.bbtnews.com.cn/2026/1214/613894.shtml>)；北京商报，作者魏蔚、鲁芹，2026-12-14。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-12｜P1证据摘记｜Gemini Agent for Work：Agent持独立Workspace身份由IT治理.md",
-   "title": "Gemini Agent for Work：Agent持独立Workspace身份由IT治理",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 15:39",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1474,
-   "desc": "- [主来源](<https://hrbriefing.com/articles/google-ships-gemini-agent-for-work-with-agent-ids"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-09｜P1证据摘记｜广州AI促进条例：分类分级监管与执法观察期入法.md",
-   "title": "广州AI促进条例：分类分级监管与执法观察期入法",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 15:39",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1023,
-   "desc": "- [主来源](<https://www.guangzhou.gov.cn/content/f6364aa1-c088-472e-973e-40e15b262de6>)；广州市政府"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-11｜P1证据摘记｜李礼辉：金融智能体专业性立于合规性、责任归使用方.md",
-   "title": "李礼辉：金融智能体专业性立于合规性、责任归使用方",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 15:39",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1145,
-   "desc": "- [主来源](<https://mp.weixin.qq.com/s?biz=MjM5MTQxNzcyMQ==&mid=2650567104&idx=1&sn=d73771ed1"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-10｜P1证据摘记｜核心银行Agent落地：Rocket双人签核与Schwab按资产规模计量.md",
-   "title": "核心银行Agent落地：Rocket双人签核与Schwab按资产规模计量",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 15:39",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1010,
-   "desc": "- [主来源](<https://ciomonitor.com/articles/rocket-schwab-and-citi-move-ai-agents-into-core-b"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-11｜P1证据摘记｜Coding Agent授权漂移：压缩会洗白伪造批准与策略更新.md",
-   "title": "Coding Agent授权漂移：压缩会洗白伪造批准与策略更新",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 15:37",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1846,
-   "desc": "- [主来源](<https://stepto.net/blog/coding-agent-authorization-drift-compaction-permission-re"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-06｜P1证据摘记｜MSRA Freehand：卸掉脚手架在前沿模型上反而得分更高成本更低.md",
-   "title": "MSRA Freehand：卸掉脚手架在前沿模型上反而得分更高成本更低",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 15:37",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1337,
-   "desc": "- [主来源](<https://www.qbitai.com/2026/12/515599.html>)；量子位，作者 henry，2026-12-06 12:13。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-11｜P1证据摘记｜金山办公Token经济账：AI办公从个人效率转向组织级成本收益.md",
-   "title": "金山办公Token经济账：AI办公从个人效率转向组织级成本收益",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 15:37",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1168,
-   "desc": "- [主来源](<https://www.tfcaijing.com/article/page/6772784b336b6634777a2f4d465a30742b776b736b"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-10｜P1证据摘记｜Concept Operator：AI按完整岗位入职而非按任务派活.md",
-   "title": "Concept Operator：AI按完整岗位入职而非按任务派活",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 15:33",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1742,
-   "desc": "- [主来源](<https://news.qq.com/rain/a/20261210A06AZ700>)；腾讯新闻/DoNews，2026-12-10 09:47。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-10｜P1证据摘记｜HyperHarness：个性化从记忆存储到策略编译与受控运行时.md",
-   "title": "HyperHarness：个性化从记忆存储到策略编译与受控运行时",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 15:33",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1803,
-   "desc": "- [主来源](<https://www.51cto.com/article/863435.html>)；51CTO，作者玄姐聊AGI，2026-12-09 10:15，转微信公众"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-10｜P1证据摘记｜SuperAgent多智能体排查：让业务人员进现场看证据与缺口.md",
-   "title": "SuperAgent多智能体排查：让业务人员进现场看证据与缺口",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 15:33",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1436,
-   "desc": "- [主来源](<https://cloud.tencent.com/developer/article/2806761>)；腾讯云开发者社区，OODER Studio，2026-"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-11-30｜P1证据摘记｜AI写单据先划清谁不许写：权限继承与信通院三级.md",
-   "title": "AI写单据先划清谁不许写：权限继承与信通院三级",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 15:30",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1276,
-   "desc": "- [主来源](<https://www.zodioo.com/blog/3/aierp-1129-1086>)；广州众谛信息科技，2026-11-29。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-07｜P1证据摘记｜AI办公无新事：采购回到ROI与协同底座.md",
-   "title": "AI办公无新事：采购回到ROI与协同底座",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 15:30",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1135,
-   "desc": "- [主来源](<https://news.qq.com/rain/a/20261207A08C5L00>)；腾讯新闻转载硅星人Pro，作者樊雅婷、孙芮、Yoky，2026-12-"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-11-30｜P1证据摘记｜AI智能代理进军商业领域：信任与数据权限是普及前提.md",
-   "title": "AI智能代理进军商业领域：信任与数据权限是普及前提",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 15:30",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1156,
-   "desc": "- [主来源](<https://finance.sina.com.cn/stock/usstock/c/2026-11-28/doc-inkahrch4864460.shtml>"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-03｜P1证据摘记｜Meta Muse英国首秀：黑五53%新客与AI购物交易入口.md",
-   "title": "Meta Muse英国首秀：黑五53%新客与AI购物交易入口",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 15:30",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1195,
-   "desc": "- [主来源](<https://shuaishou.com/news/86563.html>)；甩手网卖家资讯，2026-12-02 10:06，来源标注「互联网」，文/甩手小智"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-10｜P1证据摘记｜四川航空豆包客服：日均1.2万通中AI独立办结1500通.md",
-   "title": "四川航空豆包客服：日均1.2万通中AI独立办结1500通",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 15:30",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1002,
-   "desc": "- [主来源](<https://news.bjd.com.cn/2026/12/10/12061775.shtml>)；北京日报网，2026-12-10 10:25，来源标注「网"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-05｜P1证据摘记｜抖音AIGC新规：禁虚构排队抢购与AI虚拟人探店.md",
-   "title": "抖音AIGC新规：禁虚构排队抢购与AI虚拟人探店",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 15:30",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 853,
-   "desc": "- [主来源](<https://news.qq.com/rain/a/20261204A0EFS500>)；腾讯新闻，2026-12-04 22:24，成都商报红星新闻官方账号；"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-03｜P1证据摘记｜数字服务白皮书：AI部署兑现率与岗位重排.md",
-   "title": "数字服务白皮书：AI部署兑现率与岗位重排",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 15:30",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1189,
-   "desc": "- [主来源](<https://ex.chinadaily.com.cn/exchange/partners/82/rss/channel/cn/columns/sz8srm/s"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-03｜P1证据摘记｜语音机器人承接率：三个口径与六组来电的转人工触发.md",
-   "title": "语音机器人承接率：三个口径与六组来电的转人工触发",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 15:30",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1384,
-   "desc": "- [主来源](<https://damodev.csdn.net/6b0f7c8640858c2d881f9729.html>)；CSDN DAMO 开发者矩阵，作者 hey y"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-08｜P1证据摘记｜AI一人公司变现实证周报：只收能算账样本与分布数据.md",
-   "title": "AI一人公司变现实证周报：只收能算账样本与分布数据",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 15:28",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1406,
-   "desc": "- [主来源](<https://mp.weixin.qq.com/s?biz=MzY4NTM0NjkxNw==&mid=2247483679&idx=1&sn=8ec4334dd"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-10｜P1证据摘记｜MiniMax BYOB协议：多Agent共桌但桌不托管任何bot.md",
-   "title": "MiniMax BYOB协议：多Agent共桌但桌不托管任何bot",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 15:28",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1218,
-   "desc": "- [主来源](<https://agent.minimax.io/docs/techblog/byob-agent-table>)；MiniMax 技术博客，BYOB Table"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-13｜P1证据摘记｜Personal Agent老年人增量：从效率增量到能力增量.md",
-   "title": "Personal Agent老年人增量：从效率增量到能力增量",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 15:28",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1022,
-   "desc": "- [主来源](<https://www.36kr.com/p/4107734538258177>)；36氪，作者吴怼怼，2026-12-11 20:29。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-13｜P1证据摘记｜京东JoyAI Personal Agent：跨平台长线程事务执行实测.md",
-   "title": "京东JoyAI Personal Agent：跨平台长线程事务执行实测",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 15:28",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 859,
-   "desc": "- [主来源](<https://www.qbitai.com/2026/12/516677.html>)；量子位，作者一水，2026-12-12 10:40。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-08｜P1证据摘记｜Ode不建平台的FDE：模型即平台、卖服务结果而非软件.md",
-   "title": "Ode不建平台的FDE：模型即平台、卖服务结果而非软件",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 15:27",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 883,
-   "desc": "- [主来源](<https://www.eet-china.com/mp/a544827.html>)；爱分析 ifenxi，2026-12-08 08:00，电子工程专辑（ee"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-10｜P1证据摘记｜深度拆解FDE生意：Echo-Delta-Dev三角色与四类活法.md",
-   "title": "深度拆解FDE生意：Echo-Delta-Dev三角色与四类活法",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 15:27",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1259,
-   "desc": "- [主来源](<https://www.huxiu.com/article/4912149.html>)；虎嗅网，2026-12-09 16:59；转自微信公众号「智宇起源」，作"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-07｜P1证据摘记｜迈富时FDE体系五步法与三门一表：交付物是客户可自运营的资产.md",
-   "title": "迈富时FDE体系五步法与三门一表：交付物是客户可自运营的资产",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 15:27",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 984,
-   "desc": "- [主来源](<https://www.jiemian.com/article/15416301.html>)；界面新闻，2026-12-07 14:28，未署名；页面标注「本文"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-16｜P1证据摘记｜高瓴DVC英湃FDE实践：分货Agent取消周会与提案提效九成.md",
-   "title": "高瓴DVC英湃FDE实践：分货Agent取消周会与提案提效九成",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 15:27",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1051,
-   "desc": "- [主来源](<https://dy.163.com/article/LE77GS4705568W0A.html>)；网易订阅，2026-12-15 18:14，来源新浪财经；受"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-10｜P1证据摘记｜ElevenLabs 客户案例｜Spring Financial 按业务结果验收语音 Agent.md",
-   "title": "ElevenLabs 客户案例｜Spring Financial 按业务结果验收语音 Agent",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 15:08",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 379,
-   "desc": "来源：[ElevenLabs；Allison Milton](https://elevenlabs.io/zh/blog/spring-financial)。2026-12-18 "
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-07｜P1证据摘记｜极客公园演讲实录｜AI 如何向用户收钱、替用户花钱.md",
-   "title": "极客公园演讲实录｜AI 如何向用户收钱、替用户花钱",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 15:08",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 352,
-   "desc": "来源：[极客公园（新浪转载）；朱德松演讲、Moonshot 整理](https://t.cj.sina.com.cn/articles/view/1735559201/677288"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-17｜P1证据摘记｜Bloom 端点观测：有监控不等于审批真正生效.md",
-   "title": "Bloom 端点观测：有监控不等于审批真正生效",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:22",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 281,
-   "desc": "- [主来源](<https://www.helpnetsecurity.com/2026/12/16/bloom-unauthorized-ai-commands-report/"
-  },
-  {
-   "path": "60_问题与洞察/我的洞察/2026-12-18｜从失败样本提取隐性业务规则.md",
-   "title": "从失败样本提取隐性业务规则",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:22",
-   "topic": "myinsights",
-   "topicName": "我的洞察",
-   "wordCount": 853,
-   "desc": "与其先问专家「把经验都讲一遍」，不如给他看两笔长得像、却要办成不同结果的真实事项。 让他指出哪些证据改变了他的判断，哪些是长期口径，哪些只适用于这笔。这样沉淀下来的不是例子本身，而"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-14｜P1证据摘记｜深圳标准院：让专家用失误样本把经验变成可用的 Skill.md",
-   "title": "深圳标准院：让专家用失误样本把经验变成可用的 Skill",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:22",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 271,
-   "desc": "- [主来源](<https://www.woshipm.com/ai/6504321.html>)；扫描：2026-12-14 / 公众号星标 / A1214-01。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-10｜P1证据摘记｜AI 视频生产：看可用镜头成本，不看单次生成报价.md",
-   "title": "AI 视频生产：看可用镜头成本，不看单次生成报价",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:21",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 231,
-   "desc": "- [主来源](<https://news.qq.com/rain/a/20261210A06CGD00>)；扫描：2026-12-10 / 其他渠道 / B1210-10。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-11｜P1证据摘记｜PlugKit：支付验证的月收入与创始人运营指标分开.md",
-   "title": "PlugKit：支付验证的月收入与创始人运营指标分开",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:21",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 306,
-   "desc": "- [主来源](<https://theaireceipts.com/case-studies/plugkit/>)；扫描：2026-12-11 / 其他渠道 / C1594。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-12｜P1证据摘记｜中科院科研诚信提醒：生成内容要有人工核验和证据链.md",
-   "title": "中科院科研诚信提醒：生成内容要有人工核验和证据链",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:21",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 268,
-   "desc": "- [主来源](<https://www.casad.cas.cn/kxwh/kycx/gzzd/202612/t202612115126375.html>)；扫描：2026-12"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-10｜P1证据摘记｜从消费者聊天到企业付费：活跃不会自动变成持续收入.md",
-   "title": "从消费者聊天到企业付费：活跃不会自动变成持续收入",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:21",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 348,
-   "desc": "- [主来源](<https://emwap.eastmoney.com/a/202612103951541352.html>)；扫描：2026-12-10 / 其他渠道 / B1"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-11-29｜P1证据摘记｜分布式数字身份：签发、持有、验证不是同一个职责.md",
-   "title": "分布式数字身份：签发、持有、验证不是同一个职责",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:21",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 353,
-   "desc": "- [主来源](<https://www.cac.gov.cn/2026-11/27/c1797537998148556.htm>)；扫描：2026-11-29 / 其他渠道 / "
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-08｜P1证据摘记｜研发生产率 J 曲线：先把原需求里的隐含规则写出来.md",
-   "title": "研发生产率 J 曲线：先把原需求里的隐含规则写出来",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:21",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 235,
-   "desc": "- [主来源](<https://www.tmtpost.com/8233169.html>)；扫描：2026-12-08 / 公众号星标 / A1208-01。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-08｜P1证据摘记｜铅笔道：初级岗位变少不等于 AI 替代人数.md",
-   "title": "铅笔道：初级岗位变少不等于 AI 替代人数",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:21",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 254,
-   "desc": "- [主来源](<https://www.pencilnews.cn/p/47751.html?from=relevantarticle>)；扫描：2026-12-08 / 公众号"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-11｜P1证据摘记｜飞鹤与小鹏案例：确定性动作和模型理解分工.md",
-   "title": "飞鹤与小鹏案例：确定性动作和模型理解分工",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:21",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 232,
-   "desc": "- [主来源](<https://eu.36kr.com/zh/p/4106209409664515>)；扫描：2026-12-11 / 公众号星标 / C1607。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-05｜P1证据摘记｜a16z 购物实验：商品被选中和交易完成是两件事.md",
-   "title": "a16z 购物实验：商品被选中和交易完成是两件事",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 254,
-   "desc": "- [主来源](<https://news.qq.com/rain/a/20261204A05PXR00>)；扫描：2026-12-05 / 其他渠道 / B1205-01。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-11｜P1证据摘记｜Acorn 夜间客服：转人工也需要验收.md",
-   "title": "Acorn 夜间客服：转人工也需要验收",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 286,
-   "desc": "- [主来源](<https://news.hamidun.com/en/news/19383/acorn-built-a-night-shift-ai-agent-in-8-we"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-02｜P1证据摘记｜Aditya Birla：保险触达和风险控制的不同指标.md",
-   "title": "Aditya Birla：保险触达和风险控制的不同指标",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 861,
-   "desc": "- [主来源](<https://www.multibagg.ai/market-pulse/articles/aditya-birla-health-insurance-ai-p"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-10｜P1证据摘记｜AI COO：群内通知可以接到有主人的任务上.md",
-   "title": "AI COO：群内通知可以接到有主人的任务上",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 234,
-   "desc": "- [主来源](<https://juejin.cn/post/7717185984970113075>)；扫描：2026-12-10 / 其他渠道 / B1210-03。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-03｜P1证据摘记｜AI Native 项目：省下来的工时有没有进损益表.md",
-   "title": "AI Native 项目：省下来的工时有没有进损益表",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 263,
-   "desc": "- [主来源](<https://www.infoq.cn/article/aL0OyeDH84VB9Ygw8RvJ>)；扫描：2026-12-03 / 其他渠道 / B1203-"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-10｜P1证据摘记｜Anthropic 工程经验：旧护栏要按任务重新实测.md",
-   "title": "Anthropic 工程经验：旧护栏要按任务重新实测",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 272,
-   "desc": "- [主来源](<https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcpauu2410875.shtml>)；扫描：2"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-12｜P1证据摘记｜Apple at Work 端侧案例：把推理放到工作发生处.md",
-   "title": "Apple at Work 端侧案例：把推理放到工作发生处",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 273,
-   "desc": "- [主来源](<https://finance.sina.com.cn/tech/digi/2026-12-11/doc-inkcunfe5920411.shtml>)；扫描：2"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-18｜P1证据摘记｜AuTHENA 预印本：身份、授权范围和人类确认分别留痕.md",
-   "title": "AuTHENA 预印本：身份、授权范围和人类确认分别留痕",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 230,
-   "desc": "- [主来源](<https://arxiv.org/html/2612.19981v1>)；扫描：2026-12-18 / 其他渠道 / B1218-01。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-12｜P1证据摘记｜Bolttech：不同语言与险种需要分开验收.md",
-   "title": "Bolttech：不同语言与险种需要分开验收",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 304,
-   "desc": "- [主来源](<https://www.thenextgentechinsider.com/pulse/bolttech-bolttech-deploys-6-000-ai-ag"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-11-30｜P1证据摘记｜Claude Ship：同一 PR 上分离执行、审查和放行.md",
-   "title": "Claude Ship：同一 PR 上分离执行、审查和放行",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 361,
-   "desc": "- [主来源](<https://claude.com/resources/articles/introducing-claude-ship>)；扫描：2026-11-30 / 其"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-01｜P1证据摘记｜Confluent Kafka 迁移：测试全过也要单验真实负载.md",
-   "title": "Confluent Kafka 迁移：测试全过也要单验真实负载",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 394,
-   "desc": "- [主来源](<https://developer.confluent.io/blog/using-agentic-ai-to-create-non-java-clients/>"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-11｜P1证据摘记｜Cross River 与 Skyfire：代理支付的闭环是授权范围加结算证明.md",
-   "title": "Cross River 与 Skyfire：代理支付的闭环是授权范围加结算证明",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 356,
-   "desc": "- [主来源](<https://www.morningstar.com/news/business-wire/20261210290602/cross-river-and-sky"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-04｜P1证据摘记｜DeepSeek 风险政策：模型发布分级.md",
-   "title": "DeepSeek 风险政策：模型发布分级",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 311,
-   "desc": "- [主来源](<https://www.chinaz.com/ainews/32701.shtml>)；扫描：2026-12-04 / 其他渠道 / B1204-02。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-10｜P1证据摘记｜DoorDash 与 Instinct：对话下单要接真实履约.md",
-   "title": "DoorDash 与 Instinct：对话下单要接真实履约",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 310,
-   "desc": "- [主来源](<https://www.thenextgentechinsider.com/pulse/instinct-and-doordash-agent-led-deliv"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-07｜P1证据摘记｜EY 调查：能发现、遏制和恢复才算可持续放权.md",
-   "title": "EY 调查：能发现、遏制和恢复才算可持续放权",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 253,
-   "desc": "- [主来源](<https://news.qq.com/rain/a/20261204A08Y8000>)；扫描：2026-12-07 / 其他渠道 / B1207-03。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-09｜P1证据摘记｜FDE 工程投入怎么从一次交付变成可复用资产.md",
-   "title": "FDE 工程投入怎么从一次交付变成可复用资产",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 234,
-   "desc": "- [主来源](<https://news.qq.com/rain/a/20261206A0D6MS00>)；扫描：2026-12-09 / 其他渠道 / C1347。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-15｜P1证据摘记｜FDE 成熟度材料：标准化的对象是交付能力而非岗位头衔.md",
-   "title": "FDE 成熟度材料：标准化的对象是交付能力而非岗位头衔",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 310,
-   "desc": "- [主来源](<https://www.163.com/dy/article/LE6GMVEP0556MU7A.html>)；扫描：2026-12-15 / 其他渠道 / B12"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-12｜P1证据摘记｜FDE 招聘热：岗位命名与可交付能力不能画等号.md",
-   "title": "FDE 招聘热：岗位命名与可交付能力不能画等号",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 246,
-   "desc": "- [主来源](<https://www.163.com/dy/article/LDTL52JP051482MP.html>)；扫描：2026-12-12 / 其他渠道 / B12"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-12｜P1证据摘记｜MemCtrl：删除记忆要验后续会不会再出现.md",
-   "title": "MemCtrl：删除记忆要验后续会不会再出现",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 341,
-   "desc": "- [主来源](<https://arxiv.org/abs/2612.16892>)；扫描：2026-12-12 / 其他渠道 / C1673。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-11｜P1证据摘记｜Moras：按成交分佣需要可归因和退货结算.md",
-   "title": "Moras：按成交分佣需要可归因和退货结算",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 242,
-   "desc": "- [主来源](<https://www.thepaper.cn/newsDetailforward34670062>)；扫描：2026-12-11 / 其他渠道 / B1211-"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-11｜P1证据摘记｜OpenRouter：Agent 用量份额不等于收入份额.md",
-   "title": "OpenRouter：Agent 用量份额不等于收入份额",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 367,
-   "desc": "- [主来源](<https://www.163.com/dy/article/LDN64O200556I485.html>)；扫描：2026-12-11 / 其他渠道 / B12"
-  },
-  {
-   "path": "60_问题与洞察/我的洞察/2026-12-18｜P1 提炼：企业 Agent 的四个验收单位.md",
-   "title": "P1 提炼：企业 Agent 的四个验收单位",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "myinsights",
-   "topicName": "我的洞察",
-   "wordCount": 2528,
-   "desc": "核心判断：别在同一个层级问 AI 有没有用。它可以在模型层答对了、员工层省时了，却在流程层没有办成、经营层也没产生可结算的收益。先约定测量单位，再谈架构、指标和价格。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-08｜P1证据摘记｜SaaS 席位承压：裁员不是 Agent 替代量的直接证据.md",
-   "title": "SaaS 席位承压：裁员不是 Agent 替代量的直接证据",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 241,
-   "desc": "- [主来源](<https://www.huxiu.com/article/4911580.html>)；扫描：2026-12-08 / 其他渠道 / C1341。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-13｜P1证据摘记｜SaaStr AI 营收负责人：看持续维护，不只看搭建演示.md",
-   "title": "SaaStr AI 营收负责人：看持续维护，不只看搭建演示",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 439,
-   "desc": "- [主来源](<https://wpnews.pro/news/it-took-us-1600-hours-to-build-our-ai-vp-of-revenue-who-o"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-08｜P1证据摘记｜Salesforce：员工辅助和自主 Agent 要分开计量.md",
-   "title": "Salesforce：员工辅助和自主 Agent 要分开计量",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 607,
-   "desc": "- [主来源](<https://www.163.com/dy/article/LD9TJIMK05118ARK.html>)；扫描：2026-12-08 / 其他渠道 / C12"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-08｜P1证据摘记｜Telia：入口集中，业务权限不集中.md",
-   "title": "Telia：入口集中，业务权限不集中",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 437,
-   "desc": "- [主来源](<https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agen"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-11｜P1证据摘记｜一人公司：付费获客、行业知识与工具分发是三种打法.md",
-   "title": "一人公司：付费获客、行业知识与工具分发是三种打法",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 311,
-   "desc": "- [主来源](<https://opcreport.cn/opc-report-2026-12-10-1200/>)；扫描：2026-12-11 / 其他渠道 / C1593。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-07｜P1证据摘记｜三行电气：用长期订单付款台账做客户授信辅助.md",
-   "title": "三行电气：用长期订单付款台账做客户授信辅助",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 240,
-   "desc": "- [主来源](<https://www.ypxx.net/tech/5077713.shtml>)；扫描：2026-12-07 / 其他渠道 / B1207-02。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-13｜P1证据摘记｜专家子代理并非默认收益：先验任务质量是否提高.md",
-   "title": "专家子代理并非默认收益：先验任务质量是否提高",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 223,
-   "desc": "- [主来源](<https://www.xmsumi.com/detail/4836>)；扫描：2026-12-13 / 其他渠道 / C1768。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-10｜P1证据摘记｜个人代理：最难的是持续托管，不是第一次对话.md",
-   "title": "个人代理：最难的是持续托管，不是第一次对话",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 252,
-   "desc": "- [主来源](<https://www.163.com/dy/article/LDQ31II605118149.html>)；扫描：2026-12-10 / 其他渠道 / C15"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-12｜P1证据摘记｜个人智能体实名关联服务：人和代理能分开识别.md",
-   "title": "个人智能体实名关联服务：人和代理能分开识别",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 233,
-   "desc": "- [主来源](<https://www.cet.com.cn/cms/show-10683874.html>)；扫描：2026-12-12 / 其他渠道 / B1212-05。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-11｜P1证据摘记｜从选模型到进流程：交付卡在最后一段.md",
-   "title": "从选模型到进流程：交付卡在最后一段",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 325,
-   "desc": "- [主来源](<https://news.qq.com/rain/a/20261211A073DZ00>)；扫描：2026-12-11 / 其他渠道 / B1211-03。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-12｜P1证据摘记｜代理与代理通话：真正的瓶颈是授权与任务退出.md",
-   "title": "代理与代理通话：真正的瓶颈是授权与任务退出",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 234,
-   "desc": "- [主来源](<https://news.qq.com/rain/a/20261211A0FNPA00>)；扫描：2026-12-12 / 其他渠道 / B1212-07。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-14｜P1证据摘记｜代理来电的信任问题：身份可识别不等于获准代办.md",
-   "title": "代理来电的信任问题：身份可识别不等于获准代办",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 303,
-   "desc": "- [主来源](<https://www.vlsi.kr/zh/ai-agent-call-screening-zh/>)；扫描：2026-12-14 / 其他渠道 / B1214"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-12｜P1证据摘记｜企业 MCP 网关：连接系统数量不是能力数量.md",
-   "title": "企业 MCP 网关：连接系统数量不是能力数量",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 236,
-   "desc": "- [主来源](<https://developer.cloud.tencent.com/article/2800253>)；扫描：2026-12-12 / 其他渠道 / C165"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-09｜P1证据摘记｜信通院 FDE 报告解读：责任链跨需求、数据和生产.md",
-   "title": "信通院 FDE 报告解读：责任链跨需求、数据和生产",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 232,
-   "desc": "- [主来源](<https://news.qq.com/rain/a/20261209A054L300>)；扫描：2026-12-09 / 其他渠道 / B1209-03。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-09｜P1证据摘记｜办公 Agent 多模型接入后，选型回到业务系统.md",
-   "title": "办公 Agent 多模型接入后，选型回到业务系统",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 241,
-   "desc": "- [主来源](<https://www.thepaper.cn/newsDetailforward34652719>)；扫描：2026-12-09 / 其他渠道 / B1209-"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-09｜P1证据摘记｜办公 Agent 渠道调研：流量、席位与稳定部署分别核对.md",
-   "title": "办公 Agent 渠道调研：流量、席位与稳定部署分别核对",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 245,
-   "desc": "- [主来源](<https://www.thepaper.cn/newsDetailforward34648282>)；扫描：2026-12-09 / 其他渠道 / B1209-"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-15｜P1证据摘记｜声网语音 Agent：驻场摸清真实交付条件.md",
-   "title": "声网语音 Agent：驻场摸清真实交付条件",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 254,
-   "desc": "- [主来源](<https://www.163.com/dy/article/LE7INFVJ0511805E.html>)；扫描：2026-12-15 / 其他渠道 / B12"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-09｜P1证据摘记｜字节与阿里组织调整：集中共用能力而非停止市场试错.md",
-   "title": "字节与阿里组织调整：集中共用能力而非停止市场试错",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 249,
-   "desc": "- [主来源](<https://www.163.com/dy/article/LDNA24QL0535VY4R.html>)；扫描：2026-12-09 / 其他渠道 / C14"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-12｜P1证据摘记｜客服按结案计费：先定义什么算一件收尾的事.md",
-   "title": "客服按结案计费：先定义什么算一件收尾的事",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 422,
-   "desc": "- [主来源](<https://clawdbytes.com/article/2026-12-11-best-ai-tools-for-customer-support-team"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-12｜P1证据摘记｜小鹏试驾咨询：首响改善不等于试驾成交.md",
-   "title": "小鹏试驾咨询：首响改善不等于试驾成交",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 256,
-   "desc": "- [主来源](<https://software.it168.com/a2026/1211/6962/000006962887.shtml>)；扫描：2026-12-12 / 其"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-10｜P1证据摘记｜工作负载授权 WAG：代理有身份不等于持有长期总钥匙.md",
-   "title": "工作负载授权 WAG：代理有身份不等于持有长期总钥匙",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 435,
-   "desc": "- [主来源](<https://www.chinaz.com/ainews/32825.shtml>)；扫描：2026-12-10 / 其他渠道 / B1210-03。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-04｜P1证据摘记｜工信部智能体终端进网通知：设备与预置应用的责任边界.md",
-   "title": "工信部智能体终端进网通知：设备与预置应用的责任边界",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 312,
-   "desc": "- [主来源](<https://hnca.miit.gov.cn/zwgk/zcwj/gfxwj/art/2026/art8c1d5db9d18b4f4882e46c162d23"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-12｜P1证据摘记｜快递100：从给人看物流到给 Agent 可调用的业务动作.md",
-   "title": "快递100：从给人看物流到给 Agent 可调用的业务动作",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 261,
-   "desc": "- [主来源](<https://www.163.com/dy/article/LDV9F8K50511805E.html>)；扫描：2026-12-12 / 其他渠道 / C17"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-09｜P1证据摘记｜无产线中小企业的 Agent 主数据缺口.md",
-   "title": "无产线中小企业的 Agent 主数据缺口",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 338,
-   "desc": "- [主来源](<https://www.nbd.com.cn/articles/2026-12-09/4673450.html>)；扫描：2026-12-09 / 其他渠道 / "
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-13｜P1证据摘记｜日本工程团队周报选刊：把人工把关写进工件.md",
-   "title": "日本工程团队周报选刊：把人工把关写进工件",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 296,
-   "desc": "- [主来源](<https://workingsurface.ai/issues/2026-12-13/>)；扫描：2026-12-13 / 其他渠道 / C1798。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-11｜P1证据摘记｜智慧电箱：把现场签字与实际用量绑在同一对象上.md",
-   "title": "智慧电箱：把现场签字与实际用量绑在同一对象上",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 251,
-   "desc": "- [主来源](<https://news.qq.com/rain/a/20261210A0F00O00>)；扫描：2026-12-11 / 其他渠道 / B1211-03。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-13｜P1证据摘记｜沃尔玛补货报道：多岗要以稳定补货动作验收.md",
-   "title": "沃尔玛补货报道：多岗要以稳定补货动作验收",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 278,
-   "desc": "- [主来源](<https://aiintelreport.com/enterprise-ai/walmart-multi-agent-llm-inventory-repleni"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-12｜P1证据摘记｜浪潮信息观点：企业转型不能只给个人提效.md",
-   "title": "浪潮信息观点：企业转型不能只给个人提效",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 317,
-   "desc": "- [主来源](<https://m.nbd.com.cn/articles/2026-12-12/4676911.html>)；扫描：2026-12-12 / 其他渠道 / C1"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-08｜P1证据摘记｜灵光小程序直连：替用户点单不等于替用户付款.md",
-   "title": "灵光小程序直连：替用户点单不等于替用户付款",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 241,
-   "desc": "- [主来源](<https://news.qq.com/rain/a/20261208A0DU0X00>)；扫描：2026-12-08 / 其他渠道 / B1208-01。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-08｜P1证据摘记｜爱尔眼科：跨层口径统一先于 Agent 经营分析.md",
-   "title": "爱尔眼科：跨层口径统一先于 Agent 经营分析",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 464,
-   "desc": "- [主来源](<https://mp.weixin.qq.com/s?biz=MzI4Mzc5NjI3MQ==&chksm=ea770b3735ceff8b79e26ea2f6a"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-10｜P1证据摘记｜电商购物助手：自建对话入口和开放交易工具是两条路径.md",
-   "title": "电商购物助手：自建对话入口和开放交易工具是两条路径",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 239,
-   "desc": "- [主来源](<https://caifuhao.eastmoney.com/news/20261209162747039862340>)；扫描：2026-12-10 / 其他渠"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-13｜P1证据摘记｜百融岗位化收费：把部署、有效动作和经营结果分开.md",
-   "title": "百融岗位化收费：把部署、有效动作和经营结果分开",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 369,
-   "desc": "- [主来源](<https://hbr.org/podcast/2026/12/inside-bairongs-bet-on-a-performance-based-ai-wor"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-12｜P1证据摘记｜积水潭医院经济管理智能体：先从行政财务切入.md",
-   "title": "积水潭医院经济管理智能体：先从行政财务切入",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 248,
-   "desc": "- [主来源](<https://wjw.beijing.gov.cn/xwzx20031/jcdt/202612/t202612114983489.html>)；扫描：2026-"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-13｜P1证据摘记｜美团企业版：交易平台把预算规则、支付和对账连到一起.md",
-   "title": "美团企业版：交易平台把预算规则、支付和对账连到一起",
-   "updated": "2026-12-18",
-   "updatedTime": "2026-12-18 14:20",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 223,
-   "desc": "- [主来源](<https://aitest123.com/news/kj3ygd>)；扫描：2026-12-13 / 其他渠道 / B1213-02。"
   }
  ]
 };
