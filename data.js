@@ -1,6 +1,6 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-20",
- "generatedTime": "2026-12-20 20:51",
+ "generatedTime": "2026-12-20 22:51",
  "rootTitle": "徐总的知识库",
  "weeklyPages": 18,
  "weeklyChanges": 2893,
@@ -10927,7 +10927,7 @@ window.OBSIDIAN_DATA = {
    "path": "20_工作与项目/多智能体协作任务/徐总个人 Bot 协作架构｜现行版.md",
    "title": "徐总个人 Bot 协作架构｜现行版",
    "updated": "2026-12-20",
-   "updatedTime": "2026-12-20 18:45",
+   "updatedTime": "2026-12-20 22:29",
    "topic": "multiagent",
    "links": [
     "20_工作与项目/徐总全局思维导图｜立项与推进",
@@ -10939,7 +10939,7 @@ window.OBSIDIAN_DATA = {
     "20_工作与项目/多智能体协作任务/多智能体协作体系总览.md"
    ],
    "desc": "目标是中心，Bot 是手段。 徐总定方向、优先级和结果要求。不设固定的总控对话框，也不把旧总控从 Codex 换成 Dots 或 Orca。能由一个 Bot 做完就不拆；需要多入口",
-   "wordCount": 1653
+   "wordCount": 1796
   },
   {
    "path": "90_系统与协作/任务面板与知识库/00_总入口.md",
@@ -26730,7 +26730,7 @@ window.OBSIDIAN_DATA = {
  "tasks": {
   "summary": {
    "in_progress": 27,
-   "todo": 35,
+   "todo": 36,
    "in_review": 24,
    "blocked": 1
   },
@@ -26778,8 +26778,8 @@ window.OBSIDIAN_DATA = {
     "assignee": "豆包助手"
    }
   ],
-  "total": 181,
-  "fetchedAt": "2026年12月20日 20:51"
+  "total": 182,
+  "fetchedAt": "2026年12月20日 22:51"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -26859,10 +26859,10 @@ window.OBSIDIAN_DATA = {
    "path": "20_工作与项目/多智能体协作任务/徐总个人 Bot 协作架构｜现行版.md",
    "title": "徐总个人 Bot 协作架构｜现行版",
    "updated": "2026-12-20",
-   "updatedTime": "2026-12-20 18:45",
+   "updatedTime": "2026-12-20 22:29",
    "topic": "multiagent",
    "topicName": "多智能体协作",
-   "wordCount": 1653,
+   "wordCount": 1796,
    "desc": "目标是中心，Bot 是手段。 徐总定方向、优先级和结果要求。不设固定的总控对话框，也不把旧总控从 Codex 换成 Dots 或 Orca。能由一个 Bot 做完就不拆；需要多入口"
   },
   {
