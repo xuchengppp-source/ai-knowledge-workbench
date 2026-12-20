@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
- "generatedAt": "2026-12-20",
- "generatedTime": "2026-12-20 23:02",
+ "generatedAt": "2026-12-21",
+ "generatedTime": "2026-12-21 00:51",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 19,
- "weeklyChanges": 2895,
+ "weeklyPages": 17,
+ "weeklyChanges": 2893,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-20｜AI知识增量整理.md",
  "topics": [
@@ -26753,9 +26753,9 @@ window.OBSIDIAN_DATA = {
  ],
  "tasks": {
   "summary": {
-   "in_progress": 27,
-   "todo": 36,
-   "in_review": 24,
+   "in_progress": 28,
+   "todo": 35,
+   "in_review": 25,
    "blocked": 1
   },
   "recent": [
@@ -26802,8 +26802,8 @@ window.OBSIDIAN_DATA = {
     "assignee": "豆包助手"
    }
   ],
-  "total": 182,
-  "fetchedAt": "2026年12月20日 23:02"
+  "total": 183,
+  "fetchedAt": "2026年12月21日 00:51"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -27057,26 +27057,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "问题专题库",
    "wordCount": 11938,
    "desc": ""
-  },
-  {
-   "path": "30_资料库/原始资料/已整理｜2026-12-19｜微信公众号｜1年14万亿Token，TCL把AI落地的焦虑搞没了.md",
-   "title": "1年14万亿Token，TCL把AI落地的焦虑搞没了",
-   "updated": "2026-12-19",
-   "updatedTime": "2026-12-19 21:59",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 3855,
-   "desc": "- 来源：微信公众号「钛媒体」（署名「原创 科技指北 钛媒体」），文章首发于钛媒体 APP。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-19｜P1证据摘记｜平安AI经营账本：Token成本、单位成功任务成本与经营价值归因.md",
-   "title": "平安AI经营账本：Token成本、单位成功任务成本与经营价值归因",
-   "updated": "2026-12-19",
-   "updatedTime": "2026-12-19 06:41",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1334,
-   "desc": "- [主来源](<https://www.cnstock.com/commonDetail/844543>)；中国证券网·上海证券报，2026-12-18 14:18；记者/署名稿"
   }
  ]
 };
