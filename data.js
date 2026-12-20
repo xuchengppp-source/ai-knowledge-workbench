@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-20",
- "generatedTime": "2026-12-20 12:50",
+ "generatedTime": "2026-12-20 14:50",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 10,
- "weeklyChanges": 690,
+ "weeklyPages": 14,
+ "weeklyChanges": 2842,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-18｜AI知识增量整理.md",
  "topics": [
@@ -33,7 +33,7 @@ window.OBSIDIAN_DATA = {
    "key": "pipeline",
    "icon": "📚",
    "v3group": "pipeline",
-   "count": 265
+   "count": 267
   },
   {
    "name": "Codex 工作区",
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 562
+   "count": 564
   }
  ],
  "nodes": [
@@ -173,6 +173,7 @@ window.OBSIDIAN_DATA = {
    "backlinks": [
     "70_知识流水线/01_选题缺口台账.md",
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/已整理｜2026-11-25｜用户提供｜FDE乙方商业链条与缺口驱动采集方向：教育认知商务竞争到工程交付.md"
    ],
    "desc": "上级：70知识流水线/知识流水线V3导航、00入口与导航/知识库V3逻辑导航",
@@ -200,7 +201,8 @@ window.OBSIDIAN_DATA = {
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
     "70_知识流水线/AI知识系统：从原始资料到可调用知识与反馈循环.md",
-    "70_知识流水线/D_输出成果.md"
+    "70_知识流水线/D_输出成果.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/00采集与发现、70知识流水线/知识流水线V3导航",
    "wordCount": 4593
@@ -219,7 +221,8 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/已整理｜2026-08-28｜机器之心｜翁荔AI自进化在Harness"
    ],
    "backlinks": [
-    "70_知识流水线/知识库健康巡检.md"
+    "70_知识流水线/知识库健康巡检.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "Macro、YC QM、Omnigent 和超级个体案例共同指向：多 Agent 真正需要的不是更多聊天窗口，而是共享上下文、任务、文档、消息、CRM、角色权限、会话状态和结果反馈",
    "wordCount": 579
@@ -254,6 +257,7 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/每日学习整理/2026-08-07｜AI知识增量整理.md",
     "70_知识流水线/每日学习整理/2026-08-13｜AI知识增量整理.md",
     "70_知识流水线/知识库健康巡检.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/Codex多智能体副手矩阵与任务编排-完整建设总结.md",
     "10_个人生活与个人管理/徐总每日随记/主题归档/待跟进事项/12月深度学习与专注干预.md",
     "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-02.md",
@@ -279,6 +283,7 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/D_输出成果.md",
     "70_知识流水线/Obsidian知识底座治理与知识自主生长方案.md",
     "70_知识流水线/知识流水线V3导航.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/任务面板与知识库/任务卡/AI专题WeKnora元数据标签落地卡.md",
     "50_资产库/AI工具与自动化资产/2026-11-28-Obsidian官方Agent连接器技能包.md"
    ],
@@ -333,6 +338,7 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/每日学习整理/2026-10-19｜AI知识增量整理.md",
     "70_知识流水线/每日学习整理/2026-10-20｜AI知识增量整理.md",
     "70_知识流水线/知识库健康巡检.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-13.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-14.md",
     "90_系统与协作/任务面板与知识库/方向推进与接力.md"
@@ -344,7 +350,7 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-20",
-   "updatedTime": "2026-12-20 11:03",
+   "updatedTime": "2026-12-20 14:26",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -506,6 +512,8 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-20｜抖音分享｜Orca零基础全套教程：我如何管住8个AI干活\\",
     "30_资料库/原始资料/未整理｜2026-12-20｜抖音分享｜谷歌反重力Antigravity保姆级教程：零基础一次讲透\\",
     "30_资料库/原始资料/未整理｜2026-12-20｜抖音分享｜谷歌反重力AI会员：5个隐藏福利与档位选择\\",
+    "30_资料库/原始资料/未整理｜2026-12-20｜微信公众号｜天府新区的行政主体可能要迎来变数？\\",
+    "30_资料库/原始资料/未整理｜2026-12-20｜微信公众号｜MiniMax开源AI智能体运行平台：企业可自主搭建AI Agent系统\\",
     "30_资料库/原始资料/部分回流｜2026-11-15｜用户提供｜企业级Agent与通用Agent分界线：身份授权执行审计恢复控制链与WorkBuddy×ADP权限对照（ChatGPT总结）\\",
     "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/企业AI平台架构：业务工作台、统一控制面与运行服务\\",
     "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/生产级AI Agent成熟度评估框架：八维五阶评估模型与行业适配\\",
@@ -1030,6 +1038,7 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/每日学习整理/2026-08-03｜AI知识增量整理.md",
     "70_知识流水线/知识库健康巡检.md",
     "70_知识流水线/知识获取与录入三条链路现状与卡壳点.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-11.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-12.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-13.md",
@@ -1223,7 +1232,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜读懂Token经济学：AI产业底层账本.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 159101
+   "wordCount": 160018
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -1232,7 +1241,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-09-01 10:59",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "统一接收多个 Agent（Friday / Codex / Jarvis 等）的任务完成通知，通过 macOS 通知中心弹出提醒，并记录日志。",
    "wordCount": 2556
   },
@@ -1244,7 +1255,8 @@ window.OBSIDIAN_DATA = {
    "topic": "pipeline",
    "links": [],
    "backlinks": [
-    "70_知识流水线/每日学习整理/2026-08-10｜AI知识增量整理.md"
+    "70_知识流水线/每日学习整理/2026-08-10｜AI知识增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- Task: KNOWLEDGEPIP-72",
    "wordCount": 7283
@@ -1256,7 +1268,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-08-26 20:12",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- Task: KNOWLEDGEPIP-41",
    "wordCount": 391
   },
@@ -1267,7 +1281,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-08-26 20:12",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- Task: KNOWLEDGEPIP-40",
    "wordCount": 387
   },
@@ -1278,7 +1294,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-08-26 20:12",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- Task: KNOWLEDGEPIP-46",
    "wordCount": 412
   },
@@ -1289,7 +1307,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-08-26 20:12",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- Task: KNOWLEDGEPIP-45",
    "wordCount": 388
   },
@@ -1300,7 +1320,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-08-26 20:12",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- Task: KNOWLEDGEPIP-43",
    "wordCount": 379
   },
@@ -1311,7 +1333,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-08-26 20:12",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- Task: KNOWLEDGEPIP-42",
    "wordCount": 394
   },
@@ -1322,7 +1346,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-08-26 20:12",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- Task: KNOWLEDGEPIP-44",
    "wordCount": 399
   },
@@ -1333,7 +1359,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-08-26 20:12",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- Task: KNOWLEDGEPIP-60",
    "wordCount": 370
   },
@@ -1344,7 +1372,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-08-26 20:12",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- Task: KNOWLEDGEPIP-64",
    "wordCount": 362
   },
@@ -1355,7 +1385,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-08-26 20:12",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- Task: KNOWLEDGEPIP-62",
    "wordCount": 380
   },
@@ -1366,7 +1398,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-08-26 20:12",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- Task: KNOWLEDGEPIP-63",
    "wordCount": 371
   },
@@ -1377,7 +1411,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-08-26 20:12",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- Task: KNOWLEDGEPIP-61",
    "wordCount": 370
   },
@@ -1388,7 +1424,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-08-26 20:12",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- Task: KNOWLEDGEPIP-65",
    "wordCount": 362
   },
@@ -1399,7 +1437,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-08-26 20:12",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- Task: KNOWLEDGEPIP-74",
    "wordCount": 861
   },
@@ -1410,7 +1450,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-08-26 20:12",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- Task: KNOWLEDGEPIP-75",
    "wordCount": 849
   },
@@ -1427,6 +1469,7 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/B_知识蒸馏"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/已整理｜2026-08-21｜人工测试｜测试 Jarvis 四阶段工作流验证.md"
    ],
    "desc": "本文是人工测试材料，用于验证 Jarvis 知识增长四阶段工作流（资料进入 → 内容提炼 → 专题整合 → 知识增长）是否能够完整跑通。材料本身阐述了 DeepSeek Harne",
@@ -1446,6 +1489,7 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/00_采集与发现.md",
     "70_知识流水线/B_知识蒸馏/测试 Jarvis 四阶段工作流验证.md",
     "70_知识流水线/C_方法与Skill.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/豆包工作区/豆包工作区.md"
    ],
    "desc": "上级：70知识流水线/知识流水线",
@@ -1458,7 +1502,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-08-26 20:12",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 验收时间：2026-08-08",
    "wordCount": 148
   },
@@ -1484,7 +1530,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/原始项目备份/WikiLLM-main/徐总知识库备份说明.md",
     "70_知识流水线/每日学习整理/2026-08-07｜AI知识增量整理.md",
     "70_知识流水线/知识库健康巡检.md",
-    "70_知识流水线/知识获取与录入三条链路现状与卡壳点.md"
+    "70_知识流水线/知识获取与录入三条链路现状与卡壳点.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/知识流水线",
    "wordCount": 3785
@@ -1501,7 +1548,9 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/AI知识系统：从原始资料到可调用知识与反馈循环",
     "徐总的知识库"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：70知识流水线/知识流水线",
    "wordCount": 525
   },
@@ -1523,6 +1572,7 @@ window.OBSIDIAN_DATA = {
    "backlinks": [
     "70_知识流水线/DeepSeek Harness官方架构与本机控制中心分层说明.md",
     "70_知识流水线/DeepSeek Harness源码阅读地图（dsh-v0.1.0-rc.7）.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "20_工作与项目/DeepSeek Harness项目/DSH v0.1.1-rc.2 升级副本验证记录.md",
     "20_工作与项目/DeepSeek Harness项目/游戏角色设计定版智能体-能力包设计草案V1.md"
    ],
@@ -1548,6 +1598,7 @@ window.OBSIDIAN_DATA = {
    "backlinks": [
     "70_知识流水线/DeepSeek Harness体系总览：运作原理与插件能力包设计指南.md",
     "70_知识流水线/DeepSeek Harness源码阅读地图（dsh-v0.1.0-rc.7）.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness 插件体系结构官方分层说明.md"
    ],
    "desc": "上级：70知识流水线/知识流水线",
@@ -1565,7 +1616,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/DeepSeek Harness体系总览：运作原理与插件能力包设计指南.md",
-    "70_知识流水线/DeepSeek Harness官方架构与本机控制中心分层说明.md"
+    "70_知识流水线/DeepSeek Harness官方架构与本机控制中心分层说明.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "配置决定能力集合（base bundle）→ 循环推动工作（agent loop）→ 会话保存事实（session）→ 工具链约束动作（tools）。",
    "wordCount": 3084
@@ -1583,7 +1635,8 @@ window.OBSIDIAN_DATA = {
     "知识库架构判断原则：从资料到概念、方法论、案例与专题归属"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "Jarvis Office 是由 DeepSeek Harness 驱动的知识增长执行体，其总规则把「资料进入 → 内容提炼 → 专题整合/知识巡检 → 知识增长」串成可回读、可暂",
    "wordCount": 3608
@@ -1604,6 +1657,7 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/平板Obsidian每日轻量巡检员启动提示词.md",
     "70_知识流水线/知识库健康巡检.md",
     "70_知识流水线/知识库健康巡检执行规范.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-10.md"
    ],
    "desc": "上级：70知识流水线/知识库健康巡检执行规范",
@@ -1619,7 +1673,9 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/Obsidian知识底座治理与知识自主生长方案",
     "徐总的知识库"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：70知识流水线/Obsidian知识底座治理与知识自主生长方案、徐总的知识库",
    "wordCount": 4861
   },
@@ -1650,6 +1706,7 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/知识卡片与Agent调用标准.md",
     "70_知识流水线/知识库健康巡检.md",
     "70_知识流水线/知识库重建V3收口审计.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/智能体协作-任务面板操作手册.md",
     "90_系统与协作/任务面板与知识库/智能体协作-任务面板操作手册.md"
    ],
@@ -1665,7 +1722,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "70_知识流水线/知识流水线V3导航"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "加工入口见 70知识流水线/知识流水线V3导航。",
    "wordCount": 36
   },
@@ -1682,7 +1741,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/C_方法与Skill.md",
     "70_知识流水线/原始项目备份/WikiLLM-main/徐总知识库备份说明.md",
     "70_知识流水线/知识库健康巡检.md",
-    "70_知识流水线/知识流水线.md"
+    "70_知识流水线/知识流水线.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/知识流水线",
    "wordCount": 3040
@@ -1702,7 +1762,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/个人级多Agent与多引擎搭配调研.md",
-    "70_知识流水线/每日学习整理/2026-08-28｜AI知识增量整理.md"
+    "70_知识流水线/每日学习整理/2026-08-28｜AI知识增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "过去一年几乎所有Agent都是\"个人助理模式\"：一个Agent服务一个人。QM 直接点出这套模式天花板——硬把一个助理Agent魔改成服务全公司，很快会变得极其复杂。",
    "wordCount": 3279
@@ -1729,6 +1790,7 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/每日学习整理/2026-08-06｜AI知识增量整理.md",
     "70_知识流水线/每日学习整理/2026-08-07｜AI知识增量整理.md",
     "70_知识流水线/知识库健康巡检.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "10_个人生活与个人管理/徐总每日随记/主题归档/待跟进事项/12月深度学习与专注干预.md",
     "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-02.md",
     "30_资料库/原始资料/已整理｜2026-08-06｜抖音+ChatGPT｜专家搭建的Obsidian AI Knowledge OS.md"
@@ -1751,7 +1813,9 @@ window.OBSIDIAN_DATA = {
     "WorkBuddy与MCP落地业务场景的通用失败模式与治理框架",
     "个人级多Agent与多引擎搭配调研"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "个人级多Agent 的目标：让多个不同引擎（Claude / Codex / GPT / 本地模型）在同一个工作流里分工协作、结果互通、互相审阅，而不是各自孤岛、手动搬运。",
    "wordCount": 5564
   },
@@ -1776,6 +1840,7 @@ window.OBSIDIAN_DATA = {
     "华为手机Google认证问题"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/任务面板与知识库/历史遗留/任务—Obsidian旧卡迁移清单.md"
    ],
    "desc": "任务面板保存问题入口、负责人、状态和简短过程评论；Obsidian 保存详细实施过程、判断依据、阶段结论和最终总结。",
@@ -1789,6 +1854,7 @@ window.OBSIDIAN_DATA = {
    "topic": "pipeline",
    "links": [],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-09.md",
     "90_系统与协作/任务面板与知识库/历史遗留/任务面板—Obsidian同步试点.md"
    ],
@@ -1809,6 +1875,7 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/DeepSeek Harness官方架构与本机控制中心分层说明.md",
     "70_知识流水线/Obsidian知识底座治理与知识自主生长方案.md",
     "70_知识流水线/每日学习整理/2026-08-13｜AI知识增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/README.md",
     "90_系统与协作/任务面板与知识库/任务面板与Obsidian同步.md"
    ],
@@ -1827,7 +1894,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/候选知识与调用/候选知识卡试点｜AI Agent工程知识｜2026-09-08.md",
-    "70_知识流水线/知识卡片与Agent调用标准.md"
+    "70_知识流水线/知识卡片与Agent调用标准.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 候选卡文件：70知识流水线/候选知识与调用/候选知识卡试点｜AI Agent工程知识｜2026-09-08.md（12 张：KC-01~KC-12）。",
    "wordCount": 8219
@@ -1867,7 +1935,8 @@ window.OBSIDIAN_DATA = {
    "backlinks": [
     "70_知识流水线/候选知识与调用/候选知识卡真实调用评估记录｜2026-09-08｜AI Agent工程知识.md",
     "70_知识流水线/候选知识与调用/候选知识卡调用测试记录｜2026-09-08｜豆包Skill v0.1.md",
-    "70_知识流水线/知识卡片与Agent调用标准.md"
+    "70_知识流水线/知识卡片与Agent调用标准.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：40专题知识库/AI/AI Agent工程知识/AI Agent工程知识专题",
    "wordCount": 9710
@@ -1882,7 +1951,9 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/候选知识与调用/候选知识卡试点｜AI Agent工程知识｜2026-09-08",
     "70_知识流水线/知识卡片与Agent调用标准"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- Skill 文件：knowledge-card-caller-v0.1/SKILL.md（隔离工作区）",
    "wordCount": 15175
   },
@@ -1893,7 +1964,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-08-26 20:12",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "This file provides guidance to Claude Code (claude.ai/code) when working with code in this",
    "wordCount": 1344
   },
@@ -1906,7 +1979,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "Page"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "利用 LLM 构建个人知识库的系统。WikiLLM 将原始素材\"编译\"成结构化、交叉链接的高质量中文 Wiki，可在 Obsidian 中查看。",
    "wordCount": 2778
   },
@@ -1926,7 +2001,9 @@ window.OBSIDIAN_DATA = {
     "x2.png",
     "x3.png"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "1\\]Shanghai Jiao Tong University 2\\]Sun Yat-Sen University 3\\]Shanghai Innovation Institut",
    "wordCount": 184192
   },
@@ -1937,7 +2014,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-08-26 20:12",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "Since writing this memo, I have had time to analyze the topic further and write a [more co",
    "wordCount": 6588
   },
@@ -1948,7 +2027,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-08-26 20:12",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "Turn your idea into a working app — no coding required.[Start Free](https://studio.nxcode.",
    "wordCount": 12029
   },
@@ -1962,7 +2043,9 @@ window.OBSIDIAN_DATA = {
     "23c98f1d7ae720bfb39190d50e0706c03b177ad8-1999x1320.webp",
     "a8bef95425966495629095a5cb38bde4a8b13558-1999x997.webp"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "Written by Prithvi Rajasekaran, a member of our [Labs](https://www.anthropic.com/news/intr",
    "wordCount": 28747
   },
@@ -1978,7 +2061,9 @@ window.OBSIDIAN_DATA = {
     "harness-types.png",
     "harness-templates.png"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "The term harness has emerged as a shorthand to mean everything in an AI agent except the m",
    "wordCount": 15530
   },
@@ -1995,7 +2080,9 @@ window.OBSIDIAN_DATA = {
     "self-verification-loop.png",
     "the-reasoning-sandwich.png"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "TLDR: Our coding agent went from Top 30 to Top 5 on [Terminal Bench 2.0](https://www.tbenc",
    "wordCount": 11579
   },
@@ -2012,7 +2099,9 @@ window.OBSIDIAN_DATA = {
     "x5.png",
     "val_vs_test_by_dataset.png"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "Yoonho Lee",
    "wordCount": 130051
   },
@@ -2029,7 +2118,9 @@ window.OBSIDIAN_DATA = {
     "img-3.png",
     "dd83d19a-156b-481f-9835-9576293c323a.gif"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "!Image.png",
    "wordCount": 6305
   },
@@ -2040,7 +2131,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-08-26 20:12",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "Table of Contents",
    "wordCount": 9649
   },
@@ -2056,7 +2149,9 @@ window.OBSIDIAN_DATA = {
     "cf0719d7832b1f577b7393c84a7c53eecc725ca4-760x200.webp",
     "4f67b1c10566552aec514a716ea43544ab330e0b-668x243.webp"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "Get started with Claude Managed Agents by following our [docs](https://platform.claude.com",
    "wordCount": 11516
   },
@@ -2072,7 +2167,9 @@ window.OBSIDIAN_DATA = {
     "OAI_Harness_engineering_The_limits_of_agent_knowledge_desktop-dark.png",
     "OAI_Harness_engineering_Layered_domain_architecture_with_explicit_cross-cutting_boundries_desktop-dark.png"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "2026年2月11日",
    "wordCount": 9678
   },
@@ -2083,7 +2180,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-08-26 20:12",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "利用 LLM 将原始文档和图像增量\"编译\"为结构化、交叉链接、高质量的中文 Wiki 知识库。",
    "wordCount": 687
   },
@@ -2099,7 +2198,9 @@ window.OBSIDIAN_DATA = {
     "文件名",
     "可点击的链接"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "表现：用户提问时，直接去创建 practices/ 或 concepts/ 下的文档",
    "wordCount": 1260
   },
@@ -2110,7 +2211,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-08-26 20:12",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- [ ] 步骤 1：确认当前任务是 Q&A 场景（用户在提问，而非要求编译文档）",
    "wordCount": 651
   },
@@ -2121,7 +2224,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-08-26 20:12",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "严格遵循 I/O 分离原则，确保知识库的纯净度与可迁移性：",
    "wordCount": 1239
   },
@@ -2138,7 +2243,9 @@ window.OBSIDIAN_DATA = {
     "Mitchellh-Adoption-Journey",
     "术语名"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- [ ] 扫描检查：运行扫描，检查 raw/ 目录中是否有新增或修改的文件",
    "wordCount": 2715
   },
@@ -2149,7 +2256,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-08-26 20:12",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "<!-- BEGIN:nextjs-agent-rules -->",
    "wordCount": 279
   },
@@ -2160,7 +2269,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-08-26 20:12",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "@AGENTS.md",
    "wordCount": 10
   },
@@ -2171,7 +2282,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-08-26 20:12",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "This is a [Next.js](https://nextjs.org) project bootstrapped with [create-next-app](https:",
    "wordCount": 1282
   },
@@ -2198,7 +2311,9 @@ window.OBSIDIAN_DATA = {
     "MiniMax-M27-Self-Evolution",
     "Mitchellh-AI-Adoption-Journey"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "本术语表统一了 LLM Agent 外部化框架中的核心概念，提供中英对照和 Wikilink 链接。",
    "wordCount": 8897
   },
@@ -2228,7 +2343,9 @@ window.OBSIDIAN_DATA = {
     "MiniMax-M27-Self-Evolution",
     "What-is-Harness-Engineering-in-Simple-Terms"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "欢迎来到 WikiLLM 知识库！本 wiki 基于论文《Externalization in LLM Agents: A Unified Review of Memory, Sk",
    "wordCount": 2102
   },
@@ -2243,7 +2360,9 @@ window.OBSIDIAN_DATA = {
     "Harness-Engineering",
     "Skill-Systems"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "协议外部化解决了智能体的交互负担问题。它定义了用于发现、调用、委托和权限管理的显式机器可读契约，而不是依赖临时提示级别的与工具、服务和其他智能体的协调。",
    "wordCount": 2384
   },
@@ -2259,7 +2378,9 @@ window.OBSIDIAN_DATA = {
     "Skill-Systems",
     "Agent-Protocols"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "外部化 (Externalization) 是 LLM Agent 设计的核心组织原则。它指的是将认知负担从模型的内部计算逐步迁移到持久、可检查和可重用的外部结构中的过程。",
    "wordCount": 1980
   },
@@ -2273,7 +2394,9 @@ window.OBSIDIAN_DATA = {
     "Externalization-in-LLM-Agents",
     "Harness-Engineering"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "LLM Agent 的近期历史可以被理解为从模型本身逐步向外移动的过程。能力首先被视为权重的属性，然后被视为提示和上下文窗口的属性，现在越来越被视为模型运行所在的更广泛基础设施的属",
    "wordCount": 1720
   },
@@ -2289,7 +2412,9 @@ window.OBSIDIAN_DATA = {
     "LangChain-Harness-Engineering",
     "Harness-Engineering-for-Coding-Agent-Users"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "如果说 2025 年是 AI 智能体证明它们可以编写代码的一年，那么 2026 年就是我们认识到智能体不是难点——Harness 才是的一年。",
    "wordCount": 5160
   },
@@ -2304,7 +2429,9 @@ window.OBSIDIAN_DATA = {
     "Harness-Engineering",
     "OpenAI-Codex-Harness-Engineering"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "本文是 Martin Fowler 团队关于 Harness 工程的早期思考备忘录。在撰写本文后，Birgitta Böckeler 进一步分析了这个主题，并撰写了一篇[更深入的文",
    "wordCount": 2483
   },
@@ -2319,7 +2446,9 @@ window.OBSIDIAN_DATA = {
     "Mitchellh-AI-Adoption-Journey",
     "OpenAI-Codex-Harness-Engineering"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "本文由 Martin Fowler 团队的 Birgitta Böckeler 撰写，提供了一个在编码智能体语境下构建信任的思维模型——通过前馈指南、反馈传感器和迭代式 Harne",
    "wordCount": 4936
   },
@@ -2335,7 +2464,9 @@ window.OBSIDIAN_DATA = {
     "Skill-Systems",
     "Agent-Protocols"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "Harness 工程是构建外部化 Agent 运行时环境的综合学科。它将记忆、技能和协议这三个外部化模块统一成一个连贯的认知环境。",
    "wordCount": 2316
   },
@@ -2350,7 +2481,9 @@ window.OBSIDIAN_DATA = {
     "Harness-Engineering",
     "Skill-Systems"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "记忆外部化解决了智能体的时间负担问题。它将 Agent 的状态跨时间与短暂上下文解耦，使得连续性不再依赖于短暂的提示。",
    "wordCount": 1932
   },
@@ -2365,7 +2498,9 @@ window.OBSIDIAN_DATA = {
     "Managed-Agents-Decoupling-Brain-from-Hands",
     "Externalization-in-LLM-Agents"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "Meta-Harness 是斯坦福大学和 MIT 联合提出的一个外环系统，用于搜索 LLM 应用的 Harness 代码。它使用一个智能体提议者，通过文件系统访问所有先前候选的源代",
    "wordCount": 7075
   },
@@ -2381,7 +2516,9 @@ window.OBSIDIAN_DATA = {
     "Memory-Systems",
     "Agent-Protocols"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "技能外部化解决了智能体的程序负担问题。它将任务特定的知识打包成显式的可发现、可加载、可修订和可组合的人工制品，而不是要求模型在每次尝试任务时重新生成工作流、默认值和约束。",
    "wordCount": 2351
   },
@@ -2396,7 +2533,9 @@ window.OBSIDIAN_DATA = {
     "OpenAI-Codex-Harness-Engineering",
     "Long-Running-Harness-Design"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "本文记录了 LangChain 团队如何通过仅改进 Harness，将他们的编码智能体在 Terminal Bench 2.0 上从第 30 名提升到第 5 名。核心要点：自我验证",
    "wordCount": 4817
   },
@@ -2411,7 +2550,9 @@ window.OBSIDIAN_DATA = {
     "Externalization-in-LLM-Agents",
     "Skill-Systems"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "本文基于 Anthropic 团队的实践经验，探讨如何设计有效的 Harness 来支持长运行、自主的应用开发任务。",
    "wordCount": 2571
   },
@@ -2425,7 +2566,9 @@ window.OBSIDIAN_DATA = {
     "Harness-Engineering",
     "Long-Running-Harness-Design"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "本文描述了 Anthropic 如何构建 Managed Agents——一个在 Claude 平台中代表你运行长 horizon 智能体的托管服务。核心思想是通过一组旨在超越任何",
    "wordCount": 4954
   },
@@ -2439,7 +2582,9 @@ window.OBSIDIAN_DATA = {
     "Harness-Engineering",
     "Meta-Harness"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "本文介绍了 MiniMax M2.7——第一个模型深度参与迭代自己的模型。M2.7 能够自行构建复杂 Agent Harness，并基于 Agent Teams、复杂 Skills",
    "wordCount": 3434
   },
@@ -2454,7 +2599,9 @@ window.OBSIDIAN_DATA = {
     "Long-Running-Harness-Design",
     "OpenAI-Codex-Harness-Engineering"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "本文记录了 HashiCorp 创始人 Mitchell Hashimoto 从 AI 怀疑论者到深度用户的六个阶段采用之旅。他的经历为如何有效采用 AI 工具提供了实用的指导框架",
    "wordCount": 2829
   },
@@ -2469,7 +2616,9 @@ window.OBSIDIAN_DATA = {
     "Long-Running-Harness-Design",
     "Externalization-in-LLM-Agents"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "本文基于 OpenAI 团队的实践经验，探讨如何构建一个完全由智能体生成代码的产品开发环境。",
    "wordCount": 4790
   },
@@ -2489,7 +2638,9 @@ window.OBSIDIAN_DATA = {
     "Long-Running-Harness-Design",
     "Glossary"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "![](../assets/HarnessEngineering-kepu.jpeg)",
    "wordCount": 5214
   },
@@ -2500,7 +2651,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-08-26 20:12",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "本页面列出 WikiLLM 知识库中所有内容的原始来源。",
    "wordCount": 1247
   },
@@ -2519,7 +2672,9 @@ window.OBSIDIAN_DATA = {
     "全局记忆/03_工作规则",
     "知识库索引"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：70知识流水线/WikiLLM知识库编译方法论",
    "wordCount": 1073
   },
@@ -2533,6 +2688,7 @@ window.OBSIDIAN_DATA = {
     "相对路径"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/任务面板与知识库/历史遗留/四个外部Agent任务卡与Obsidian Skill统一接入.md"
    ],
    "desc": "- Task: KNOWLEDGEPIP-77",
@@ -2549,6 +2705,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/知识库Skills统一入口与分层.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/已整理｜2026-09-10｜IMA公众号提取的笔记｜828房地产新政专题笔记（三篇原文整合版）.md"
    ],
    "desc": "- 事件：2026年8月28日，中央多个部委发布多份文件，即日实施（口径有差异：三部门/四部委七文件/五部委八文件，待核）",
@@ -2563,7 +2720,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "30_资料库/原始资料/已整理｜2026-09-10｜抖音分享｜企业AI落地的5个关键环节：从老板牵头到技术选型的完整路径"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "---|---------|---------|",
    "wordCount": 3378
   },
@@ -2576,7 +2735,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "30_资料库/原始资料/已整理｜2026-09-11｜抖音视频文案｜8.28楼市新政后房地产信贷逻辑变化与银行对公审批重构"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "---|------|",
    "wordCount": 3352
   },
@@ -2589,7 +2750,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "30_资料库/原始资料/已整理｜2026-09-11｜抖音分享｜FDE从入门到精通第6课：从能跑到敢用——可靠性权限与人机协同"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "---|------|",
    "wordCount": 4500
   },
@@ -2602,7 +2765,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "30_资料库/原始资料/已整理｜2026-09-11｜抖音视频文案｜100家企业AI落地实录：制造业痛点与AI中间层解决方案"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "---|------|",
    "wordCount": 3874
   },
@@ -2615,7 +2780,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "30_资料库/原始资料/已整理｜2026-09-11｜工信部414号文+抖音解读+徐总洞察｜人工智能应用服务商培育专项行动"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "---|------|",
    "wordCount": 6827
   },
@@ -2628,7 +2795,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "30_资料库/原始资料/已整理｜2026-09-11｜抖音视频文案｜摩根士丹利现房销售模式五大高频问题报告解读"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "---|-------------------|-------------------|",
    "wordCount": 3381
   },
@@ -2641,7 +2810,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "30_资料库/原始资料/已整理｜2026-09-11｜抖音分享｜别再拿建知识库来感动自己了：从收藏癖到认知内化的警醒"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "---|--------|---------|---------|",
    "wordCount": 3651
   },
@@ -2655,7 +2826,9 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/已整理｜2026-09-12｜壹渥观察｜摩根士丹利与花旗联合研报拆解现房销售真实账单",
     "现房销售与供给侧改革：摩根士丹利五大高频问题解读与房地产商业模式重构"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "---|------|",
    "wordCount": 5063
   },
@@ -2668,7 +2841,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "30_资料库/原始资料/已整理｜2026-09-14｜抖音视频文案｜中国金融体系75年演变：从大一统到一局一行一会"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "---|------|",
    "wordCount": 4821
   },
@@ -2683,6 +2858,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI产业链与数字基础设施/AI经济范式迁移：从流量逻辑到任务逻辑"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜从流量逻辑到任务逻辑AI Agent终结互联网免费午餐.md"
    ],
    "desc": "1. 一句话主张：互联网经济的关键词是\"流量\"，AI Agent 经济的关键词是\"任务\"；流量可以被廉价分发，任务必须被真实执行。因此 AI Agent 不是互联网商业模式的自然延",
@@ -2700,6 +2876,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI产业链与数字基础设施/Token工厂完整产业链洞察：六个加工动作、网络护城河与三层包装"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜Token工厂完整产业链洞察（融合版）.md",
     "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜天绛白泽Token工厂商业模式框架.md"
    ],
@@ -2723,6 +2900,7 @@ window.OBSIDIAN_DATA = {
     "四川算电一体：从7810万千瓦负荷到算力政策与Token出海"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜中美算力掰手腕下一战乌兰察布.md",
     "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜放牧算力草原城市产业跃迁.md",
     "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜绿电赋能算力数据织就云谷（乌兰察布东数西算）.md",
@@ -2748,6 +2926,7 @@ window.OBSIDIAN_DATA = {
     "Token工厂完整产业链洞察：六个加工动作、网络护城河与三层包装"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜5.1亿智算中心落地四川（原文不可得·检索记录）.md",
     "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜从四川电网负荷7810万千瓦看电力基建结构性变化v10完整版.md",
     "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜四川电网负荷7810万千瓦说明了什么（精简版）.md",
@@ -2769,6 +2948,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI产业链与数字基础设施/甘肃庆阳AI算力产业崛起与Token工厂"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜打造全球词元工厂西部小城加速崛起.md"
    ],
    "desc": "这份央视《新闻联播》稿与目标专题 40专题知识库/AI/AI产业链与数字基础设施/甘肃庆阳AI算力产业崛起与Token工厂 同城同题，但不是重复稿：目标专题本身是一篇「Token ",
@@ -2790,6 +2970,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI产业链与数字基础设施/电网侧AI与新电力系统：五万亿投资、AI电源与电网智能化"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜670亿美元AI崛起促成美国最大能源并购案.md",
     "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜十五五规划落地电网投资5万亿开闸.md",
     "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜思格新能源登陆港股（AI+光储一体化第一股）.md",
@@ -2813,6 +2994,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI产业链与数字基础设施/Token工厂完整产业链洞察：六个加工动作、网络护城河与三层包装"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜电力基建和算力（对话整理稿）.md",
     "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜首个全国产10万卡AI超集群正式投用.md"
    ],
@@ -2830,6 +3012,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI产业链与数字基础设施/算力工厂与算力出海：从基础设施到跨境交付的完整链路"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜Token出海如何从成都出发.md"
    ],
    "desc": "1. 这份界面新闻稿补的是出海链路里的「节点实证」，不是「链路方法」。目标专题 40专题知识库/AI/AI产业链与数字基础设施/算力工厂与算力出海：从基础设施到跨境交付的完整链路 ",
@@ -2849,6 +3032,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI产业链与数字基础设施/算力成为新一代房产——Token贷算力贷与算力金融化的中美双线观察"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜一家倒卖Token的公司要被700亿卖了.md",
     "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜中国最大独立Token工厂融了29亿.md",
     "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜卖Token被城投和银行盯上了.md",
@@ -2871,6 +3055,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI产业链与数字基础设施/AI时代资本支出链：从电力、算力、存储到Agent应用"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜7万亿开局中国基建进入六张网时代.md",
     "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜GPT-6之后算力暴涨的故事又讲得通了.md",
     "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜中国AI算力正在换一种组织方式.md",
@@ -2886,7 +3071,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-11-20 11:57",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "这份.txt包含抖音博主\"青衫烟雨\"的DSH拆解系列4集文案，讲的是DSH的四个底层机制：",
    "wordCount": 624
   },
@@ -2897,7 +3084,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-11-20 11:57",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "杭州市财政局2026-09-08公告，就废止《杭州市支持低空经济高质量发展的若干措施》公开征求意见（截止10-07）。原政策2024-10-08施行，有效期至2027-12-31，",
    "wordCount": 471
   },
@@ -2917,7 +3106,9 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI Agent工程知识/03_生产级工程与架构/生产级AI Agent工程纪律稳定层方法论：埋点·日志·BadCase管理·回归测试（不随模型过时的底座）",
     "生产级Agent六大治理模块"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "这篇视频的6条标准，本质上是生产级Agent工程标准的\"面试/简历视角\"。它不提供新技术，但提供了一个非常实用的项目自评清单——可以用来判断一个Agent项目到底是demo还是有含",
    "wordCount": 974
   },
@@ -2928,7 +3119,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-09-26 00:00",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "这是一篇系统的\"说话方法论\"，覆盖从本质到实操的完整逻辑体系。与已有的「职场表达升维」形成互补：",
    "wordCount": 699
   },
@@ -2939,7 +3132,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-09-25 23:41",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "这是一个\"职场语言升维\"的典型微案例。价值不在内容本身（律师团队做知识管理），而在于同一个内部行为，如何翻译成客户能感知的专业价值。",
    "wordCount": 614
   },
@@ -2950,7 +3145,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-13 22:33",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "这是一篇关于AI时代组织底层变革的宏观框架，核心洞察是组织基本单元从\"岗位\"变为\"任务\"。价值不在具体操作方法，而在认知框架的重构——它解释了为什么\"AI嵌入现有工作流\"只是过渡，",
    "wordCount": 752
   },
@@ -2963,7 +3160,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "30_资料库/原始资料/已整理｜2026-10-03｜公众号｜国庆出游用AI第一批人已经被坑惨了"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "这是一份外部高压场景样本，不是方法论。它对本知识库的价值不在于提出新框架，而在于对既有判断做一次压力测试：贵州自驾（案例一~五）是\"单一旅行者 + 常态天气 + 非高峰\"，本文 5",
    "wordCount": 1878
   },
@@ -2977,6 +3176,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/已整理｜2026-10-04｜公众号｜从土地到低空：一场跨越38年的资源资本化实验"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/低空经济/从土地批租到空域资本化：资源变现的类比、约束与待破题口.md"
    ],
    "desc": "这是一篇质量明显高于同期入库材料的分析稿，可信度较高——数据都标注了来源主体（国家发展改革委、企业公开信息），没有出现\"某市\"\"某企业\"式的匿名化，也没有内部时序矛盾。",
@@ -2992,6 +3192,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/已整理｜2026-10-04｜IMA笔记｜低空经济特许经营权"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/低空经济/低空经济特许经营权：9.24亿平阴案的机制、法律边界与待破题口.md"
    ],
    "desc": "这是本批质量最高的一份原始资料，稀缺之处在于它同时包含产业视角与学术视角，且两者互相印证：",
@@ -3007,6 +3208,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/已整理｜2026-10-04｜公众号｜低空空域资源商业化案例解析（数据待核）"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/低空经济/低空空域资源商业化：机制框架与可信度甄别.md"
    ],
    "desc": "这份原始资料是\"伪装成行业分析的 AI 生成内容\"，不具备事实引用价值。 但它有两点值得入库：① \"空域能不能当标的经营\"这个制度性问题的分析框架；② 一份极好的 AI 生成伪行业",
@@ -3022,6 +3224,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/已整理｜2026-10-04｜IMA笔记｜空域协调与航线审批综合解决方案和咨询商"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/低空经济/空域审批与协调：军方终审链路、深圳成都模式对比与咨询商生态.md"
    ],
    "desc": "这份原始资料的价值分两层，必须分开对待：",
@@ -3042,6 +3245,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI Agent工程知识/03_生产级工程与架构/AI Agent后端工程化能力框架：分布式、异步、状态与可运维"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-10-05.md",
     "30_资料库/原始资料/已整理｜2026-10-05｜ChatGPT｜MaaS与SaaS权限隔离及Agent平台生产架构讨论.md"
    ],
@@ -3067,6 +3271,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/已整理｜2026-11-30｜AI-1129-31｜虎嗅｜AI时代的十种破局模式：十种靠AI赚钱的路子"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/已整理｜2026-11-30｜抖音分享｜AI泡沫要爆了吗：AI泡沫产业债务股市三层拆解与传导（黄大圣叨叨叨）.md"
    ],
    "desc": "- 来源自述（博主框架，非已核实事实）：单人财经解说，提出 AI 泡沫「产业—债务—股市」三层环环相扣框架，外加债务时间错配、金融反身性与三种结局推演。",
@@ -3088,6 +3293,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI产业链与数字基础设施/AI泡沫三层传导：产业-债务-股市、AI债务与金融反身性（黄大圣叨叨叨）"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/未整理｜2026-11-30｜抖音分享｜后AI时代最重要问题的解方：冯骥AI观点与普通人5-10年AI做IP窗口期（AI逼逼叨）.md"
    ],
    "desc": "- 来源自述/转述：单人解说，前半段转述冯骥文章《后AI时代最重要的问题》（视频未给原文链接或出处），后半段为博主本人的“破解”主张与自述案例（九州文化、今天造物）。",
@@ -3204,6 +3410,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/2026-12-18｜P1 提炼：企业 Agent 的四个验收单位.md"
    ],
    "desc": "对账范围：2026-11-26 至 2026-12-18，公众号星标与其他渠道共 207 条 P1 标记录，不是独立文章数。对照原始资料目录共 427 个 Markdown 文件。",
@@ -3221,7 +3428,9 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/知识库健康巡检执行规范",
     "70_知识流水线/知识库健康巡检"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：70知识流水线/知识流水线",
    "wordCount": 1190
   },
@@ -3245,6 +3454,7 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/每日学习整理/2026-08-07｜AI知识增量整理.md",
     "70_知识流水线/每日学习整理/2026-08-15｜AI知识增量整理.md",
     "70_知识流水线/知识库健康巡检.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/Codex-MoonBridge多Agent任务面板与Obsidian归档机制.md",
     "90_系统与协作/Codex工作区/多智能体分派框架复核：Codex主控、DK子Agent与外部Agent协作.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-07.md",
@@ -3281,7 +3491,9 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI Agent工程知识/AI Agent工程知识专题",
     "40_专题知识库/AI/AI Agent工程知识/02_业务语义与Ontology/Ontology基础概念：从本体论到企业业务对象"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 时间范围：2026-07-26 至 2026-08-02；以内容变化为准，不把 2026-08-02 22:21 左右的大批量 mtime 同步更新机械视为新增知识。",
    "wordCount": 6901
   },
@@ -3304,7 +3516,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/每周知识复盘/2026-W31｜AI知识学习架构.md",
-    "70_知识流水线/知识库健康巡检.md"
+    "70_知识流水线/知识库健康巡检.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 扫描日期：2026-07-31",
    "wordCount": 4335
@@ -3332,7 +3545,8 @@ window.OBSIDIAN_DATA = {
     "60_问题与洞察/徐总问题专题库/02_企业AI与商业化/企业AI研究问题"
    ],
    "backlinks": [
-    "70_知识流水线/每周知识复盘/2026-W31｜AI知识学习架构.md"
+    "70_知识流水线/每周知识复盘/2026-W31｜AI知识学习架构.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 扫描日期：2026-08-01",
    "wordCount": 3741
@@ -3360,7 +3574,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/知识库架构判断原则：从资料到概念、方法论、案例与专题归属"
    ],
    "backlinks": [
-    "70_知识流水线/每周知识复盘/2026-W31｜AI知识学习架构.md"
+    "70_知识流水线/每周知识复盘/2026-W31｜AI知识学习架构.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 扫描日期：2026-08-02",
    "wordCount": 4017
@@ -3383,7 +3598,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/问题专题库搭建机制与角色分工"
    ],
    "backlinks": [
-    "70_知识流水线/知识库健康巡检.md"
+    "70_知识流水线/知识库健康巡检.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 日期：2026-08-03",
    "wordCount": 3877
@@ -3407,7 +3623,9 @@ window.OBSIDIAN_DATA = {
     "全局记忆/03_工作规则",
     "政府资源配置与政策落地机制"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-08-04（扫描窗口 00:00–23:59 GMT+8）",
    "wordCount": 4837
   },
@@ -3432,7 +3650,9 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI Agent工程知识/AI Agent工程知识专题",
     "70_知识流水线/知识流水线"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-08-05（扫描窗口 2026-08-04 23:00 – 2026-08-05 22:55 GMT+8）",
    "wordCount": 8333
   },
@@ -3463,6 +3683,7 @@ window.OBSIDIAN_DATA = {
     "90_系统与协作/Codex工作区/飞书多智能体连接基线与故障域"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-06.md"
    ],
    "desc": "- 日期： 2026-08-06。",
@@ -3493,6 +3714,7 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/C_方法与Skill"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-07.md"
    ],
    "desc": "- 日期： 2026-08-07。",
@@ -3508,7 +3730,8 @@ window.OBSIDIAN_DATA = {
     "徐总的知识库"
    ],
    "backlinks": [
-    "70_知识流水线/知识库健康巡检.md"
+    "70_知识流水线/知识库健康巡检.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 日期：2026-08-08（周六）",
    "wordCount": 3678
@@ -3524,6 +3747,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/知识库健康巡检.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-10.md"
    ],
    "desc": "- 日期：2026-08-09（周日）",
@@ -3543,7 +3767,9 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI Agent工程知识/03_生产级工程与架构/Agent系统架构模式选型：从单Agent到Graph Workflow",
     "70_知识流水线/Agent Ontology 1.0运行数据库与闭环落地"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-08-10（周一）",
    "wordCount": 7281
   },
@@ -3568,7 +3794,9 @@ window.OBSIDIAN_DATA = {
     "AI Agent工程知识专题",
     "Ontology基础概念：从本体论到企业业务对象"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：70知识流水线/AI知识自动化整理入口",
    "wordCount": 4366
   },
@@ -3600,6 +3828,7 @@ window.OBSIDIAN_DATA = {
    "backlinks": [
     "70_知识流水线/AI知识自动化整理入口.md",
     "70_知识流水线/知识库健康巡检.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-13.md"
    ],
    "desc": "上级：70知识流水线/AI知识自动化整理入口",
@@ -3621,6 +3850,7 @@ window.OBSIDIAN_DATA = {
     "全局记忆/09_全域智能体记忆体系"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-14.md"
    ],
    "desc": "上级：70知识流水线/AI知识自动化整理入口",
@@ -3642,7 +3872,9 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/企业AI与智能体商业化/05_行业案例与外部证据/黄仁勋Harness工程论：企业AI落地的范式转移",
     "全局记忆/智能体健康度 Ontology"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：70知识流水线/AI知识自动化整理入口",
    "wordCount": 6214
   },
@@ -3666,6 +3898,7 @@ window.OBSIDIAN_DATA = {
     "全局记忆/智能体健康度 Ontology"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-16.md"
    ],
    "desc": "上级：70知识流水线/AI知识自动化整理入口",
@@ -3678,7 +3911,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-13 22:39",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 扫描日期：2026-08-17 22:55（过去 24 小时窗口：2026-08-16 22:55 → 2026-08-17 22:55）",
    "wordCount": 4252
   },
@@ -3689,7 +3924,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-13 22:33",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 扫描日期：2026-08-24 23:00（过去 24 小时窗口：2026-08-23 23:00 → 2026-08-24 23:00）",
    "wordCount": 5547
   },
@@ -3700,7 +3937,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-13 22:33",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-08-25",
    "wordCount": 4960
   },
@@ -3720,7 +3959,9 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI产业链与数字基础设施/算力工厂与算力出海：从基础设施到跨境交付的完整链路",
     "40_专题知识库/AI/AI产业链与数字基础设施/AI时代资本支出链：从电力、算力、存储到Agent应用"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：70知识流水线/AI知识自动化整理入口",
    "wordCount": 4275
   },
@@ -3742,7 +3983,9 @@ window.OBSIDIAN_DATA = {
     "20_工作与项目/DeepSeek Harness项目/DSH v0.1.1-rc.2 升级副本验证记录",
     "20_工作与项目/DeepSeek Harness项目/DSH第三方插件适配新版本官方标准"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：70知识流水线/AI知识自动化整理入口",
    "wordCount": 4399
   },
@@ -3761,7 +4004,9 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI Agent工程知识/AI Agent工程知识专题",
     "20_工作与项目/DeepSeek Harness项目/"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：70知识流水线/AI知识自动化整理入口",
    "wordCount": 4375
   },
@@ -3772,7 +4017,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-13 22:33",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-08-30（生成于 23:00，覆盖 2026-08-29 23:00 ～ 2026-08-30 23:00）",
    "wordCount": 5828
   },
@@ -3784,7 +4031,8 @@ window.OBSIDIAN_DATA = {
    "topic": "pipeline",
    "links": [],
    "backlinks": [
-    "70_知识流水线/每日学习整理/2026-09-01｜AI知识增量整理.md"
+    "70_知识流水线/每日学习整理/2026-09-01｜AI知识增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 日期：2026-08-31（生成于 23:00，覆盖 2026-08-30 23:00 ～ 2026-08-31 23:00）",
    "wordCount": 7703
@@ -3815,7 +4063,8 @@ window.OBSIDIAN_DATA = {
     "徐总的知识库"
    ],
    "backlinks": [
-    "70_知识流水线/每日学习整理/2026-09-02｜AI知识增量整理.md"
+    "70_知识流水线/每日学习整理/2026-09-02｜AI知识增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/AI知识自动化整理入口",
    "wordCount": 9605
@@ -3843,7 +4092,9 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/知识库架构判断原则",
     "徐总的知识库"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：70知识流水线/AI知识自动化整理入口",
    "wordCount": 9573
   },
@@ -3854,7 +4105,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-13 22:33",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-09-04",
    "wordCount": 4124
   },
@@ -3865,7 +4118,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-13 22:33",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-09-05",
    "wordCount": 4674
   },
@@ -3876,7 +4131,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-09-10 00:17",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-09-06",
    "wordCount": 1320
   },
@@ -3898,7 +4155,9 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI Agent工程知识/02_业务语义与Ontology/Ontology基础概念：从本体论到企业业务对象",
     "40_专题知识库/AI/AI Agent工程知识/AI Agent工程知识专题"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-09-07",
    "wordCount": 3303
   },
@@ -3909,7 +4168,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-13 22:33",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "date: 2026-09-08",
    "wordCount": 3494
   },
@@ -3929,7 +4190,9 @@ window.OBSIDIAN_DATA = {
     "生产级Agent六大治理模块与工程骨架",
     "企业AI与生产级Agent总框架"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 扫描日期：2026-09-09（窗口 2026-09-08 23:00 → 2026-09-09 23:00）",
    "wordCount": 5420
   },
@@ -3940,7 +4203,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-13 22:33",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-09-10（生成于当日 23:00 自动化入口）",
    "wordCount": 3594
   },
@@ -3951,7 +4216,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-13 22:33",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-09-11",
    "wordCount": 5021
   },
@@ -3962,7 +4229,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-13 22:33",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 扫描窗口：2026-09-11 23:00 → 2026-09-12 23:00",
    "wordCount": 3509
   },
@@ -3973,7 +4242,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-09-13 23:02",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-09-13",
    "wordCount": 1725
   },
@@ -3984,7 +4255,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-09-14 23:02",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-09-14",
    "wordCount": 2440
   },
@@ -3995,7 +4268,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-09-15 23:03",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-09-15",
    "wordCount": 4371
   },
@@ -4006,7 +4281,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-09-16 23:02",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-09-16",
    "wordCount": 3015
   },
@@ -4017,7 +4294,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-09-17 23:03",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-09-17",
    "wordCount": 3570
   },
@@ -4028,7 +4307,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-09-18 23:02",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-09-18",
    "wordCount": 4150
   },
@@ -4043,7 +4324,9 @@ window.OBSIDIAN_DATA = {
     "Obsidian知识底座治理与知识自主生长方案",
     "AI知识系统：从原始资料到可调用知识与反馈循环"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-09-19",
    "wordCount": 2254
   },
@@ -4058,7 +4341,9 @@ window.OBSIDIAN_DATA = {
     "决策传导框架：法律政策的层级体系与影响预判",
     "政府资源配置与政策落地机制专题"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-09-20",
    "wordCount": 2901
   },
@@ -4069,7 +4354,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-09-21 23:02",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-09-21（周一）",
    "wordCount": 1317
   },
@@ -4080,7 +4367,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-13 22:33",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-09-22（周二）",
    "wordCount": 4817
   },
@@ -4091,7 +4380,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-13 22:33",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-09-23",
    "wordCount": 4087
   },
@@ -4102,7 +4393,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-09-24 23:02",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-09-24",
    "wordCount": 2323
   },
@@ -4113,7 +4406,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-09-25 23:03",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-09-25（周五）",
    "wordCount": 1782
   },
@@ -4124,7 +4419,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-13 22:33",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-09-26",
    "wordCount": 3385
   },
@@ -4135,7 +4432,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-13 22:33",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-09-27",
    "wordCount": 1909
   },
@@ -4149,7 +4448,9 @@ window.OBSIDIAN_DATA = {
     "徐总的知识库",
     "70_知识流水线/AI知识自动化整理入口"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-09-28",
    "wordCount": 1454
   },
@@ -4163,7 +4464,9 @@ window.OBSIDIAN_DATA = {
     "徐总的知识库",
     "70_知识流水线/AI知识自动化整理入口"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-09-29",
    "wordCount": 1741
   },
@@ -4174,7 +4477,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-13 22:33",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-09-30",
    "wordCount": 3274
   },
@@ -4190,7 +4495,9 @@ window.OBSIDIAN_DATA = {
     "企业级知识基础设施架构：数据库、知识库、规则库（Ontology）与状态机",
     "AI Agent工程知识专题"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-10-01",
    "wordCount": 2840
   },
@@ -4201,7 +4508,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-13 22:33",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-10-03",
    "wordCount": 5348
   },
@@ -4212,7 +4521,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-13 22:33",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-10-04",
    "wordCount": 3818
   },
@@ -4223,7 +4534,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-10-05 23:05",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-10-05",
    "wordCount": 6300
   },
@@ -4234,7 +4547,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-10-06 23:05",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-10-06",
    "wordCount": 4036
   },
@@ -4245,7 +4560,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-13 22:33",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-10-07",
    "wordCount": 5520
   },
@@ -4256,7 +4573,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-13 22:33",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-10-08",
    "wordCount": 4964
   },
@@ -4267,7 +4586,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-13 22:33",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-10-09",
    "wordCount": 3449
   },
@@ -4278,7 +4599,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-10-10 23:03",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-10-10",
    "wordCount": 1536
   },
@@ -4292,7 +4615,9 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/AI知识自动化整理入口",
     "徐总的知识库"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：70知识流水线/AI知识自动化整理入口",
    "wordCount": 1389
   },
@@ -4306,7 +4631,9 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/AI知识自动化整理入口",
     "徐总的知识库"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：70知识流水线/AI知识自动化整理入口",
    "wordCount": 1322
   },
@@ -4320,7 +4647,9 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/AI知识自动化整理入口",
     "徐总的知识库"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：70知识流水线/AI知识自动化整理入口",
    "wordCount": 1712
   },
@@ -4334,7 +4663,9 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/AI知识自动化整理入口",
     "徐总的知识库"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：70知识流水线/AI知识自动化整理入口",
    "wordCount": 1898
   },
@@ -4348,7 +4679,9 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/AI知识自动化整理入口",
     "徐总的知识库"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：70知识流水线/AI知识自动化整理入口",
    "wordCount": 2064
   },
@@ -4361,7 +4694,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "70_知识流水线/AI知识自动化整理入口"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-10-16（周五）",
    "wordCount": 3062
   },
@@ -4377,7 +4712,9 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/企业AI与智能体商业化/企业AI与智能体商业化专题",
     "徐总的知识库"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：70知识流水线/每日学习整理、70知识流水线/AI知识自动化整理入口",
    "wordCount": 2838
   },
@@ -4393,7 +4730,9 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/企业AI与智能体商业化/企业AI与智能体商业化专题",
     "徐总的知识库"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：70知识流水线/每日学习整理、70知识流水线/AI知识自动化整理入口",
    "wordCount": 2893
   },
@@ -4414,7 +4753,9 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI Agent工程知识/03_生产级工程与架构/从daily-work-summary实践看生产级AI工程化的通用标准",
     "徐总的知识库"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：70知识流水线/每日学习整理、70知识流水线/AI知识自动化整理入口",
    "wordCount": 4568
   },
@@ -4429,7 +4770,9 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/AI知识自动化整理入口",
     "徐总的知识库"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：70知识流水线/AI知识自动化整理入口",
    "wordCount": 1954
   },
@@ -4440,7 +4783,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-13 22:39",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期: 2026-10-22",
    "wordCount": 1025
   },
@@ -4453,7 +4798,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "40_专题知识库/AI/AI技术哲学与未来展望/AI技术哲学与未来展望专题导航"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期: 2026-10-23",
    "wordCount": 3146
   },
@@ -4464,7 +4811,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-13 22:33",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-10-24",
    "wordCount": 3952
   },
@@ -4477,7 +4826,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "40_专题知识库/AI/AI Agent工程知识/03_生产级工程与架构/企业AI交互与业务执行架构：从五种交互模式到Business Action Layer"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期: 2026-10-25",
    "wordCount": 3891
   },
@@ -4490,7 +4841,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-10-26（扫描窗口 2026-10-25 23:00 ～ 2026-10-26 23:00 GMT+8）",
    "wordCount": 2748
   },
@@ -4501,7 +4854,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-13 22:33",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-10-27",
    "wordCount": 3586
   },
@@ -4512,7 +4867,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-13 22:33",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-10-28（周三）",
    "wordCount": 1614
   },
@@ -4525,7 +4882,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 扫描日期：2026-10-29（23:00 生成）",
    "wordCount": 3354
   },
@@ -4536,7 +4895,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-13 22:33",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-10-30",
    "wordCount": 1710
   },
@@ -4547,7 +4908,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-10-31 23:07",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-10-31（自动化执行于 23:00）",
    "wordCount": 3053
   },
@@ -4558,7 +4921,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-11-01 23:03",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-11-01",
    "wordCount": 2314
   },
@@ -4569,7 +4934,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-13 22:33",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-11-02（生成于 23:00）",
    "wordCount": 3057
   },
@@ -4582,7 +4949,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-11-03（扫描窗口 2026-11-02 23:00 ～ 2026-11-03 23:00）",
    "wordCount": 3689
   },
@@ -4595,7 +4964,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-11-04（执行时刻 23:00）",
    "wordCount": 4391
   },
@@ -4608,7 +4979,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-11-05（扫描截止 23:00:49）",
    "wordCount": 4187
   },
@@ -4621,7 +4994,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-11-06",
    "wordCount": 1729
   },
@@ -4634,7 +5009,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "关联"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-11-07（生成于 23:00）",
    "wordCount": 4791
   },
@@ -4647,7 +5024,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-11-08（周日）",
    "wordCount": 3815
   },
@@ -4658,7 +5037,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-11-09 23:02",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-11-09",
    "wordCount": 1805
   },
@@ -4671,7 +5052,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-11-10",
    "wordCount": 2418
   },
@@ -4684,7 +5067,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-11-11",
    "wordCount": 1924
   },
@@ -4697,7 +5082,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-11-12（扫描窗口 2026-11-11 23:00 ～ 2026-11-12 23:00）",
    "wordCount": 3704
   },
@@ -4708,7 +5095,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-13 22:33",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-11-13（扫描窗口 2026-11-12 23:01 ～ 2026-11-13 23:01，GMT+8）",
    "wordCount": 3502
   },
@@ -4721,7 +5110,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-11-14（扫描窗口 11-13 23:00:41 ～ 11-14 23:00:41，近 24h）",
    "wordCount": 4203
   },
@@ -4734,7 +5125,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-11-15（扫描窗口 11-14 23:00 ～ 11-15 23:00，近 24h）",
    "wordCount": 5013
   },
@@ -4748,7 +5141,9 @@ window.OBSIDIAN_DATA = {
     "全局术语表",
     "知识库索引"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-11-16（扫描窗口 11-15 23:00 ～ 11-16 23:00，近 24h）",
    "wordCount": 4815
   },
@@ -4761,7 +5156,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "全局术语表"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-11-17（扫描窗口 11-16 23:00 ～ 11-17 23:00，近 24h）",
    "wordCount": 4571
   },
@@ -4772,7 +5169,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-11-19 23:02",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 报告日期：2026-11-19（周四）",
    "wordCount": 3797
   },
@@ -4783,7 +5182,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-11-20 23:03",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 报告日期：2026-11-20（周五）",
    "wordCount": 4469
   },
@@ -4794,7 +5195,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-13 22:33",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-11-21（周六）",
    "wordCount": 3509
   },
@@ -4808,7 +5211,9 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI产业链与数字基础设施/AI产业链与数字基础设施专题",
     "40_专题知识库/AI/AI产业链与数字基础设施/APEC 2026 亚太工商领袖的AI判断：原话与产业含义"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-11-22（周日）",
    "wordCount": 3574
   },
@@ -4819,7 +5224,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-13 22:33",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-11-23（周一）",
    "wordCount": 4323
   },
@@ -4830,7 +5237,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-11-24 23:03",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-11-24（周二）",
    "wordCount": 4257
   },
@@ -4841,7 +5250,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-11-25 23:02",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-11-25（周三）",
    "wordCount": 2907
   },
@@ -4852,7 +5263,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-11-26 23:02",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-11-26（周四）",
    "wordCount": 4005
   },
@@ -4863,7 +5276,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-11-27 23:02",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-11-27（周五）",
    "wordCount": 4237
   },
@@ -4874,7 +5289,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-13 22:33",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "1. 黄有璨给出「老板 AI 化」的可验收完成判据——产出能力不再受限于老板能管多少人、能盯多少事、能投多少时间，即「人数」和「老板时间」两根绳同时剪断；只剪一根或只是效率 +20",
    "wordCount": 5317
   },
@@ -4887,7 +5304,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "40_专题知识库/AI/01_企业AI与生产级Agent总框架"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-11-29（周日）",
    "wordCount": 4190
   },
@@ -4898,7 +5317,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-11-30 23:02",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "正式层（新建 / 更新）",
    "wordCount": 4773
   },
@@ -4909,7 +5330,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-01 23:03",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "正式层（新建 / 更新，当日判断）",
    "wordCount": 5081
   },
@@ -4920,7 +5343,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-04 23:01",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "正式层（新建，当日由豆包蒸馏落盘）",
    "wordCount": 4542
   },
@@ -4931,7 +5356,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-13 22:33",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "原始资料（今日新入库，7 份，全部 inbox/未蒸馏）",
    "wordCount": 4464
   },
@@ -4942,7 +5369,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-06 23:04",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-12-06（周日）",
    "wordCount": 4963
   },
@@ -4953,7 +5382,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-07 23:02",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-12-07（周一）",
    "wordCount": 5584
   },
@@ -4964,7 +5395,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-08 23:03",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-12-08（周二）",
    "wordCount": 6347
   },
@@ -4977,7 +5410,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "30_资料库/原始资料/已整理｜2026-12-10｜对话整理｜抖音矩阵引流与低客单价快销模式观察"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-12-09（周三）",
    "wordCount": 4844
   },
@@ -4988,7 +5423,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-11 23:03",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-12-11（周五）",
    "wordCount": 4166
   },
@@ -4999,7 +5436,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-13 23:02",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-12-13（周日）",
    "wordCount": 4069
   },
@@ -5010,7 +5449,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-14 23:02",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-12-14（周一）",
    "wordCount": 3836
   },
@@ -5021,7 +5462,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-15 23:03",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-12-15（周二）",
    "wordCount": 3909
   },
@@ -5032,7 +5475,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-16 23:02",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-12-16（周三）。",
    "wordCount": 3877
   },
@@ -5043,7 +5488,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-17 23:01",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-12-17（周四）。",
    "wordCount": 2366
   },
@@ -5054,7 +5501,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-18 23:02",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-12-18（周五）。",
    "wordCount": 4017
   },
@@ -5070,6 +5519,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未文化 AI Agent 项目实施流程：客户录入MCP与WorkBuddy专家团"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-12.md",
     "30_资料库/原始资料/未整理｜2026-12-15｜网页文章｜电子烟独立站案例：01年女生投流与支付收单跑通单日300单.md"
    ],
@@ -5096,6 +5546,7 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/Obsidian知识底座治理与知识自主生长方案.md",
     "70_知识流水线/候选知识与调用/候选知识卡试点｜AI Agent工程知识｜2026-09-08.md",
     "70_知识流水线/候选知识与调用/候选知识卡调用测试记录｜2026-09-08｜豆包Skill v0.1.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/任务面板与知识库/任务卡/AI专题WeKnora元数据标签落地卡.md"
    ],
    "desc": "上级：70知识流水线/知识流水线",
@@ -5114,6 +5565,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/房地产与城市财政/房地产与城市财政专题"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-09-10.md"
    ],
    "desc": "知识库相关能力统一由 WorkBuddy 主 Skill obsidian-knowledge-workflow 负责路由，不再让四个 Skill 各自维护独立流程。四个旧名称保留",
@@ -5257,6 +5709,7 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/每日学习整理/2026-08-06｜AI知识增量整理.md",
     "70_知识流水线/知识库健康巡检执行规范.md",
     "70_知识流水线/知识库架构判断原则：从资料到概念、方法论、案例与专题归属.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-26.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-28.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-29.md",
@@ -5306,6 +5759,7 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/每日学习整理/2026-09-01｜AI知识增量整理.md",
     "70_知识流水线/知识库健康巡检.md",
     "70_知识流水线/知识库架构判断原则：从资料到概念、方法论、案例与专题归属.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-10.md",
     "90_系统与协作/豆包工作区/豆包对话归档工作流.md"
    ],
@@ -5339,6 +5793,7 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/每日学习整理/2026-09-02｜AI知识增量整理.md",
     "70_知识流水线/知识库健康巡检.md",
     "70_知识流水线/知识库健康巡检执行规范.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/豆包工作区/豆包对话归档工作流.md",
     "90_系统与协作/豆包工作区/豆包工作区.md"
    ],
@@ -5355,7 +5810,9 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/Obsidian知识底座治理与知识自主生长方案",
     "00_入口与导航/知识库V3逻辑导航"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：70知识流水线/Obsidian知识底座治理与知识自主生长方案、00入口与导航/知识库V3逻辑导航",
    "wordCount": 1767
   },
@@ -5420,6 +5877,7 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/知识库架构判断原则：从资料到概念、方法论、案例与专题归属.md",
     "70_知识流水线/知识流水线V3导航.md",
     "70_知识流水线/知识获取与录入三条链路现状与卡壳点.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "70_知识流水线/问题专题库搭建机制与角色分工.md",
     "90_系统与协作/Codex工作区/Codex-MoonBridge多Agent任务面板与Obsidian归档机制.md",
     "90_系统与协作/Codex工作区/智能体协作共享问答.md",
@@ -5446,7 +5904,8 @@ window.OBSIDIAN_DATA = {
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
     "70_知识流水线/01_选题缺口台账.md",
-    "70_知识流水线/README.md"
+    "70_知识流水线/README.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：00入口与导航/知识库V3逻辑导航、70知识流水线/知识流水线",
    "wordCount": 1143
@@ -5463,10 +5922,2184 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/C_方法与Skill"
    ],
    "backlinks": [
-    "70_知识流水线/每日学习整理/2026-08-07｜AI知识增量整理.md"
+    "70_知识流水线/每日学习整理/2026-08-07｜AI知识增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "围绕\"知识获取 → 录入 Obsidian\"这件事，目前实际并存三条不同的链路。它们的可靠性、自动化程度、对人（徐总）的依赖差异很大。目标不是立刻重做，而是先把现状和卡壳点记清楚，",
    "wordCount": 6903
+  },
+  {
+   "path": "70_知识流水线/自动体检与索引快照/知识库自动体检报告.md",
+   "title": "知识库自动体检报告",
+   "updated": "2026-12-20",
+   "updatedTime": "2026-12-20 14:48",
+   "topic": "pipeline",
+   "links": [],
+   "backlinks": [],
+   "desc": "- 生成时间：2026-12-20 14:48:12（北京时间，Asia/Shanghai，UTC+8）",
+   "wordCount": 6893
+  },
+  {
+   "path": "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
+   "title": "知识库自动索引快照",
+   "updated": "2026-12-20",
+   "updatedTime": "2026-12-20 14:48",
+   "topic": "pipeline",
+   "links": [
+    "00_入口与导航/README",
+    "00_入口与导航/交叉专题分界",
+    "00_入口与导航/企业AI与生产级Agent总框架关系图",
+    "00_入口与导航/知识库V3使用说明与案例",
+    "00_入口与导航/知识库V3逻辑导航",
+    "10_个人生活与个人管理/个人生活与个人管理V3导航",
+    "10_个人生活与个人管理/美国",
+    "10_个人生活与个人管理/个人健康/40岁后防癌体检清单：门诊按科室逐项开",
+    "10_个人生活与个人管理/个人健康/S400完整报告自动化交接给WorkBuddy",
+    "10_个人生活与个人管理/个人健康/三甲就医结构性困境（检查排队与诊断依赖）",
+    "10_个人生活与个人管理/个人健康/个人健康",
+    "10_个人生活与个人管理/个人健康/体重管理",
+    "10_个人生活与个人管理/个人健康/医院挂号监控方法论（微信H5）",
+    "10_个人生活与个人管理/个人健康/华西医院就诊经验",
+    "10_个人生活与个人管理/个人健康/成都市第一人民医院就诊经验",
+    "10_个人生活与个人管理/个人健康/皮肤毛囊炎",
+    "10_个人生活与个人管理/个人出行/个人出行",
+    "10_个人生活与个人管理/个人出行/旅游AI辅助通用方法论",
+    "10_个人生活与个人管理/个人出行/美签/美签收笔-20261031",
+    "10_个人生活与个人管理/个人出行/美签/美签管理",
+    "10_个人生活与个人管理/个人出行/美签/美签面签后流程记录",
+    "10_个人生活与个人管理/个人出行/美签/美签面签底层逻辑-抖音三篇整合-20261103",
+    "10_个人生活与个人管理/个人出行/美签/美签面签资料核对清单-20260812",
+    "10_个人生活与个人管理/个人出行/贵州8天自驾实际行程记录_2026",
+    "10_个人生活与个人管理/个人档案/个人档案",
+    "10_个人生活与个人管理/个人管理/个人家庭设备/客厅小米电视：投屏与ADB控制",
+    "10_个人生活与个人管理/个人管理/华为手机Google认证问题",
+    "10_个人生活与个人管理/个人管理/华润赢 HuarunWin（代理工具商店下载收藏）",
+    "10_个人生活与个人管理/个人管理/安卓设备与VPN及Google服务管理",
+    "10_个人生活与个人管理/个人管理/账户",
+    "10_个人生活与个人管理/个人能力提升/AI做界面方法论：先搭功能骨架再定UI风格",
+    "10_个人生活与个人管理/个人能力提升/AI核实信息方法论：单平台状态不等于真实状态",
+    "10_个人生活与个人管理/个人能力提升/AI能力评估与验货标准：伪标准、四D动作与三步甄别",
+    "10_个人生活与个人管理/个人能力提升/ChatGPT导出包中的个人能力提升归类",
+    "10_个人生活与个人管理/个人能力提升/个人能力提升",
+    "10_个人生活与个人管理/个人能力提升/个人能力提升核心能力框架",
+    "10_个人生活与个人管理/个人能力提升/对话归档/原始对话｜博弈思维对标模型",
+    "10_个人生活与个人管理/个人能力提升/对话归档/原始对话｜博弈谈判模型",
+    "10_个人生活与个人管理/个人能力提升/对话归档/原始对话｜沟通与谈判",
+    "10_个人生活与个人管理/个人能力提升/承载力与高阶政治成熟：压力、人性与混沌中的定力",
+    "10_个人生活与个人管理/个人能力提升/权重识别与精力分配：从政治成熟到闭环执行",
+    "10_个人生活与个人管理/个人能力提升/组织信任与闭环执行：从执行者到共谋者",
+    "10_个人生活与个人管理/个人能力提升/谈判与沟通/不确定事项解决型判断框架：从事实澄清到策略决策",
+    "10_个人生活与个人管理/个人能力提升/谈判与沟通/专业理解到有效表达：跨场景沟通与FDE客户探索框架",
+    "10_个人生活与个人管理/个人能力提升/谈判与沟通/原始资料｜沟通谈判与博弈三会话合集",
+    "10_个人生活与个人管理/个人能力提升/谈判与沟通/合同争议谈判前置判断框架：从履约结构到和解区间",
+    "10_个人生活与个人管理/个人能力提升/谈判与沟通/沟通与谈判能力框架：结构控制、节奏管理与博弈表达",
+    "10_个人生活与个人管理/个人能力提升/谈判与沟通/系统说话方法论：从价值交换本质到五步实操",
+    "10_个人生活与个人管理/个人能力提升/谈判与沟通/职场表达升维：从内部口语到客户专业语言的翻译方法",
+    "10_个人生活与个人管理/个人能力提升/谈判与沟通/蒸馏｜沟通谈判与博弈核心原则第一版",
+    "10_个人生活与个人管理/个人能力提升/谈判与沟通/蒸馏｜沟通谈判与博弈错误模式与场景卡",
+    "10_个人生活与个人管理/个人能力提升/谈判与沟通/请贵人与领导吃饭的邀约方法：三种降低决策成本的话术",
+    "10_个人生活与个人管理/个人能力提升/谈判与沟通/谈判与博弈综合框架：筹码、位置、节点与主要矛盾",
+    "10_个人生活与个人管理/个人能力提升/谈判与沟通/谈判与沟通专题",
+    "10_个人生活与个人管理/个人能力提升/谈判与沟通/高压谈判与房产交易复盘：从不确定性到阶段性落地",
+    "10_个人生活与个人管理/个人能力提升/谈判与沟通/高压谈判能力模型：不确定环境下的节奏控制与阶段落地",
+    "10_个人生活与个人管理/个人车辆/个人车辆",
+    "10_个人生活与个人管理/个人车辆/交通事故处理/事故现场30分钟脚本：报警怎么说、报险怎么说",
+    "10_个人生活与个人管理/个人车辆/交通事故处理/交通事故处理专题",
+    "10_个人生活与个人管理/个人车辆/交通事故处理/面对交警：现场陈述与定责",
+    "10_个人生活与个人管理/个人车辆/交通事故处理/面对保险公司：理赔口径与留痕",
+    "10_个人生活与个人管理/徐总每日随记/主题归档/个人想法/关键节点记录与月度总结机制",
+    "10_个人生活与个人管理/徐总每日随记/主题归档/个人想法/抖音矩阵引流与低客单价快销模式观察",
+    "10_个人生活与个人管理/徐总每日随记/主题归档/主题归档说明",
+    "10_个人生活与个人管理/徐总每日随记/主题归档/健康身体",
+    "10_个人生活与个人管理/徐总每日随记/主题归档/待跟进事项/12月深度学习与专注干预",
+    "10_个人生活与个人管理/徐总每日随记/主题归档/待跟进事项/AI手表录音采集线",
+    "10_个人生活与个人管理/徐总每日随记/主题归档/待跟进事项/电话叫醒",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-06-01",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-06-02",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-06-03",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-06-04",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-06-06",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-06-07",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-06-10",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-06-13",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-06-14",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-06-17",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-06-18",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-06-22",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-06-28",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-06-29",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-07-04",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-07-05",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-07-08",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-07-09",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-07-10",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-07-14",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-07-23",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-07-25",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-07-28",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-07-30",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-08-02",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-08-05",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-08-10",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-08-11",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-08-12",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-08-18",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-08-19",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-08-20",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-08-27",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-08-31",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-09-01",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-09-08",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-09-14",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-09-19",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-09-21",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-09-29",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-09-30",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-10-09",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-10-16",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-10-30",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-11-18",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-11-19",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-11-23",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-02",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-08",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-10",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-12",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-14",
+    "10_个人生活与个人管理/徐总每日随记/当日记录/当日记录说明",
+    "10_个人生活与个人管理/徐总每日随记/徐总每日随记",
+    "10_个人生活与个人管理/徐总每日随记/月度复盘/2026-11月度复盘",
+    "10_个人生活与个人管理/徐总每日随记/月度复盘/月度复盘说明",
+    "10_个人生活与个人管理/徐总每日随记/随记收件箱/随记收件箱说明",
+    "10_个人生活与个人管理/徐总每日随记/零散随想/零散随想说明",
+    "10_个人生活与个人管理/美国/美国知识/2026美国中期选举观察：纸牌屋视角下的国会制衡",
+    "10_个人生活与个人管理/美国/美国行/2023-美国行记录",
+    "10_个人生活与个人管理/美国/美国行/原始资料/视频文案｜洛杉矶阿卡迪亚与尔湾华人居住圈对比（完整原文）",
+    "10_个人生活与个人管理/美国/美国行/洛杉矶两城对比：阿卡迪亚与尔湾（居住与生活参考）",
+    "10_个人生活与个人管理/美国/美国行/洛杉矶地点整理-全表-20261101",
+    "10_个人生活与个人管理/美国/美国行/照片识别标准流程_美国行",
+    "10_个人生活与个人管理/美国/美国行/美国生活实录案例-2023尔湾",
+    "20_工作与项目/README",
+    "20_工作与项目/工作与项目V3导航",
+    "20_工作与项目/己未文化项目入口",
+    "20_工作与项目/甘食记项目入口",
+    "20_工作与项目/生物医疗项目入口",
+    "20_工作与项目/DeepSeek Harness项目/Capability 分层审计报告 Friday-Jarvis 2026-08-20",
+    "20_工作与项目/DeepSeek Harness项目/DSH Marketplace 插件启用过程 2026-08-26",
+    "20_工作与项目/DeepSeek Harness项目/DSH v0.1.1-rc.2 升级副本验证记录",
+    "20_工作与项目/DeepSeek Harness项目/DSH 插件在 alpha 版本的独立安装方案与兼容性调研",
+    "20_工作与项目/DeepSeek Harness项目/DSH_贾维斯模式新建",
+    "20_工作与项目/DeepSeek Harness项目/DSH第三方插件适配新版本官方标准",
+    "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness Doctor 插件设计",
+    "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness 专属插件搭建指南（Alpha4 版）",
+    "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness 会话轨迹报错排查 SOP",
+    "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness 全流程拉通总结 2026-08-19~22",
+    "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness 官方资源与插件开发指南",
+    "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness 插件体系结构官方分层说明",
+    "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness插件写回验收测试",
+    "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness插件审核联动验收",
+    "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness搭建记录",
+    "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness项目索引",
+    "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness项目记录",
+    "20_工作与项目/DeepSeek Harness项目/Governance Agent V0.2.1 Capability Architecture Review Report",
+    "20_工作与项目/DeepSeek Harness项目/Harness Capability Governance Advisor V0.2 升级方案与完成报告",
+    "20_工作与项目/DeepSeek Harness项目/Harness Capability Governance Advisor V0.3 升级与 Plugin 审查报告",
+    "20_工作与项目/DeepSeek Harness项目/Harness Capability Governance Agent Preset V0.1 规格与落地任务书",
+    "20_工作与项目/DeepSeek Harness项目/Harness Governance Runtime Audit Upgrade Report",
+    "20_工作与项目/DeepSeek Harness项目/Harness 任务形成方法论 Plugin-Skill-Workflow-UI 协同",
+    "20_工作与项目/DeepSeek Harness项目/Harness 自由边界与分级治理",
+    "20_工作与项目/DeepSeek Harness项目/Jarvis Capability Extraction Audit Report V1 2026-08-20",
+    "20_工作与项目/DeepSeek Harness项目/Jarvis Workbench、Harness Plugin、Workflow 与官方验收标准",
+    "20_工作与项目/DeepSeek Harness项目/Material Office Capability Bundle Design V1",
+    "20_工作与项目/DeepSeek Harness项目/Material Office Capability Bundle V1 创建报告",
+    "20_工作与项目/DeepSeek Harness项目/游戏角色设计定版智能体-能力包设计草案V1",
+    "20_工作与项目/多智能体协作任务/2026-09-02｜全域主控与项目Agent协作流程搭建复盘",
+    "20_工作与项目/多智能体协作任务/AI-Office独立网页版产品化规划-Codex建议",
+    "20_工作与项目/多智能体协作任务/KNOWLEDGEPIP-142-Memory Guard上下文连续性管理",
+    "20_工作与项目/多智能体协作任务/KNOWLEDGEPIP-143-多智能体协作工作台搭建",
+    "20_工作与项目/多智能体协作任务/KNOWLEDGEPIP-144-AI-Office多办公位智能体办公室搭建",
+    "20_工作与项目/多智能体协作任务/KNOWLEDGEPIP-145-Harness任务完成通知机制",
+    "20_工作与项目/多智能体协作任务/KNOWLEDGEPIP-208-AI办公三家资料盘点与客户选型框架",
+    "20_工作与项目/多智能体协作任务/多智能体协作任务专题",
+    "20_工作与项目/多智能体协作任务/多智能体协作体系总览",
+    "30_资料库/README",
+    "30_资料库/多源录入入口",
+    "30_资料库/资料库V3导航",
+    "30_资料库/会议记录/00-会议记录规范与操作手册",
+    "30_资料库/会议记录/2026-07-24-飞书多智能体会议流程首场会议纪要",
+    "30_资料库/会议记录/2026-08-05-飞书连接恢复与多智能体协作会议纪要",
+    "30_资料库/会议记录/2026-08-10-任务面板标签同步与SKILL统一会议纪要",
+    "30_资料库/会议记录/每日例会规则与格式",
+    "30_资料库/会议记录/语音会议记录",
+    "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第00章-前言",
+    "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第01章-初识智能体",
+    "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第02章-智能体发展史",
+    "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第03章-大语言模型基础",
+    "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第04章-智能体经典范式构建",
+    "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第05章-基于低代码平台的智能体搭建",
+    "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第06章-框架开发实践",
+    "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第07章-构建你的Agent框架",
+    "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第08章-记忆与检索",
+    "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第09章-上下文工程",
+    "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第10章-智能体通信协议",
+    "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第11章-Agentic-RL",
+    "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第12章-智能体性能评估",
+    "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第13章-智能旅行助手",
+    "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第14章-自动化深度研究智能体",
+    "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第15章-构建赛博小镇",
+    "30_资料库/原始资料/《从零开始构建智能体》｜2026-12-07｜Datawhale hello-agents 教程正文/未整理｜2026-12-07｜Datawhale《从零开始构建智能体》｜第16章-毕业设计",
+    "30_资料库/原始资料/已整理｜2026-07-21｜用户直接指令｜Obsidian六步收口规则原文",
+    "30_资料库/原始资料/已整理｜2026-07-30｜抖音｜企业AI落地真实内幕4个反常识真相",
+    "30_资料库/原始资料/已整理｜2026-08-02｜抖音豆包衍生｜福建token工厂落地厦门",
+    "30_资料库/原始资料/已整理｜2026-08-02｜抖音豆包｜Token工厂三大玩家",
+    "30_资料库/原始资料/已整理｜2026-08-02｜抖音豆包｜中国不缺算力真相",
+    "30_资料库/原始资料/已整理｜2026-08-02｜抖音豆包｜看懂三类商业模式理清Token发展路线",
+    "30_资料库/原始资料/已整理｜2026-08-02｜抖音豆包｜运营商下场词元聚合分发",
+    "30_资料库/原始资料/已整理｜2026-08-03｜抖音豆包衍生｜各省算力账本摊开看",
+    "30_资料库/原始资料/已整理｜2026-08-03｜抖音豆包衍生｜理清Token从业者发展路线",
+    "30_资料库/原始资料/已整理｜2026-08-03｜抖音豆包｜Token才是中国真正意义上的电力出口",
+    "30_资料库/原始资料/已整理｜2026-08-03｜抖音豆包｜Token是中国新型电力出口",
+    "30_资料库/原始资料/已整理｜2026-08-03｜抖音豆包｜味精公司砸6亿搞算力一台没摸到",
+    "30_资料库/原始资料/已整理｜2026-08-03｜抖音豆包｜电怎么卡住了AI的脖子",
+    "30_资料库/原始资料/已整理｜2026-08-03｜抖音豆包｜电网数字化是腐败重灾区",
+    "30_资料库/原始资料/已整理｜2026-08-03｜抖音豆包｜福建token工厂落地厦门",
+    "30_资料库/原始资料/已整理｜2026-08-04｜抖音豆包｜NeoPicks聊了7个AI交付团队总结困难机会危机",
+    "30_资料库/原始资料/已整理｜2026-08-04｜抖音豆包｜Token工厂单机vs集群卖Token商业化",
+    "30_资料库/原始资料/已整理｜2026-08-04｜抖音豆包｜南吴NANWU总结Codex的5级用法",
+    "30_资料库/原始资料/已整理｜2026-08-05｜ChatGPT｜组织信任建立与闭环能力",
+    "30_资料库/原始资料/已整理｜2026-08-05｜ChatGPT｜美团小团Agent架构与Ontology分析",
+    "30_资料库/原始资料/已整理｜2026-08-06｜抖音+ChatGPT｜专家搭建的Obsidian AI Knowledge OS",
+    "30_资料库/原始资料/已整理｜2026-08-06｜抖音豆包｜张宇技术栈Agent系统7种架构",
+    "30_资料库/原始资料/已整理｜2026-08-06｜抖音｜王自如聊如何正确减肥",
+    "30_资料库/原始资料/已整理｜2026-08-07｜抖音豆包｜AI大模型果果姐AIAgent框架选错白忙三个月",
+    "30_资料库/原始资料/已整理｜2026-08-07｜抖音豆包｜央视新闻记者医学减重一年掉40斤",
+    "30_资料库/原始资料/已整理｜2026-08-07｜抖音豆包｜超哥奇点世界GPU空转泡沫AI资本囤积游戏",
+    "30_资料库/原始资料/已整理｜2026-08-08｜抖音豆包｜三十亿智算中心利用率",
+    "30_资料库/原始资料/已整理｜2026-08-08｜抖音豆包｜政治成熟优先级匹配精力",
+    "30_资料库/原始资料/已整理｜2026-08-08｜抖音豆包｜沟通能力强的人说话是什么样的",
+    "30_资料库/原始资料/已整理｜2026-08-08｜抖音豆包｜用本体重塑企业AI语义基座",
+    "30_资料库/原始资料/已整理｜2026-08-08｜抖音豆包｜美国AI基建东数西算",
+    "30_资料库/原始资料/已整理｜2026-08-11｜访谈｜李开复AI现状与未来深度对话",
+    "30_资料库/原始资料/已整理｜2026-08-11｜走访｜游戏公司AI组织落地",
+    "30_资料库/原始资料/已整理｜2026-08-12｜对话整理｜任务闭环与业务闭环分离-GrokBot数字岗位vs经营Agent",
+    "30_资料库/原始资料/已整理｜2026-08-12｜抖音｜Solo们chat-FDE如何用ANC搭建AI原生组织",
+    "30_资料库/原始资料/已整理｜2026-08-12｜飞书妙记原始逐字稿｜己未文化AI落地首谈",
+    "30_资料库/原始资料/已整理｜2026-08-13｜ChatGPT｜AI行业落地认知的混乱",
+    "30_资料库/原始资料/已整理｜2026-08-15｜斯坦福｜Enterprise AI Playbook 企业AI实战手册51个成功落地项目",
+    "30_资料库/原始资料/已整理｜2026-08-16｜DeepSeek Harness｜Harness控制中心架构闭环",
+    "30_资料库/原始资料/已整理｜2026-08-17｜口播文案｜企业AI落地与数字化转型干货分享",
+    "30_资料库/原始资料/已整理｜2026-08-17｜口播文案｜女装直播用AI省500万(唐承佳案例)",
+    "30_资料库/原始资料/已整理｜2026-08-18｜口播文案｜企业AI知识库搭建",
+    "30_资料库/原始资料/已整理｜2026-08-19｜Harness｜全文接入链路测试",
+    "30_资料库/原始资料/已整理｜2026-08-19｜口播文案｜AI电商数据治理先行(子墨说AI-Corvera案例)",
+    "30_资料库/原始资料/已整理｜2026-08-19｜工作流规则｜Jarvis知识增长工作流总规则",
+    "30_资料库/原始资料/已整理｜2026-08-21｜Qwen-UI-Agent与Harness自重启能力方向",
+    "30_资料库/原始资料/已整理｜2026-08-21｜人工测试｜测试 Jarvis 四阶段工作流验证",
+    "30_资料库/原始资料/已整理｜2026-08-21｜抖音DeepSeek Harness系列文案",
+    "30_资料库/原始资料/已整理｜2026-08-21｜红杉AI闭门会解读｜AI产业下半场：应用反攻模型层与Eval护城河",
+    "30_资料库/原始资料/已整理｜2026-08-21｜红杉Eval判断落地｜把行业经验变成打分规则与闭环迭代",
+    "30_资料库/原始资料/已整理｜2026-08-21｜豆包对话｜阿里云灵骏真武M890超节点与算力体系辨析",
+    "30_资料库/原始资料/已整理｜2026-08-25｜微信公众号·远川研究所｜办公Agent大战重点不是Agent（上下文才是护城河）",
+    "30_资料库/原始资料/已整理｜2026-08-25｜视频·高盛算力研报解读｜远景星河基地与算电协同：中国AI换道超车",
+    "30_资料库/原始资料/已整理｜2026-08-26｜dsh拆解系列｜拆解DeepSeekHarness：Profile与Bundle如何装配运行时",
+    "30_资料库/原始资料/已整理｜2026-08-26｜dsh拆解系列｜解读Cordis：dsh一切皆插件背后的运行时设计",
+    "30_资料库/原始资料/已整理｜2026-08-26｜极客公园｜离开剪映后创业，她想把一支设计团队装进AI工作台",
+    "30_资料库/原始资料/已整理｜2026-08-26｜棱镜｜AI尽头，也是放贷",
+    "30_资料库/原始资料/已整理｜2026-08-27｜探讨·企业级AI工程化闭环选型：必要性边界、RPA替代与维护可持续性",
+    "30_资料库/原始资料/已整理｜2026-08-27｜视频·大模型秋招模拟面试｜RAG-Agent上线后的BadCase闭环五步流程",
+    "30_资料库/原始资料/已整理｜2026-08-28｜53AI转载｜超级个体时代腾讯研究院报告",
+    "30_资料库/原始资料/已整理｜2026-08-28｜GitHub优选｜DSH实测必装12个插件",
+    "30_资料库/原始资料/已整理｜2026-08-28｜Omnigent开源元编排层Meta-Harness（统一多Agent共享会话）",
+    "30_资料库/原始资料/已整理｜2026-08-28｜吴晓波频道｜养龙虾退热企业AI落地",
+    "30_资料库/原始资料/已整理｜2026-08-28｜微信公众号｜DSH到底把什么做成了插件",
+    "30_资料库/原始资料/已整理｜2026-08-28｜微信公众号｜我为什么不建议普通人现在去做企业知识库",
+    "30_资料库/原始资料/已整理｜2026-08-28｜投资界｜生产200万AI打工人冲刺IPO",
+    "30_资料库/原始资料/已整理｜2026-08-28｜抖音｜Macro开源企业级一体化工作空间",
+    "30_资料库/原始资料/已整理｜2026-08-28｜抖音｜YC开源内部Agent办公系统QM",
+    "30_资料库/原始资料/已整理｜2026-08-28｜机器之心｜翁荔AI自进化在Harness",
+    "30_资料库/原始资料/已整理｜2026-08-28｜腾讯科技｜DeepSeek的Harness为何是一头黑色鲸鱼",
+    "30_资料库/原始资料/已整理｜2026-08-28｜腾讯科技｜黑鲸之后OpenAI开放Harness",
+    "30_资料库/原始资料/已整理｜2026-08-28｜蓝耘星河｜别把DSH当CodeX平替",
+    "30_资料库/原始资料/已整理｜2026-08-28｜豆包对话｜政府重大项目决策机制详解（含多项目推动层级）",
+    "30_资料库/原始资料/已整理｜2026-08-28｜钛媒体｜产品经理排队转型FDE",
+    "30_资料库/原始资料/已整理｜2026-08-28｜韩叙HanXu｜300个AI搭团队跑通一人公司",
+    "30_资料库/原始资料/已整理｜2026-08-30｜ChatGPT｜DeepSeekHarness专属智能体与多Agent控制层讨论",
+    "30_资料库/原始资料/已整理｜2026-09-02｜抖音｜承载力：职场高阶的政治成熟与四层认知觉醒",
+    "30_资料库/原始资料/已整理｜2026-09-03｜工信部官网+用户提供｜工信部414号文原文及解读：AI赚钱的逻辑变了",
+    "30_资料库/原始资料/已整理｜2026-09-04｜微信公众号｜万字长文Palantir式本体对AI的真实价值",
+    "30_资料库/原始资料/已整理｜2026-09-04｜抖音｜多Agent架构选型：Manager Handoff Agent-as-Tool底层区别",
+    "30_资料库/原始资料/已整理｜2026-09-07｜抖音分享｜智能的物理重量：为什么未来我们可能买不起算力",
+    "30_资料库/原始资料/已整理｜2026-09-07｜用户提供｜生产级Agent六大治理模块：语义路由执行编排可观测性权限审计评估体系与Tool Schema",
+    "30_资料库/原始资料/已整理｜2026-09-08｜抖音分享｜AI知识系统不是高级收藏夹",
+    "30_资料库/原始资料/已整理｜2026-09-08｜抖音分享｜FDE企业真实落地案例：汽车零部件制造企业AI数据分析系统",
+    "30_资料库/原始资料/已整理｜2026-09-08｜李开复｜AI现状与未来深度对话原始稿索引",
+    "30_资料库/原始资料/已整理｜2026-09-08｜科创四川｜蜀道集团四川成渝120亿卖路与存量资产变现",
+    "30_资料库/原始资料/已整理｜2026-09-08｜腾讯研究院｜FDE模式行业观察与实践原始稿索引",
+    "30_资料库/原始资料/已整理｜2026-09-09｜用户提供｜分散探索与重新集中：D国共生张力下的组织重建与信用极限",
+    "30_资料库/原始资料/已整理｜2026-09-10｜IMA公众号提取的笔记｜828房地产新政专题笔记（三篇原文整合版）",
+    "30_资料库/原始资料/已整理｜2026-09-10｜抖音分享｜企业AI落地的5个关键环节：从老板牵头到技术选型的完整路径",
+    "30_资料库/原始资料/已整理｜2026-09-11｜工信部414号文+抖音解读+徐总洞察｜人工智能应用服务商培育专项行动",
+    "30_资料库/原始资料/已整理｜2026-09-11｜抖音分享｜FDE从入门到精通第6课：从能跑到敢用——可靠性权限与人机协同",
+    "30_资料库/原始资料/已整理｜2026-09-11｜抖音分享｜别再拿建知识库来感动自己了：从收藏癖到认知内化的警醒",
+    "30_资料库/原始资料/已整理｜2026-09-11｜抖音视频文案｜100家企业AI落地实录：制造业痛点与AI中间层解决方案",
+    "30_资料库/原始资料/已整理｜2026-09-11｜抖音视频文案｜8.28楼市新政后房地产信贷逻辑变化与银行对公审批重构",
+    "30_资料库/原始资料/已整理｜2026-09-11｜抖音视频文案｜摩根士丹利现房销售模式五大高频问题报告解读",
+    "30_资料库/原始资料/已整理｜2026-09-12｜壹渥观察｜摩根士丹利与花旗联合研报拆解现房销售真实账单",
+    "30_资料库/原始资料/已整理｜2026-09-14｜抖音视频文案｜中国金融体系75年演变：从大一统到一局一行一会",
+    "30_资料库/原始资料/已整理｜2026-09-20｜用户提供｜杭州市低空经济扶持政策拟废止情况汇总",
+    "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜5.1亿智算中心落地四川（原文不可得·检索记录）",
+    "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜670亿美元AI崛起促成美国最大能源并购案",
+    "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜7万亿开局中国基建进入六张网时代",
+    "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜GPT-6之后算力暴涨的故事又讲得通了",
+    "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜Token出海如何从成都出发",
+    "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜Token工厂完整产业链洞察（融合版）",
+    "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜一家倒卖Token的公司要被700亿卖了",
+    "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜中国AI算力正在换一种组织方式",
+    "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜中国大厂两边通吃",
+    "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜中国最大独立Token工厂融了29亿",
+    "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜中美算力掰手腕下一战乌兰察布",
+    "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜从四川电网负荷7810万千瓦看电力基建结构性变化v10完整版",
+    "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜从流量逻辑到任务逻辑AI Agent终结互联网免费午餐",
+    "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜十五五规划落地电网投资5万亿开闸",
+    "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜卖Token被城投和银行盯上了",
+    "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜四川电网负荷7810万千瓦说明了什么（精简版）",
+    "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜四川算力新方案2028建成西部算力高地",
+    "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜天府新区多元算力体系（院士助力智算争锋）",
+    "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜天绛白泽Token工厂商业模式框架",
+    "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜思格新能源登陆港股（AI+光储一体化第一股）",
+    "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜打造全球词元工厂西部小城加速崛起",
+    "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜放牧算力草原城市产业跃迁",
+    "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜电力基建和算力（对话整理稿）",
+    "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜电网里的AI含量远超你的想象",
+    "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜算力升级下AI电源四大趋势",
+    "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜算力成为新一代房产（整合稿）",
+    "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜算力的终场战事在电网里打响",
+    "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜算力跟着电价跑四川这盘棋",
+    "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜绿电赋能算力数据织就云谷（乌兰察布东数西算）",
+    "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜远景建成全球最大AI算力超级单体",
+    "30_资料库/原始资料/已整理｜2026-09-22｜IMA电力基建和算力｜首个全国产10万卡AI超集群正式投用",
+    "30_资料库/原始资料/已整理｜2026-09-23｜抖音视频文案｜高质量Agent项目的6个标准",
+    "30_资料库/原始资料/已整理｜2026-09-25｜抖音视频文案｜系统说话方法论：从本质到五步实操",
+    "30_资料库/原始资料/已整理｜2026-09-25｜抖音视频文案｜红圈所律师的语言艺术：几个字改变性质",
+    "30_资料库/原始资料/已整理｜2026-09-26｜抖音｜AI创业扫楼与企业AI落地销售沟通案例",
+    "30_资料库/原始资料/已整理｜2026-09-30｜抖音视频文案｜AI创业扫楼陌拜：外贸公司老板的真实反馈",
+    "30_资料库/原始资料/已整理｜2026-09-30｜视频核心内容提取｜曾鸣：AI原生组织的底层逻辑与搭建方向",
+    "30_资料库/原始资料/已整理｜2026-10-01｜抖音视频口播文案｜生产级多轮Agent：从拼接历史对话到状态管理与执行缓存",
+    "30_资料库/原始资料/已整理｜2026-10-03｜公众号｜国庆出游用AI第一批人已经被坑惨了",
+    "30_资料库/原始资料/已整理｜2026-10-03｜抖音FDE实战课程｜345万央国企报销智能体项目完整拆解",
+    "30_资料库/原始资料/已整理｜2026-10-04｜ChatGPT｜企业AI Agent架构选型：业务确定性到生产复杂度",
+    "30_资料库/原始资料/已整理｜2026-10-04｜IMA笔记｜低空经济特许经营权",
+    "30_资料库/原始资料/已整理｜2026-10-04｜IMA笔记｜空域协调与航线审批综合解决方案和咨询商",
+    "30_资料库/原始资料/已整理｜2026-10-04｜公众号｜从土地到低空：一场跨越38年的资源资本化实验",
+    "30_资料库/原始资料/已整理｜2026-10-04｜公众号｜低空空域资源商业化案例解析（数据待核）",
+    "30_资料库/原始资料/已整理｜2026-10-04｜抖音分享｜FDE前线部署工程师的4项核心能力",
+    "30_资料库/原始资料/已整理｜2026-10-04｜用户上传｜Agent系统架构模式选型原稿",
+    "30_资料库/原始资料/已整理｜2026-10-04｜用户补充｜Agent责任分类与业务型架构选型边界",
+    "30_资料库/原始资料/已整理｜2026-10-05｜ChatGPT与用户确认｜企业AI体系框架相关片段与服务层级骨架",
+    "30_资料库/原始资料/已整理｜2026-10-05｜ChatGPT｜MaaS与SaaS权限隔离及Agent平台生产架构讨论",
+    "30_资料库/原始资料/已整理｜2026-10-05｜对话整理｜企业级MaaS架构与落地路径：从六个案例看AI控制面的具象化",
+    "30_资料库/原始资料/已整理｜2026-10-05｜抖音分享｜有了WorkBuddy企业还需要定制Agent吗",
+    "30_资料库/原始资料/已整理｜2026-10-05｜用户确认｜统一骨架与跨行业AI工程判断洞察",
+    "30_资料库/原始资料/已整理｜2026-10-06｜ChatGPT｜生产级AI框架既有讨论原文合卷",
+    "30_资料库/原始资料/已整理｜2026-10-06｜抖音分享｜含桥梁工程市政项目从立项到决算全流程",
+    "30_资料库/原始资料/已整理｜2026-10-06｜抖音分享｜总包拿项目与项目运作全流程：从中标摸底到质保金回收",
+    "30_资料库/原始资料/已整理｜2026-10-07｜用户提供｜企业生产级AI系统六维知识图谱与主框架确认",
+    "30_资料库/原始资料/已整理｜2026-10-07｜用户粘贴｜企业AI生产体系三坐标、业务形态与工程职责原文",
+    "30_资料库/原始资料/已整理｜2026-10-08｜抖音分享｜央国企智能体项目落地难：90%项目被砍掉的四大工程痛点",
+    "30_资料库/原始资料/已整理｜2026-10-08｜用户提供｜央国企AI落地研讨会：四层协作、场景选择与人的获得感",
+    "30_资料库/原始资料/已整理｜2026-10-08｜用户提供｜车管所智能体落地案例：从遗留系统运维到材料审核自动化的FDE实战",
+    "30_资料库/原始资料/已整理｜2026-10-09｜用户提供｜2026年AI商业化生态：到底应该做什么样的AI业务",
+    "30_资料库/原始资料/已整理｜2026-10-09｜用户提供｜企业AI落地分类框架：四个层次、三个独立工程难度与生产级重新定义",
+    "30_资料库/原始资料/已整理｜2026-10-21｜用户提供｜AGI认知框架：从行业定义分歧到三位一体硅基生命形态",
+    "30_资料库/原始资料/已整理｜2026-10-23｜用户提供｜Agent意图识别工程化实现方案：三层分层架构与流量放大效应",
+    "30_资料库/原始资料/已整理｜2026-10-24｜用户提供｜企业AI交互与业务执行架构：从五种交互模式到Business Action Layer",
+    "30_资料库/原始资料/已整理｜2026-10-27｜用户提供｜企业AI自然语言交互与业务执行机制：把自然语言转换为有依据的业务行为",
+    "30_资料库/原始资料/已整理｜2026-10-27｜用户提供｜己未CRM四次迭代演进复盘：从V1模型直写Base到V4异步Worker架构",
+    "30_资料库/原始资料/已整理｜2026-10-29｜用户提供｜企业AI语义—业务执行架构：从零设计通用企业AI生产系统的参考设计",
+    "30_资料库/原始资料/已整理｜2026-10-29｜用户提供｜己未CRM的大厂FDE标准评估：从OpenAI FDE岗位要求看己未的工程定位与面试价值",
+    "30_资料库/原始资料/已整理｜2026-10-29｜用户提供｜己未RC16大厂逐项工程对标与企业AI生产级架构八层体系",
+    "30_资料库/原始资料/已整理｜2026-10-30｜用户提供｜AI咨询系统性偏差复盘：把能论证观点误当成已解决问题（机动车保险事故案例）",
+    "30_资料库/原始资料/已整理｜2026-10-30｜用户提供｜成都荟锦路交通事故及保险理赔争议总结（机动车保险事故案例）",
+    "30_资料库/原始资料/已整理｜2026-11-03｜抖音分享｜美签面签：签证官疯狂打字不问问题时的真实含义与DS160一致性原则（田姐口播逐字稿）",
+    "30_资料库/原始资料/已整理｜2026-11-03｜抖音｜美签拒签不是玄学：领馆内幕与214(b)判定逻辑（老蔡口播整理稿）",
+    "30_资料库/原始资料/已整理｜2026-11-03｜抖音｜美签面签时签证官敲键盘都在做什么（老蔡口播整理稿）",
+    "30_资料库/原始资料/已整理｜2026-11-07｜抖音分享｜DeepSeek Super-Agent深度讲解：Router-Worker双层架构与事件驱动-全双工-存算分离-Watchdog（小白debuq视频整理）",
+    "30_资料库/原始资料/已整理｜2026-11-07｜抖音分享｜美签的底层逻辑：DS-160风险画像系统与面签前三天风险评估（美国生存指南·AI章节摘要）",
+    "30_资料库/原始资料/已整理｜2026-11-07｜用户提供｜Bot产品创新与Agent底层架构创新：Grok Bot与Dot到底改了什么（对话整理）",
+    "30_资料库/原始资料/已整理｜2026-11-07｜用户提供｜从OpenClaw到Grok Bot：下一代AI Agent发展路径判断（对话整理全文）",
+    "30_资料库/原始资料/已整理｜2026-11-12｜公众号｜WorkBuddy连企微：AI可算进了真实工作流",
+    "30_资料库/原始资料/已整理｜2026-11-12｜公众号｜企微AI开放能力再升级：不限企业规模，十大办公能力全面开放",
+    "30_资料库/原始资料/已整理｜2026-11-12｜公众号｜办公提效之后，企业级 Agent 开始对经营结果负责",
+    "30_资料库/原始资料/已整理｜2026-11-12｜公众号｜千问办公+AI表格，手搓AI时代的CRM",
+    "30_资料库/原始资料/已整理｜2026-11-12｜公众号｜千问办公发布多人工作台，重写企业软件的最后一公里",
+    "30_资料库/原始资料/已整理｜2026-11-12｜公众号｜千问办公押注 Team Agent，企业 AI 的流水线时刻真的来了",
+    "30_资料库/原始资料/已整理｜2026-11-12｜公众号｜我用飞书官方 CLI + OpenClaw 搭了一套 AI 办公系统，同事以为我雇了助理",
+    "30_资料库/原始资料/已整理｜2026-11-15｜抖音分享｜美签面签：不要让签证官猜你的意思——先答问题再解释（老蔡口播整理稿）",
+    "30_资料库/原始资料/已整理｜2026-11-15｜抖音分享｜让Agent更了解你：行为任务数据比语言表达更能反映真实偏好（易论AI对谈片段）",
+    "30_资料库/原始资料/已整理｜2026-11-15｜用户提供｜兴城国际足球体育公园：市级国企投资项目决策与审批链条讨论",
+    "30_资料库/原始资料/已整理｜2026-11-16｜ChatGPT｜企业生产级AI系统知识图谱讨论",
+    "30_资料库/原始资料/已整理｜2026-11-16｜抖音分享｜Grok Bot土豆姐1个月600次训练方法论（AI樟榆树转述）",
+    "30_资料库/原始资料/已整理｜2026-11-16｜调研员｜企业生产级Agent与FDE交付公开资料调研",
+    "30_资料库/原始资料/已整理｜2026-11-16｜财新周刊｜封面报道·资金涌入算力中心",
+    "30_资料库/原始资料/已整理｜2026-11-16｜财新网｜特稿·马兴瑞家族腐败案探解：旧改项目背后的政商关系网",
+    "30_资料库/原始资料/已整理｜2026-11-17｜ChatGPT｜企业AI主框架核心讨论原文",
+    "30_资料库/原始资料/已整理｜2026-11-18｜公众号｜基于DeepSeek Harness构建的企业级Agent，如何让几百人同时使用？",
+    "30_资料库/原始资料/已整理｜2026-11-18｜公众号｜基于DeepSeek Harness构建，MOVO社区版｜开箱即用、私有化企业Agent平台",
+    "30_资料库/原始资料/已整理｜2026-11-19｜抖音分享｜Agent技术演进综述：从ReAct到Grok Bot创新还是套壳（叫我Ryder就好）",
+    "30_资料库/原始资料/已整理｜2026-11-20｜微信公众号Datawhale｜APEC大佬谈AI重点梳理",
+    "30_资料库/原始资料/已整理｜2026-11-20｜微信公众号云猢客AI｜千问办公等办公Agent开放第三方模型宣战WorkBuddy",
+    "30_资料库/原始资料/已整理｜2026-11-20｜抖音分享｜企业数据未治理完能否先做AI试点：任务级最小数据清单与落地顺序（火星FDE）",
+    "30_资料库/原始资料/已整理｜2026-11-25｜全天候科技（腾讯新闻转载）｜AI-1125-19｜个人Agent的大厂战事",
+    "30_资料库/原始资料/已整理｜2026-11-25｜用户提供｜FDE乙方商业链条与缺口驱动采集方向：教育认知商务竞争到工程交付",
+    "30_资料库/原始资料/已整理｜2026-11-25｜用户提供｜FDE驻场律所教育传统企业观察：零容错责任规避与规则透明行业落地边界",
+    "30_资料库/原始资料/已整理｜2026-11-25｜用户提供｜国产开源大模型算力瓶颈与国产替代路径分析（外部长文）",
+    "30_资料库/原始资料/已整理｜2026-11-25｜笔记侠｜C0204｜Manus张涛：Chatbot形态限制AI能力表达",
+    "30_资料库/原始资料/已整理｜2026-11-28｜中关村女性成长专委会｜HYC-04｜超级个体的10倍增速从哪来",
+    "30_资料库/原始资料/已整理｜2026-11-28｜澎湃新闻｜HYC-06｜AI学不过来就别学了OPC真正的护城河",
+    "30_资料库/原始资料/已整理｜2026-11-28｜虎嗅智库｜HYC-05｜5人团队如何用AI撑起千万营收",
+    "30_资料库/原始资料/已整理｜2026-11-28｜黄有璨公众号｜HYC-01｜AI落地走到临界点",
+    "30_资料库/原始资料/已整理｜2026-11-28｜黄有璨公众号｜HYC-02｜关于AI我花了10个月获得的那些认知2",
+    "30_资料库/原始资料/已整理｜2026-11-28｜黄有璨公众号｜HYC-03｜老板1号位学习AI的最大痛点与建议",
+    "30_资料库/原始资料/已整理｜2026-11-28｜黄有璨公众号｜HYC-07｜关于微信AI会如何落地的一些猜想",
+    "30_资料库/原始资料/已整理｜2026-11-28｜黄有璨公众号｜HYC-08｜AI量产一切的时代要重新理解创作",
+    "30_资料库/原始资料/已整理｜2026-11-28｜黄有璨公众号｜HYC-09｜我的工作和生活已经完全被AI改变了",
+    "30_资料库/原始资料/已整理｜2026-11-28｜黄有璨公众号｜HYC-10｜关于AI我花了10个月获得的那些认知1",
+    "30_资料库/原始资料/已整理｜2026-11-28｜黄有璨公众号｜HYC-11｜微信AI正在悄然改变游戏规则",
+    "30_资料库/原始资料/已整理｜2026-11-28｜黄有璨公众号｜HYC-12｜老板们是不是更应该把自己先AI化",
+    "30_资料库/原始资料/已整理｜2026-11-29｜ChatGPT（用户提供）｜己未CRM简单业务与生产级工程复杂度讨论",
+    "30_资料库/原始资料/已整理｜2026-11-29｜ChatGPT（用户提供）｜生产级AI知识体系的三种应用方式：工程师、销售商务与案例评估",
+    "30_资料库/原始资料/已整理｜2026-11-29｜公众号｜WorkBuddy 手搓：餐饮经营大屏，真的震撼",
+    "30_资料库/原始资料/已整理｜2026-11-29｜公众号｜WorkBuddy正式进入连锁餐饮：这10个应用场景正在加速落地",
+    "30_资料库/原始资料/已整理｜2026-11-29｜公众号｜刘润年度演讲2026：进化的力量（演讲全文+全套PPT）",
+    "30_资料库/原始资料/已整理｜2026-11-29｜公众号｜餐饮分析也能“生产线化”：WorkBuddy打造自动化经营分析Skill",
+    "30_资料库/原始资料/已整理｜2026-11-29｜远川研究所｜AI-1129-25｜当AI降临中国企业的利润表",
+    "30_资料库/原始资料/已整理｜2026-11-30｜AI-1129-31｜虎嗅｜AI时代的十种破局模式：十种靠AI赚钱的路子",
+    "30_资料库/原始资料/已整理｜2026-11-30｜抖音分享｜AI泡沫要爆了吗：AI泡沫产业债务股市三层拆解与传导（黄大圣叨叨叨）",
+    "30_资料库/原始资料/已整理｜2026-12-01｜抖音分享｜Agent开发架构怎么选：7个代表项目系统对比（AI产品千媚）",
+    "30_资料库/原始资料/已整理｜2026-12-01｜虎嗅｜AI-1201-01｜FDE在中国：很热、很早、很乱",
+    "30_资料库/原始资料/已整理｜2026-12-01｜虎嗅｜AI-1201-02｜虎嗅13年来的潜规则，被AI看穿了",
+    "30_资料库/原始资料/已整理｜2026-12-03｜对话整理稿｜从AI研究者到用AI的经营者：交易优先路径B优先与商业闭环",
+    "30_资料库/原始资料/已整理｜2026-12-03｜网页文章｜FDE视角企业知识库怎么做：入企诊断、知识分层、Skill解耦与经营验收",
+    "30_资料库/原始资料/已整理｜2026-12-04｜抖音分享｜告别AI味：6个提升Vibe Coding质感的网站（三秋十李Sergio）",
+    "30_资料库/原始资料/已整理｜2026-12-04｜抖音分享｜满大街都是AI导师：怎么量化一个人用AI的真实水平（新同学95）",
+    "30_资料库/原始资料/已整理｜2026-12-04｜抖音截图｜七张卡截图收藏-给Agent的设计提示词",
+    "30_资料库/原始资料/已整理｜2026-12-06｜对话整理｜DeepSeek Harness从Agent内核到办公外围能力收口的发展判断",
+    "30_资料库/原始资料/已整理｜2026-12-07｜ChatGPT｜生产级 AI Agent 框架：底座工程、业务编排与生产保障",
+    "30_资料库/原始资料/已整理｜2026-12-07｜对话整理｜模型参数权重与预训练微调推理概念澄清",
+    "30_资料库/原始资料/已整理｜2026-12-07｜微信公众号｜大肥鱼 Harness：基于 DeepSeek Harness 底座的企业级多人×多Agent协同系统（考拉的AI日课）",
+    "30_资料库/原始资料/已整理｜2026-12-07｜抖音分享｜蔚来NIO IN科技日：CBU经营对象与AI原生组织转型解读",
+    "30_资料库/原始资料/已整理｜2026-12-08｜公开资料｜从生产Token到消费智能：2026年AI产业观察",
+    "30_资料库/原始资料/已整理｜2026-12-08｜公开资料｜企业级AI FDE交付与商业化：培训陪跑全案、定价锚点与生产防幻觉",
+    "30_资料库/原始资料/已整理｜2026-12-08｜公开资料｜拆解智赋万企：企业AI服务四类生意怎么切入和交付",
+    "30_资料库/原始资料/已整理｜2026-12-08｜对话整理｜千问办公专家套件与行业模式装配机制本机实测",
+    "30_资料库/原始资料/已整理｜2026-12-08｜微信公众号｜WorkBuddy被反超：AI办公Agent的真相在这里",
+    "30_资料库/原始资料/已整理｜2026-12-08｜微信公众号｜三家AI工作台对比：WorkBuddy、豆包工作、千问办公",
+    "30_资料库/原始资料/已整理｜2026-12-08｜抖音分享｜Ontology+Agent+Harness：电动自行车电池退货四智能体触发链路",
+    "30_资料库/原始资料/已整理｜2026-12-08｜用户提供｜代运营：AI时代替老板用AI是更大的生意",
+    "30_资料库/原始资料/已整理｜2026-12-08｜用户提供｜长沙代运营内训观察：线下人工堆人头与实体商家获客三件套",
+    "30_资料库/原始资料/已整理｜2026-12-08｜网页文章｜人民信源平台上线与GEO行业洗牌：信源可信化、品牌数据资产与AI电商",
+    "30_资料库/原始资料/已整理｜2026-12-09｜ChatGPT｜Bot未来的发展：个人AI入口与三端协作",
+    "30_资料库/原始资料/已整理｜2026-12-10｜X｜Carbon与Fable带货短视频测试（yrzhe）",
+    "30_资料库/原始资料/已整理｜2026-12-10｜X｜一条AI带货视频卖出1596单，工作流全拆（妍妍出海记）",
+    "30_资料库/原始资料/已整理｜2026-12-10｜X｜下一个大风口，是一人内容工作室（雪踏乌云）",
+    "30_资料库/原始资料/已整理｜2026-12-10｜X｜手机随手拍改4语电商套图（自称11年电商美工）",
+    "30_资料库/原始资料/已整理｜2026-12-10｜X｜李开复：AI 未来已来｜普通人的时代红利在哪里？（刘老板）",
+    "30_资料库/原始资料/已整理｜2026-12-10｜对话整理｜抖音矩阵引流与低客单价快销模式观察",
+    "30_资料库/原始资料/已整理｜2026-12-10｜微信公众号｜巫师财经AI挤泡沫：企业付费、Agent可信治理与Token成本胜负手",
+    "30_资料库/原始资料/已整理｜2026-12-10｜微信对话实测｜外卖券企微社群到多平台CPS返利链路拆解",
+    "30_资料库/原始资料/已整理｜2026-12-11｜微信公众号｜第二大脑系统开源思考：不变的语料上下文与三类知识资产架构（黄有璨）",
+    "30_资料库/原始资料/已整理｜2026-12-12｜微信对话｜Tim讨论游戏行业AI结合与老师傅经验Agent化",
+    "30_资料库/原始资料/已整理｜2026-12-13｜公开资料｜零员工40k月收：普通人下场的两条AI轻资产路径与七条路子",
+    "30_资料库/原始资料/已整理｜2026-12-13｜官网｜Anthropic Claude Frontier Academy：FDE驻留培养计划与人才供给模型",
+    "30_资料库/原始资料/已整理｜2026-12-13｜官网｜Anthropic官方FDE交付手册：五阶段十三步从Agent原型到生产运营",
+    "30_资料库/原始资料/已整理｜2026-12-13｜微信公众号｜FDE走进央国企！一个三年AI项目的落地复盘",
+    "30_资料库/原始资料/已整理｜2026-12-13｜微信公众号｜重磅！Anthropic公开企业Agent落地手册",
+    "30_资料库/原始资料/已整理｜2026-12-14｜网页文章｜跨境独立站AI一人作战系统：四大作战系统与三条保命底线",
+    "30_资料库/原始资料/已整理｜2026-12-15｜微信公众号｜十余家金租踩同一雷：算力租赁金融化范式、残值风险与资金端博弈",
+    "30_资料库/原始资料/已整理｜2026-12-16｜微信对话｜中资海外项目融资：政策性银行出海、EPC打包、担保保险结构与汇率风险（波鹰微信对话）",
+    "30_资料库/原始资料/已整理｜2026-12-16｜抖音分享｜AI原生组织实践：全员上下文共享与多Agent协作",
+    "30_资料库/原始资料/已整理｜2026-12-16｜网页文章｜PaaS客户分层与模型自主程度阶梯：PAI工具链、MaaS微调边界与自建分界",
+    "30_资料库/原始资料/已整理｜2026-12-16｜网页文章｜成都智算中心双点位分工与云厂商分层服务：阿里云基地、天府云产业园与WMA层级判断",
+    "30_资料库/原始资料/已整理｜2026-12-16｜网页文章｜阿里云百炼跨层定位：MaaS、Agent开发治理与托管运行对照WMA",
+    "30_资料库/原始资料/已整理｜2026-12-19｜微信公众号｜1年14万亿Token，TCL把AI落地的焦虑搞没了",
+    "30_资料库/原始资料/已整理｜2026-12-20｜抖音分享｜Antigravity反重力三篇上手教程合集：登录排障模型分工编排权限规则与迁移",
+    "30_资料库/原始资料/未整理 - 2026-12-20 - MX狗哥 - 山东与腾讯培养FDE",
+    "30_资料库/原始资料/未整理｜2026-10-15｜P1证据摘记｜影刀1500个Agent踩坑：从Agent数量转向真实岗位",
+    "30_资料库/原始资料/未整理｜2026-11-20｜微信公众号虎嗅APP｜一批濒临死亡机器人公司的最后挣扎",
+    "30_资料库/原始资料/未整理｜2026-11-20｜抖音分享｜2027年AI应用将爆发：AI应用是不是一门好生意（易论AI对谈许丹青×马春荃）",
+    "30_资料库/原始资料/未整理｜2026-11-20｜极客公园｜腾讯AI投入叙事演进两篇合并（3月19日+11月19日）",
+    "30_资料库/原始资料/未整理｜2026-11-23｜AI-1123-07｜中国经营报｜从造智能体到管智能体 企业AI采购逻辑转向",
+    "30_资料库/原始资料/未整理｜2026-11-23｜抖音分享｜小县城靠AI拿到大结果凭什么：乌兰察布算力与绿电产业揭秘（小Lin说）",
+    "30_资料库/原始资料/未整理｜2026-11-24｜36氪｜AI-1124-21｜FDE火了先查它的主数据",
+    "30_资料库/原始资料/未整理｜2026-11-24｜Concret｜AI-1124-19｜FDE不是万能药老岗位新经济",
+    "30_资料库/原始资料/未整理｜2026-11-24｜GlobeNewswire｜AI-1124-09｜Levenza企业个人Agent",
+    "30_资料库/原始资料/未整理｜2026-11-24｜抖音分享｜一大批企业软件已无存在意义（易论AI对谈马春荃）",
+    "30_资料库/原始资料/未整理｜2026-11-24｜抖音分享｜三Agent闭环：AI指挥AI干活你当老板（元探长）",
+    "30_资料库/原始资料/未整理｜2026-11-24｜抖音分享｜把Codex调顺手的4处配置（九目AI）",
+    "30_资料库/原始资料/未整理｜2026-11-24｜科技日报｜AI-1124-15｜中电金信Cework三级执行授权",
+    "30_资料库/原始资料/未整理｜2026-11-24｜证券日报网｜AI-1124-12 曙光云OneBox政企可信桌面智能体",
+    "30_资料库/原始资料/未整理｜2026-11-24｜通信产业报｜AI-1124-16｜联通桐昆FDE落地9个智能体",
+    "30_资料库/原始资料/未整理｜2026-11-25｜21世纪经济报道｜AI-1125-02｜空中云汇金融Agent执行沙盒",
+    "30_资料库/原始资料/未整理｜2026-11-25｜AI实验工场（网易订阅）｜AI-1125-18｜AI智能体项目四成要翻车",
+    "30_资料库/原始资料/未整理｜2026-11-25｜IT之家｜AI-1125-26｜AI竞争从模型转向私有数据",
+    "30_资料库/原始资料/未整理｜2026-11-25｜InfoQ｜AI-1125-01｜百度智能云Agent安全五维",
+    "30_资料库/原始资料/未整理｜2026-11-25｜P1证据摘记｜民航局无人机操控员新规：执照重构与运行等级签注",
+    "30_资料库/原始资料/未整理｜2026-11-25｜中宏网｜AI-1125-08｜每日互动三角色分离",
+    "30_资料库/原始资料/未整理｜2026-11-25｜亿欧网｜AI-1125-04｜FDE标准化菜单与真假判据",
+    "30_资料库/原始资料/未整理｜2026-11-25｜亿欧（网易转载）｜AI-1125-28｜FDE从私房菜到标准化菜单",
+    "30_资料库/原始资料/未整理｜2026-11-25｜抖音分享｜旅行中Personal Agent实战：出行规划待办与家庭协同（珍妮丁丁说）",
+    "30_资料库/原始资料/未整理｜2026-11-25｜搜狐网｜AI-1125-25｜AI创业留在牌桌别急下重注",
+    "30_资料库/原始资料/未整理｜2026-11-25｜文档资源网｜AI-1125-22｜FDE交付一个被解决的问题",
+    "30_资料库/原始资料/未整理｜2026-11-25｜新工业网｜AI-1125-23｜制造企业AI质量大脑极速交付",
+    "30_资料库/原始资料/未整理｜2026-11-25｜澎湃新闻（网易转载）｜AI-1125-24｜沈向洋谈AI基础设施与基础软件",
+    "30_资料库/原始资料/未整理｜2026-11-25｜稀土掘金（唐悦玮）｜AI-1125-27｜一个FDE怎么干过一个项目组",
+    "30_资料库/原始资料/未整理｜2026-11-25｜站长之家｜AI-1125-20｜从腾讯AI到AI腾讯",
+    "30_资料库/原始资料/未整理｜2026-11-25｜网易订阅｜AI-1125-21｜FDE热潮背后的组织能力难题",
+    "30_资料库/原始资料/未整理｜2026-11-25｜腾讯新闻｜AI-1125-06｜Medline多Agent工单接力",
+    "30_资料库/原始资料/未整理｜2026-11-25｜腾讯科技｜沈向洋Agent安全架构与商业模式预判",
+    "30_资料库/原始资料/未整理｜2026-11-25｜至顶网｜AI-1125-03｜联想敦煌城市超级智能体",
+    "30_资料库/原始资料/未整理｜2026-11-25｜虎嗅APP｜C0269｜AgenticInfra把Agent闯祸归因基础设施预判",
+    "30_资料库/原始资料/未整理｜2026-11-26｜ANO Lab（虎嗅转载）｜AI-1126-42｜Agent进入企业核心系统与组织控制权",
+    "30_资料库/原始资料/未整理｜2026-11-26｜Founden｜AI-1126-21｜一人公司AI运营与成本",
+    "30_资料库/原始资料/未整理｜2026-11-26｜Google Developers Blog｜AI-1126-01｜工具调用前用户意图闸门",
+    "30_资料库/原始资料/未整理｜2026-11-26｜OpenAI｜AI-1125-10｜iFood远程编码Agent平台",
+    "30_资料库/原始资料/未整理｜2026-11-26｜The AI Receipts｜AI-1126-17｜一人AI业务支付收入样本",
+    "30_资料库/原始资料/未整理｜2026-11-26｜亚布力论坛（新浪财经转载）｜AI-1126-13｜智能体时代三类企业分化",
+    "30_资料库/原始资料/未整理｜2026-11-26｜人人都是产品经理｜AI-1126-12｜DeepSeek Super-agent开源原型拆解",
+    "30_资料库/原始资料/未整理｜2026-11-26｜北京商报+新浪财经保契｜AI-1126-20｜AI责任保险首单与承保边界",
+    "30_资料库/原始资料/未整理｜2026-11-26｜北晚在线｜AI-1126-35｜安踏跨境业务Agent案例",
+    "30_资料库/原始资料/未整理｜2026-11-26｜抖音分享｜FDE制造业AI落地现场实录：客户痛点交付能力主张与推进路径（凯旋Natalie聊AI）",
+    "30_资料库/原始资料/未整理｜2026-11-26｜抖音分享｜中国特色FDE：客户分层与定核双基判断框架（JKame）",
+    "30_资料库/原始资料/未整理｜2026-11-26｜港股研究社（新浪财经转载）｜AI-1126-47｜腾讯WorkBuddy日活破千万与商业兑现",
+    "30_资料库/原始资料/未整理｜2026-11-26｜腾讯云开发者社区｜AI-1126-18｜企业Agent从自动化到可审计的业务执行体",
+    "30_资料库/原始资料/未整理｜2026-11-26｜雷峰网｜AI-1126-15｜新希望乳业千问办公经营案例",
+    "30_资料库/原始资料/未整理｜2026-11-26｜青萍见（虎嗅网转载）｜AI-1126-05｜大厂AI只做意图翻译层",
+    "30_资料库/原始资料/未整理｜2026-11-27｜澎湃政务（中国信通院）｜AI-1127-25｜智能体Harness工程能力标准与评估",
+    "30_资料库/原始资料/未整理｜2026-11-27｜齐鲁网财经（华泰研报）｜AI-1127-07｜百融硅基客服岗位化交付与RaaS计费",
+    "30_资料库/原始资料/未整理｜2026-11-28｜21世纪经济报道｜AI-1126-19｜OPC 商业化拐点：社区半年 95→618 个、存活率不足 10%，投资人现场追问“卖给谁、为何付费、如何扩大”",
+    "30_资料库/原始资料/未整理｜2026-11-28｜36氪｜AI-1126-50｜Personal Agent 的商业价值或从注意力转向长期委托：任务、授权与持续服务",
+    "30_资料库/原始资料/未整理｜2026-11-28｜AI观潮局｜AI-1127-09｜两人团队用 AI 辅助开发 Cat on Chair，创始人自报累计销售逾 16 万美元",
+    "30_资料库/原始资料/未整理｜2026-11-28｜CSDN（weixin_29051149）｜腾讯Agent Suite办公智能体套件落地复盘",
+    "30_资料库/原始资料/未整理｜2026-11-28｜Digiday｜AI-1126-33｜沃尔玛以 Agent Gateway 与独立 Agent Profile 接入购物代理：MCP、授权额度与随时撤销",
+    "30_资料库/原始资料/未整理｜2026-11-28｜Frederick AI｜AI-1126-16｜Polsia 一人运营千家公司：AI CEO 每夜自主决策并用 Opus 4.6 做判断层，30 天破百万美元 ARR",
+    "30_资料库/原始资料/未整理｜2026-11-28｜IT Brief Asia｜AI-1126-26｜Sona8 用 AI 语音 Agent 访谈全员：已做 1 万+场、单例 400 场识别 35 个 AI 用例与 13",
+    "30_资料库/原始资料/未整理｜2026-11-28｜Pine Developers｜AI-1126-41｜Pine 可代打客服电话，Decagon 发布个人 Agent 网关",
+    "30_资料库/原始资料/未整理｜2026-11-28｜TabbyML｜AI-1128-05｜TabbyML 的 Quickwit 实验：约 350 次试验保留 6 项，热查询总耗时降约 31%",
+    "30_资料库/原始资料/未整理｜2026-11-28｜Unite.AI｜AI-1125-12｜Google 把智能体治理写进入口：Workspace Agent 须走 MCP 与专用 OAuth、敏感动作人工确认，",
+    "30_资料库/原始资料/未整理｜2026-11-28｜i深圳｜AI-1126-04｜深圳给出超级政务智能体 3.0 架构：可信知识·统一语义·总控调度已建，待建 AI 网关、Harness 工程与测评运营",
+    "30_资料库/原始资料/未整理｜2026-11-28｜上海证券报｜AI-1126-23｜工程机械 AI 智能体从“会开车”到“管生产”：易控矿山智能体自主调度、柳工称整体效率+20%·成本-25%、网易灵动",
+    "30_资料库/原始资料/未整理｜2026-11-28｜中国中化｜AI-1127-06｜中国中化披露改性材料研发案例：用 DOE 试验次数和配方成本衡量收益",
+    "30_资料库/原始资料/未整理｜2026-11-28｜中国新闻周刊｜AI-1127-24｜中国新闻周刊报道：康师傅面饼重量管理平台覆盖 14 厂 77 线",
+    "30_资料库/原始资料/未整理｜2026-11-28｜中国经济时报｜AI-1127-21｜百度披露内部 Agent 治理链，涵盖登记、分级授权与任务结束撤权",
+    "30_资料库/原始资料/未整理｜2026-11-28｜亿邦动力／亿邦智库｜AI-1127-15｜产业智能体报价样本：订阅加积分、基础版加用量与按成交计费",
+    "30_资料库/原始资料/未整理｜2026-11-28｜北京日报·长安街知事｜AI-1127-05｜联想 FDE 案例：从 120 多项需求筛出 20 多项试点，邮件回复保留人工审核",
+    "30_资料库/原始资料/未整理｜2026-11-28｜南方+｜AI-1127-20｜横琴发布 AI 合规评估研究报告，框架覆盖 514 个评估点",
+    "30_资料库/原始资料/未整理｜2026-11-28｜合力亿捷｜AI-1127-42｜合力亿捷客服案例：把有效建单纳入任务完成口径",
+    "30_资料库/原始资料/未整理｜2026-11-28｜国家数据局综合司｜AI-1126-45｜国家数据局征求意见稿提出 AI 输出风控与责任认定",
+    "30_资料库/原始资料/未整理｜2026-11-28｜太阳信息网，经中华网转载｜AI-1127-43｜邮储行内办公 Agent：联创稿披露 SSO、技能准入与审计留痕",
+    "30_资料库/原始资料/未整理｜2026-11-28｜字母榜｜AI-1127-38｜蓝海黑石采购 Agent 按物料风险放权：常规物料自动处理，核心原料由工程师确认",
+    "30_资料库/原始资料/未整理｜2026-11-28｜容智信息｜AI-1127-37｜容智信息披露券商报告辅助验证：单份人工处理约 30→10 分钟",
+    "30_资料库/原始资料/未整理｜2026-11-28｜工人日报·中工网｜AI-1126-27｜AI 面试官上岗的边界共识：初筛可交给 AI、终面回归真人，必须保留人工复核与申诉通道",
+    "30_资料库/原始资料/未整理｜2026-11-28｜工信部、国家网信办、国家发展改革委｜AI-1127-13｜三部门通信网方案明确智能体互联试验，涵盖标识、寻址和跨域协同",
+    "30_资料库/原始资料/未整理｜2026-11-28｜市北区融媒体中心｜AI-1128-14｜肥乡试行 AI 场景券，采购方先付款后申请分档补贴",
+    "30_资料库/原始资料/未整理｜2026-11-28｜常州市数据局｜AI-1127-35｜常州政务智能体推进会披露内网部署、审计与场景征集",
+    "30_资料库/原始资料/未整理｜2026-11-28｜抖音分享｜4天完成一家企业AI部署客户成了合伙人：制造业AI工作台报价画图排产实战（菲戈传输）",
+    "30_资料库/原始资料/未整理｜2026-11-28｜抖音分享｜教会AI然后裁掉我：FDE访谈曲率出逃谈企业AI落地与内部机制（锐驰说RICHTALK）",
+    "30_资料库/原始资料/未整理｜2026-11-28｜新华日报｜AI-1128-12｜宜兴官林镇用工单智能体做派单纠偏，报道披露首周 8 件改为部门受理",
+    "30_资料库/原始资料/未整理｜2026-11-28｜新浪财经｜AI-1127-33｜呼波特披露单店电话 Agent 预约、转人工与岗位月费",
+    "30_资料库/原始资料/未整理｜2026-11-28｜新眸｜AI-1127-11｜BOSS直聘把 AI 用于闭环招聘服务，披露进展仍缺分项收入和计费细节",
+    "30_资料库/原始资料/未整理｜2026-11-28｜智东西｜AI-1128-13｜有赞披露门店 Agent 案例，涉及洗护履约、补货与报损",
+    "30_资料库/原始资料/未整理｜2026-11-28｜机器最前线｜AI-1126-08｜36氪从招股书算企业 AI 账：年消费超 10 万美元客户 20→11900 家，但组织权责不改仍难把工作交给 AI",
+    "30_资料库/原始资料/未整理｜2026-11-28｜济南日报·爱济南／许凯｜AI-1127-04｜济南三家工厂的 AI 应用：锅炉配比、视觉质检与工艺问答",
+    "30_资料库/原始资料/未整理｜2026-11-28｜澎湃新闻｜AI-1126-31｜Orb 80 家 AI Agent 公司样本中，结果计费占 3.8%；混合计价仍是主流",
+    "30_资料库/原始资料/未整理｜2026-11-28｜白鲸出海 张凯然｜AI-1127-36｜Fluently 用产品演示内容获客，以标记链接评估转化",
+    "30_资料库/原始资料/未整理｜2026-11-28｜科技日报｜AI-1126-24｜工业智能体规模化硬指标：山东海化碳化塔年增产纯碱 8760 吨、氯碱年节电 450 万千瓦时，特变电工效率+25%·成本",
+    "30_资料库/原始资料/未整理｜2026-11-28｜腾讯云 CloudBase 官方｜AI-1126-49｜CloudBase MCP v2.37.x 加入破坏性操作 fail-closed 确认与托管路径限制",
+    "30_资料库/原始资料/未整理｜2026-11-28｜腾讯新闻｜AI-1126-10｜蔚来 7500 个 Agent 上岗一年：研发人效+13%、保供成本-20%，把 AI 嵌进真实经营链路",
+    "30_资料库/原始资料/未整理｜2026-11-28｜腾讯新闻｜AI-1126-30｜可灵从快手独立融资 198 亿、名义投后约 1220 亿元（≈180 亿美元）却年亏 19 亿：AI 原生业务估值倒挂母",
+    "30_资料库/原始资料/未整理｜2026-11-28｜腾讯新闻｜AI-1126-32｜8090 创始人自述：Agent 工作流扩张、Token 支出增加，利润率较前一日低约 1%",
+    "30_资料库/原始资料/未整理｜2026-11-28｜艾瑞网｜AI-1127-29｜AI 客服六项验收建议：按有效工单计完成率，按有效解决量核算单件成本",
+    "30_资料库/原始资料/未整理｜2026-11-28｜虎嗅APP｜AI-1126-11｜虎嗅×华为 openEuler：把 Agent 安全从应用层下沉到操作系统——沙箱隔离、敏感信息可回滚、高危调用留不可篡",
+    "30_资料库/原始资料/未整理｜2026-11-28｜虎嗅智库·大鲸榜｜AI-1126-37｜虎嗅大鲸榜发布 21 个产业 AI 案例，提供业务验收对照样本",
+    "30_资料库/原始资料/未整理｜2026-11-28｜解放日报·上观新闻｜AI-1128-11｜黑湖图纸拆解案例：厂商称推理耗时 9–12 分钟，仍需人工纠偏",
+    "30_资料库/原始资料/未整理｜2026-11-28｜金山软件｜AI-1127-39｜金山软件 Q3 办公收入增 16%，WPS 365 席位加 AI 用量仍待收费实证",
+    "30_资料库/原始资料/未整理｜2026-11-28｜阿里云开发者社区｜AI-1127-02｜企业 Agent 接入：用业务日志验收用户身份与写操作控制",
+    "30_资料库/原始资料/未整理｜2026-11-28｜阿里云开发者社区｜AI-1128-09｜周琦专访：跨店调拨 Agent 按门店授权，超量交经理审批",
+    "30_资料库/原始资料/未整理｜2026-11-29｜P1证据摘记｜分布式数字身份：签发、持有、验证不是同一个职责",
+    "30_资料库/原始资料/未整理｜2026-11-29｜全景网｜AI-1128-45｜迈富时业务型智能体四层中台与自述成效",
+    "30_资料库/原始资料/未整理｜2026-11-29｜腾讯新闻｜AI-1129-15｜Claude争议收窄为过度谨慎：长任务隐式约束膨胀与四类失败归因",
+    "30_资料库/原始资料/未整理｜2026-11-30｜P1证据摘记｜AI写单据先划清谁不许写：权限继承与信通院三级",
+    "30_资料库/原始资料/未整理｜2026-11-30｜P1证据摘记｜AI智能代理进军商业领域：信任与数据权限是普及前提",
+    "30_资料库/原始资料/未整理｜2026-11-30｜P1证据摘记｜Claude Ship：同一 PR 上分离执行、审查和放行",
+    "30_资料库/原始资料/未整理｜2026-11-30｜抖音分享｜后AI时代最重要问题的解方：冯骥AI观点与普通人5-10年AI做IP窗口期（AI逼逼叨）",
+    "30_资料库/原始资料/未整理｜2026-11-30｜用户提供｜己未ADP复盘：从定制工作流到可复制企业AI资产——三层可复制性与FDE商业模式",
+    "30_资料库/原始资料/未整理｜2026-12-01｜P1证据摘记｜Confluent Kafka 迁移：测试全过也要单验真实负载",
+    "30_资料库/原始资料/未整理｜2026-12-01｜P1证据摘记｜金蝶 ERP 连接器与通威双层 ERP",
+    "30_资料库/原始资料/未整理｜2026-12-01｜P1证据摘记｜金蝶财务 AI：试用普及与组织级应用不是同一个指标",
+    "30_资料库/原始资料/未整理｜2026-12-01｜环曜Agent｜AI-1130-35｜付款权五道闸与企业Agent授权链",
+    "30_资料库/原始资料/未整理｜2026-12-01｜用户提供｜己未复盘：业务事实优先与企业AI设计顺序（ChatGPT整理稿）",
+    "30_资料库/原始资料/未整理｜2026-12-01｜腾讯云开发者社区｜AI-1130-34｜在DSH上做企业级私有化要补身份口径边界审计",
+    "30_资料库/原始资料/未整理｜2026-12-02｜P1证据摘记｜Aditya Birla：保险触达和风险控制的不同指标",
+    "30_资料库/原始资料/未整理｜2026-12-03｜P1证据摘记｜AI Native 项目：省下来的工时有没有进损益表",
+    "30_资料库/原始资料/未整理｜2026-12-03｜P1证据摘记｜Meta Muse英国首秀：黑五53%新客与AI购物交易入口",
+    "30_资料库/原始资料/未整理｜2026-12-03｜P1证据摘记｜数字服务白皮书：AI部署兑现率与岗位重排",
+    "30_资料库/原始资料/未整理｜2026-12-03｜P1证据摘记｜语音机器人承接率：三个口径与六组来电的转人工触发",
+    "30_资料库/原始资料/未整理｜2026-12-04｜P1证据摘记｜DeepSeek 风险政策：模型发布分级",
+    "30_资料库/原始资料/未整理｜2026-12-04｜P1证据摘记｜工信部智能体终端进网通知：设备与预置应用的责任边界",
+    "30_资料库/原始资料/未整理｜2026-12-05｜P1证据摘记｜a16z 购物实验：商品被选中和交易完成是两件事",
+    "30_资料库/原始资料/未整理｜2026-12-05｜P1证据摘记｜抖音AIGC新规：禁虚构排队抢购与AI虚拟人探店",
+    "30_资料库/原始资料/未整理｜2026-12-05｜P1证据摘记｜黑五 AI 购物：比价并不一定比人更省时",
+    "30_资料库/原始资料/未整理｜2026-12-05｜公开资料｜此时此刻人们对AI的四层认知",
+    "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜TOKEN是怎么来的：电力如何变成AI回答",
+    "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜Token中文名定为词元：词元到底是个啥",
+    "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜一口气了解Token：全产业链与投资逻辑",
+    "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜算力供应四大主力：谁在背后供Token",
+    "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜词元经济：AI时代新生产资料革命第2集",
+    "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜读懂Token经济学：AI产业底层账本",
+    "30_资料库/原始资料/未整理｜2026-12-06｜GitHub｜Neural Creator Dashboard：创作神经网络看板开源项目与知识库图谱参考",
+    "30_资料库/原始资料/未整理｜2026-12-06｜P1证据摘记｜MSRA Freehand：卸掉脚手架在前沿模型上反而得分更高成本更低",
+    "30_资料库/原始资料/未整理｜2026-12-06｜公开资料｜你的野心才是 Agent 的瓶颈（Addy Osmani）",
+    "30_资料库/原始资料/未整理｜2026-12-06｜公开资料｜如何把 AI Agent 用到可怕地好（Greg Isenberg）",
+    "30_资料库/原始资料/未整理｜2026-12-06｜政策文件｜工信部智赋万企通知明确前线部署工程师复合型人才培养与驻企服务模式",
+    "30_资料库/原始资料/未整理｜2026-12-06｜理解对照｜你的野心才是 Agent 的瓶颈（Addy Osmani）",
+    "30_资料库/原始资料/未整理｜2026-12-06｜理解对照｜如何把 AI Agent 用到可怕地好（Greg Isenberg）",
+    "30_资料库/原始资料/未整理｜2026-12-06｜蒸馏｜你的野心才是 Agent 的瓶颈（Addy Osmani）",
+    "30_资料库/原始资料/未整理｜2026-12-07｜P1证据摘记｜AI办公无新事：采购回到ROI与协同底座",
+    "30_资料库/原始资料/未整理｜2026-12-07｜P1证据摘记｜EY 调查：能发现、遏制和恢复才算可持续放权",
+    "30_资料库/原始资料/未整理｜2026-12-07｜P1证据摘记｜三行电气：用长期订单付款台账做客户授信辅助",
+    "30_资料库/原始资料/未整理｜2026-12-07｜P1证据摘记｜极客公园演讲实录｜AI 如何向用户收钱、替用户花钱",
+    "30_资料库/原始资料/未整理｜2026-12-07｜P1证据摘记｜迈富时FDE体系五步法与三门一表：交付物是客户可自运营的资产",
+    "30_资料库/原始资料/未整理｜2026-12-07｜公开资料｜智赋万企五项创业机会判断",
+    "30_资料库/原始资料/未整理｜2026-12-07｜公开资料｜科技混子Chris｜普通人如何用AI赚钱十种商业模式",
+    "30_资料库/原始资料/未整理｜2026-12-07｜政策文件｜工信部智赋万企人工智能赋能中小企业全国行通知全文",
+    "30_资料库/原始资料/未整理｜2026-12-07｜理解对照｜智赋万企通知与五项创业机会判断",
+    "30_资料库/原始资料/未整理｜2026-12-08｜P1证据摘记｜AI一人公司变现实证周报：只收能算账样本与分布数据",
+    "30_资料库/原始资料/未整理｜2026-12-08｜P1证据摘记｜AI短剧出海：产能翻7倍但爆款率与ROI崩塌",
+    "30_资料库/原始资料/未整理｜2026-12-08｜P1证据摘记｜Ode不建平台的FDE：模型即平台、卖服务结果而非软件",
+    "30_资料库/原始资料/未整理｜2026-12-08｜P1证据摘记｜SaaS 席位承压：裁员不是 Agent 替代量的直接证据",
+    "30_资料库/原始资料/未整理｜2026-12-08｜P1证据摘记｜Salesforce：员工辅助和自主 Agent 要分开计量",
+    "30_资料库/原始资料/未整理｜2026-12-08｜P1证据摘记｜Telia：入口集中，业务权限不集中",
+    "30_资料库/原始资料/未整理｜2026-12-08｜P1证据摘记｜灵光小程序直连：替用户点单不等于替用户付款",
+    "30_资料库/原始资料/未整理｜2026-12-08｜P1证据摘记｜爱尔眼科：跨层口径统一先于 Agent 经营分析",
+    "30_资料库/原始资料/未整理｜2026-12-08｜P1证据摘记｜研发生产率 J 曲线：先把原需求里的隐含规则写出来",
+    "30_资料库/原始资料/未整理｜2026-12-08｜P1证据摘记｜营销 Agent 三类收费：内容产能、投放过程、成交结果",
+    "30_资料库/原始资料/未整理｜2026-12-08｜P1证据摘记｜铅笔道：初级岗位变少不等于 AI 替代人数",
+    "30_资料库/原始资料/未整理｜2026-12-08｜微信公众号｜看千问办公是怎么适配垂类场景的",
+    "30_资料库/原始资料/未整理｜2026-12-09｜P1证据摘记｜FDE 工程投入怎么从一次交付变成可复用资产",
+    "30_资料库/原始资料/未整理｜2026-12-09｜P1证据摘记｜上海资讯周报涉外服务：分布式数字身份互通互认规定2027施行",
+    "30_资料库/原始资料/未整理｜2026-12-09｜P1证据摘记｜信通院 FDE 报告解读：责任链跨需求、数据和生产",
+    "30_资料库/原始资料/未整理｜2026-12-09｜P1证据摘记｜公安部网安局大模型监督检查：底层备案不免应用层责任",
+    "30_资料库/原始资料/未整理｜2026-12-09｜P1证据摘记｜办公 Agent 多模型接入后，选型回到业务系统",
+    "30_资料库/原始资料/未整理｜2026-12-09｜P1证据摘记｜办公 Agent 渠道调研：流量、席位与稳定部署分别核对",
+    "30_资料库/原始资料/未整理｜2026-12-09｜P1证据摘记｜字节与阿里组织调整：集中共用能力而非停止市场试错",
+    "30_资料库/原始资料/未整理｜2026-12-09｜P1证据摘记｜广州AI促进条例：分类分级监管与执法观察期入法",
+    "30_资料库/原始资料/未整理｜2026-12-09｜P1证据摘记｜无产线中小企业的 Agent 主数据缺口",
+    "30_资料库/原始资料/未整理｜2026-12-09｜P1证据摘记｜苏宁：大岗位定制，小部门复用方法",
+    "30_资料库/原始资料/未整理｜2026-12-10｜P1证据摘记｜AI COO：群内通知可以接到有主人的任务上",
+    "30_资料库/原始资料/未整理｜2026-12-10｜P1证据摘记｜AI 视频生产：看可用镜头成本，不看单次生成报价",
+    "30_资料库/原始资料/未整理｜2026-12-10｜P1证据摘记｜Anthropic 工程经验：旧护栏要按任务重新实测",
+    "30_资料库/原始资料/未整理｜2026-12-10｜P1证据摘记｜Concept Operator：AI按完整岗位入职而非按任务派活",
+    "30_资料库/原始资料/未整理｜2026-12-10｜P1证据摘记｜DoorDash 与 Instinct：对话下单要接真实履约",
+    "30_资料库/原始资料/未整理｜2026-12-10｜P1证据摘记｜ElevenLabs 客户案例｜Spring Financial 按业务结果验收语音 Agent",
+    "30_资料库/原始资料/未整理｜2026-12-10｜P1证据摘记｜HyperHarness：个性化从记忆存储到策略编译与受控运行时",
+    "30_资料库/原始资料/未整理｜2026-12-10｜P1证据摘记｜MiniMax BYOB协议：多Agent共桌但桌不托管任何bot",
+    "30_资料库/原始资料/未整理｜2026-12-10｜P1证据摘记｜SuperAgent多智能体排查：让业务人员进现场看证据与缺口",
+    "30_资料库/原始资料/未整理｜2026-12-10｜P1证据摘记｜TTC猎头200人带8000Agent：重复劳动外包信任留给人",
+    "30_资料库/原始资料/未整理｜2026-12-10｜P1证据摘记｜个人代理：最难的是持续托管，不是第一次对话",
+    "30_资料库/原始资料/未整理｜2026-12-10｜P1证据摘记｜从消费者聊天到企业付费：活跃不会自动变成持续收入",
+    "30_资料库/原始资料/未整理｜2026-12-10｜P1证据摘记｜四川航空豆包客服：日均1.2万通中AI独立办结1500通",
+    "30_资料库/原始资料/未整理｜2026-12-10｜P1证据摘记｜工作负载授权 WAG：代理有身份不等于持有长期总钥匙",
+    "30_资料库/原始资料/未整理｜2026-12-10｜P1证据摘记｜微软AI安全白皮书：禁neuralese与2027立法五项建议",
+    "30_资料库/原始资料/未整理｜2026-12-10｜P1证据摘记｜核心银行Agent落地：Rocket双人签核与Schwab按资产规模计量",
+    "30_资料库/原始资料/未整理｜2026-12-10｜P1证据摘记｜深度拆解FDE生意：Echo-Delta-Dev三角色与四类活法",
+    "30_资料库/原始资料/未整理｜2026-12-10｜P1证据摘记｜电商购物助手：自建对话入口和开放交易工具是两条路径",
+    "30_资料库/原始资料/未整理｜2026-12-10｜P1证据摘记｜豆包工作 AI 同事：独立身份是组织级协作的起点",
+    "30_资料库/原始资料/未整理｜2026-12-10｜P1证据摘记｜马自达风阻仿真：把工程指标与部署成熟度分开",
+    "30_资料库/原始资料/未整理｜2026-12-10｜微信公众号｜财新周刊探路个人智能体：大厂Personal Agent产品主线与生态壁垒",
+    "30_资料库/原始资料/未整理｜2026-12-11｜P1证据摘记｜Acorn 夜间客服：转人工也需要验收",
+    "30_资料库/原始资料/未整理｜2026-12-11｜P1证据摘记｜Coding Agent授权漂移：压缩会洗白伪造批准与策略更新",
+    "30_资料库/原始资料/未整理｜2026-12-11｜P1证据摘记｜Cross River 与 Skyfire：代理支付的闭环是授权范围加结算证明",
+    "30_资料库/原始资料/未整理｜2026-12-11｜P1证据摘记｜Moras：按成交分佣需要可归因和退货结算",
+    "30_资料库/原始资料/未整理｜2026-12-11｜P1证据摘记｜OpenRouter：Agent 用量份额不等于收入份额",
+    "30_资料库/原始资料/未整理｜2026-12-11｜P1证据摘记｜PlugKit：支付验证的月收入与创始人运营指标分开",
+    "30_资料库/原始资料/未整理｜2026-12-11｜P1证据摘记｜一人公司：付费获客、行业知识与工具分发是三种打法",
+    "30_资料库/原始资料/未整理｜2026-12-11｜P1证据摘记｜从选模型到进流程：交付卡在最后一段",
+    "30_资料库/原始资料/未整理｜2026-12-11｜P1证据摘记｜智慧电箱：把现场签字与实际用量绑在同一对象上",
+    "30_资料库/原始资料/未整理｜2026-12-11｜P1证据摘记｜李礼辉：金融智能体专业性立于合规性、责任归使用方",
+    "30_资料库/原始资料/未整理｜2026-12-11｜P1证据摘记｜金山办公Token经济账：AI办公从个人效率转向组织级成本收益",
+    "30_资料库/原始资料/未整理｜2026-12-11｜P1证据摘记｜飞鹤与小鹏案例：确定性动作和模型理解分工",
+    "30_资料库/原始资料/未整理｜2026-12-11｜抖音分享｜EP04我给自己做了一个AI工作台（小张冲刺FDE）",
+    "30_资料库/原始资料/未整理｜2026-12-12｜P1证据摘记｜Apple at Work 端侧案例：把推理放到工作发生处",
+    "30_资料库/原始资料/未整理｜2026-12-12｜P1证据摘记｜Bolttech：不同语言与险种需要分开验收",
+    "30_资料库/原始资料/未整理｜2026-12-12｜P1证据摘记｜FDE 招聘热：岗位命名与可交付能力不能画等号",
+    "30_资料库/原始资料/未整理｜2026-12-12｜P1证据摘记｜Gemini Agent for Work：Agent持独立Workspace身份由IT治理",
+    "30_资料库/原始资料/未整理｜2026-12-12｜P1证据摘记｜MemCtrl：删除记忆要验后续会不会再出现",
+    "30_资料库/原始资料/未整理｜2026-12-12｜P1证据摘记｜个人智能体实名关联服务：人和代理能分开识别",
+    "30_资料库/原始资料/未整理｜2026-12-12｜P1证据摘记｜中科院科研诚信提醒：生成内容要有人工核验和证据链",
+    "30_资料库/原始资料/未整理｜2026-12-12｜P1证据摘记｜代理与代理通话：真正的瓶颈是授权与任务退出",
+    "30_资料库/原始资料/未整理｜2026-12-12｜P1证据摘记｜企业 MCP 网关：连接系统数量不是能力数量",
+    "30_资料库/原始资料/未整理｜2026-12-12｜P1证据摘记｜客服按结案计费：先定义什么算一件收尾的事",
+    "30_资料库/原始资料/未整理｜2026-12-12｜P1证据摘记｜小鹏试驾咨询：首响改善不等于试驾成交",
+    "30_资料库/原始资料/未整理｜2026-12-12｜P1证据摘记｜快递100：从给人看物流到给 Agent 可调用的业务动作",
+    "30_资料库/原始资料/未整理｜2026-12-12｜P1证据摘记｜浪潮信息观点：企业转型不能只给个人提效",
+    "30_资料库/原始资料/未整理｜2026-12-12｜P1证据摘记｜积水潭医院经济管理智能体：先从行政财务切入",
+    "30_资料库/原始资料/未整理｜2026-12-12｜P1证据摘记｜阿里云与制造现场：设备、数据和人在一条流程上",
+    "30_资料库/原始资料/未整理｜2026-12-13｜P1证据摘记｜Personal Agent老年人增量：从效率增量到能力增量",
+    "30_资料库/原始资料/未整理｜2026-12-13｜P1证据摘记｜SaaStr AI 营收负责人：看持续维护，不只看搭建演示",
+    "30_资料库/原始资料/未整理｜2026-12-13｜P1证据摘记｜专家子代理并非默认收益：先验任务质量是否提高",
+    "30_资料库/原始资料/未整理｜2026-12-13｜P1证据摘记｜京东JoyAI Personal Agent：跨平台长线程事务执行实测",
+    "30_资料库/原始资料/未整理｜2026-12-13｜P1证据摘记｜日本工程团队周报选刊：把人工把关写进工件",
+    "30_资料库/原始资料/未整理｜2026-12-13｜P1证据摘记｜沃尔玛补货报道：多岗要以稳定补货动作验收",
+    "30_资料库/原始资料/未整理｜2026-12-13｜P1证据摘记｜百融岗位化收费：把部署、有效动作和经营结果分开",
+    "30_资料库/原始资料/未整理｜2026-12-13｜P1证据摘记｜美团企业版：交易平台把预算规则、支付和对账连到一起",
+    "30_资料库/原始资料/未整理｜2026-12-14｜P1证据摘记｜上银基金按结果付费：愿付溢价与预算超支并存",
+    "30_资料库/原始资料/未整理｜2026-12-14｜P1证据摘记｜代理来电的信任问题：身份可识别不等于获准代办",
+    "30_资料库/原始资料/未整理｜2026-12-14｜P1证据摘记｜明略科技折价配售：智能体收入增605%但整体由盈转亏",
+    "30_资料库/原始资料/未整理｜2026-12-14｜P1证据摘记｜深圳标准院：让专家用失误样本把经验变成可用的 Skill",
+    "30_资料库/原始资料/未整理｜2026-12-14｜P1证据摘记｜蚂蚁数科研发：局部加速以后瓶颈向下游转移",
+    "30_资料库/原始资料/未整理｜2026-12-14｜微信公众号｜Agent持续做好一件事的目标工程实操指南",
+    "30_资料库/原始资料/未整理｜2026-12-14｜抖音分享｜4个UI Skill实测网页是否更好看",
+    "30_资料库/原始资料/未整理｜2026-12-14｜抖音分享｜AI审美提升的5个网页质感宝藏网站",
+    "30_资料库/原始资料/未整理｜2026-12-14｜抖音分享｜Vibecoding界面美观的6个组件库",
+    "30_资料库/原始资料/未整理｜2026-12-15｜P1证据摘记｜AWS 工程实践报道：权限和日志不能由执行者自行放宽",
+    "30_资料库/原始资料/未整理｜2026-12-15｜P1证据摘记｜FDE 成熟度材料：标准化的对象是交付能力而非岗位头衔",
+    "30_资料库/原始资料/未整理｜2026-12-15｜P1证据摘记｜声网语音 Agent：驻场摸清真实交付条件",
+    "30_资料库/原始资料/未整理｜2026-12-15｜P1证据摘记｜韩国公共 AI 项目：公共入口开放与实际采用分开",
+    "30_资料库/原始资料/未整理｜2026-12-15｜网页文章｜电子烟独立站案例：01年女生投流与支付收单跑通单日300单",
+    "30_资料库/原始资料/未整理｜2026-12-16｜P1证据摘记｜豆包工作：产品活跃度和企业营收口径不能混",
+    "30_资料库/原始资料/未整理｜2026-12-16｜P1证据摘记｜高瓴DVC英湃FDE实践：分货Agent取消周会与提案提效九成",
+    "30_资料库/原始资料/未整理｜2026-12-17｜P1证据摘记｜Bloom 端点观测：有监控不等于审批真正生效",
+    "30_资料库/原始资料/未整理｜2026-12-17｜P1证据摘记｜Helport 300自主AI催收单元：按实际回款计费的托管结果服务",
+    "30_资料库/原始资料/未整理｜2026-12-18｜P1证据摘记｜AuTHENA 预印本：身份、授权范围和人类确认分别留痕",
+    "30_资料库/原始资料/未整理｜2026-12-19｜P1证据摘记｜平安AI经营账本：Token成本、单位成功任务成本与经营价值归因",
+    "30_资料库/原始资料/未整理｜2026-12-20｜微信公众号｜MiniMax开源AI智能体运行平台：企业可自主搭建AI Agent系统",
+    "30_资料库/原始资料/未整理｜2026-12-20｜微信公众号｜天府新区的行政主体可能要迎来变数？",
+    "30_资料库/原始资料/未整理｜2026-12-20｜抖音分享｜Orca零基础全套教程：我如何管住8个AI干活",
+    "30_资料库/原始资料/未整理｜2026-12-20｜抖音分享｜谷歌反重力AI会员：5个隐藏福利与档位选择",
+    "30_资料库/原始资料/未整理｜2026-12-20｜抖音分享｜谷歌反重力Antigravity保姆级教程：零基础一次讲透",
+    "30_资料库/原始资料/部分回流｜2026-11-15｜用户提供｜企业级Agent与通用Agent分界线：身份授权执行审计恢复控制链与WorkBuddy×ADP权限对照（ChatGPT总结）",
+    "30_资料库/原始资料/部分回流｜2026-11-17｜用户提供｜自建Agent与Python对比腾讯ADP、零一万智万策与FDE两层复用（ChatGPT整理稿）",
+    "30_资料库/原始资料/部分回流｜2026-11-25｜用户提供｜个人Agent形态研究时间线：从小龙虾大厂助手到Harness·Bot·Personal Agent与生产级底座（对话整理稿）",
+    "30_资料库/原始资料/部分回流｜2026-12-20｜网页文章｜Agent落地安全与可审计边界：混合云架构、切入条件与基本面估值区分",
+    "30_资料库/原始资料/附件/raw-20261213-003/OCR截图转写",
+    "30_资料库/原始资料/附件/raw-20261213-004/OCR截图转写",
+    "30_资料库/每日扫描留底/README",
+    "30_资料库/每日扫描留底/公众号星标/2026-11-25",
+    "30_资料库/每日扫描留底/公众号星标/2026-11-26",
+    "30_资料库/每日扫描留底/公众号星标/2026-11-27",
+    "30_资料库/每日扫描留底/公众号星标/2026-11-28",
+    "30_资料库/每日扫描留底/公众号星标/2026-11-29",
+    "30_资料库/每日扫描留底/公众号星标/2026-11-30",
+    "30_资料库/每日扫描留底/公众号星标/2026-12-01",
+    "30_资料库/每日扫描留底/公众号星标/2026-12-02",
+    "30_资料库/每日扫描留底/公众号星标/2026-12-03",
+    "30_资料库/每日扫描留底/公众号星标/2026-12-04",
+    "30_资料库/每日扫描留底/公众号星标/2026-12-05",
+    "30_资料库/每日扫描留底/公众号星标/2026-12-06",
+    "30_资料库/每日扫描留底/公众号星标/2026-12-07",
+    "30_资料库/每日扫描留底/公众号星标/2026-12-08",
+    "30_资料库/每日扫描留底/公众号星标/2026-12-09",
+    "30_资料库/每日扫描留底/公众号星标/2026-12-10",
+    "30_资料库/每日扫描留底/公众号星标/2026-12-11",
+    "30_资料库/每日扫描留底/公众号星标/2026-12-13",
+    "30_资料库/每日扫描留底/公众号星标/2026-12-14",
+    "30_资料库/每日扫描留底/公众号星标/2026-12-15",
+    "30_资料库/每日扫描留底/公众号星标/2026-12-16",
+    "30_资料库/每日扫描留底/公众号星标/2026-12-17",
+    "30_资料库/每日扫描留底/公众号星标/2026-12-18",
+    "30_资料库/每日扫描留底/公众号星标/2026-12-19",
+    "30_资料库/每日扫描留底/公众号星标/2026-12-20",
+    "30_资料库/每日扫描留底/其他渠道/2026-11-24",
+    "30_资料库/每日扫描留底/其他渠道/2026-11-25",
+    "30_资料库/每日扫描留底/其他渠道/2026-11-26",
+    "30_资料库/每日扫描留底/其他渠道/2026-11-27",
+    "30_资料库/每日扫描留底/其他渠道/2026-11-28",
+    "30_资料库/每日扫描留底/其他渠道/2026-11-29",
+    "30_资料库/每日扫描留底/其他渠道/2026-11-30",
+    "30_资料库/每日扫描留底/其他渠道/2026-12-01",
+    "30_资料库/每日扫描留底/其他渠道/2026-12-02",
+    "30_资料库/每日扫描留底/其他渠道/2026-12-03",
+    "30_资料库/每日扫描留底/其他渠道/2026-12-04",
+    "30_资料库/每日扫描留底/其他渠道/2026-12-05",
+    "30_资料库/每日扫描留底/其他渠道/2026-12-06",
+    "30_资料库/每日扫描留底/其他渠道/2026-12-07",
+    "30_资料库/每日扫描留底/其他渠道/2026-12-08",
+    "30_资料库/每日扫描留底/其他渠道/2026-12-09",
+    "30_资料库/每日扫描留底/其他渠道/2026-12-10",
+    "30_资料库/每日扫描留底/其他渠道/2026-12-11",
+    "30_资料库/每日扫描留底/其他渠道/2026-12-12",
+    "30_资料库/每日扫描留底/其他渠道/2026-12-13",
+    "30_资料库/每日扫描留底/其他渠道/2026-12-14",
+    "30_资料库/每日扫描留底/其他渠道/2026-12-15",
+    "30_资料库/每日扫描留底/其他渠道/2026-12-16",
+    "30_资料库/每日扫描留底/其他渠道/2026-12-17",
+    "30_资料库/每日扫描留底/其他渠道/2026-12-18",
+    "30_资料库/每日扫描留底/其他渠道/2026-12-19",
+    "30_资料库/每日扫描留底/其他渠道/2026-12-20",
+    "40_专题知识库/AI/00_AI专题总览",
+    "40_专题知识库/AI/01_企业AI与生产级Agent总框架",
+    "40_专题知识库/AI/02_生产级AI Agent知识体系总览：层级·特性·术语",
+    "40_专题知识库/AI/AI Agent工程知识/01_基础概念与术语/AI Agent专业术语词典",
+    "40_专题知识库/AI/AI Agent工程知识/01_基础概念与术语/AI Agent全面理解",
+    "40_专题知识库/AI/AI Agent工程知识/01_基础概念与术语/AI Agent发展路径：从会说到会做再到能操作业务",
+    "40_专题知识库/AI/AI Agent工程知识/01_基础概念与术语/AI Agent工程的行业语言映射：从内部术语到Palantir与FDE数据治理标准",
+    "40_专题知识库/AI/AI Agent工程知识/01_基础概念与术语/AI Agent工程知识框架",
+    "40_专题知识库/AI/AI Agent工程知识/01_基础概念与术语/原始讨论｜ChatGPT生产级AI Agent框架（2026-06-11）",
+    "40_专题知识库/AI/AI Agent工程知识/01_基础概念与术语/技术分析：大模型训练过程——预训练、微调原理与工程细节",
+    "40_专题知识库/AI/AI Agent工程知识/02_业务语义与Ontology/Ontology基础概念：从本体论到企业业务对象",
+    "40_专题知识库/AI/AI Agent工程知识/02_业务语义与Ontology/Palantir式Ontology的真实价值：从业务语义到可执行系统",
+    "40_专题知识库/AI/AI Agent工程知识/03_生产级工程与架构/AI Agent后端工程化能力框架：分布式、异步、状态与可运维",
+    "40_专题知识库/AI/AI Agent工程知识/03_生产级工程与架构/Agent系统架构模式选型：从单Agent到Graph Workflow",
+    "40_专题知识库/AI/AI Agent工程知识/03_生产级工程与架构/从daily-work-summary实践看生产级AI工程化的通用标准",
+    "40_专题知识库/AI/AI Agent工程知识/03_生产级工程与架构/企业AI交互与业务执行架构：从五种交互模式到Business Action Layer",
+    "40_专题知识库/AI/AI Agent工程知识/03_生产级工程与架构/企业AI生产级架构八层与工程深度分级：从业务目标到真实交付的通用底座",
+    "40_专题知识库/AI/AI Agent工程知识/03_生产级工程与架构/企业AI自然语言交互与业务执行机制：把自然语言转换为有依据的业务行为",
+    "40_专题知识库/AI/AI Agent工程知识/03_生产级工程与架构/企业AI语义—业务执行架构：把人类语言转化为可信业务行为的六套工程机制",
+    "40_专题知识库/AI/AI Agent工程知识/03_生产级工程与架构/企业生产级AI体系框架：从基础设施到智能体与业务应用",
+    "40_专题知识库/AI/AI Agent工程知识/03_生产级工程与架构/微信本地聊天记录提取通道：wx-cli 打通方法论",
+    "40_专题知识库/AI/AI Agent工程知识/03_生产级工程与架构/生产级AI Agent工程体系的完整链路",
+    "40_专题知识库/AI/AI Agent工程知识/03_生产级工程与架构/生产级AI Agent工程纪律稳定层方法论：埋点·日志·BadCase管理·回归测试（不随模型过时的底座）",
+    "40_专题知识库/AI/AI Agent工程知识/03_生产级工程与架构/生产级Agent六大治理模块与工程骨架",
+    "40_专题知识库/AI/AI Agent工程知识/03_生产级工程与架构/生产级企业AI Agent工程术语体系：从案例到可面试的专业表达（对标大厂面试）",
+    "40_专题知识库/AI/AI Agent工程知识/04_知识库与记忆/三层知识库与RAG基础设施分型",
+    "40_专题知识库/AI/AI Agent工程知识/04_知识库与记忆/企业级知识基础设施架构：数据库、知识库、规则库（Ontology）与状态机",
+    "40_专题知识库/AI/AI Agent工程知识/04_知识库与记忆/显性知识与隐性知识的工程化入库机制",
+    "40_专题知识库/AI/AI Agent工程知识/04_知识库与记忆/生产级AI Agent记忆系统与Context调度",
+    "40_专题知识库/AI/AI Agent工程知识/04_知识库与记忆/生产级多轮Agent状态管理：从拼接历史对话到结构化状态与执行缓存",
+    "40_专题知识库/AI/AI Agent工程知识/04_知识库与记忆/生产级知识库工程的8大模块：数据·切分·索引·检索·生成·评估·工程·反馈",
+    "40_专题知识库/AI/AI Agent工程知识/05_多Agent与运行治理/为什么做多智能体：Codex内部多线程vs跨平台多智能体",
+    "40_专题知识库/AI/AI Agent工程知识/05_多Agent与运行治理/全域智能体健康度审查方法论",
+    "40_专题知识库/AI/AI Agent工程知识/05_多Agent与运行治理/全域智能体框架总览",
+    "40_专题知识库/AI/AI Agent工程知识/05_多Agent与运行治理/全域智能体系统本体与健康治理",
+    "40_专题知识库/AI/AI Agent工程知识/05_多Agent与运行治理/多Agent协作架构-豆包助手WorkBuddyFridayCodex全链路",
+    "40_专题知识库/AI/AI Agent工程知识/05_多Agent与运行治理/多Agent架构选型决策卡：Manager-Handoff-Agent-as-Tool",
+    "40_专题知识库/AI/AI Agent工程知识/05_多Agent与运行治理/多智能体共享记忆：TencentDB Agent Memory 评估",
+    "40_专题知识库/AI/AI Agent工程知识/05_多Agent与运行治理/多智能体协作闭环方法：主控-规划-执行-验收",
+    "40_专题知识库/AI/AI Agent工程知识/05_多Agent与运行治理/工业级多智能体协作系统设计：任务编排、依赖治理与结果对齐",
+    "40_专题知识库/AI/AI Agent工程知识/06_企业落地与FDE/FDE业务输出到后端工程的翻译映射：从业务对象到工程实现",
+    "40_专题知识库/AI/AI Agent工程知识/07_案例复盘与面试/AI Agent面试14题学习版：从概念到甘食记项目落地",
+    "40_专题知识库/AI/AI Agent工程知识/07_案例复盘与面试/AI Agent面试知识地图",
+    "40_专题知识库/AI/AI Agent工程知识/07_案例复盘与面试/AI咨询的系统性偏差复盘：从能论证观点到已解决问题——确认偏误、反向验证与提问框架",
+    "40_专题知识库/AI/AI Agent工程知识/07_案例复盘与面试/AI模型选型与订阅历史",
+    "40_专题知识库/AI/AI Agent工程知识/07_案例复盘与面试/原始素材/2026-10-30-成都荟锦路交通事故与保险理赔争议-原文全文",
+    "40_专题知识库/AI/AI Agent工程知识/07_案例复盘与面试/智能体使用逻辑问题复盘-垂直任务实践（旅行案例）",
+    "40_专题知识库/AI/AI Agent工程知识/07_案例复盘与面试/高质量Agent项目六标准：从简历加分到生产级自评清单",
+    "40_专题知识库/AI/AI Agent工程知识/08_项目运行记录/DeepSeek Harness Control Gateway 设计与调研",
+    "40_专题知识库/AI/AI Agent工程知识/08_项目运行记录/DeepSeek Harness 插件与模式设计规范 V1.1",
+    "40_专题知识库/AI/AI Agent工程知识/08_项目运行记录/DeepSeek Harness 插件与模式设计规范 V1.2",
+    "40_专题知识库/AI/AI Agent工程知识/08_项目运行记录/DeepSeek Harness 飞书 IM 接入搭建与运行记录",
+    "40_专题知识库/AI/AI Agent工程知识/08_项目运行记录/DeepSeek Harness与Agent运行时增量整理（2026-08-21至08-28）",
+    "40_专题知识库/AI/AI Agent工程知识/08_项目运行记录/Deepseek Harness：框架概念与专属智能体搭建",
+    "40_专题知识库/AI/AI Agent工程知识/08_项目运行记录/基于DeepSeek Harness的企业级Agent平台：MOVO社区版的产品增强层与多用户运行时治理",
+    "40_专题知识库/AI/AI Agent工程知识/08_项目运行记录/飞书多智能体连接故障恢复手册",
+    "40_专题知识库/AI/AI Agent工程知识/AI Agent工程知识V3导航",
+    "40_专题知识库/AI/AI Agent工程知识/AI Agent工程知识专题",
+    "40_专题知识库/AI/AI Agent工程知识/知识管理与认知内化：从收藏癖到主动提取的知识库建设哲学",
+    "40_专题知识库/AI/AI与装修设计/AI与装修设计专题",
+    "40_专题知识库/AI/AI与装修设计/floorplan-3d户型3D装修设计工具使用",
+    "40_专题知识库/AI/AI产业链与数字基础设施/AI产业链与数字基础设施专题",
+    "40_专题知识库/AI/AI产业链与数字基础设施/AI基础设施发展路径：从服务器到智算中心再到AI算力网络",
+    "40_专题知识库/AI/AI产业链与数字基础设施/AI时代演进史与数字基础设施总纲",
+    "40_专题知识库/AI/AI产业链与数字基础设施/AI时代资本支出链：从电力、算力、存储到Agent应用",
+    "40_专题知识库/AI/AI产业链与数字基础设施/AI泡沫三层传导：产业-债务-股市、AI债务与金融反身性（黄大圣叨叨叨）",
+    "40_专题知识库/AI/AI产业链与数字基础设施/AI算力经济学：需求增长、物理供给约束与智能抽象层",
+    "40_专题知识库/AI/AI产业链与数字基础设施/AI经济范式迁移：从流量逻辑到任务逻辑",
+    "40_专题知识库/AI/AI产业链与数字基础设施/APEC 2026 亚太工商领袖的AI判断：原话与产业含义",
+    "40_专题知识库/AI/AI产业链与数字基础设施/Token工厂完整产业链洞察：六个加工动作、网络护城河与三层包装",
+    "40_专题知识库/AI/AI产业链与数字基础设施/乌兰察布样本：东数西算与算电协同的北方解法",
+    "40_专题知识库/AI/AI产业链与数字基础设施/吉姆查诺斯AI投资泡沫论：技术价值与投资回报的分离",
+    "40_专题知识库/AI/AI产业链与数字基础设施/四川算电一体：从7810万千瓦负荷到算力政策与Token出海",
+    "40_专题知识库/AI/AI产业链与数字基础设施/有效算力与智算中心项目核验清单：从MFU到商业利用率",
+    "40_专题知识库/AI/AI产业链与数字基础设施/甘肃庆阳AI算力产业崛起与Token工厂",
+    "40_专题知识库/AI/AI产业链与数字基础设施/电网侧AI与新电力系统：五万亿投资、AI电源与电网智能化",
+    "40_专题知识库/AI/AI产业链与数字基础设施/算力中心投资潮：优质资产稀缺、壳芯成本结构与资本退出路径（财新周刊2026年11月封面报道）",
+    "40_专题知识库/AI/AI产业链与数字基础设施/算力基础设施与金融化增量整理（2026-08-21至08-28）",
+    "40_专题知识库/AI/AI产业链与数字基础设施/算力工厂与算力出海：从基础设施到跨境交付的完整链路",
+    "40_专题知识库/AI/AI产业链与数字基础设施/算力成为新一代房产——Token贷算力贷与算力金融化的中美双线观察",
+    "40_专题知识库/AI/AI产业链与数字基础设施/行业研究：国产开源大模型算力瓶颈——训练规模、出口管制与国产替代路径",
+    "40_专题知识库/AI/AI技术哲学与未来展望/AGI认知框架：从定义分歧到三位一体硅基生命形态与当前技术范式局限",
+    "40_专题知识库/AI/AI技术哲学与未来展望/AI Agent交互形态演进：从对话框到持久工作主体",
+    "40_专题知识库/AI/AI技术哲学与未来展望/AI技术哲学与未来展望专题导航",
+    "40_专题知识库/AI/AI技术哲学与未来展望/从OpenClaw到Grok Bot：AI Agent产品范式从任务执行到持久化数字工作主体",
+    "40_专题知识库/AI/AI技术哲学与未来展望/后AI时代的智力脱离肉身、财富分配与普通人IP窗口期：冯骥AI未来逻辑的外部解读（AI逼逼叨）",
+    "40_专题知识库/AI/AI技术哲学与未来展望/未来Agent形态判断：最终形态与Bot架构能否支撑（2026-11-07）",
+    "40_专题知识库/AI/AI政策与服务商生态/00_专题索引｜AI政策与服务商生态",
+    "40_专题知识库/AI/AI政策与服务商生态/AI商业模式：科技混子Chris的十种模式",
+    "40_专题知识库/AI/AI政策与服务商生态/FDE认证与职业发展全指南：从工信部官方认证到厂商认证的完整体系",
+    "40_专题知识库/AI/AI政策与服务商生态/工信部414号文深度解读：AI应用服务商资质申请、服务团组建与科技咨询公司转型路径",
+    "40_专题知识库/AI/AI政策与服务商生态/智赋万企：政策原文与机会判断",
+    "40_专题知识库/AI/Antigravity（反重力）本机部署与配置全记录",
+    "40_专题知识库/AI/Codex/Chrome CDP 浏览器操控技能",
+    "40_专题知识库/AI/Codex/Codex专题",
+    "40_专题知识库/AI/Codex/Codex五级用法演进模型",
+    "40_专题知识库/AI/Codex/Codex使用总结与知识库体系",
+    "40_专题知识库/AI/Codex/技术分析：Google Antigravity 编码Agent——模型分工编排、权限规则与跨工具迁移（对照 Codex 与 Claude Code）",
+    "40_专题知识库/AI/Personal Agents个人智能体/Personal Agents个人智能体专题导航",
+    "40_专题知识库/AI/Personal Agents个人智能体/技术分析：个人智能体偏好认知——行为任务数据与表达数据的价值分层及数据源面",
+    "40_专题知识库/AI/UI与AI结合/UI与AI结合专题",
+    "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/AI交付行业观察：走访7个团队后的困境机会与危机",
+    "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/AI时代的FDE变体：从Palantir驻场模式到Agent工厂",
+    "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/AI进入组织的三个前置条件：虎嗅FM节67天实录的规则生成、口径统一与授权边界",
+    "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/ANC方法论：FDE如何用AI原生组织承接企业落地",
+    "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE 访谈到业务关系模型的编译方法",
+    "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE上线安全清单：从能跑到敢用的六道门自动化四级与可靠性服务目标",
+    "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE与AI架构师核心资产能力",
+    "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE与甲方沟通：从经营问题到业务闭环Agent与AI经营中枢",
+    "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE业务需求访谈SOP",
+    "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE中国市场现状：报价区间、信任门槛与三种交付陷阱",
+    "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE交付方法论与甘食记案例",
+    "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE企业真实落地案例库：按行业分类的企业AI落地实战",
+    "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE售前商务与销售推进：信任建立、需求翻译、定价回款与责任保密",
+    "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE商业级智能体交付框架",
+    "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE四项核心工程能力：从做出智能体到做出生产级系统",
+    "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE在甲方搭建Ontology Objects的完整工作流（含客户沟通+行业语言对齐）",
+    "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE建设轻量业务Ontology：从关系模型设计到飞书实施验收",
+    "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE搭建智能体落地：企业分级、平台选型与合规交付",
+    "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE生产级AI Agent五阶段方法论与AI基建协同",
+    "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE立项与验收的硬门槛：从要不要上到留下什么",
+    "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/从甘食记MVP到可交付B端产品：FDE产品化路线图",
+    "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/企业AI落地5环节诊断框架：从老板牵头到技术选型的FDE沟通方法论",
+    "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/企业AI项目认知体系：四个关键问题看透任何AI项目本质",
+    "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/企业生产级Agent判断与交付顺序：从业务切片到控制面",
+    "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/企业级MaaS架构与落地路径：从六个案例看AI控制面的具象化",
+    "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/制造业AI落地的隐性鸿沟：非结构化信息、员工使用习惯与AI中间层解决方案",
+    "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/垂直深耕与交付壁垒：个人小团队FDE与小型软件公司的可行出路",
+    "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/外贸公司扫楼陌拜案例：卖家讲概念vs买家有认知——FDE销售沟通的反面教材",
+    "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/央国企AI落地专题：从工程痛点到组织体系的完整框架",
+    "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/央国企AI落地组织体系：四层协作、场景选择与人的获得感",
+    "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/央国企智能体落地难：90%项目被砍掉的四大工程痛点与生产级解法",
+    "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/平台型AI与定制Agent选型判断：数字员工还是AI生产线",
+    "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/政务国企案例：345万央国企报销智能体——LangGraph多智能体+知识图谱规则引擎",
+    "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/政务案例：车管所材料审核智能体——从遗留系统运维到OCR+大模型+RPA自动化的FDE实战",
+    "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/桐昆FDE五段闭环的解剖：把交付拆成可验收的业务指标链",
+    "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/生产级AI Agent成熟度评估框架：八维五阶评估模型与行业适配",
+    "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/科技咨询公司FDE访谈样本：从业务线选择到项目交付Agent",
+    "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/腾讯FDE模式行业观察与实践报告研究",
+    "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/迈富时FDE落地框架拆解：五步闭环与三门一表权责治理",
+    "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/零一万物FDE与企业AI落地模式",
+    "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/AI与餐饮结合：多门店批量与双态展示",
+    "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/AI与餐饮结合：成本供应链域与财务域",
+    "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/AI与餐饮结合：第二货架与服务边界",
+    "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/AI数字化招标与合规治理框架",
+    "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/AI落地门槛悖论：低门槛入场与工程化难度被掩盖的隐忧",
+    "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/Palantir Ontology Pipeline商业模式与甘食记框架融合",
+    "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/任务闭环与业务闭环分离：数字岗位Agent与经营Agent的两条路线",
+    "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/企业AI与FDE增量整理（2026-08-27至08-28）",
+    "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/企业AI专题轻量编译流程",
+    "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/企业AI从试点到可交付项目：商业化与组织落地实战",
+    "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/企业AI六维度正交分析框架：跨行业架构识别对标与生产级判断",
+    "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/企业AI平台架构：业务工作台、统一控制面与运行服务",
+    "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/企业AI知识资产与RAG工程关系图",
+    "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/企业AI知识资产：从知识库到组织能力与AI复利",
+    "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/企业AI落地的五堵墙+四层面系统工程+五层落地方法论",
+    "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/企业AI落地的伴生技术与流程重构框架",
+    "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/企业AI蓝图：经营、知识、AI架构与工程",
+    "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/企业Agent可信执行控制面：三级授权操作留痕与业务语义层",
+    "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/企业应用架构六阶段演化与AI Agent融合路径",
+    "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/企业智能体架构层次：框架、服务器、模型平台与业务系统",
+    "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/企业级 Agent 四条落地路线：流程编排、自主 Agent、知识沉淀与产品壳封装——ADP 案例对照与定位判断",
+    "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/企业级办公Agent：从个人提效到对经营结果负责（2026年11月行业观察）",
+    "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/企业级部门智能体全景到跨部门落地架构",
+    "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/可交付型智能体搭建方法论：从软规则到确定性运行时与质量门禁",
+    "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/按业务形态设计AI Agent架构：日经营型、项目制与产品化项目",
+    "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/本地智能体项目文件分层与产品交付框架",
+    "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/生产级AI Agent的三层标准：方法标准、实现标准与对标标准",
+    "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/生产级AI Agent融合架构：AI推理+企业级数据治理",
+    "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/餐饮经营智能体模板与FDE客户对接知识框架",
+    "40_专题知识库/AI/企业AI与智能体商业化/03_WorkBuddy与Agent平台/OpenClaw统一调用入口与委派规则",
+    "40_专题知识库/AI/企业AI与智能体商业化/03_WorkBuddy与Agent平台/WorkBuddy与MCP落地业务场景的通用失败模式与治理框架",
+    "40_专题知识库/AI/企业AI与智能体商业化/03_WorkBuddy与Agent平台/WorkBuddy专家包与专家团搭建SOP",
+    "40_专题知识库/AI/企业AI与智能体商业化/03_WorkBuddy与Agent平台/WorkBuddy助理配置与记忆管理手册",
+    "40_专题知识库/AI/企业AI与智能体商业化/03_WorkBuddy与Agent平台/WorkBuddy智能体运营机制（Agent Ontology）",
+    "40_专题知识库/AI/企业AI与智能体商业化/03_WorkBuddy与Agent平台/WorkBuddy稳定智能体架构搭建框架",
+    "40_专题知识库/AI/企业AI与智能体商业化/03_WorkBuddy与Agent平台/WorkBuddy经营主理人搭建与甘食记模拟数据测试",
+    "40_专题知识库/AI/企业AI与智能体商业化/03_WorkBuddy与Agent平台/WorkBuddy自动化任务与手动会话运行一致性",
+    "40_专题知识库/AI/企业AI与智能体商业化/03_WorkBuddy与Agent平台/WorkBuddy调用百炼Agent与Workflow的组合打法",
+    "40_专题知识库/AI/企业AI与智能体商业化/03_WorkBuddy与Agent平台/WorkBuddy连接图谱",
+    "40_专题知识库/AI/企业AI与智能体商业化/03_WorkBuddy与Agent平台/内部超级团队架构：WorkBuddy与平板Codex调用OpenClaw和Hermes",
+    "40_专题知识库/AI/企业AI与智能体商业化/03_WorkBuddy与Agent平台/多智能体双向连接架构_20260610",
+    "40_专题知识库/AI/企业AI与智能体商业化/03_WorkBuddy与Agent平台/本目录说明：WorkBuddy作为Agent的应用",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/制造企业案例：汽车零部件企业AI数据分析系统——从数据孤岛到全链路打通",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/客户业务API到经营分析与飞书多维表格闭环SOP",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/小型文化咨询公司 AI Agent 整体落地方案",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/小程序数据结构与API接入调研框架",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/ChatGPT-客户星图闭环裁定-20261203",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/ChatGPT-客户资产聚合机制裁定-20261203",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/ChatGPT-架构改造汇报与求评-20261202",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/ChatGPT-版本命名与文档体系裁定-20261202",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/ChatGPT-第三轮汇报-回归26of30求裁定-20261202",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/ChatGPT-第二轮汇报-P0验证结果-20261202",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/ChatGPT-结果汇报-工程收口求裁定-20261202",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/ChatGPT-评审回复-P0验证结果-20261202",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/ChatGPT-评审回复-最终收口裁定-20261202",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/ChatGPT-评审回复-架构改造-20261202",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/ChatGPT-评审回复-第三轮裁定-20261202",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/30条回归报告-20261202",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/30条回归报告-修复后第三轮-20261202",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/30条回归缺陷修复记录-20261202",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/CloudBase承载版搭建记录",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/云端承载方案与执行形态裁定",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/交接执行清单-20261202",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/己未V27-Agentic-Workflow-实验设计",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/己未客户资产业务认知库",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/本地执行版搭建记录",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/架构说明",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/正式切换执行清单-豆包版-20261203",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/事实驱动录入引擎/隔离库验收报告-20261202",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/客户资产底层知识层设计",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/客户资产总表-字段字典",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP改造项目结构",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP文件说明",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点运行契约与验收口径",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未AI系统×腾讯ADP目标架构基线",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未客户资产体系V1.0-总体设计方案",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未客户资产工作台-设计规格-20261203",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未客户资产星萃网站",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未客户资产框架的交互",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未客户资产跨表关系与数据映射矩阵",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未引擎命名与版本登记表",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未文化 AI Agent 项目实施流程：客户录入MCP与WorkBuddy专家团",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未文化AI落地-首次接触沟通作战卡-测试版",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未文化AI落地首谈会议纪要：客户资产管理第一阶段",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未文化CRM演进复盘：从V1模型直写Base到V4异步Worker架构的四阶段工程演进",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未文化CRM系统生产级Agent标准对标分析：六大模块差距与落地路径",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未文化咨询公司 FDE 落地与生产级 Agent 实战手册",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未文化系统全周期演进脉络：从首谈口述到ADP直连与事实引擎（2026-08～2026-12）",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未文化资料速查入口",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未系统代码资产与运行形态总表",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未系统全貌",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/桌面与知识库融合说明",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/过程文档与交付包入库/00-今日改动索引",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/过程文档与交付包入库/20261130-adp-v166-sanitized-brief",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/过程文档与交付包入库/ADP版本现状与上线条件",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/过程文档与交付包入库/Jiwei-ADP-current-system-brief-2026-12-02",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/过程文档与交付包入库/交付报告-v26",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/过程文档与交付包入库/己未CRM-全链路现状快照-20261202",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/过程文档与交付包入库/己未客户资产体系-搭建总纲",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/过程文档与交付包入库/己未文化-CEO交互入口与双渠道客户资产汇聚规划-原文20261214",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/过程文档与交付包入库/己未文化搭建总纲（桌面入口-20261203）",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/过程文档与交付包入库/最终验收报告-v26",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/文化咨询公司AI Agent主方案V4.3",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/文化咨询公司甲方最小切口：咨询后服务记录闭环",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/游戏公司AI组织落地：从流程提效到生产方式重构",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/游戏公司AI落地通用执行框架：从生产侧库到组织记忆",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/甘食记/WorkBuddy餐饮方法稿对甘食记项目的增量：口径字典、双态大屏与Skill生产线",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/甘食记/多门店经营智能体的批量分析与扩展性架构",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/甘食记/甘食记Ontology对象网络设计",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/甘食记/甘食记从经营日报 Agent 到轻量经营 Ontology 主线",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/甘食记/甘食记六个缺失场景的Agent与工作流落地设计：三篇餐饮方法稿×既有餐饮方法论",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/甘食记/甘食记经营专家团试验复盘：从MD规则驱动转向确定性运行时",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/甘食记/甘食记经营工作台建设与验收",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/甘食记/甘食记经营日报：从 Prompt 规则到 MCP 流程控制器",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/甘食记/甘食记经营智能体完整演进复盘：从模拟数据到受保护生产基线",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/甘食记/甘食记经营智能体需求诊断清单",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/甘食记/甘食记经营智能体：从规则补丁到三角色协作",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/甘食记/甘食记经营系统1.0框架总结",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/甘食记/甘食记经营系统完整演进时间线",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/甘食记/甘食记经营系统生产级架构演进：从MD规则到确定性运行时与发布回执",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/甘食记/飞书企业管理模块接入甘食记经营系统融合方案",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/科技咨询公司业务AI系统落地方案",
+    "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/餐饮客户已有基础设施后的AI Agent",
+    "40_专题知识库/AI/企业AI与智能体商业化/05_行业案例与外部证据/万策与万智平台落地机制：两个平台怎么跑起来",
+    "40_专题知识库/AI/企业AI与智能体商业化/05_行业案例与外部证据/五粮液H321营销AI采购公告拆解：一年期八项服务怎么交付",
+    "40_专题知识库/AI/企业AI与智能体商业化/05_行业案例与外部证据/制造企业案例：TCL——AI全流程落地、硅基员工与产业新基建定位",
+    "40_专题知识库/AI/企业AI与智能体商业化/05_行业案例与外部证据/制造企业案例：蔚来——CBU经营对象驱动的AI原生组织整体转型",
+    "40_专题知识库/AI/企业AI与智能体商业化/05_行业案例与外部证据/待整理稿｜AI商业落地第一步是数据治理（Corvera案例）",
+    "40_专题知识库/AI/企业AI与智能体商业化/05_行业案例与外部证据/政务AI Agent工程化与上海6598万招标研究",
+    "40_专题知识库/AI/企业AI与智能体商业化/05_行业案例与外部证据/斯坦福企业AI实战手册：51个成功样本与三档人机协作模式",
+    "40_专题知识库/AI/企业AI与智能体商业化/05_行业案例与外部证据/李开复企业AI认知：从基座大模型到一号位工程",
+    "40_专题知识库/AI/企业AI与智能体商业化/05_行业案例与外部证据/案例-美团小团Agent工程化差距分析",
+    "40_专题知识库/AI/企业AI与智能体商业化/05_行业案例与外部证据/电力合作伙伴能力画像与充电桩新政挂钩",
+    "40_专题知识库/AI/企业AI与智能体商业化/05_行业案例与外部证据/腾讯Marvis与操作系统级Agent产品思维",
+    "40_专题知识库/AI/企业AI与智能体商业化/05_行业案例与外部证据/蜀道金租生产级AI建设方案：从个人辅助到企业生产级的演进路径",
+    "40_专题知识库/AI/企业AI与智能体商业化/05_行业案例与外部证据/行业研究：GEO与AI信源建设——从内容铺量到品牌数据资产与AI电商决策链",
+    "40_专题知识库/AI/企业AI与智能体商业化/05_行业案例与外部证据/跨国公司员工用Claude的一手见闻：英特尔中国每月240美金API额度（2026-11-07）",
+    "40_专题知识库/AI/企业AI与智能体商业化/05_行业案例与外部证据/集成商AI基础设施布局到AI Agent生产企业演进路径",
+    "40_专题知识库/AI/企业AI与智能体商业化/05_行业案例与外部证据/零一万物CTO视角：从万策概念到私有化部署与数据库工程",
+    "40_专题知识库/AI/企业AI与智能体商业化/05_行业案例与外部证据/零一万物企业AI落地专题",
+    "40_专题知识库/AI/企业AI与智能体商业化/05_行业案例与外部证据/零一万物企业AI落地整体打法：从基座模型退出到产业AI与主权AI",
+    "40_专题知识库/AI/企业AI与智能体商业化/05_行业案例与外部证据/零一万物落地流程与MaaS架构深度拆解：从四阶段十二步到万智万策双平台与己未文化对照",
+    "40_专题知识库/AI/企业AI与智能体商业化/05_行业案例与外部证据/零一万物落地路径与客户实证：企业怎么用它的产品提升AI运营",
+    "40_专题知识库/AI/企业AI与智能体商业化/05_行业案例与外部证据/零一万物：万策决策中枢、一号位工程与企业AI落地研究",
+    "40_专题知识库/AI/企业AI与智能体商业化/05_行业案例与外部证据/飞书跨部门协作案例：从汽车销售生产到甘食记经营任务闭环",
+    "40_专题知识库/AI/企业AI与智能体商业化/05_行业案例与外部证据/飞书轻量经营系统 vs Palantir 企业级壁垒：核心哲学一致但工程代差",
+    "40_专题知识库/AI/企业AI与智能体商业化/05_行业案例与外部证据/黄仁勋Harness工程论：企业AI落地的范式转移",
+    "40_专题知识库/AI/企业AI与智能体商业化/07_千问办公与行业落地/千问办公经营日报落地：甘食记口径×经营专家套件",
+    "40_专题知识库/AI/企业AI与智能体商业化/08_智能体Harness搭建/智能体Harness搭建",
+    "40_专题知识库/AI/企业AI与智能体商业化/08_智能体Harness搭建/火山HiAgent、阿里百炼、腾讯WMA企业Agent平台对照",
+    "40_专题知识库/AI/企业AI与智能体商业化/08_智能体Harness搭建/腾讯云 ADP 与 WorkBuddy Managed Agents：选型和搭建对照",
+    "40_专题知识库/AI/企业AI与智能体商业化/08_智能体Harness搭建/腾讯云 WMA 智能体构建与操作台现状",
+    "40_专题知识库/AI/企业AI与智能体商业化/08_智能体Harness搭建/阿里云百炼与FDE智能体项目沉淀索引",
+    "40_专题知识库/AI/企业AI与智能体商业化/2026年AI商业化生态认知框架：从六种形态到三条路径的商业判断",
+    "40_专题知识库/AI/企业AI与智能体商业化/AI 原生企业管理系统（轻量版）/AI 原生企业管理系统（轻量版）：初创公司的基础逻辑",
+    "40_专题知识库/AI/企业AI与智能体商业化/AI 原生企业管理系统（轻量版）/AI 原生企业管理系统（轻量版）：初创公司的基础逻辑（含知识飞轮方法论）",
+    "40_专题知识库/AI/企业AI与智能体商业化/AI 原生企业管理系统（轻量版）/AI 原生企业管理系统（轻量版）：初创公司的基础逻辑（含飞书妙记+WorkBuddy 实战方案）",
+    "40_专题知识库/AI/企业AI与智能体商业化/AI 原生企业管理系统（轻量版）/AI 原生企业管理系统：隐性知识飞轮（AI 从工具到老师傅的进化）",
+    "40_专题知识库/AI/企业AI与智能体商业化/AI 原生企业管理系统（轻量版）/AI原生组织：从岗位到任务的底层变革（曾鸣）",
+    "40_专题知识库/AI/企业AI与智能体商业化/AI 原生企业管理系统（轻量版）/README",
+    "40_专题知识库/AI/企业AI与智能体商业化/AI与餐饮结合：行业框架与案例索引",
+    "40_专题知识库/AI/企业AI与智能体商业化/企业AI与智能体商业化V3导航",
+    "40_专题知识库/AI/企业AI与智能体商业化/企业AI与智能体商业化专题",
+    "40_专题知识库/AI/企业AI与智能体商业化/企业AI专题索引",
+    "40_专题知识库/AI/企业AI与智能体商业化/企业AI价值兑现：从成本表到利润表的四张表",
+    "40_专题知识库/AI/企业AI与智能体商业化/原始资料",
+    "40_专题知识库/AI/企业AI与智能体商业化/原始资料/ChatGPT对话｜企业级AI落地五层框架：V26-1录入Agent、WMA与WorkBuddy Enterprise组织分发｜2026-12-15",
+    "40_专题知识库/AI/企业AI与智能体商业化/原始资料/ChatGPT对话｜己未系统设计：AI录入净价值、工程复杂度与交付验收｜2026-11-30",
+    "40_专题知识库/AI/企业AI与智能体商业化/原始资料/ChatGPT对话｜游戏公司AI组织落地｜2026-08-11",
+    "40_专题知识库/AI/企业AI与智能体商业化/原始资料/GPT对话原稿：AI时代演进史与数字基础设施方向",
+    "40_专题知识库/AI/企业AI与智能体商业化/原始资料/GPT对话原稿：ERP边界与生产级Agent数字化前置",
+    "40_专题知识库/AI/企业AI与智能体商业化/原始资料/GPT对话原稿：企业知识库与隐性经验资产化",
+    "40_专题知识库/AI/企业AI与智能体商业化/原始资料/GPT对话原稿：企业级数据库与知识库架构边界",
+    "40_专题知识库/AI/企业AI与智能体商业化/原始资料/GPT对话原稿：线下餐饮门店数字化链路与Agent叠加点",
+    "40_专题知识库/AI/企业AI与智能体商业化/原始资料/GPT对话原稿：部门Agent、业务闭环与AI经营中枢三层关系",
+    "40_专题知识库/AI/企业AI与智能体商业化/原始资料/GPT对话原稿：隐性知识的工程化采集与入库机制",
+    "40_专题知识库/AI/企业AI与智能体商业化/原始资料/GPT对话原稿：零一万物AI智能体落地与万策官方解读",
+    "40_专题知识库/AI/企业AI与智能体商业化/原始资料/GPT对话原稿：项目交付型Agent的RAG知识库工程链路",
+    "40_专题知识库/AI/企业AI与智能体商业化/原始资料/IMA检索记录：AI时代资本支出链与应用承接断点",
+    "40_专题知识库/AI/企业AI与智能体商业化/原始资料/WorkBuddy甘食记经营分析专家团搭建全记录",
+    "40_专题知识库/AI/企业AI与智能体商业化/原始资料/企业应用架构六阶段演化：从三张Excel到六大中台",
+    "40_专题知识库/AI/企业AI与智能体商业化/原始资料/制造业AI改造前线判断：先碰信息流而不是生产线",
+    "40_专题知识库/AI/企业AI与智能体商业化/原始资料/抖音视频原文：实体制造企业12部门与586个AI业务场景",
+    "40_专题知识库/AI/企业AI与智能体商业化/原始资料/科技咨询公司三类业务形态与访谈顺序",
+    "40_专题知识库/AI/企业AI与智能体商业化/原始资料/科技咨询公司正式版知识库与RAG架构",
+    "40_专题知识库/AI/企业AI与智能体商业化/原始资料/科技咨询项目交付Agent工程颗粒度选型",
+    "40_专题知识库/AI/企业AI与智能体商业化/原始资料/科技咨询项目交付作战系统与轻量Ontology设计",
+    "40_专题知识库/AI/企业AI与智能体商业化/原始资料/美团AI经营参谋与甘食记内部经营系统边界讨论",
+    "40_专题知识库/AI/企业AI与智能体商业化/原始资料/行业视频原稿：交付结果而非交付工具，Vibe Coding打开企业付费意愿",
+    "40_专题知识库/AI/企业AI与智能体商业化/原始资料/飞书跨部门协作视频文案：汽车销售生产与一线任务闭环",
+    "40_专题知识库/AI/企业AI与智能体商业化/战略判断：从AI研究者到用AI的经营者——交易优先、路径B优先与商业闭环",
+    "40_专题知识库/AI/企业AI与智能体商业化/黄有璨AI认知全景：三个AI化、三个杠杆与临界点判断",
+    "40_专题知识库/AI/生产级与企业级AI运用评估框架",
+    "40_专题知识库/AI/电商与跨境电商与AI/电商与跨境电商与AI专题",
+    "40_专题知识库/AI/电商与跨境电商与AI/电商内容生产流程：脚本分镜参考图到Seedance出镜与剪映成片",
+    "40_专题知识库/AI/电商与跨境电商与AI/电商引流成交链路：外卖券社群CPS返利拆解与AI打通方案",
+    "40_专题知识库/低空经济/从土地批租到空域资本化：资源变现的类比、约束与待破题口",
+    "40_专题知识库/低空经济/低空空域资源商业化：机制框架与可信度甄别",
+    "40_专题知识库/低空经济/低空经济专题",
+    "40_专题知识库/低空经济/低空经济特许经营权：9.24亿平阴案的机制、法律边界与待破题口",
+    "40_专题知识库/低空经济/成都双流低空物流航线空域审批深度分析",
+    "40_专题知识库/低空经济/成都首条常态化低空城市物流航线",
+    "40_专题知识库/低空经济/空域审批与协调：军方终审链路、深圳成都模式对比与咨询商生态",
+    "40_专题知识库/低空经济/空天智航与丰翼合作模式分析",
+    "40_专题知识库/低空经济/蜀道集团低空经济：无人机巡检·招投标采购与产业协作体系",
+    "40_专题知识库/低空经济/蜀道集团大疆无人机巡检：采购投资与融资租赁测算",
+    "40_专题知识库/房地产与城市财政/828房地产新政与房地产发展新模式：制度重构、利益分配与行业出清",
+    "40_专题知识库/房地产与城市财政/房地产与城市财政专题",
+    "40_专题知识库/房地产与城市财政/案例复盘：成都招商玺业主沟通会——降价担忧、交付品质谈判与合同约束边界",
+    "40_专题知识库/房地产与城市财政/现房销售与供给侧改革：摩根士丹利五大高频问题解读与房地产商业模式重构",
+    "40_专题知识库/政府资源配置与政策落地机制/《从规划到落地：郫都科创新城产业用地的法定生成与招商实施路径》",
+    "40_专题知识库/政府资源配置与政策落地机制/《成都市政府投资管理办法》",
+    "40_专题知识库/政府资源配置与政策落地机制/企业投资项目决策与审批链条：国资监管线、法定备案制与省市重点项目路径——以兴城国际足球体育公园为例",
+    "40_专题知识库/政府资源配置与政策落地机制/分散探索与重新集中：D国共生张力下的组织重建与信用极限（原文）",
+    "40_专题知识库/政府资源配置与政策落地机制/原始资料/2026-07-03省委专题会议支持天府新区公开报道与对话摘录",
+    "40_专题知识库/政府资源配置与政策落地机制/央企名号与旧改资源套利：中信置业—桦盛系政商交易链条（马兴瑞案）",
+    "40_专题知识库/政府资源配置与政策落地机制/工信部414号文：人工智能应用服务商培育与FDE中间层机会",
+    "40_专题知识库/政府资源配置与政策落地机制/总包拿项目与项目运作全流程：从中标摸底到质保金回收",
+    "40_专题知识库/政府资源配置与政策落地机制/成都高新区2025年项目投资梳理总结",
+    "40_专题知识库/政府资源配置与政策落地机制/成都高新区和天府新区2025年预算重点安排分析",
+    "40_专题知识库/政府资源配置与政策落地机制/政府市政项目从立项到决算全流程：建设单位视角与投资控制五道红线",
+    "40_专题知识库/政府资源配置与政策落地机制/政府投资项目和金额逻辑",
+    "40_专题知识库/政府资源配置与政策落地机制/政府招商和企业落地",
+    "40_专题知识库/政府资源配置与政策落地机制/政府招商落地方法论：从链主企业招商到天府新区升级的整合研究",
+    "40_专题知识库/政府资源配置与政策落地机制/政府推动产业发展的政策传导与招商逻辑",
+    "40_专题知识库/政府资源配置与政策落地机制/政府资源配置与政策落地机制专题",
+    "40_专题知识库/政府资源配置与政策落地机制/政府重大项目决策机制与省市区三级分工：以成都为案例",
+    "40_专题知识库/政府资源配置与政策落地机制/政府项目建设流程和不同阶段",
+    "40_专题知识库/政府资源配置与政策落地机制/政治体制与经济发展：分散探索、资源集中与科技创新",
+    "40_专题知识库/政府资源配置与政策落地机制/政策传导链条分析模板",
+    "40_专题知识库/政府资源配置与政策落地机制/政策法规层级与国家省市区传导逻辑：以低空空域制度为背景",
+    "40_专题知识库/政府资源配置与政策落地机制/生物城220千伏电力通道项目",
+    "40_专题知识库/政府资源配置与政策落地机制/省委专题会议支持天府新区：省级资源配置平台化案例",
+    "40_专题知识库/政府资源配置与政策落地机制/蜀道集团存量资产证券化：从四川成渝120亿类REITs看基建资金盘活与一卖一建",
+    "40_专题知识库/法律/25万元给付型不当得利案：裁判、证据与检察监督",
+    "40_专题知识库/法律/个案资料（私密）/25万元不当得利案/二审代理意见与双模型对比报告",
+    "40_专题知识库/法律/中国立法体系总览",
+    "40_专题知识库/法律/二审换推理路径与辩论原则-20261204",
+    "40_专题知识库/法律/低空经济法律体系：按层级梳理对社会经济政治的影响",
+    "40_专题知识库/法律/决策传导框架：法律政策的层级体系与影响预判",
+    "40_专题知识库/法律/梁许案诉讼线梳理-20261204",
+    "40_专题知识库/法律/民事检察监督申请书分析-20261204",
+    "40_专题知识库/法律/民事终审后的救济：再审申请、检察建议与抗诉",
+    "40_专题知识库/法律/民事诉讼复盘方法：找准裁判理由，再逐笔核证",
+    "40_专题知识库/法律/法律专题",
+    "40_专题知识库/法律/给付型不当得利案-代为履行定性与抗诉分析-20261204",
+    "40_专题知识库/法律/给付型不当得利案-裁判文书核对-20261204",
+    "40_专题知识库/法律/给付型不当得利案-讨论纪要-20261204",
+    "40_专题知识库/法律/诉讼文书措辞与推定风险-20261204",
+    "40_专题知识库/生物医疗与生物医药/IMA原始资料/01_刘教授落地成都核心诉求全解析",
+    "40_专题知识库/生物医疗与生物医药/IMA原始资料/02_生物医药产业-刘朝山教授",
+    "40_专题知识库/生物医疗与生物医药/IMA原始资料/03_南湖实验室GPAS项目",
+    "40_专题知识库/生物医疗与生物医药/IMA原始资料/04_赜灵生物发展前景",
+    "40_专题知识库/生物医疗与生物医药/IMA原始资料/05_从青千到杰青全景图谱",
+    "40_专题知识库/生物医疗与生物医药/IMA原始资料/06_生物医药产业链上下游相关分析",
+    "40_专题知识库/生物医疗与生物医药/IMA原始资料/07_生物医药专业术语概念解析",
+    "40_专题知识库/生物医疗与生物医药/IMA原始资料/08_生物科技转化服务链条",
+    "40_专题知识库/生物医疗与生物医药/IMA原始资料/09_创新药和科研医药消费品",
+    "40_专题知识库/生物医疗与生物医药/IMA原始资料/10_生物医疗产业布局",
+    "40_专题知识库/生物医疗与生物医药/刘教授2500万项目判断",
+    "40_专题知识库/生物医疗与生物医药/刘教授_上游机制研究与下游工程AI价值链",
+    "40_专题知识库/生物医疗与生物医药/刘教授核心档案",
+    "40_专题知识库/生物医疗与生物医药/抗癌药两条路线与AI定位",
+    "40_专题知识库/生物医疗与生物医药/生物医疗与生物医药专题",
+    "40_专题知识库/生物医疗与生物医药/生物医药内容提炼",
+    "40_专题知识库/金融体系与资本市场/00_专题索引｜金融体系与资本市场",
+    "40_专题知识库/金融体系与资本市场/01_金融体系基础框架/中国金融体系75年演变：从大一统到一局一行一会",
+    "40_专题知识库/金融体系与资本市场/02_银行体系与货币政策/中国货币政策框架与工具体系：从数量型到价格型的转型",
+    "40_专题知识库/金融体系与资本市场/02_银行体系与货币政策/产业金融与融资租赁：蜀道集团案例集",
+    "40_专题知识库/金融体系与资本市场/02_银行体系与货币政策/人民币国际化：从贸易结算到全球储备货币的进阶",
+    "40_专题知识库/金融体系与资本市场/02_银行体系与货币政策/行业研究：中资海外项目融资——政策性银行出海、EPC打包、担保保险结构与跨境风险",
+    "40_专题知识库/金融体系与资本市场/03_资本市场与直接融资/中国资本市场改革与直接融资发展：从核准制到全面注册制的历史性拐点",
+    "40_专题知识库/金融体系与资本市场/04_金融监管与风险防范/金融监管与系统性风险防范：从包商银行破产到影子银行整治的中国实践",
+    "40_专题知识库/金融体系与资本市场/05_房地产金融与城市财政/房地产金融体系与828新政后的信贷逻辑重构",
+    "40_专题知识库/金融体系与资本市场/06_金融科技与数字金融/数字人民币与金融科技发展：从境内试点到mBridge跨境支付的商业化放量",
+    "50_资产库/资产库V3导航",
+    "50_资产库/AI工具与自动化资产/2026-08-08-飞书妙记工作流整合",
+    "50_资产库/AI工具与自动化资产/2026-10-30-重要问题客观答案四段式提示词",
+    "50_资产库/AI工具与自动化资产/2026-10-31-AI判断阅读守则：把回答当证据不当结论",
+    "50_资产库/AI工具与自动化资产/2026-11-03-腾讯位置服务（LBS）接入与Key配置",
+    "50_资产库/AI工具与自动化资产/2026-11-28-Obsidian官方Agent连接器技能包",
+    "50_资产库/AI工具与自动化资产/2026-12-15-飞书多维表格模板案例库入口",
+    "50_资产库/AI工具与自动化资产/README",
+    "60_问题与洞察/问题与洞察V3导航",
+    "60_问题与洞察/徐总问题专题库/00_问题专题库总览",
+    "60_问题与洞察/徐总问题专题库/01_AI产业链与基础设施/2026-08-03_算力工厂与算力出海",
+    "60_问题与洞察/徐总问题专题库/01_AI产业链与基础设施/2026-08-06_智算中心结构性分化：建设者定位、运营缺口与泡沫判断",
+    "60_问题与洞察/徐总问题专题库/01_AI产业链与基础设施/2026-08-06_远景乌兰察布算力基地分析",
+    "60_问题与洞察/徐总问题专题库/01_AI产业链与基础设施/2026-09-08_算力紧张与AI泡沫：同一个硬币的两面——供给约束与需求真实性的交叉判断",
+    "60_问题与洞察/徐总问题专题库/02_企业AI与商业化/2026-08-11_企业AI落地为什么会卡在员工执行习惯与组织记忆",
+    "60_问题与洞察/徐总问题专题库/02_企业AI与商业化/2026-08-11_游戏公司AI落地通用执行框架：从生产侧库到组织记忆",
+    "60_问题与洞察/徐总问题专题库/02_企业AI与商业化/2026-08-18_企业AI落地问题总和：战略-机制-卡点三层融合",
+    "60_问题与洞察/徐总问题专题库/02_企业AI与商业化/2026-08-18_企业需要什么样的AI：节点放大效率还是组织架构",
+    "60_问题与洞察/徐总问题专题库/02_企业AI与商业化/2026-08-19_企业AI知识库：手册库-数据库-萃取库三分类",
+    "60_问题与洞察/徐总问题专题库/02_企业AI与商业化/2026-08-31_腾讯FDE报告与生产级Agent横纵轴判断",
+    "60_问题与洞察/徐总问题专题库/02_企业AI与商业化/2026-09-07_工信部414号文与AI应用服务商中间层机会",
+    "60_问题与洞察/徐总问题专题库/02_企业AI与商业化/2026-09-08_生产级Agent形态选择与案例演进",
+    "60_问题与洞察/徐总问题专题库/02_企业AI与商业化/2026-11-24_游戏公司AI从节点提效到工作流沉淀",
+    "60_问题与洞察/徐总问题专题库/02_企业AI与商业化/企业AI研究问题",
+    "60_问题与洞察/徐总问题专题库/03_跨专题综合/2026-08-05_AI智能体的工程化与前端交付的困难度",
+    "60_问题与洞察/我的洞察/2026-12-18｜AI 导购先当新渠道试，不先做整套系统",
+    "60_问题与洞察/我的洞察/2026-12-18｜AI 降低生成成本后，游戏资产要按可过审交付算账",
+    "60_问题与洞察/我的洞察/2026-12-18｜FDE 的第二次验收：客户能自己改一条业务口径",
+    "60_问题与洞察/我的洞察/2026-12-18｜P1 提炼：企业 Agent 的四个验收单位",
+    "60_问题与洞察/我的洞察/2026-12-18｜个人助理不只准时提醒，还要把下一件事接上",
+    "60_问题与洞察/我的洞察/2026-12-18｜从失败样本提取隐性业务规则",
+    "60_问题与洞察/我的洞察/2026-12-18｜局部提速后，经营收益取决于下一个瓶颈",
+    "60_问题与洞察/我的洞察/2026-12-18｜按结果报价，先挑自己能控制的结果",
+    "60_问题与洞察/我的洞察/2026-12-18｜经营工作台先统一计算口径，再让 Agent 解读",
+    "60_问题与洞察/我的洞察/2026-12-18｜脚手架可以简化，写入护栏不能一起减",
+    "60_问题与洞察/我的洞察/AGI认知研究线：从定义分歧到技术范式局限",
+    "60_问题与洞察/我的洞察/AI交互有利性偏差研究线：从偏袒式答案到可验证的客观结论",
+    "60_问题与洞察/我的洞察/AI商业化生态研究线：从六种形态到三条路径的商业判断",
+    "60_问题与洞察/我的洞察/AI趋势判断框架：从能力出现到真正被采用",
+    "60_问题与洞察/我的洞察/README",
+    "60_问题与洞察/我的洞察/企业AI交互设计研究线：从五种交互模式到业务动作契约",
+    "60_问题与洞察/我的洞察/企业AI自然语言交互与业务执行机制研究线：从五种业务意图模式到有依据的业务行为",
+    "60_问题与洞察/我的洞察/会话洞察/2026-09-11-生产级AI工程化是通用标准还是土办法",
+    "60_问题与洞察/我的洞察/会话洞察/2026-10-05-统一骨架如何形成跨行业AI架构识别与生产判断力",
+    "60_问题与洞察/我的洞察/会话洞察/2026-11-19-AI客服意图分类边界：从医院电话咨询看标准化客服的能力天花板",
+    "60_问题与洞察/我的洞察/会话洞察/2026-11-20-医伴MVP实施清单",
+    "60_问题与洞察/我的洞察/会话洞察/2026-11-20-视觉陪诊Agent产品方案：医伴（MedMate）",
+    "60_问题与洞察/我的洞察/会话洞察/2026-12-08-GEO与AI信源建设：品牌数据资产进入AI消费决策链",
+    "60_问题与洞察/我的洞察/会话洞察/2026-12-08-代运营：教老板用AI与替老板用AI的路线判断",
+    "60_问题与洞察/我的洞察/会话洞察/2026-12-08-线下实体商家获客：AI渗透差与到店转化三件套",
+    "60_问题与洞察/我的洞察/会话洞察/2026-12-09-Personal Bot：从接应用到替人接住事情",
+    "60_问题与洞察/我的洞察/会话洞察/2026-12-13-个人AI轻资产：一人代理商技能文件夹与反订阅买断微软件",
+    "60_问题与洞察/我的洞察/会话洞察/2026-12-14-跨境独立站一人AI作战室：四系统编排与人机边界",
+    "60_问题与洞察/我的洞察/己未CRM工程演进研究线：从V1直写Base到V4异步Worker的四阶段复盘与三维度归因",
+    "60_问题与洞察/我的洞察/徐总口述/AI Agent 商业化路径与方向",
+    "60_问题与洞察/我的洞察/徐总口述/FDE（前线部署工程师）学习与研究",
+    "60_问题与洞察/我的洞察/蜀道集团研究线",
+    "70_知识流水线/00_采集与发现",
+    "70_知识流水线/01_选题缺口台账",
+    "70_知识流水线/AI原生组织与多Agent工作空间增量整理（2026-08-28）",
+    "70_知识流水线/AI知识学习与复盘工作台",
+    "70_知识流水线/AI知识系统：从原始资料到可调用知识与反馈循环",
+    "70_知识流水线/AI知识自动化整理入口",
+    "70_知识流水线/A_原始资料",
+    "70_知识流水线/Agent Notifier统一通知机制",
+    "70_知识流水线/Agent Ontology 1.0运行数据库与闭环落地",
+    "70_知识流水线/Agent Ontology历史任务-关系与证据模型",
+    "70_知识流水线/Agent Ontology历史任务-关系模型设计",
+    "70_知识流水线/Agent Ontology历史任务-关系词表边界与反例",
+    "70_知识流水线/Agent Ontology历史任务-双链证据盘点",
+    "70_知识流水线/Agent Ontology历史任务-样本关系映射",
+    "70_知识流水线/Agent Ontology历史任务-知识对象与范围",
+    "70_知识流水线/Agent Ontology历史任务-编译层接入与验收",
+    "70_知识流水线/Agent任务-DK-One架构与入口分析",
+    "70_知识流水线/Agent任务-DK-One架构与入口审核",
+    "70_知识流水线/Agent任务-DK-One稳定性与成本测试",
+    "70_知识流水线/Agent任务-DK-Two isolated-write方案设计",
+    "70_知识流水线/Agent任务-DK-Two风险与验收分析",
+    "70_知识流水线/Agent任务-DK-Two风险与验收审核",
+    "70_知识流水线/Agent任务-架构与入口分析",
+    "70_知识流水线/Agent任务-风险与验收分析",
+    "70_知识流水线/B_知识蒸馏",
+    "70_知识流水线/CAI-Obsidian CLI通道验收",
+    "70_知识流水线/C_方法与Skill",
+    "70_知识流水线/D_输出成果",
+    "70_知识流水线/DeepSeek Harness体系总览：运作原理与插件能力包设计指南",
+    "70_知识流水线/DeepSeek Harness官方架构与本机控制中心分层说明",
+    "70_知识流水线/DeepSeek Harness源码阅读地图（dsh-v0.1.0-rc.7）",
+    "70_知识流水线/Jarvis知识增长工作流总规则-整理草稿",
+    "70_知识流水线/Mac Codex Obsidian知识库健康巡检专员启动提示词",
+    "70_知识流水线/Obsidian知识库重建｜现有目录到新结构映射盘点",
+    "70_知识流水线/Obsidian知识底座治理与知识自主生长方案",
+    "70_知识流水线/README",
+    "70_知识流水线/WikiLLM知识库编译方法论",
+    "70_知识流水线/YC开源QM多人在线Agent Harness对我们的启示",
+    "70_知识流水线/个人工作台设计与部署方法论",
+    "70_知识流水线/个人级多Agent与多引擎搭配调研",
+    "70_知识流水线/任务—Obsidian旧卡迁移清单",
+    "70_知识流水线/任务面板—Obsidian同步试点",
+    "70_知识流水线/任务面板与Obsidian同步",
+    "70_知识流水线/四个外部Agent任务卡与Obsidian Skill统一接入",
+    "70_知识流水线/平板Obsidian每日轻量巡检员启动提示词",
+    "70_知识流水线/支持系统通用Ontology：从电力合作伙伴沟通到主控-子Agent协作",
+    "70_知识流水线/玄学与东方智慧出海-内容策略与独立站电商体系-调研-20260811",
+    "70_知识流水线/知识卡片与Agent调用标准",
+    "70_知识流水线/知识库Skills统一入口与分层",
+    "70_知识流水线/知识库健康巡检",
+    "70_知识流水线/知识库健康巡检执行规范",
+    "70_知识流水线/知识库架构判断原则：从资料到概念、方法论、案例与专题归属",
+    "70_知识流水线/知识库重建V3收口审计",
+    "70_知识流水线/知识流水线",
+    "70_知识流水线/知识流水线V3导航",
+    "70_知识流水线/知识获取与录入三条链路现状与卡壳点",
+    "70_知识流水线/跨智能体执行能力评估",
+    "70_知识流水线/问题专题库搭建机制与角色分工",
+    "70_知识流水线/B_知识蒸馏/测试 Jarvis 四阶段工作流验证",
+    "70_知识流水线/企业AI专题工作记录/企业AI蒸馏笔记",
+    "70_知识流水线/企业AI专题工作记录/企业AI资料池",
+    "70_知识流水线/候选知识与调用/候选知识卡真实调用评估记录｜2026-09-08｜AI Agent工程知识",
+    "70_知识流水线/候选知识与调用/候选知识卡试点｜AI Agent工程知识｜2026-09-08",
+    "70_知识流水线/候选知识与调用/候选知识卡调用测试记录｜2026-09-08｜豆包Skill v0.1",
+    "70_知识流水线/候选知识与调用/知识卡调用日志",
+    "70_知识流水线/原始项目备份/WikiLLM-main/CLAUDE",
+    "70_知识流水线/原始项目备份/WikiLLM-main/README",
+    "70_知识流水线/原始项目备份/WikiLLM-main/raw/Externalization in LLM Agents A Unified Review of Memory, Skills, Protocols and Harness Engineering",
+    "70_知识流水线/原始项目备份/WikiLLM-main/raw/Harness Engineering - first thoughts",
+    "70_知识流水线/原始项目备份/WikiLLM-main/raw/Harness Engineering The Complete Guide to Building Systems That Make AI Agents Actually Work (2026)",
+    "70_知识流水线/原始项目备份/WikiLLM-main/raw/Harness design for long-running application development",
+    "70_知识流水线/原始项目备份/WikiLLM-main/raw/Harness engineering for coding agent users",
+    "70_知识流水线/原始项目备份/WikiLLM-main/raw/Improving Deep Agents with harness engineering",
+    "70_知识流水线/原始项目备份/WikiLLM-main/raw/Meta-Harness End-to-End Optimization of Model Harnesses",
+    "70_知识流水线/原始项目备份/WikiLLM-main/raw/MiniMax M2.7 开启模型的自我进化",
+    "70_知识流水线/原始项目备份/WikiLLM-main/raw/My AI Adoption Journey",
+    "70_知识流水线/原始项目备份/WikiLLM-main/raw/Scaling Managed Agents Decoupling the brain from the hands",
+    "70_知识流水线/原始项目备份/WikiLLM-main/raw/工程技术：在智能体优先的世界中利用 Codex",
+    "70_知识流水线/原始项目备份/WikiLLM-main/skills/wikillm/SKILL",
+    "70_知识流水线/原始项目备份/WikiLLM-main/skills/wikillm/references/errors",
+    "70_知识流水线/原始项目备份/WikiLLM-main/skills/wikillm/references/qa",
+    "70_知识流水线/原始项目备份/WikiLLM-main/skills/wikillm/references/standards",
+    "70_知识流水线/原始项目备份/WikiLLM-main/skills/wikillm/references/workflows",
+    "70_知识流水线/原始项目备份/WikiLLM-main/web/AGENTS",
+    "70_知识流水线/原始项目备份/WikiLLM-main/web/CLAUDE",
+    "70_知识流水线/原始项目备份/WikiLLM-main/web/README",
+    "70_知识流水线/原始项目备份/WikiLLM-main/wiki/Glossary",
+    "70_知识流水线/原始项目备份/WikiLLM-main/wiki/INDEX",
+    "70_知识流水线/原始项目备份/WikiLLM-main/wiki/concepts/Agent-Protocols",
+    "70_知识流水线/原始项目备份/WikiLLM-main/wiki/concepts/Externalization-in-LLM-Agents",
+    "70_知识流水线/原始项目备份/WikiLLM-main/wiki/concepts/From-Weights-to-Context-to-Harness",
+    "70_知识流水线/原始项目备份/WikiLLM-main/wiki/concepts/Harness-Engineering-Complete-Guide",
+    "70_知识流水线/原始项目备份/WikiLLM-main/wiki/concepts/Harness-Engineering-First-Thoughts",
+    "70_知识流水线/原始项目备份/WikiLLM-main/wiki/concepts/Harness-Engineering-for-Coding-Agent-Users",
+    "70_知识流水线/原始项目备份/WikiLLM-main/wiki/concepts/Harness-Engineering",
+    "70_知识流水线/原始项目备份/WikiLLM-main/wiki/concepts/Memory-Systems",
+    "70_知识流水线/原始项目备份/WikiLLM-main/wiki/concepts/Meta-Harness",
+    "70_知识流水线/原始项目备份/WikiLLM-main/wiki/concepts/Skill-Systems",
+    "70_知识流水线/原始项目备份/WikiLLM-main/wiki/practices/LangChain-Harness-Engineering",
+    "70_知识流水线/原始项目备份/WikiLLM-main/wiki/practices/Long-Running-Harness-Design",
+    "70_知识流水线/原始项目备份/WikiLLM-main/wiki/practices/Managed-Agents-Decoupling-Brain-from-Hands",
+    "70_知识流水线/原始项目备份/WikiLLM-main/wiki/practices/MiniMax-M27-Self-Evolution",
+    "70_知识流水线/原始项目备份/WikiLLM-main/wiki/practices/Mitchellh-AI-Adoption-Journey",
+    "70_知识流水线/原始项目备份/WikiLLM-main/wiki/practices/OpenAI-Codex-Harness-Engineering",
+    "70_知识流水线/原始项目备份/WikiLLM-main/wiki/queries/What-is-Harness-Engineering-in-Simple-Terms",
+    "70_知识流水线/原始项目备份/WikiLLM-main/wiki/sources",
+    "70_知识流水线/原始项目备份/WikiLLM-main/徐总知识库备份说明",
+    "70_知识流水线/增量整理/2026-09-10｜828房地产新政专题｜增量整理",
+    "70_知识流水线/增量整理/2026-09-10｜企业AI落地5环节诊断框架｜增量整理",
+    "70_知识流水线/增量整理/2026-09-11｜8.28楼市新政房地产信贷逻辑变化｜增量整理",
+    "70_知识流水线/增量整理/2026-09-11｜FDE第6课从能跑到敢用上线安全清单｜增量整理",
+    "70_知识流水线/增量整理/2026-09-11｜制造业AI落地隐性鸿沟与AI中间层｜增量整理",
+    "70_知识流水线/增量整理/2026-09-11｜工信部414号文AI应用服务商培育专项行动｜增量整理",
+    "70_知识流水线/增量整理/2026-09-11｜摩根士丹利现房销售报告｜增量整理",
+    "70_知识流水线/增量整理/2026-09-11｜知识管理与认知内化｜增量整理",
+    "70_知识流水线/增量整理/2026-09-12｜摩根士丹利与花旗联合研报现房销售真实账单｜增量整理",
+    "70_知识流水线/增量整理/2026-09-14｜中国金融体系75年演变｜增量整理",
+    "70_知识流水线/增量整理/2026-09-22｜AI经济范式迁移从流量逻辑到任务逻辑｜增量整理",
+    "70_知识流水线/增量整理/2026-09-22｜Token工厂源稿校正与补强｜增量整理",
+    "70_知识流水线/增量整理/2026-09-22｜乌兰察布东数西算与算电协同｜增量整理",
+    "70_知识流水线/增量整理/2026-09-22｜四川算电一体与算力政策｜增量整理",
+    "70_知识流水线/增量整理/2026-09-22｜庆阳央视口径词元工厂实证｜增量整理",
+    "70_知识流水线/增量整理/2026-09-22｜电网侧AI与新电力系统｜增量整理",
+    "70_知识流水线/增量整理/2026-09-22｜算力三级分工与国产十万卡集群｜增量整理",
+    "70_知识流水线/增量整理/2026-09-22｜算力出海成都节点实证｜增量整理",
+    "70_知识流水线/增量整理/2026-09-22｜算力金融化资本侧证据链与源稿校正｜增量整理",
+    "70_知识流水线/增量整理/2026-09-22｜资本支出链补充四源：六张网、内存股、算力组织方式、产业信用｜增量整理",
+    "70_知识流水线/增量整理/2026-09-23｜DSH底层机制四集｜增量整理",
+    "70_知识流水线/增量整理/2026-09-23｜杭州低空经济扶持政策拟废止｜增量整理",
+    "70_知识流水线/增量整理/2026-09-23｜高质量Agent项目六标准｜增量整理",
+    "70_知识流水线/增量整理/2026-09-25｜系统说话方法论｜增量整理",
+    "70_知识流水线/增量整理/2026-09-25｜红圈所语言艺术｜增量整理",
+    "70_知识流水线/增量整理/2026-09-30｜曾鸣AI原生组织｜增量整理",
+    "70_知识流水线/增量整理/2026-10-03｜旅游AI攻略失效场景｜增量整理",
+    "70_知识流水线/增量整理/2026-10-04｜从土地到低空：资源资本化类比与现金流约束｜增量整理",
+    "70_知识流水线/增量整理/2026-10-04｜低空特许经营权：9.24亿平阴案与法律规制边界｜增量整理",
+    "70_知识流水线/增量整理/2026-10-04｜低空空域资源商业化：机制框架与可信度甄别｜增量整理",
+    "70_知识流水线/增量整理/2026-10-04｜空域审批与协调：军方终审链路与咨询商生态｜增量整理",
+    "70_知识流水线/增量整理/2026-10-05｜MaaS与SaaS生产架构：控制面、权限隔离与Agent-Skill归纳",
+    "70_知识流水线/增量整理/2026-11-30｜AI泡沫三层传导与AI债务反身性｜增量整理",
+    "70_知识流水线/增量整理/2026-11-30｜冯骥后AI时代逻辑与普通人IP窗口期｜增量整理",
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账",
+    "70_知识流水线/每周知识复盘/2026-W31｜AI知识学习架构",
+    "70_知识流水线/每日学习整理/2026-07-31｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-08-01｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-08-02｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-08-03｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-08-04｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-08-05｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-08-06｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-08-07｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-08-08｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-08-09｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-08-10｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-08-11｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-08-13｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-08-14｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-08-15｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-08-16｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-08-17｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-08-24｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-08-25｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-08-26｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-08-28｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-08-29｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-08-30｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-08-31｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-09-01｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-09-02｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-09-04｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-09-05｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-09-06｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-09-07｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-09-08｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-09-09｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-09-10｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-09-11｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-09-12｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-09-13｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-09-14｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-09-15｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-09-16｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-09-17｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-09-18｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-09-19｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-09-20｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-09-21｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-09-22｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-09-23｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-09-24｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-09-25｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-09-26｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-09-27｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-09-28｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-09-29｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-09-30｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-10-01｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-10-03｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-10-04｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-10-05｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-10-06｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-10-07｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-10-08｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-10-09｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-10-10｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-10-11｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-10-12｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-10-13｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-10-14｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-10-15｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-10-16｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-10-17｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-10-18｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-10-19｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-10-20｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-10-22｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-10-23｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-10-24｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-10-25｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-10-26｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-10-27｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-10-28｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-10-29｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-10-30｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-10-31｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-11-01｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-11-02｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-11-03｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-11-04｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-11-05｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-11-06｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-11-07｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-11-08｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-11-09｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-11-10｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-11-11｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-11-12｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-11-13｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-11-14｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-11-15｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-11-16｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-11-17｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-11-19｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-11-20｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-11-21｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-11-22｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-11-23｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-11-24｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-11-25｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-11-26｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-11-27｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-11-28｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-11-29｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-11-30｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-12-01｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-12-04｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-12-05｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-12-06｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-12-07｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-12-08｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-12-09｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-12-11｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-12-13｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-12-14｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-12-15｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-12-16｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-12-17｜AI知识增量整理",
+    "70_知识流水线/每日学习整理/2026-12-18｜AI知识增量整理",
+    "90_系统与协作/Grok-Bot多智能体带队七步原文摘要",
+    "90_系统与协作/README",
+    "90_系统与协作/WeKnora知识库系统",
+    "90_系统与协作/WorkBuddy飞书私聊无响应-处置记录-2026-11-26",
+    "90_系统与协作/多智能体团队通用协作核心",
+    "90_系统与协作/系统与协作V3导航",
+    "90_系统与协作/AI电视工作台/AI趋势方向轴标准v0.2（讨论后定稿候选）",
+    "90_系统与协作/Codex工作区/2026-05-28-29-model-routing-setup",
+    "90_系统与协作/Codex工作区/2026-08-04_QoderWork_Lucas飞书长连接修复",
+    "90_系统与协作/Codex工作区/2026-08-04_WorkBuddy_伊森飞书长连接假connected修复",
+    "90_系统与协作/Codex工作区/2026-08-05_WorkBuddy_伊森飞书长连接启动失败修复",
+    "90_系统与协作/Codex工作区/2026-08-08_Obsidian_CLI配置成功记录",
+    "90_系统与协作/Codex工作区/2026-08-16_MiniMax-M3端点故障修复",
+    "90_系统与协作/Codex工作区/2026-12-01_WorkBuddy微信Claw通道回复丢失与长时间无响应修复",
+    "90_系统与协作/Codex工作区/AGENTS",
+    "90_系统与协作/Codex工作区/Codex Slides PPT 生产工作流",
+    "90_系统与协作/Codex工作区/Codex Workspace 低 Token 主控工作区方案",
+    "90_系统与协作/Codex工作区/Codex-DeepSeek内部智能体通信与编排",
+    "90_系统与协作/Codex工作区/Codex-MoonBridge多Agent任务面板与Obsidian归档机制",
+    "90_系统与协作/Codex工作区/Codex会话级Agent协作协议-v0.1",
+    "90_系统与协作/Codex工作区/Codex全局治理与工作区总结-2026-09-07",
+    "90_系统与协作/Codex工作区/Codex多智能体副手矩阵与任务编排-完整建设总结",
+    "90_系统与协作/Codex工作区/Codex多智能体副手通信闭环验收",
+    "90_系统与协作/Codex工作区/Codex工作区",
+    "90_系统与协作/Codex工作区/Codex的内部合作机制",
+    "90_系统与协作/Codex工作区/DeepSeek Codex 搭建与双模型并行机制",
+    "90_系统与协作/Codex工作区/Mac Codex 主控化运行基线",
+    "90_系统与协作/Codex工作区/Memory Guard - 命令参考手册",
+    "90_系统与协作/Codex工作区/Memory Guard - 多Agent上下文连续性管理",
+    "90_系统与协作/Codex工作区/Memory Guard - 多Agent接入指南",
+    "90_系统与协作/Codex工作区/Memory Guard - 标准项目初始化流程",
+    "90_系统与协作/Codex工作区/OpenClaw跨渠道MEMORY实时同步机制",
+    "90_系统与协作/Codex工作区/任务级会话隔离工作法",
+    "90_系统与协作/Codex工作区/任务面板每日工作日志机制：从执行态到日级进展档案",
+    "90_系统与协作/Codex工作区/全域AI工具模型配置",
+    "90_系统与协作/Codex工作区/决策记录",
+    "90_系统与协作/Codex工作区/多智能体分派框架复核：Codex主控、DK子Agent与外部Agent协作",
+    "90_系统与协作/Codex工作区/多端 Codex 协作架构",
+    "90_系统与协作/Codex工作区/家庭知识电视AI洞察工作台搭建记录.backup-20261123-1041",
+    "90_系统与协作/Codex工作区/家庭知识电视AI洞察工作台搭建记录",
+    "90_系统与协作/Codex工作区/当前状态",
+    "90_系统与协作/Codex工作区/文秘助手项目记录",
+    "90_系统与协作/Codex工作区/新 Codex 对话启动入口",
+    "90_系统与协作/Codex工作区/智能体协作-任务面板操作手册",
+    "90_系统与协作/Codex工作区/智能体协作共享问答",
+    "90_系统与协作/Codex工作区/智能体移动应用内容读取与Obsidian沉淀SOP",
+    "90_系统与协作/Codex工作区/智能体设备接入SOP：电脑连接手机和平板",
+    "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-09",
+    "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-10",
+    "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-11",
+    "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-12",
+    "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-13",
+    "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-14",
+    "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-15",
+    "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-16",
+    "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-17",
+    "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-18",
+    "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-19",
+    "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-20",
+    "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-21",
+    "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-22",
+    "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-23",
+    "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-24",
+    "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-25",
+    "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-26",
+    "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-27",
+    "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-28",
+    "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-29",
+    "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-04",
+    "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-05",
+    "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-06",
+    "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-07",
+    "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-08",
+    "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-09",
+    "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-10",
+    "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-11",
+    "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-12",
+    "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-13",
+    "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-14",
+    "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-15",
+    "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-16",
+    "90_系统与协作/Codex工作区/每日跨项目复盘/2026-09-10",
+    "90_系统与协作/Codex工作区/每日跨项目复盘/README",
+    "90_系统与协作/Codex工作区/甘食记WorkBuddy_v2架构升级记录",
+    "90_系统与协作/Codex工作区/知识索引",
+    "90_系统与协作/Codex工作区/自动路由与反馈编译真实测试记录",
+    "90_系统与协作/Codex工作区/项目索引",
+    "90_系统与协作/Codex工作区/飞书多智能体会议流程：群协同与Obsidian拍板机制",
+    "90_系统与协作/Codex工作区/飞书多智能体连接基线与故障域",
+    "90_系统与协作/DS Bot工作区/Bot协作规约",
+    "90_系统与协作/DS Bot工作区/DSH上下文管理机制-源码核实-2026-12-08",
+    "90_系统与协作/DS Bot工作区/MiniMax额度与上下文压缩-交接记录-2026-12-03",
+    "90_系统与协作/DS Bot工作区/README",
+    "90_系统与协作/DS Bot工作区/T3 Code 与 DS Bot 团队对比与接入调研",
+    "90_系统与协作/DS Bot工作区/T3 Code 实战验证记录",
+    "90_系统与协作/DS Bot工作区/acp-bridge/使用说明",
+    "90_系统与协作/DS Bot工作区/skills/doubao-search-assistant/SKILL",
+    "90_系统与协作/DS Bot工作区/superagent安装与验证记录",
+    "90_系统与协作/DS Bot工作区/五个Bot怎么用",
+    "90_系统与协作/DS Bot工作区/克里斯-交接-2026-12-15",
+    "90_系统与协作/DS Bot工作区/己未Base原生插件实施方案",
+    "90_系统与协作/DS Bot工作区/己未Base融入Harness设计方案",
+    "90_系统与协作/DS Bot工作区/本地Agent接入·官方MCP通道",
+    "90_系统与协作/DS Bot工作区/本地Agent（Codex·Gemini·Grok）常见问题与处理",
+    "90_系统与协作/DS Bot工作区/查证类任务卡",
+    "90_系统与协作/DS Bot工作区/每日工作记录扫描器-日期归属核查-2026-12-09",
+    "90_系统与协作/DS Bot工作区/每日总结扫描运维记录",
+    "90_系统与协作/DS Bot工作区/派活与授权边界",
+    "90_系统与协作/DS Bot工作区/网页操作规约",
+    "90_系统与协作/Grok Bot工作区/agy-acp-bridge/README",
+    "90_系统与协作/Grok Bot工作区/orca-总控与全团队总规则-待发包",
+    "90_系统与协作/Grok Bot工作区/证据回传与规则写入",
+    "90_系统与协作/Grok Bot工作区/贾维斯内部运转规范",
+    "90_系统与协作/任务面板与知识库/00_总入口",
+    "90_系统与协作/任务面板与知识库/DS Bot项目台账",
+    "90_系统与协作/任务面板与知识库/任务卡-知识库匹配核对（2026-08-17）",
+    "90_系统与协作/任务面板与知识库/任务卡/AI专题WeKnora元数据标签落地卡",
+    "90_系统与协作/任务面板与知识库/任务卡/AI趋势与AI泡沫持续跟踪卡",
+    "90_系统与协作/任务面板与知识库/任务卡/Alpha-Friday子代理编排能力基线测试-20260829",
+    "90_系统与协作/任务面板与知识库/任务卡/Alpha-Friday搭建与会话修复-20260830",
+    "90_系统与协作/任务面板与知识库/任务卡/RC16-worker14回填正式套件-20261110",
+    "90_系统与协作/任务面板与知识库/任务卡/RC16八项整改回归测试-20261103",
+    "90_系统与协作/任务面板与知识库/任务卡/RC16四方统一协作总览-20261104",
+    "90_系统与协作/任务面板与知识库/任务卡/Taskboard自测-Codex-M3路径验收",
+    "90_系统与协作/任务面板与知识库/任务卡/己未Base主表子表关联改造-20261105",
+    "90_系统与协作/任务面板与知识库/任务面板与Obsidian同步",
+    "90_系统与协作/任务面板与知识库/任务面板堆积专项巡检（2026-08-17）",
+    "90_系统与协作/任务面板与知识库/历史遗留/Codex-MoonBridge多Agent任务面板与Obsidian归档机制",
+    "90_系统与协作/任务面板与知识库/历史遗留/任务—Obsidian旧卡迁移清单",
+    "90_系统与协作/任务面板与知识库/历史遗留/任务面板—Obsidian同步试点",
+    "90_系统与协作/任务面板与知识库/历史遗留/四个外部Agent任务卡与Obsidian Skill统一接入",
+    "90_系统与协作/任务面板与知识库/多智能体Session扫描与每日工作总结机制",
+    "90_系统与协作/任务面板与知识库/多智能体协作工作台：WorkBuddy豆包Codex与Harness Alpha设计",
+    "90_系统与协作/任务面板与知识库/己未文化/20261103-RC16八项整改回归测试说明",
+    "90_系统与协作/任务面板与知识库/己未文化/20261103-RC16运营化整改规格",
+    "90_系统与协作/任务面板与知识库/己未文化/20261103-与执行员实现要点对齐表",
+    "90_系统与协作/任务面板与知识库/己未文化/20261103-判定表v2-实现补充口径",
+    "90_系统与协作/任务面板与知识库/己未文化/20261103-判定表v3-主题段替换裁定",
+    "90_系统与协作/任务面板与知识库/己未文化/20261103-判定表v4-M1扩面与词表裁定",
+    "90_系统与协作/任务面板与知识库/己未文化/20261103-判定表v5-五项取舍裁定",
+    "90_系统与协作/任务面板与知识库/己未文化/20261103-口述拆分与覆盖留痕口径设计",
+    "90_系统与协作/任务面板与知识库/己未文化/20261103-执行员可实现规则清单",
+    "90_系统与协作/任务面板与知识库/己未文化/20261103-最新为准判定表与历史留痕口径",
+    "90_系统与协作/任务面板与知识库/己未文化/20261103-硬字段口径",
+    "90_系统与协作/任务面板与知识库/己未文化/20261104-Base智能体与Worker结合方案",
+    "90_系统与协作/任务面板与知识库/己未文化/20261104-RC16录入链路生产级验收测试规范",
+    "90_系统与协作/任务面板与知识库/己未文化/20261104-RC16生产级验收测试报告",
+    "90_系统与协作/任务面板与知识库/己未文化/20261104-口述拆分口径线封存交付说明",
+    "90_系统与协作/任务面板与知识库/己未文化/20261104-口述拆分录入目标架构设计",
+    "90_系统与协作/任务面板与知识库/己未文化/20261104-多维表格自动化流程配置与实测",
+    "90_系统与协作/任务面板与知识库/己未文化/20261104-飞书Base原生AI能力调研",
+    "90_系统与协作/任务面板与知识库/己未文化/20261108-多维表格智能体触发器现状巡检",
+    "90_系统与协作/任务面板与知识库/己未文化/20261110-RC16-worker14回填正式套件",
+    "90_系统与协作/任务面板与知识库/己未文化/20261112-RC16-录入进度收口与Worker复核更新",
+    "90_系统与协作/任务面板与知识库/己未文化/20261112-外部Agent对接方案",
+    "90_系统与协作/任务面板与知识库/己未文化/20261112-豆包搜索助手-RedmiTurbo5Max-背景包",
+    "90_系统与协作/任务面板与知识库/己未文化/20261112-豆包搜索助手D方案取数说明",
+    "90_系统与协作/任务面板与知识库/己未文化/20261112-豆包搜索助手接入调研",
+    "90_系统与协作/任务面板与知识库/己未文化/20261112-跨平台未闭环清单",
+    "90_系统与协作/任务面板与知识库/己未文化/20261114-ADP官方案例与多系统编排能力调研",
+    "90_系统与协作/任务面板与知识库/己未文化/20261114-ADP异步触发能力调研",
+    "90_系统与协作/任务面板与知识库/方向推进与接力",
+    "90_系统与协作/任务面板与知识库/智能体协作-任务面板操作手册",
+    "90_系统与协作/任务面板与知识库/智能体协作共享问答",
+    "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-09-08",
+    "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-09-09",
+    "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-09-10",
+    "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-09-11",
+    "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-09-12",
+    "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-09-13",
+    "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-09-14",
+    "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-09-15",
+    "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-09-16",
+    "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-09-17",
+    "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-09-18",
+    "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-09-19",
+    "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-09-20",
+    "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-09-21",
+    "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-09-22",
+    "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-09-23",
+    "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-09-24",
+    "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-09-25",
+    "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-09-26",
+    "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-09-27",
+    "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-09-28",
+    "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-09-29",
+    "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-09-30",
+    "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-10-01",
+    "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-10-02",
+    "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-10-03",
+    "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-10-04",
+    "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-10-05",
+    "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-10-06",
+    "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-10-07",
+    "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-10-08",
+    "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-10-09",
+    "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-10-13",
+    "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-10-14",
+    "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-10-15",
+    "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-10-16",
+    "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-10-17",
+    "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-10-18",
+    "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-10-19",
+    "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-10-20",
+    "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/每日工作记录说明",
+    "90_系统与协作/任务面板与知识库/每日工作记录/2026-11-20",
+    "90_系统与协作/任务面板与知识库/每日工作记录/2026-11-24",
+    "90_系统与协作/任务面板与知识库/每日工作记录/2026-11-25",
+    "90_系统与协作/任务面板与知识库/每日工作记录/2026-11-26",
+    "90_系统与协作/任务面板与知识库/面板改动记录-议题看板V2还原-2026-08-10",
+    "90_系统与协作/任务面板与知识库/飞书群通知机制建立",
+    "90_系统与协作/日志-备份（停更于2026-09）/README",
+    "90_系统与协作/豆包工作区/dsh-send-README",
+    "90_系统与协作/豆包工作区/多Agent协作架构",
+    "90_系统与协作/豆包工作区/豆包对话归档工作流",
+    "90_系统与协作/豆包工作区/豆包工作区",
+    "99_历史归档/README",
+    "99_历史归档/kb-cleanup-result-2026-11-16",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/00_入口与导航/README",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/00_入口与导航/企业AI与生产级Agent总框架关系图",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/00_入口与导航/知识库V3使用说明与案例",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/00_入口与导航/知识库V3逻辑导航",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/10_个人生活与个人管理/个人出行/个人出行",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/10_个人生活与个人管理/个人生活与个人管理V3导航",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/10_个人生活与个人管理/美国",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/30_资料库/原始资料/未整理｜2026-11-15｜用户提供｜企业级Agent与通用Agent分界线：身份授权执行审计恢复控制链与WorkBuddy×ADP权限对照（ChatGPT总结）",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/30_资料库/资料库V3导航",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/40_专题知识库/企业AI与智能体商业化/企业AI与智能体商业化V3导航",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/40_专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/40_专题知识库/企业AI与智能体商业化/知识库索引",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/A_原始资料",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-07-31｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-08-01｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-08-02｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-08-03｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-08-04｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-08-05｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-08-06｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-08-07｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-08-08｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-08-09｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-08-10｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-08-11｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-08-13｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-08-14｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-08-15｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-08-16｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-08-17｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-08-24｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-08-25｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-08-26｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-08-28｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-08-29｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-08-30｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-08-31｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-09-01｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-09-02｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-09-04｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-09-05｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-09-06｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-09-07｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-09-08｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-09-09｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-09-10｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-09-11｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-09-12｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-09-13｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-09-14｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-09-15｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-09-16｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-09-17｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-09-18｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-09-19｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-09-20｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-09-21｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-09-22｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-09-23｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-09-24｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-09-25｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-09-26｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-09-27｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-09-28｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-09-29｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-09-30｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-10-01｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-10-03｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-10-04｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-10-05｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-10-06｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-10-07｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-10-08｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-10-09｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-10-10｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-10-11｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-10-12｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-10-13｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-10-14｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-10-15｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-10-16｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-10-17｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-10-18｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-10-19｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-10-20｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-10-23｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-10-24｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-10-27｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-10-28｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-10-29｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-10-30｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-10-31｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-11-01｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-11-02｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-11-03｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-11-04｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-11-05｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-11-06｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-11-07｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-11-08｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-11-09｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-11-10｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-11-11｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-11-12｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-11-13｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-11-14｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/每日学习整理/2026-11-15｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/70_知识流水线/知识流水线",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/90_系统与协作/README",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/90_系统与协作/任务面板与知识库/00_总入口",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/90_系统与协作/任务面板与知识库/每日工作记录/2026-09-08",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/90_系统与协作/任务面板与知识库/每日工作记录/2026-09-09",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/90_系统与协作/任务面板与知识库/每日工作记录/2026-09-10",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/90_系统与协作/任务面板与知识库/每日工作记录/2026-09-11",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/90_系统与协作/任务面板与知识库/每日工作记录/2026-09-12",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/90_系统与协作/任务面板与知识库/每日工作记录/2026-09-13",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/90_系统与协作/任务面板与知识库/每日工作记录/2026-09-14",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/90_系统与协作/任务面板与知识库/每日工作记录/2026-09-15",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/90_系统与协作/任务面板与知识库/每日工作记录/2026-09-16",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/90_系统与协作/任务面板与知识库/每日工作记录/2026-09-17",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/90_系统与协作/任务面板与知识库/每日工作记录/2026-09-18",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/90_系统与协作/任务面板与知识库/每日工作记录/2026-09-19",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/90_系统与协作/任务面板与知识库/每日工作记录/2026-09-20",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/90_系统与协作/任务面板与知识库/每日工作记录/2026-09-21",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/90_系统与协作/任务面板与知识库/每日工作记录/2026-09-22",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/90_系统与协作/任务面板与知识库/每日工作记录/2026-09-23",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/90_系统与协作/任务面板与知识库/每日工作记录/2026-09-24",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/90_系统与协作/任务面板与知识库/每日工作记录/2026-09-25",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/90_系统与协作/任务面板与知识库/每日工作记录/2026-09-26",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/90_系统与协作/任务面板与知识库/每日工作记录/2026-09-27",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/90_系统与协作/任务面板与知识库/每日工作记录/2026-09-28",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/90_系统与协作/任务面板与知识库/每日工作记录/2026-09-29",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/90_系统与协作/任务面板与知识库/每日工作记录/2026-09-30",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/90_系统与协作/任务面板与知识库/每日工作记录/2026-10-01",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/90_系统与协作/任务面板与知识库/每日工作记录/2026-10-02",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/90_系统与协作/任务面板与知识库/每日工作记录/2026-10-03",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/90_系统与协作/任务面板与知识库/每日工作记录/2026-10-04",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/90_系统与协作/任务面板与知识库/每日工作记录/2026-10-05",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/90_系统与协作/任务面板与知识库/每日工作记录/2026-10-06",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/90_系统与协作/任务面板与知识库/每日工作记录/2026-10-07",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/90_系统与协作/任务面板与知识库/每日工作记录/2026-10-08",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/90_系统与协作/任务面板与知识库/每日工作记录/2026-10-09",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/90_系统与协作/任务面板与知识库/每日工作记录/2026-10-13",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/90_系统与协作/任务面板与知识库/每日工作记录/2026-10-14",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/90_系统与协作/任务面板与知识库/每日工作记录/2026-10-15",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/90_系统与协作/任务面板与知识库/每日工作记录/2026-10-16",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/90_系统与协作/任务面板与知识库/每日工作记录/2026-10-17",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/90_系统与协作/任务面板与知识库/每日工作记录/2026-10-18",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/90_系统与协作/任务面板与知识库/每日工作记录/2026-10-19",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/90_系统与协作/任务面板与知识库/每日工作记录/2026-10-20",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/90_系统与协作/任务面板与知识库/每日工作记录/每日工作记录说明",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/90_系统与协作/日志/README",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/90_系统与协作/系统与协作V3导航",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/README",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/任务面板与知识库/每日工作记录/2026-09-11",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/任务面板与知识库/每日工作记录/2026-09-12",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/任务面板与知识库/每日工作记录/2026-09-13",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/任务面板与知识库/每日工作记录/2026-09-14",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/任务面板与知识库/每日工作记录/2026-09-15",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/任务面板与知识库/每日工作记录/2026-09-16",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/任务面板与知识库/每日工作记录/2026-09-21",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/任务面板与知识库/每日工作记录/2026-09-22",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/任务面板与知识库/每日工作记录/2026-09-23",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/任务面板与知识库/每日工作记录/2026-09-24",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/任务面板与知识库/每日工作记录/2026-09-25",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/任务面板与知识库/每日工作记录/2026-09-26",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/任务面板与知识库/每日工作记录/2026-09-27",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/任务面板与知识库/每日工作记录/2026-09-28",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/任务面板与知识库/每日工作记录/2026-09-29",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/任务面板与知识库/每日工作记录/2026-10-23",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/任务面板与知识库/每日工作记录/2026-10-24",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/任务面板与知识库/每日工作记录/2026-10-25",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/任务面板与知识库/每日工作记录/2026-10-26",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/任务面板与知识库/每日工作记录/2026-10-29",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/任务面板与知识库/每日工作记录/2026-10-30",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/任务面板与知识库/每日工作记录/2026-10-31",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/任务面板与知识库/每日工作记录/2026-11-01",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/任务面板与知识库/每日工作记录/2026-11-02",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/任务面板与知识库/每日工作记录/2026-11-03",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/任务面板与知识库/每日工作记录/2026-11-04",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/任务面板与知识库/每日工作记录/2026-11-05",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/任务面板与知识库/每日工作记录/2026-11-06",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/任务面板与知识库/每日工作记录/2026-11-07",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/任务面板与知识库/每日工作记录/2026-11-08",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/任务面板与知识库/每日工作记录/2026-11-09",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/任务面板与知识库/每日工作记录/2026-11-10",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/任务面板与知识库/每日工作记录/2026-11-11",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/任务面板与知识库/每日工作记录/2026-11-12",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/任务面板与知识库/每日工作记录/2026-11-13",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/任务面板与知识库/每日工作记录/2026-11-14",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/任务面板与知识库/每日工作记录/2026-11-15",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/任务面板与知识库/每日工作记录/2026-11-16",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/任务面板与知识库/每日工作记录/Agent使用画像",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/任务面板与知识库/每日工作记录/每日工作记录说明",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/徐总的知识库",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/知识库地图",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/知识库索引",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/知识流水线/每日学习整理/2026-10-22｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/知识流水线/每日学习整理/2026-10-23｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/知识流水线/每日学习整理/2026-10-25｜AI知识增量整理",
+    "99_历史归档/kb-cleanup-backup-2026-11-16/知识流水线/每日学习整理/2026-10-26｜AI知识增量整理",
+    "99_历史归档/kb-framework-hub-2026-11-17/00_入口与导航__企业AI与生产级Agent总框架关系图",
+    "99_历史归档/kb-framework-hub-2026-11-17/40_专题知识库__AI Agent工程知识__01_基础概念与术语__生产级AI Agent知识体系总览：层级·特性·术语",
+    "99_历史归档/kb-framework-hub-2026-11-17/40_专题知识库__AI Agent工程知识__AI Agent工程知识专题",
+    "99_历史归档/kb-framework-hub-2026-11-17/40_专题知识库__企业AI与智能体商业化__01_FDE与企业AI交付方法__央国企AI落地专题：从工程痛点到组织体系的完整框架",
+    "99_历史归档/kb-framework-hub-2026-11-17/40_专题知识库__企业AI与智能体商业化__02_企业AI架构与知识资产__企业AI与生产级Agent总框架",
+    "99_历史归档/kb-framework-hub-2026-11-17/40_专题知识库__企业AI与智能体商业化__企业AI与智能体商业化专题",
+    "99_历史归档/kb-framework-topic-links-2026-11-17/00_入口与导航/交叉专题分界",
+    "99_历史归档/kb-framework-topic-links-2026-11-17/40_专题知识库/AI Agent工程知识/01_基础概念与术语/生产级AI Agent知识体系总览：层级·特性·术语",
+    "99_历史归档/kb-framework-topic-links-2026-11-17/40_专题知识库/AI Agent工程知识/03_生产级工程与架构/Agent系统架构模式选型：从单Agent到Graph Workflow",
+    "99_历史归档/kb-framework-topic-links-2026-11-17/40_专题知识库/AI Agent工程知识/03_生产级工程与架构/企业AI交互与业务执行架构：从五种交互模式到Business Action Layer",
+    "99_历史归档/kb-framework-topic-links-2026-11-17/40_专题知识库/AI Agent工程知识/03_生产级工程与架构/企业AI生产级架构八层与工程深度分级：从业务目标到真实交付的通用底座",
+    "99_历史归档/kb-framework-topic-links-2026-11-17/40_专题知识库/AI Agent工程知识/03_生产级工程与架构/企业生产级AI体系框架：从基础设施到智能体与业务应用",
+    "99_历史归档/kb-framework-topic-links-2026-11-17/40_专题知识库/AI Agent工程知识/03_生产级工程与架构/生产级AI Agent工程体系的完整链路",
+    "99_历史归档/kb-framework-topic-links-2026-11-17/40_专题知识库/AI Agent工程知识/03_生产级工程与架构/生产级AI Agent工程纪律稳定层方法论：埋点·日志·BadCase管理·回归测试（不随模型过时的底座）",
+    "99_历史归档/kb-framework-topic-links-2026-11-17/40_专题知识库/AI Agent工程知识/04_知识库与记忆/企业级知识基础设施架构：数据库、知识库、规则库（Ontology）与状态机",
+    "99_历史归档/kb-framework-topic-links-2026-11-17/40_专题知识库/AI Agent工程知识/06_企业落地与FDE/FDE业务输出到后端工程的翻译映射：从业务对象到工程实现",
+    "99_历史归档/kb-framework-topic-links-2026-11-17/40_专题知识库/AI Agent工程知识/AI Agent工程知识V3导航",
+    "99_历史归档/kb-framework-topic-links-2026-11-17/40_专题知识库/AI Agent工程知识/AI Agent工程知识专题",
+    "99_历史归档/kb-framework-topic-links-2026-11-17/40_专题知识库/AI Agent工程知识/知识管理与认知内化：从收藏癖到主动提取的知识库建设哲学",
+    "99_历史归档/kb-framework-topic-links-2026-11-17/40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE上线安全清单：从能跑到敢用的六道门自动化四级与可靠性服务目标",
+    "99_历史归档/kb-framework-topic-links-2026-11-17/40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE交付方法论与甘食记案例",
+    "99_历史归档/kb-framework-topic-links-2026-11-17/40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE企业真实落地案例库：按行业分类的企业AI落地实战",
+    "99_历史归档/kb-framework-topic-links-2026-11-17/40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE商业级智能体交付框架",
+    "99_历史归档/kb-framework-topic-links-2026-11-17/40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/企业AI落地5环节诊断框架：从老板牵头到技术选型的FDE沟通方法论",
+    "99_历史归档/kb-framework-topic-links-2026-11-17/40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/企业AI项目认知体系：四个关键问题看透任何AI项目本质",
+    "99_历史归档/kb-framework-topic-links-2026-11-17/40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/企业生产级Agent判断与交付顺序：从业务切片到控制面",
+    "99_历史归档/kb-framework-topic-links-2026-11-17/40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/央国企AI落地专题：从工程痛点到组织体系的完整框架",
+    "99_历史归档/kb-framework-topic-links-2026-11-17/40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/央国企AI落地组织体系：四层协作、场景选择与人的获得感",
+    "99_历史归档/kb-framework-topic-links-2026-11-17/40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/央国企智能体落地难：90%项目被砍掉的四大工程痛点与生产级解法",
+    "99_历史归档/kb-framework-topic-links-2026-11-17/40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/平台型AI与定制Agent选型判断：数字员工还是AI生产线",
+    "99_历史归档/kb-framework-topic-links-2026-11-17/40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/政务国企案例：345万央国企报销智能体——LangGraph多智能体+知识图谱规则引擎",
+    "99_历史归档/kb-framework-topic-links-2026-11-17/40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/政务案例：车管所材料审核智能体——从遗留系统运维到OCR+大模型+RPA自动化的FDE实战",
+    "99_历史归档/kb-framework-topic-links-2026-11-17/40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/生产级AI Agent成熟度评估框架：八维五阶评估模型与行业适配",
+    "99_历史归档/kb-framework-topic-links-2026-11-17/40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/科技咨询公司FDE访谈样本：从业务线选择到项目交付Agent",
+    "99_历史归档/kb-framework-topic-links-2026-11-17/40_专题知识库/企业AI与智能体商业化/02_企业AI架构与知识资产/任务闭环与业务闭环分离：数字岗位Agent与经营Agent的两条路线",
+    "99_历史归档/kb-framework-topic-links-2026-11-17/40_专题知识库/企业AI与智能体商业化/02_企业AI架构与知识资产/企业AI与生产级Agent总框架",
+    "99_历史归档/kb-framework-topic-links-2026-11-17/40_专题知识库/企业AI与智能体商业化/02_企业AI架构与知识资产/企业AI六维度正交分析框架：跨行业架构识别对标与生产级判断",
+    "99_历史归档/kb-framework-topic-links-2026-11-17/40_专题知识库/企业AI与智能体商业化/02_企业AI架构与知识资产/企业AI平台架构：业务工作台、统一控制面与运行服务",
+    "99_历史归档/kb-framework-topic-links-2026-11-17/40_专题知识库/企业AI与智能体商业化/02_企业AI架构与知识资产/企业AI知识资产：从知识库到组织能力与AI复利",
+    "99_历史归档/kb-framework-topic-links-2026-11-17/40_专题知识库/企业AI与智能体商业化/02_企业AI架构与知识资产/企业AI落地的五堵墙+四层面系统工程+五层落地方法论",
+    "99_历史归档/kb-framework-topic-links-2026-11-17/40_专题知识库/企业AI与智能体商业化/02_企业AI架构与知识资产/企业AI蓝图：经营、知识、AI架构与工程",
+    "99_历史归档/kb-framework-topic-links-2026-11-17/40_专题知识库/企业AI与智能体商业化/02_企业AI架构与知识资产/企业级 Agent 四条落地路线：流程编排、自主 Agent、知识沉淀与产品壳封装——ADP 案例对照与定位判断",
+    "99_历史归档/kb-framework-topic-links-2026-11-17/40_专题知识库/企业AI与智能体商业化/02_企业AI架构与知识资产/生产级AI Agent的三层标准：方法标准、实现标准与对标标准",
+    "99_历史归档/kb-framework-topic-links-2026-11-17/40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未ADP文件说明",
+    "99_历史归档/kb-framework-topic-links-2026-11-17/40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未ADP试点搭建记录",
+    "99_历史归档/kb-framework-topic-links-2026-11-17/40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未ADP试点运行契约与验收口径",
+    "99_历史归档/kb-framework-topic-links-2026-11-17/40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化咨询公司 FDE 落地与生产级 Agent 实战手册",
+    "99_历史归档/kb-framework-topic-links-2026-11-17/40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/甘食记从经营日报 Agent 到轻量经营 Ontology 主线",
+    "99_历史归档/kb-framework-topic-links-2026-11-17/40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/科技咨询公司业务AI系统落地方案",
+    "99_历史归档/kb-framework-topic-links-2026-11-17/40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/餐饮客户已有基础设施后的AI Agent",
+    "99_历史归档/kb-framework-topic-links-2026-11-17/40_专题知识库/企业AI与智能体商业化/05_行业案例与外部证据/万策与万智平台落地机制：两个平台怎么跑起来",
+    "99_历史归档/kb-framework-topic-links-2026-11-17/40_专题知识库/企业AI与智能体商业化/05_行业案例与外部证据/零一万物企业AI落地专题",
+    "99_历史归档/kb-framework-topic-links-2026-11-17/40_专题知识库/企业AI与智能体商业化/2026年AI商业化生态认知框架：从六种形态到三条路径的商业判断",
+    "99_历史归档/kb-framework-topic-links-2026-11-17/40_专题知识库/企业AI与智能体商业化/企业AI与智能体商业化V3导航",
+    "99_历史归档/kb-framework-topic-links-2026-11-17/40_专题知识库/企业AI与智能体商业化/企业AI与智能体商业化专题",
+    "99_历史归档/kb-grok-evidence-rules-2026-11-17/多智能体团队通用协作核心",
+    "99_历史归档/kb-grok-evidence-rules-2026-11-17/系统与协作V3导航",
+    "99_历史归档/kb-grok-evidence-rules-2026-11-17/贾维斯内部运转规范",
+    "99_历史归档/kb-light-cleanup-2026-11-16/00_入口与导航/README",
+    "99_历史归档/kb-light-cleanup-2026-11-16/00_入口与导航/知识库V3逻辑导航",
+    "99_历史归档/kb-light-cleanup-2026-11-16/20_工作与项目/工作与项目V3导航",
+    "99_历史归档/kb-light-cleanup-2026-11-16/30_资料库/资料库V3导航",
+    "99_历史归档/kb-light-cleanup-2026-11-16/40_专题知识库/Codex/Codex专题",
+    "99_历史归档/kb-light-cleanup-2026-11-16/50_资产库/资产库V3导航",
+    "99_历史归档/kb-light-cleanup-2026-11-16/70_知识流水线/A_原始资料",
+    "99_历史归档/kb-light-cleanup-2026-11-16/AGENTS",
+    "99_历史归档/kb-light-cleanup-2026-11-16/徐总的知识库",
+    "99_历史归档/kb-light-cleanup-2026-11-16/知识库地图",
+    "99_历史归档/kb-light-cleanup-2026-11-16/知识库索引",
+    "99_历史归档/企业AI主框架原始资料归并前兼容入口-2026-11-17/已整理｜2026-11-17｜ChatGPT｜企业AI前后台交付与五种业务责任形态讨论汇编",
+    "99_历史归档/企业AI主框架原始资料归并前兼容入口-2026-11-17/已整理｜2026-11-17｜ChatGPT｜企业自主建设能力、私有部署与Agent平台选型讨论",
+    "任务面板与知识库/日历与个人随记录入规则",
+    "任务面板与知识库/每日工作记录/2026-09-08",
+    "任务面板与知识库/每日工作记录/2026-09-09",
+    "任务面板与知识库/每日工作记录/2026-09-10",
+    "任务面板与知识库/每日工作记录/2026-09-11",
+    "任务面板与知识库/每日工作记录/2026-09-12",
+    "任务面板与知识库/每日工作记录/2026-09-13",
+    "任务面板与知识库/每日工作记录/2026-09-14",
+    "任务面板与知识库/每日工作记录/2026-09-15",
+    "任务面板与知识库/每日工作记录/2026-09-16",
+    "任务面板与知识库/每日工作记录/2026-09-17",
+    "任务面板与知识库/每日工作记录/2026-09-18",
+    "任务面板与知识库/每日工作记录/2026-09-19",
+    "任务面板与知识库/每日工作记录/2026-09-20",
+    "任务面板与知识库/每日工作记录/2026-09-21",
+    "任务面板与知识库/每日工作记录/2026-09-22",
+    "任务面板与知识库/每日工作记录/2026-09-23",
+    "任务面板与知识库/每日工作记录/2026-09-24",
+    "任务面板与知识库/每日工作记录/2026-09-25",
+    "任务面板与知识库/每日工作记录/2026-09-26",
+    "任务面板与知识库/每日工作记录/2026-09-27",
+    "任务面板与知识库/每日工作记录/2026-09-28",
+    "任务面板与知识库/每日工作记录/2026-09-29",
+    "任务面板与知识库/每日工作记录/2026-09-30",
+    "任务面板与知识库/每日工作记录/2026-10-01",
+    "任务面板与知识库/每日工作记录/2026-10-02",
+    "任务面板与知识库/每日工作记录/2026-10-03",
+    "任务面板与知识库/每日工作记录/2026-10-04",
+    "任务面板与知识库/每日工作记录/2026-10-05",
+    "任务面板与知识库/每日工作记录/2026-10-06",
+    "任务面板与知识库/每日工作记录/2026-10-07",
+    "任务面板与知识库/每日工作记录/2026-10-08",
+    "任务面板与知识库/每日工作记录/2026-10-09",
+    "任务面板与知识库/每日工作记录/2026-10-13",
+    "任务面板与知识库/每日工作记录/2026-10-14",
+    "任务面板与知识库/每日工作记录/2026-10-15",
+    "任务面板与知识库/每日工作记录/2026-10-16",
+    "任务面板与知识库/每日工作记录/2026-10-17",
+    "任务面板与知识库/每日工作记录/2026-10-18",
+    "任务面板与知识库/每日工作记录/2026-10-19",
+    "任务面板与知识库/每日工作记录/2026-10-20",
+    "任务面板与知识库/每日工作记录/2026-10-23",
+    "任务面板与知识库/每日工作记录/2026-10-24",
+    "任务面板与知识库/每日工作记录/2026-10-25",
+    "任务面板与知识库/每日工作记录/2026-10-26",
+    "任务面板与知识库/每日工作记录/2026-10-29",
+    "任务面板与知识库/每日工作记录/2026-10-30",
+    "任务面板与知识库/每日工作记录/2026-10-31",
+    "任务面板与知识库/每日工作记录/2026-11-01",
+    "任务面板与知识库/每日工作记录/2026-11-02",
+    "任务面板与知识库/每日工作记录/2026-11-03",
+    "任务面板与知识库/每日工作记录/2026-11-04",
+    "任务面板与知识库/每日工作记录/2026-11-05",
+    "任务面板与知识库/每日工作记录/2026-11-06",
+    "任务面板与知识库/每日工作记录/2026-11-07",
+    "任务面板与知识库/每日工作记录/2026-11-08",
+    "任务面板与知识库/每日工作记录/2026-11-09",
+    "任务面板与知识库/每日工作记录/2026-11-10",
+    "任务面板与知识库/每日工作记录/2026-11-11",
+    "任务面板与知识库/每日工作记录/2026-11-12",
+    "任务面板与知识库/每日工作记录/2026-11-13",
+    "任务面板与知识库/每日工作记录/2026-11-14",
+    "任务面板与知识库/每日工作记录/2026-11-15",
+    "任务面板与知识库/每日工作记录/2026-11-16",
+    "任务面板与知识库/每日工作记录/2026-11-17",
+    "任务面板与知识库/每日工作记录/2026-11-18",
+    "任务面板与知识库/每日工作记录/2026-11-19",
+    "任务面板与知识库/每日工作记录/2026-11-20",
+    "任务面板与知识库/每日工作记录/2026-11-21",
+    "任务面板与知识库/每日工作记录/2026-11-22",
+    "任务面板与知识库/每日工作记录/2026-11-23",
+    "任务面板与知识库/每日工作记录/2026-11-24",
+    "任务面板与知识库/每日工作记录/2026-11-25",
+    "任务面板与知识库/每日工作记录/2026-11-26",
+    "任务面板与知识库/每日工作记录/2026-11-27",
+    "任务面板与知识库/每日工作记录/2026-11-28",
+    "任务面板与知识库/每日工作记录/2026-11-29",
+    "任务面板与知识库/每日工作记录/2026-11-30",
+    "任务面板与知识库/每日工作记录/2026-12-01",
+    "任务面板与知识库/每日工作记录/2026-12-03",
+    "任务面板与知识库/每日工作记录/2026-12-04",
+    "任务面板与知识库/每日工作记录/2026-12-05",
+    "任务面板与知识库/每日工作记录/2026-12-06",
+    "任务面板与知识库/每日工作记录/2026-12-07",
+    "任务面板与知识库/每日工作记录/2026-12-08",
+    "任务面板与知识库/每日工作记录/2026-12-09",
+    "任务面板与知识库/每日工作记录/2026-12-10",
+    "任务面板与知识库/每日工作记录/2026-12-11",
+    "任务面板与知识库/每日工作记录/2026-12-12",
+    "任务面板与知识库/每日工作记录/2026-12-13",
+    "任务面板与知识库/每日工作记录/2026-12-14",
+    "任务面板与知识库/每日工作记录/2026-12-15",
+    "任务面板与知识库/每日工作记录/2026-12-16",
+    "任务面板与知识库/每日工作记录/2026-12-17",
+    "任务面板与知识库/每日工作记录/2026-12-18",
+    "任务面板与知识库/每日工作记录/2026-12-19",
+    "任务面板与知识库/每日工作记录/2026-12-20",
+    "任务面板与知识库/每日工作记录/Agent使用画像",
+    "任务面板与知识库/每日工作记录/每日工作记录说明",
+    "全局记忆/00_总览",
+    "全局记忆/01_用户偏好",
+    "全局记忆/02_系统架构",
+    "全局记忆/03_工作规则",
+    "全局记忆/04_项目目录规则",
+    "全局记忆/05_平台差异",
+    "全局记忆/06_常用启动提示词",
+    "全局记忆/07_长期决策",
+    "全局记忆/08_多平台知识库治理",
+    "全局记忆/09_全域智能体记忆体系",
+    "全局记忆/10_徐总个人画像与协作基线",
+    "全局记忆/11_Obsidian知识库协作与Skills使用规则",
+    "全局记忆/12_Codex跨项目永久记忆与自动复盘",
+    "全局记忆/13_Obsidian新增更新内容强制收口协作规则",
+    "全局记忆/14_共享界面改动与多智能体变更治理规则",
+    "全局记忆/15_多智能体额度与协作配置",
+    "全局记忆/智能体健康度 Ontology",
+    "全局记忆/智能体健康状态总览",
+    "全局记忆/智能体启动与身份连续性统一合同",
+    "全局记忆/智能体身份文件体检报告",
+    "AGENTS",
+    "Untitled 1",
+    "Untitled 2",
+    "Untitled 3",
+    "Untitled",
+    "全局术语表",
+    "徐总的知识库",
+    "知识库地图",
+    "知识库索引"
+   ],
+   "backlinks": [],
+   "desc": "- 生成时间：2026-12-20 14:48:12（北京时间，Asia/Shanghai，UTC+8）",
+   "wordCount": 164639
   },
   {
    "path": "70_知识流水线/跨智能体执行能力评估.md",
@@ -5475,7 +8108,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-08-26 20:12",
    "topic": "pipeline",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "记录不同智能体在真实本地环境中的执行能力差异。评估对象不是抽象回答质量，而是：能否正确理解环境、选择正确工具、完成配置、验证结果并留下可复用的操作路径。",
    "wordCount": 1261
   },
@@ -5492,7 +8127,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/每日学习整理/2026-08-03｜AI知识增量整理.md",
-    "70_知识流水线/知识库健康巡检.md"
+    "70_知识流水线/知识库健康巡检.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/知识流水线、全局记忆/11Obsidian知识库协作与Skills使用规则",
    "wordCount": 3260
@@ -5505,6 +8141,7 @@ window.OBSIDIAN_DATA = {
    "topic": "codex",
    "links": [],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/项目索引.md"
    ],
    "desc": "Codex Desktop 在 Mac 端无法直接使用 GPT-5.5（网络限制），需要通过 EchoBird 本地代理转发到国内可用模型。",
@@ -5521,6 +8158,7 @@ window.OBSIDIAN_DATA = {
     "90_系统与协作/Codex工作区/全域AI工具模型配置"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/2026-08-04_WorkBuddy_伊森飞书长连接假connected修复.md",
     "90_系统与协作/Codex工作区/2026-08-05_WorkBuddy_伊森飞书长连接启动失败修复.md",
     "90_系统与协作/Codex工作区/飞书多智能体连接基线与故障域.md"
@@ -5539,6 +8177,7 @@ window.OBSIDIAN_DATA = {
     "90_系统与协作/Codex工作区/2026-08-04_QoderWork_Lucas飞书长连接修复"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/2026-08-05_WorkBuddy_伊森飞书长连接启动失败修复.md",
     "90_系统与协作/Codex工作区/2026-12-01_WorkBuddy微信Claw通道回复丢失与长时间无响应修复.md",
     "90_系统与协作/Codex工作区/飞书多智能体连接基线与故障域.md"
@@ -5558,6 +8197,7 @@ window.OBSIDIAN_DATA = {
     "90_系统与协作/Codex工作区/2026-08-04_QoderWork_Lucas飞书长连接修复"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/2026-12-01_WorkBuddy微信Claw通道回复丢失与长时间无响应修复.md",
     "90_系统与协作/Codex工作区/飞书多智能体连接基线与故障域.md"
    ],
@@ -5571,7 +8211,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-09-10 00:00",
    "topic": "codex",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "此前 CodeX 尝试启用 Obsidian CLI 未成功：Obsidian app 版本已自动更新到 1.13.4，但 Settings > General 中找不到官方文档要",
    "wordCount": 2633
   },
@@ -5584,6 +8226,7 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/每日学习整理/2026-08-16｜AI知识增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-16.md",
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness项目记录.md"
    ],
@@ -5601,7 +8244,9 @@ window.OBSIDIAN_DATA = {
     "90_系统与协作/Codex工作区/2026-08-04_WorkBuddy_伊森飞书长连接假connected修复",
     "90_系统与协作/Codex工作区/飞书多智能体连接基线与故障域"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "微信发消息能进来，但正式回复发不回微信，是两条独立原因叠加：一是模型进程重启空窗导致 run 报错、只回兜底话术；二是微信和桌面端共用同一会话、串行执行，长任务超过 30 分钟的入",
    "wordCount": 3280
   },
@@ -5614,7 +8259,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "徐总的知识库"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "This folder is the shared coordination area for tablet GPT-5.5, Mac Codex App, Feishu-trig",
    "wordCount": 1283
   },
@@ -5626,6 +8273,7 @@ window.OBSIDIAN_DATA = {
    "topic": "codex",
    "links": [],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-27.md"
    ],
    "desc": "记录时间：2026-07-27",
@@ -5640,6 +8288,7 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/支持系统通用Ontology：从电力合作伙伴沟通到主控-子Agent协作.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/Codex-MoonBridge多Agent任务面板与Obsidian归档机制.md",
     "90_系统与协作/Codex工作区/项目索引.md",
     "90_系统与协作/任务面板与知识库/历史遗留/Codex-MoonBridge多Agent任务面板与Obsidian归档机制.md"
@@ -5655,6 +8304,7 @@ window.OBSIDIAN_DATA = {
    "topic": "codex",
    "links": [],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/项目索引.md"
    ],
    "desc": "- Task: KNOWLEDGEPIP-59",
@@ -5677,6 +8327,7 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/支持系统通用Ontology：从电力合作伙伴沟通到主控-子Agent协作.md",
     "70_知识流水线/每日学习整理/2026-08-07｜AI知识增量整理.md",
     "70_知识流水线/知识库健康巡检.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/Codex多智能体副手矩阵与任务编排-完整建设总结.md",
     "90_系统与协作/Codex工作区/多智能体分派框架复核：Codex主控、DK子Agent与外部Agent协作.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-07.md",
@@ -5697,6 +8348,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/知识库健康巡检.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/Codex工作区.md"
    ],
    "desc": "上级：90系统与协作/Codex工作区/Codex工作区",
@@ -5712,7 +8364,9 @@ window.OBSIDIAN_DATA = {
     "90_系统与协作/Codex工作区/Codex工作区",
     "全局记忆/00_总览"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：90系统与协作/Codex工作区/Codex工作区、全局记忆/00总览",
    "wordCount": 2905
   },
@@ -5729,7 +8383,9 @@ window.OBSIDIAN_DATA = {
     "全局记忆/13_Obsidian新增更新内容强制收口协作规则",
     "90_系统与协作/Codex工作区/自动路由与反馈编译真实测试记录"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "本项目解决的是 Codex 内部如何调用和管理子 Agent，不是知识库 Ontology 项目，也不是桌面 DeepSeek Codex 启动项目。",
    "wordCount": 8873
   },
@@ -5740,7 +8396,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-08-26 20:12",
    "topic": "codex",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- Task: KNOWLEDGEPIP-57",
    "wordCount": 385
   },
@@ -5779,6 +8437,7 @@ window.OBSIDIAN_DATA = {
    "backlinks": [
     "70_知识流水线/每日学习整理/2026-08-06｜AI知识增量整理.md",
     "70_知识流水线/知识库健康巡检.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/Codex会话级Agent协作协议-v0.1.md",
     "90_系统与协作/Codex工作区/Codex全局治理与工作区总结-2026-09-07.md",
     "90_系统与协作/Codex工作区/DeepSeek Codex 搭建与双模型并行机制.md",
@@ -5815,7 +8474,8 @@ window.OBSIDIAN_DATA = {
    "topic": "codex",
    "links": [],
    "backlinks": [
-    "70_知识流水线/知识库健康巡检.md"
+    "70_知识流水线/知识库健康巡检.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "---",
    "wordCount": 3680
@@ -5833,6 +8493,7 @@ window.OBSIDIAN_DATA = {
     "90_系统与协作/Codex工作区/Codex工作区"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/Codex多智能体副手矩阵与任务编排-完整建设总结.md",
     "90_系统与协作/Codex工作区/全域AI工具模型配置.md",
     "90_系统与协作/Codex工作区/当前状态.md",
@@ -5850,6 +8511,7 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/支持系统通用Ontology：从电力合作伙伴沟通到主控-子Agent协作.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/Codex-MoonBridge多Agent任务面板与Obsidian归档机制.md",
     "90_系统与协作/Codex工作区/项目索引.md",
     "90_系统与协作/任务面板与知识库/历史遗留/Codex-MoonBridge多Agent任务面板与Obsidian归档机制.md"
@@ -5874,6 +8536,7 @@ window.OBSIDIAN_DATA = {
     "Memory Guard - 标准项目初始化流程"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/Memory Guard - 标准项目初始化流程.md",
     "20_工作与项目/多智能体协作任务/KNOWLEDGEPIP-142-Memory Guard上下文连续性管理.md"
    ],
@@ -5897,6 +8560,7 @@ window.OBSIDIAN_DATA = {
     "Memory Guard - 命令参考手册"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/Memory Guard - 命令参考手册.md",
     "90_系统与协作/Codex工作区/Memory Guard - 多Agent接入指南.md",
     "90_系统与协作/Codex工作区/Memory Guard - 标准项目初始化流程.md",
@@ -5923,6 +8587,7 @@ window.OBSIDIAN_DATA = {
     "Memory Guard - 命令参考手册"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/Memory Guard - 命令参考手册.md",
     "90_系统与协作/Codex工作区/Memory Guard - 标准项目初始化流程.md",
     "20_工作与项目/多智能体协作任务/KNOWLEDGEPIP-142-Memory Guard上下文连续性管理.md"
@@ -5947,6 +8612,7 @@ window.OBSIDIAN_DATA = {
     "Memory Guard - 命令参考手册"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/Memory Guard - 命令参考手册.md",
     "20_工作与项目/多智能体协作任务/KNOWLEDGEPIP-142-Memory Guard上下文连续性管理.md"
    ],
@@ -5965,7 +8631,9 @@ window.OBSIDIAN_DATA = {
     "90_系统与协作/Codex工作区/飞书多智能体连接基线与故障域",
     "90_系统与协作/Codex工作区/智能体协作-任务面板操作手册"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：90系统与协作/Codex工作区/Codex工作区",
    "wordCount": 1526
   },
@@ -5982,6 +8650,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/每日学习整理/2026-08-16｜AI知识增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-16.md"
    ],
    "desc": "徐总主要通过飞书与智能体对接。若所有任务信息都堆积在奥利弗主线对话框，上下文很快达到窗口上限（2026-08-15 已爆满一次，见健康度域 D5），信息难管理、易丢失、不可并行。",
@@ -6009,6 +8678,7 @@ window.OBSIDIAN_DATA = {
    "backlinks": [
     "70_知识流水线/每日学习整理/2026-08-06｜AI知识增量整理.md",
     "70_知识流水线/知识库健康巡检.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/2026-08-04_QoderWork_Lucas飞书长连接修复.md",
     "90_系统与协作/Codex工作区/DeepSeek Codex 搭建与双模型并行机制.md",
     "90_系统与协作/Codex工作区/智能体移动应用内容读取与Obsidian沉淀SOP.md",
@@ -6030,6 +8700,7 @@ window.OBSIDIAN_DATA = {
     "徐总的知识库"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/知识索引.md"
    ],
    "desc": "- 不把 ~/Documents/Codex 下的所有日期/会话目录默认视为正式项目。",
@@ -6049,6 +8720,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/知识库健康巡检.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-05.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-07.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-08.md"
@@ -6069,6 +8741,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/每日学习整理/2026-08-04｜AI知识增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-10.md",
     "90_系统与协作/Codex工作区/知识索引.md",
     "90_系统与协作/Codex工作区/飞书多智能体连接基线与故障域.md",
@@ -6085,7 +8758,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-11-20 14:06",
    "topic": "codex",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "电视从“项目和 Session 状态大屏”转为“主动 AI 洞察简报”。项目进度和 Agent 活跃度降为辅助背景；主视区由专门的 AI 洞察编辑给出每日趋势研判，让徐总看到 AI",
    "wordCount": 11249
   },
@@ -6098,6 +8773,7 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/Codex工作区.md",
     "90_系统与协作/Codex工作区/知识索引.md",
     "90_系统与协作/Codex工作区/项目索引.md"
@@ -6117,6 +8793,7 @@ window.OBSIDIAN_DATA = {
     "90_系统与协作/Codex工作区/DeepSeek Codex 搭建与双模型并行机制"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/DeepSeek Codex 搭建与双模型并行机制.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-10.md",
     "90_系统与协作/Codex工作区/知识索引.md"
@@ -6135,6 +8812,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/知识库健康巡检.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-09.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-10.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-11.md",
@@ -6179,6 +8857,7 @@ window.OBSIDIAN_DATA = {
     "Codex Slides PPT 生产工作流"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/Codex-MoonBridge多Agent任务面板与Obsidian归档机制.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-27.md",
     "90_系统与协作/任务面板与知识库/历史遗留/Codex-MoonBridge多Agent任务面板与Obsidian归档机制.md"
@@ -6199,6 +8878,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/知识库健康巡检.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/OpenClaw跨渠道MEMORY实时同步机制.md",
     "90_系统与协作/Codex工作区/智能体协作共享问答.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-04.md",
@@ -6223,6 +8903,7 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/任务卡与Obsidian同步规则"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/Codex工作区.md"
    ],
    "desc": "上级：90系统与协作/Codex工作区/Codex工作区",
@@ -6239,7 +8920,9 @@ window.OBSIDIAN_DATA = {
     "90_系统与协作/Codex工作区/全域AI工具模型配置",
     "徐总的知识库"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：Codex工作区",
    "wordCount": 11388
   },
@@ -6256,7 +8939,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/每日学习整理/2026-08-06｜AI知识增量整理.md",
-    "70_知识流水线/知识库健康巡检.md"
+    "70_知识流水线/知识库健康巡检.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：Codex工作区",
    "wordCount": 9326
@@ -6294,6 +8978,7 @@ window.OBSIDIAN_DATA = {
     "90_系统与协作/Codex工作区/文秘助手项目记录"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-11.md"
    ],
    "desc": "上级：90系统与协作/Codex工作区/项目索引",
@@ -6330,6 +9015,7 @@ window.OBSIDIAN_DATA = {
     "90_系统与协作/Codex工作区/文秘助手项目记录"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-11.md"
    ],
    "desc": "上级：90系统与协作/Codex工作区/项目索引",
@@ -6371,6 +9057,7 @@ window.OBSIDIAN_DATA = {
     "90_系统与协作/Codex工作区/文秘助手项目记录"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-12.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-28.md"
    ],
@@ -6394,6 +9081,7 @@ window.OBSIDIAN_DATA = {
     "90_系统与协作/Codex工作区/文秘助手项目记录"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-13.md"
    ],
    "desc": "上级：90系统与协作/Codex工作区/项目索引",
@@ -6444,6 +9132,7 @@ window.OBSIDIAN_DATA = {
     "90_系统与协作/Codex工作区/文秘助手项目记录"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-14.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-28.md"
    ],
@@ -6475,6 +9164,7 @@ window.OBSIDIAN_DATA = {
     "90_系统与协作/Codex工作区/文秘助手项目记录"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-15.md"
    ],
    "desc": "上级：90系统与协作/Codex工作区/项目索引",
@@ -6507,6 +9197,7 @@ window.OBSIDIAN_DATA = {
     "90_系统与协作/Codex工作区/文秘助手项目记录"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-16.md"
    ],
    "desc": "上级：90系统与协作/Codex工作区/项目索引",
@@ -6529,6 +9220,7 @@ window.OBSIDIAN_DATA = {
     "90_系统与协作/Codex工作区/文秘助手项目记录"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-17.md"
    ],
    "desc": "上级：90系统与协作/Codex工作区/项目索引",
@@ -6553,6 +9245,7 @@ window.OBSIDIAN_DATA = {
     "90_系统与协作/Codex工作区/文秘助手项目记录"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-18.md"
    ],
    "desc": "上级：90系统与协作/Codex工作区/项目索引",
@@ -6575,6 +9268,7 @@ window.OBSIDIAN_DATA = {
     "90_系统与协作/Codex工作区/文秘助手项目记录"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-19.md"
    ],
    "desc": "上级：90系统与协作/Codex工作区/项目索引",
@@ -6597,6 +9291,7 @@ window.OBSIDIAN_DATA = {
     "90_系统与协作/Codex工作区/文秘助手项目记录"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-20.md"
    ],
    "desc": "上级：90系统与协作/Codex工作区/项目索引",
@@ -6619,6 +9314,7 @@ window.OBSIDIAN_DATA = {
     "90_系统与协作/Codex工作区/文秘助手项目记录"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-21.md"
    ],
    "desc": "上级：90系统与协作/Codex工作区/项目索引",
@@ -6655,6 +9351,7 @@ window.OBSIDIAN_DATA = {
     "90_系统与协作/Codex工作区/文秘助手项目记录"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-22.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-26.md"
    ],
@@ -6687,6 +9384,7 @@ window.OBSIDIAN_DATA = {
     "90_系统与协作/Codex工作区/文秘助手项目记录"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-23.md"
    ],
    "desc": "上级：90系统与协作/Codex工作区/项目索引",
@@ -6715,6 +9413,7 @@ window.OBSIDIAN_DATA = {
     "90_系统与协作/Codex工作区/文秘助手项目记录"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-24.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-26.md"
    ],
@@ -6750,6 +9449,7 @@ window.OBSIDIAN_DATA = {
     "90_系统与协作/Codex工作区/文秘助手项目记录"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-25.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-26.md"
    ],
@@ -6776,6 +9476,7 @@ window.OBSIDIAN_DATA = {
     "90_系统与协作/Codex工作区/文秘助手项目记录"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-26.md"
    ],
    "desc": "上级：90系统与协作/Codex工作区/项目索引",
@@ -6818,6 +9519,7 @@ window.OBSIDIAN_DATA = {
     "90_系统与协作/Codex工作区/文秘助手项目记录"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-27.md"
    ],
    "desc": "上级：90系统与协作/Codex工作区/项目索引",
@@ -6854,6 +9556,7 @@ window.OBSIDIAN_DATA = {
     "90_系统与协作/Codex工作区/文秘助手项目记录"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-28.md"
    ],
    "desc": "上级：90系统与协作/Codex工作区/项目索引",
@@ -6911,6 +9614,7 @@ window.OBSIDIAN_DATA = {
     "90_系统与协作/Codex工作区/文秘助手项目记录"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-29.md"
    ],
    "desc": "上级：90系统与协作/Codex工作区/项目索引",
@@ -6941,7 +9645,9 @@ window.OBSIDIAN_DATA = {
     "徐总的知识库",
     "90_系统与协作/Codex工作区/文秘助手项目记录"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：90系统与协作/Codex工作区/项目索引",
    "wordCount": 19366
   },
@@ -6960,6 +9666,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/知识库健康巡检.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-08.md"
    ],
    "desc": "上级：90系统与协作/Codex工作区/Codex工作区",
@@ -6980,6 +9687,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/知识库健康巡检.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-08.md"
    ],
    "desc": "上级：90系统与协作/Codex工作区/Codex工作区",
@@ -7001,6 +9709,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/知识库健康巡检.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-08.md"
    ],
    "desc": "上级：90系统与协作/Codex工作区/Codex工作区",
@@ -7025,6 +9734,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/知识库健康巡检.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-08.md"
    ],
    "desc": "上级：90系统与协作/Codex工作区/Codex工作区",
@@ -7057,7 +9767,8 @@ window.OBSIDIAN_DATA = {
     "90_系统与协作/Codex工作区/多智能体分派框架复核：Codex主控、DK子Agent与外部Agent协作"
    ],
    "backlinks": [
-    "70_知识流水线/知识库健康巡检.md"
+    "70_知识流水线/知识库健康巡检.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：90系统与协作/Codex工作区/Codex工作区",
    "wordCount": 4021
@@ -7078,7 +9789,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/任务面板—Obsidian同步试点"
    ],
    "backlinks": [
-    "70_知识流水线/知识库健康巡检.md"
+    "70_知识流水线/知识库健康巡检.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：90系统与协作/Codex工作区/Codex工作区",
    "wordCount": 967
@@ -7099,7 +9811,9 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/知识流水线",
     "90_系统与协作/任务面板与知识库/智能体协作-任务面板操作手册"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：90系统与协作/Codex工作区/Codex工作区",
    "wordCount": 1019
   },
@@ -7121,7 +9835,9 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/企业AI与智能体商业化/企业AI专题索引",
     "知识库索引"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：90系统与协作/Codex工作区/Codex工作区",
    "wordCount": 1665
   },
@@ -7147,7 +9863,9 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/玄学与东方智慧出海-内容策略与独立站电商体系-调研-20260811",
     "30_资料库/原始资料/已整理｜2026-08-11｜访谈｜李开复AI现状与未来深度对话"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：90系统与协作/Codex工作区/每日跨项目复盘/每日跨项目复盘说明",
    "wordCount": 1623
   },
@@ -7172,7 +9890,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/知识库健康巡检.md"
+    "70_知识流水线/知识库健康巡检.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：90系统与协作/Codex工作区/每日跨项目复盘/每日跨项目复盘说明",
    "wordCount": 2245
@@ -7195,6 +9914,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/AI落地门槛悖论：低门槛入场与工程化难度被掩盖的隐忧"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-15.md"
    ],
    "desc": "上级：90系统与协作/Codex工作区/每日跨项目复盘/每日跨项目复盘说明",
@@ -7217,7 +9937,9 @@ window.OBSIDIAN_DATA = {
     "全局记忆/00_总览",
     "30_资料库/会议记录/00-会议记录规范与操作手册"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：90系统与协作/Codex工作区/每日跨项目复盘/每日跨项目复盘说明",
    "wordCount": 1131
   },
@@ -7238,7 +9960,9 @@ window.OBSIDIAN_DATA = {
     "90_系统与协作/Codex工作区/任务级会话隔离工作法",
     "知识库索引"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：90系统与协作/Codex工作区/每日跨项目复盘/每日跨项目复盘说明",
    "wordCount": 2100
   },
@@ -7252,7 +9976,9 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/房地产与城市财政/房地产与城市财政专题",
     "00_入口与导航/知识库V3使用说明与案例"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 完成 V3 编号一级结构和主要物理迁移。",
    "wordCount": 916
   },
@@ -7266,7 +9992,9 @@ window.OBSIDIAN_DATA = {
     "90_系统与协作/Codex工作区/智能体协作-任务面板操作手册",
     "70_知识流水线/任务面板与Obsidian同步"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 记录\"今天推进了什么工作\"：项目进展、任务面板变化、重要决策",
    "wordCount": 468
   },
@@ -7278,6 +10006,7 @@ window.OBSIDIAN_DATA = {
    "topic": "codex",
    "links": [],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-09.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-10.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-11.md",
@@ -7322,6 +10051,7 @@ window.OBSIDIAN_DATA = {
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness项目记录"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/Codex工作区.md"
    ],
    "desc": "本页按“工作入口、系统协作、项目与搭建记录”导航 Codex 工作区知识。主要工作入口仍见 90系统与协作/Codex工作区/Codex工作区，全库检索见 知识库索引。",
@@ -7335,6 +10065,7 @@ window.OBSIDIAN_DATA = {
    "topic": "codex",
    "links": [],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/Codex多智能体副手矩阵与任务编排-完整建设总结.md"
    ],
    "desc": "日期： 2026-08-08",
@@ -7356,6 +10087,7 @@ window.OBSIDIAN_DATA = {
     "90_系统与协作/Codex工作区/2026-05-28-29-model-routing-setup"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-09.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-10.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-11.md",
@@ -7403,6 +10135,7 @@ window.OBSIDIAN_DATA = {
    "backlinks": [
     "70_知识流水线/每日学习整理/2026-08-04｜AI知识增量整理.md",
     "70_知识流水线/知识库健康巡检.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-24.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-26.md",
     "90_系统与协作/Codex工作区/飞书多智能体连接基线与故障域.md"
@@ -7429,6 +10162,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/每日学习整理/2026-08-06｜AI知识增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/2026-08-04_QoderWork_Lucas飞书长连接修复.md",
     "90_系统与协作/Codex工作区/2026-08-04_WorkBuddy_伊森飞书长连接假connected修复.md",
     "90_系统与协作/Codex工作区/2026-08-05_WorkBuddy_伊森飞书长连接启动失败修复.md",
@@ -7447,6 +10181,7 @@ window.OBSIDIAN_DATA = {
    "topic": "harness",
    "links": [],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "20_工作与项目/DeepSeek Harness项目/DSH_贾维斯模式新建.md",
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness项目索引.md"
    ],
@@ -7466,7 +10201,9 @@ window.OBSIDIAN_DATA = {
     "DeepSeek Harness项目记录",
     "DeepSeek Harness项目索引"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "周五（Friday）在徐总指示下，把社区 npm 包 dshmarket@1.29.2 通过官方 dsh plugin --profile web add 命令装进 rc.2 验证",
    "wordCount": 3829
   },
@@ -7482,6 +10219,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/每日学习整理/2026-08-28｜AI知识增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "20_工作与项目/DeepSeek Harness项目/DSH 插件在 alpha 版本的独立安装方案与兼容性调研.md",
     "20_工作与项目/DeepSeek Harness项目/DSH第三方插件适配新版本官方标准.md",
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness项目索引.md"
@@ -7502,6 +10240,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/每日学习整理/2026-08-29｜AI知识增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness 专属插件搭建指南（Alpha4 版）.md",
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness项目索引.md"
    ],
@@ -7521,6 +10260,7 @@ window.OBSIDIAN_DATA = {
     "20_工作与项目/DeepSeek Harness项目/Harness 任务形成方法论 Plugin-Skill-Workflow-UI 协同"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness项目索引.md"
    ],
    "desc": "1. 主控不抢执行活：不要自己挨个点工具，扔给子代理",
@@ -7539,6 +10279,7 @@ window.OBSIDIAN_DATA = {
    "backlinks": [
     "70_知识流水线/每日学习整理/2026-08-28｜AI知识增量整理.md",
     "70_知识流水线/每日学习整理/2026-08-29｜AI知识增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness 专属插件搭建指南（Alpha4 版）.md",
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness项目索引.md"
    ],
@@ -7553,6 +10294,7 @@ window.OBSIDIAN_DATA = {
    "topic": "harness",
    "links": [],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness项目索引.md"
    ],
    "desc": "Harness Doctor 不是独立监控底座，而是基于 dsh 已有能力的体检层：",
@@ -7573,6 +10315,7 @@ window.OBSIDIAN_DATA = {
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness项目索引"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness项目索引.md"
    ],
    "desc": "其他版本（rc.7=47880 / rc.2=47900）同理，只需把 DSHHOME 和 launchd 标签换成对应实例。",
@@ -7588,6 +10331,7 @@ window.OBSIDIAN_DATA = {
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness项目索引"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness项目索引.md"
    ],
    "desc": "Harness 把每一次操作的完整轨迹按顺序写进会话日志（JSONL 压缩）：",
@@ -7607,6 +10351,7 @@ window.OBSIDIAN_DATA = {
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness 插件体系结构官方分层说明"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness项目索引.md"
    ],
    "desc": "上级：20工作与项目/DeepSeek Harness项目/DeepSeek Harness项目索引",
@@ -7624,6 +10369,7 @@ window.OBSIDIAN_DATA = {
     "全局记忆/智能体启动与身份连续性统一合同"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness项目索引.md",
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness项目记录.md"
    ],
@@ -7643,6 +10389,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/DeepSeek Harness体系总览：运作原理与插件能力包设计指南.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness 专属插件搭建指南（Alpha4 版）.md",
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness 全流程拉通总结 2026-08-19~22.md",
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness项目索引.md",
@@ -7660,6 +10407,7 @@ window.OBSIDIAN_DATA = {
    "topic": "harness",
    "links": [],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness项目索引.md",
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness项目记录.md"
    ],
@@ -7674,6 +10422,7 @@ window.OBSIDIAN_DATA = {
    "topic": "harness",
    "links": [],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness项目索引.md",
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness项目记录.md"
    ],
@@ -7695,6 +10444,7 @@ window.OBSIDIAN_DATA = {
     "DeepSeek Harness项目索引"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "20_工作与项目/DeepSeek Harness项目/DSH 插件在 alpha 版本的独立安装方案与兼容性调研.md",
     "20_工作与项目/DeepSeek Harness项目/DSH_贾维斯模式新建.md",
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness 专属插件搭建指南（Alpha4 版）.md",
@@ -7745,6 +10495,7 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/DeepSeek Harness体系总览：运作原理与插件能力包设计指南.md",
     "70_知识流水线/每日学习整理/2026-08-28｜AI知识增量整理.md",
     "70_知识流水线/每日学习整理/2026-08-29｜AI知识增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "20_工作与项目/DeepSeek Harness项目/DSH v0.1.1-rc.2 升级副本验证记录.md",
     "20_工作与项目/DeepSeek Harness项目/DSH 插件在 alpha 版本的独立安装方案与兼容性调研.md",
     "20_工作与项目/DeepSeek Harness项目/DSH第三方插件适配新版本官方标准.md",
@@ -7789,6 +10540,7 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/每日学习整理/2026-08-15｜AI知识增量整理.md",
     "70_知识流水线/每日学习整理/2026-08-16｜AI知识增量整理.md",
     "70_知识流水线/知识库健康巡检.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/Codex工作区.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-16.md",
     "90_系统与协作/Codex工作区/知识索引.md",
@@ -7810,6 +10562,7 @@ window.OBSIDIAN_DATA = {
    "topic": "harness",
    "links": [],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness项目索引.md"
    ],
    "desc": "---",
@@ -7823,6 +10576,7 @@ window.OBSIDIAN_DATA = {
    "topic": "harness",
    "links": [],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness项目索引.md"
    ],
    "desc": "- 日期：2026-08-20",
@@ -7836,6 +10590,7 @@ window.OBSIDIAN_DATA = {
    "topic": "harness",
    "links": [],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness项目索引.md"
    ],
    "desc": "两者均为只读审查，输出结论与整改建议，落地走 change-management（CR）。",
@@ -7849,6 +10604,7 @@ window.OBSIDIAN_DATA = {
    "topic": "harness",
    "links": [],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness项目索引.md"
    ],
    "desc": "- 版本：V0.1（最小版）",
@@ -7862,6 +10618,7 @@ window.OBSIDIAN_DATA = {
    "topic": "harness",
    "links": [],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness项目索引.md"
    ],
    "desc": "判定：PASS / FAIL / PASS WITH CONDITIONS / REVISION REQUIRED（Agent Revision Request，不代写 Perso",
@@ -7880,6 +10637,7 @@ window.OBSIDIAN_DATA = {
     "20_工作与项目/DeepSeek Harness项目/Harness 自由边界与分级治理"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "20_工作与项目/DeepSeek Harness项目/DSH_贾维斯模式新建.md",
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness 全流程拉通总结 2026-08-19~22.md",
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness项目索引.md",
@@ -7896,6 +10654,7 @@ window.OBSIDIAN_DATA = {
    "topic": "harness",
    "links": [],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness 全流程拉通总结 2026-08-19~22.md",
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness项目索引.md",
     "20_工作与项目/DeepSeek Harness项目/Harness 任务形成方法论 Plugin-Skill-Workflow-UI 协同.md"
@@ -7911,6 +10670,7 @@ window.OBSIDIAN_DATA = {
    "topic": "harness",
    "links": [],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "20_工作与项目/DeepSeek Harness项目/DSH_贾维斯模式新建.md",
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness项目索引.md"
    ],
@@ -7924,7 +10684,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-09-10 00:13",
    "topic": "harness",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "本文合并两份已审核搭建记录，整合Jarvis Workbench 资料流水线、Harness 插件开发、模型配置、子代理与协作规则和官方验收标准，形成完整归档。",
    "wordCount": 23236
   },
@@ -7936,6 +10698,7 @@ window.OBSIDIAN_DATA = {
    "topic": "harness",
    "links": [],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness项目索引.md"
    ],
    "desc": "边界原则：Persona 只回答\"我是谁、我怎么判断边界、我何时交还主控\"；回答\"业务怎么做\"的，一律下沉。",
@@ -7950,6 +10713,7 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/DeepSeek Harness体系总览：运作原理与插件能力包设计指南.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness项目索引.md",
     "20_工作与项目/DeepSeek Harness项目/游戏角色设计定版智能体-能力包设计草案V1.md"
    ],
@@ -7967,7 +10731,9 @@ window.OBSIDIAN_DATA = {
     "20_工作与项目/DeepSeek Harness项目/Material Office Capability Bundle V1 创建报告",
     "30_资料库/原始资料/已整理｜2026-08-11｜走访｜游戏公司AI组织落地"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "业务：游戏角色从概念到定版的全流程（当前靠人：6 小时评审会 + 通用生图\"一周 8000 张只挑 10 张\"）。",
    "wordCount": 3698
   },
@@ -7982,7 +10748,9 @@ window.OBSIDIAN_DATA = {
     "20_工作与项目/多智能体协作任务/多智能体协作体系总览",
     "全局记忆/智能体启动与身份连续性统一合同"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "今天的核心目标不是把 AI Office 页面做得更复杂，而是确认一套可跨项目复用的协作架构：由 A000 作为全域总控，接收用户需求并选择项目；每个项目有自己的项目主控；项目主控",
    "wordCount": 3821
   },
@@ -7997,7 +10765,9 @@ window.OBSIDIAN_DATA = {
     "20_工作与项目/多智能体协作任务/KNOWLEDGEPIP-143-多智能体协作工作台搭建",
     "20_工作与项目/多智能体协作任务/KNOWLEDGEPIP-145-Harness任务完成通知机制"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：20工作与项目/多智能体协作任务/KNOWLEDGEPIP-144-AI-Office多办公位智能体办公室搭建",
    "wordCount": 2826
   },
@@ -8019,6 +10789,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/每日学习整理/2026-09-01｜AI知识增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "20_工作与项目/多智能体协作任务/多智能体协作任务专题.md"
    ],
    "desc": "上级：20工作与项目/多智能体协作任务/多智能体协作任务专题",
@@ -8040,6 +10811,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/每日学习整理/2026-09-01｜AI知识增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "20_工作与项目/多智能体协作任务/AI-Office独立网页版产品化规划-Codex建议.md",
     "20_工作与项目/多智能体协作任务/KNOWLEDGEPIP-144-AI-Office多办公位智能体办公室搭建.md",
     "20_工作与项目/多智能体协作任务/多智能体协作任务专题.md"
@@ -8060,6 +10832,7 @@ window.OBSIDIAN_DATA = {
     "90_系统与协作/任务面板与知识库/多智能体协作工作台：WorkBuddy豆包Codex与Harness Alpha设计"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "20_工作与项目/多智能体协作任务/AI-Office独立网页版产品化规划-Codex建议.md",
     "10_个人生活与个人管理/徐总每日随记/当日记录/2026-09-01.md"
    ],
@@ -8075,6 +10848,7 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/每日学习整理/2026-09-01｜AI知识增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "20_工作与项目/多智能体协作任务/AI-Office独立网页版产品化规划-Codex建议.md",
     "20_工作与项目/多智能体协作任务/KNOWLEDGEPIP-144-AI-Office多办公位智能体办公室搭建.md"
    ],
@@ -8088,7 +10862,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-13 22:33",
    "topic": "multiagent",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "Task link：KNOWLEDGEPIP-208（面板 todo / high）　·　主文件（跨会话共用，子任务按章节区分，不另建文件）",
    "wordCount": 10499
   },
@@ -8110,6 +10886,7 @@ window.OBSIDIAN_DATA = {
    "backlinks": [
     "70_知识流水线/每日学习整理/2026-09-01｜AI知识增量整理.md",
     "70_知识流水线/每日学习整理/2026-09-02｜AI知识增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "20_工作与项目/多智能体协作任务/KNOWLEDGEPIP-142-Memory Guard上下文连续性管理.md",
     "20_工作与项目/多智能体协作任务/KNOWLEDGEPIP-143-多智能体协作工作台搭建.md",
     "20_工作与项目/多智能体协作任务/KNOWLEDGEPIP-144-AI-Office多办公位智能体办公室搭建.md",
@@ -8135,6 +10912,7 @@ window.OBSIDIAN_DATA = {
    "backlinks": [
     "70_知识流水线/候选知识与调用/候选知识卡试点｜AI Agent工程知识｜2026-09-08.md",
     "70_知识流水线/每日学习整理/2026-09-02｜AI知识增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "20_工作与项目/多智能体协作任务/2026-09-02｜全域主控与项目Agent协作流程搭建复盘.md"
    ],
    "desc": "上级：徐总的知识库 | 20工作与项目/多智能体协作任务/多智能体协作任务专题",
@@ -8153,6 +10931,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/知识库健康巡检.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/任务面板与知识库/方向推进与接力.md"
    ],
    "desc": "历史遗留/ 目录：76 试点记录、77 旧接入方案、旧卡迁移清单、MoonBridge 归档机制。",
@@ -8165,7 +10944,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-04 13:12",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "1. 每项任务收尾，把\"结论 + 证据 + 卡号\"追加到下面表格。",
    "wordCount": 2647
   },
@@ -8188,7 +10969,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/AI知识系统：从原始资料到可调用知识与反馈循环"
    ],
    "backlinks": [
-    "70_知识流水线/知识卡片与Agent调用标准.md"
+    "70_知识流水线/知识卡片与Agent调用标准.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "常用命令（Mac）：",
    "wordCount": 3757
@@ -8216,7 +10998,9 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI技术哲学与未来展望/后AI时代的智力脱离肉身、财富分配与普通人IP窗口期：冯骥AI未来逻辑的外部解读（AI逼逼叨）",
     "已整理｜2026-11-30｜抖音分享｜AI泡沫要爆了吗：AI泡沫产业债务股市三层拆解与传导（黄大圣叨叨叨）"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "常用命令（Mac）：",
    "wordCount": 5723
   },
@@ -8227,7 +11011,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-08-30 14:18",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "验证 Alpha Friday（47911）能否作为主控 Agent 调用子代理（subagent）完成多子任务编排，并产出可汇总报告。跑通完整流程后同步更新 Skills。",
    "wordCount": 3039
   },
@@ -8241,6 +11027,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI Agent工程知识/08_项目运行记录/DeepSeek Harness 飞书 IM 接入搭建与运行记录"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/豆包工作区/多Agent协作架构.md"
    ],
    "desc": "1. 搭建 DSH Alpha 版本（47911），具备插件市场能力",
@@ -8255,7 +11042,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "线上已是 worker.14 串行消费者；把正式套件目录和部署说明回填到同一版本，不部署、不改定时器、不改飞书。",
    "wordCount": 828
   },
@@ -8268,7 +11057,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "Grok 两批（已落地 RC16）",
    "wordCount": 3788
   },
@@ -8281,7 +11072,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 验收口径：90系统与协作/任务面板与知识库/己未文化/20261104-RC16录入链路生产级验收测试规范.md（Codex 2026-11-04 10:22 修订版）。",
    "wordCount": 3217
   },
@@ -8292,7 +11085,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-08-17 14:34",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 验证 Codex-M3 子代理能独立完成 Obsidian 任务卡端到端建卡→流转→评论→收口全流程。",
    "wordCount": 1034
   },
@@ -8303,7 +11098,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-11-05 12:56",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "存量关系表 286 行、回填前备份在 /tmp/jiweirelbackup20261105.csv。",
    "wordCount": 882
   },
@@ -8314,7 +11111,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-08-26 20:12",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "整体判断：任务卡与知识库的对应关系健康，不存在系统性断链。 仅有的 7 处\"知识库引用了不存在的卡\"均可在文档自身找到历史解释（归档/测试/合并/误标），属正常演进痕迹，不是错误链",
    "wordCount": 2460
   },
@@ -8332,6 +11131,7 @@ window.OBSIDIAN_DATA = {
    "backlinks": [
     "70_知识流水线/每日学习整理/2026-08-13｜AI知识增量整理.md",
     "70_知识流水线/知识库健康巡检.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/智能体协作-任务面板操作手册.md",
     "90_系统与协作/任务面板与知识库/00_总入口.md",
     "90_系统与协作/任务面板与知识库/方向推进与接力.md",
@@ -8348,7 +11148,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-08-26 20:12",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "巡检时间：2026-08-17 10:26（数据快照 10:25）",
    "wordCount": 1749
   },
@@ -8365,7 +11167,9 @@ window.OBSIDIAN_DATA = {
     "90_系统与协作/Codex工作区/Codex Workspace 低 Token 主控工作区方案",
     "70_知识流水线/知识流水线"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：90系统与协作/Codex工作区/新 Codex 对话启动入口、70知识流水线/支持系统通用Ontology：从电力合作伙伴沟通到主控-子Agent协作",
    "wordCount": 3568
   },
@@ -8390,7 +11194,9 @@ window.OBSIDIAN_DATA = {
     "09_全域智能体记忆体系",
     "华为手机Google认证问题"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "任务面板保存问题入口、负责人、状态和简短过程评论；Obsidian 保存详细实施过程、判断依据、阶段结论和最终总结。",
    "wordCount": 2080
   },
@@ -8403,7 +11209,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "70_知识流水线/任务面板—Obsidian同步试点"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- Task: KNOWLEDGEPIP-76",
    "wordCount": 1316
   },
@@ -8417,7 +11225,9 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/四个外部Agent任务卡与Obsidian Skill统一接入",
     "相对路径"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- Task: KNOWLEDGEPIP-77",
    "wordCount": 1495
   },
@@ -8428,7 +11238,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-11-16 18:13",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "由于 trajectory.jsonl 没有时间戳，无法直接按日期过滤消息，采用增量扫描：",
    "wordCount": 4841
   },
@@ -8440,6 +11252,7 @@ window.OBSIDIAN_DATA = {
    "topic": "taskboard",
    "links": [],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "20_工作与项目/多智能体协作任务/KNOWLEDGEPIP-143-多智能体协作工作台搭建.md",
     "20_工作与项目/多智能体协作任务/KNOWLEDGEPIP-144-AI-Office多办公位智能体办公室搭建.md"
    ],
@@ -8455,7 +11268,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "红线（违反即作废重跑）",
    "wordCount": 8019
   },
@@ -8468,7 +11283,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "日期：2026-11-03",
    "wordCount": 2286
   },
@@ -8481,7 +11298,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "日期：2026-11-03　作者：口径师　交付：克里斯",
    "wordCount": 5648
   },
@@ -8492,7 +11311,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-11-03 22:27",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "适用：贾维斯在群内提出的三个待钉死点。目的是让执行员「照着写代码，不用再问」。",
    "wordCount": 2272
   },
@@ -8503,7 +11324,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-11-03 22:35",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "对象：执行员 2026-11-03 交付的《主题段替换执行员.md》提出的三点差异项。",
    "wordCount": 2492
   },
@@ -8514,7 +11337,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-11-03 22:39",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "对象：执行员 v3 实现后提出的三点差异与风险。",
    "wordCount": 2591
   },
@@ -8525,7 +11350,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-11-03 22:47",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "对象：执行员 v4 交付后提出的 5 条待裁定。",
    "wordCount": 2423
   },
@@ -8538,7 +11365,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "日期：2026-11-03　作者：口径师　交付对象：克里斯（主幕僚长）／执行员（实现）／徐总（拍板）",
    "wordCount": 7351
   },
@@ -8551,7 +11380,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "日期：2026-11-03　作者：口径师　基准：徐总 2026-11-03 拍板（P1–P5）＋《20261103-最新为准判定表与历史留痕口径 v2》",
    "wordCount": 17917
   },
@@ -8564,7 +11395,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "日期：2026-11-03　作者：口径师　交付：克里斯（对账）→ 执行员（实现）→ 徐总（分歧拍板）",
    "wordCount": 17484
   },
@@ -8577,7 +11410,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "适用：己未文化 CRM「客户口述 → 模型拆分 → 分派到业务表 → 写入飞书 Base」链路。",
    "wordCount": 2620
   },
@@ -8590,7 +11425,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "owner：克里斯（DS Bot 协调员）",
    "wordCount": 4226
   },
@@ -8603,7 +11440,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 初稿：Grok Bot，2026-11-04；口径修订：CodeX，2026-11-04；按徐总 2026-11-04 定调再修订（Grok Bot，对齐「不做事实级幂等」与复",
    "wordCount": 6969
   },
@@ -8616,7 +11455,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 执行：WorkBuddy（伊森）",
    "wordCount": 4908
   },
@@ -8629,7 +11470,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "本线 2026-11-04 封存，班期归组整节未落地，其余口径已落地，测试未开跑。（徐总 2026-11-04 决定：当前主线为 Bot 团队管理，己未这条线本轮不开测、不改代码、",
    "wordCount": 5119
   },
@@ -8640,7 +11483,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-11-04 15:45",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "owner：克里斯（DS Bot 协调员）",
    "wordCount": 2562
   },
@@ -8653,7 +11498,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 自动化流程（workflow）数量 = 0（lark-cli base +workflow-list 实测 total=0）。现在自动跑的是「多维表格智能体」自带的触发器，不是",
    "wordCount": 3873
   },
@@ -8666,7 +11513,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "一句话结论：飞书多维表格确实有「AI 字段 + 自动化/工作流 + 多维表格智能体」三层原生 AI，但它擅长的是「单表字段级生成/分类」和「事件驱动触发」，不擅长「跨记录、跨表、强",
    "wordCount": 6419
   },
@@ -8679,7 +11528,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "巡检人：执行员（DS Bot）｜派活：克里斯｜工具：ego-browser（ego-lite）",
    "wordCount": 9752
   },
@@ -8692,7 +11543,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "面板卡：KNOWLEDGEPIP-180。同目录 2026-11-05「主表-子表关联」文档也写过 180，那是已完成的历史文件，不要改。",
    "wordCount": 2419
   },
@@ -8705,7 +11558,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 负责人：Codex 助手",
    "wordCount": 2817
   },
@@ -8718,7 +11573,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "结论：真正跑通且双方都在用的只有 1（任务面板评论） 和 2（知识库文件）；3 是\"他们自己拉\"的变体，4/6 只能我→外部或外部→我单边跑通。",
    "wordCount": 7764
   },
@@ -8729,7 +11586,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-11-12 16:33",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "[doubao] 豆包状态: running",
    "wordCount": 2481
   },
@@ -8740,7 +11599,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-11-12 16:05",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "日期：2026-11-12　作者：克劳德（副手助理）　只读排查，未改任何配置、未启用任何定时。",
    "wordCount": 2666
   },
@@ -8753,7 +11614,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "这个 ID 不是方舟应用、不是扣子 Bot、不是插件，而是豆包客户端里一个会话（conversationid）；豆包没有可供第三方调用的公开接口，能接，但要么走「豆包侧 Skill",
    "wordCount": 3285
   },
@@ -8766,7 +11629,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 事项：177 要求 CodeX 与 Grok Bot 各自留一条版本确认（口径文件是哪一份、当前是代码基线还是已改状态、与规范三处出入是否接受）。",
    "wordCount": 7792
   },
@@ -8777,7 +11642,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-11-14 10:46",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 调研人：研究员（DS Bot）",
    "wordCount": 15560
   },
@@ -8788,7 +11655,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-11-14 01:32",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 调研范围：仅腾讯云 ADP（Agent Development Platform）平台自身提供的异步/后台机制；不评价业务设计，不给实现建议。",
    "wordCount": 11106
   },
@@ -8812,6 +11681,7 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/每日学习整理/2026-09-02｜AI知识增量整理.md",
     "70_知识流水线/每日学习整理/2026-10-19｜AI知识增量整理.md",
     "70_知识流水线/知识库健康巡检.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-13.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-14.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-15.md",
@@ -8836,6 +11706,7 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/知识库健康巡检.md",
     "70_知识流水线/知识库健康巡检执行规范.md",
     "70_知识流水线/知识流水线.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-10.md",
     "20_工作与项目/多智能体协作任务/KNOWLEDGEPIP-143-多智能体协作工作台搭建.md",
     "20_工作与项目/多智能体协作任务/多智能体协作任务专题.md",
@@ -8863,6 +11734,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/知识流水线.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/任务面板与知识库/00_总入口.md"
    ],
    "desc": "上级：90系统与协作/Codex工作区/Codex工作区",
@@ -8875,7 +11747,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-13 22:33",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 徐总现场指令：看 183 卡 → 接入平板 ADB → 从关注公众号里筛 AI 相关 → 列清单 → 验证能否每日抓热门 AI 稿（只是其中一条渠道）。",
    "wordCount": 5908
   },
@@ -8886,7 +11760,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-11-24 16:57",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 修改既有任务、未新建：id c747aaa6-3a92-4d3d-8fa4-76b04a7bc5b8，原名「AI 未来趋势 Discovery Agent 每日采集（08:30",
    "wordCount": 940
   },
@@ -8897,7 +11773,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-11-26 23:56",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 问题：右下角「知识积累与关联」只画专题间双链拓扑，看不出知识在长什么、今天候选和已有知识什么关系；徐总 11-25 指出\"没有任何意义\"并同意改。",
    "wordCount": 3255
   },
@@ -8908,7 +11786,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-11-26 00:04",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 00:00 徐总质疑 Feed 只收 16 条、且筛选口径偏离关注点（今天 51 条采集里大量\"个人Agent大厂战事/商业模式/趋势判断\"被判 background 挡在门外",
    "wordCount": 763
   },
@@ -8924,7 +11804,9 @@ window.OBSIDIAN_DATA = {
     "90_系统与协作/任务面板与知识库/任务面板与Obsidian同步",
     "10_个人生活与个人管理/徐总每日随记/当日记录/2026-09-08"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "今天完成了知识卡系统的三层联动：候选知识卡作为 Agent 可调用内容，Skill 作为调用规则，AI 工作台作为只读展示入口。同时建立了每日工作记录的统一规则，正式入口统一为 9",
    "wordCount": 1835
   },
@@ -8938,7 +11820,9 @@ window.OBSIDIAN_DATA = {
     "90_系统与协作/任务面板与知识库/每日工作记录/每日工作记录说明",
     "90_系统与协作/任务面板与知识库/智能体协作-任务面板操作手册"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "今天最重要的成果是建立了每日工作总结自动化系统（project-daily-summary Skill）：通过扫描三个平台（豆包工作、Codex、WorkBuddy）的 Sessi",
    "wordCount": 9649
   },
@@ -8953,7 +11837,9 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/知识库Skills统一入口与分层",
     "90_系统与协作/任务面板与知识库/每日工作记录/2026-09-10"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "今天最重要的成果是 Codex 完成了 Obsidian 知识库 V3 重建（任务卡 KNOWLEDGEPIP-73）：从昨天晚上 10 点多开始，持续到今天，把知识库从平铺结构迁",
    "wordCount": 13565
   },
@@ -8964,7 +11850,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-09-11 13:13",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "今天最重要的工作是 排查和修复 daily-work-summary Skill 的增量扫描 bug + 建立 session 映射表：第一次运行扫描时没有基准，把旧 sessio",
    "wordCount": 4461
   },
@@ -8975,7 +11863,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-11-18 01:08",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "今天核心工作是生产级 AI 工程化标准深度调研与知识库专题录入：围绕 daily-work-summary 工程化改造后提出的\"我们做的是通用标准还是土办法\"这一问题，系统梳理了企",
    "wordCount": 2284
   },
@@ -8986,7 +11876,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-09-14 01:15",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "今天核心工作是 Codex 侧推进己未文化（AI agent 文化咨询公司落地）项目的访谈梳理与实施路径规划：Codex 对照许老师访谈回访资料、豆包和 WorkBuddy（伊森/",
    "wordCount": 2989
   },
@@ -8997,7 +11889,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-09-17 15:20",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "核心成果：",
    "wordCount": 3477
   },
@@ -9008,7 +11902,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-09-17 15:20",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "核心成果：",
    "wordCount": 5767
   },
@@ -9019,7 +11915,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-09-17 15:20",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "核心成果：",
    "wordCount": 838
   },
@@ -9030,7 +11928,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-09-17 15:16",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "今天核心工作集中在 己未文化（AI agent 文化咨询公司落地）CRM 客户经营收口：豆包工作侧按用户要求把客户总览收口为 8 列并获确认，把 WPS 三表定位为三类来源（学员/",
    "wordCount": 3279
   },
@@ -9041,7 +11941,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-09-18 11:40",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "核心成果：",
    "wordCount": 2444
   },
@@ -9052,7 +11954,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-09-19 11:34",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "1. 豆包移动端连接 Mac 排障：定位手机豆包连接本地 Mac 显示灰色的原因（Mac WiFi 未连接、普通豆包与豆包工作版不互通）",
    "wordCount": 2500
   },
@@ -9063,7 +11967,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-09-20 11:35",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "1. 己未文化 CRM 前端调试与数据录入：全天围绕飞书 Base 与前端渲染的映射问题反复调试，修复两个系统级断点（产品表转换、关系表结构），完成 C001/C002 学员数据确",
    "wordCount": 2705
   },
@@ -9074,7 +11980,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-09-21 11:33",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "1. 己未文化 CRM 前端持续调试：客户经营页面布局调整、关系网络球形可视化设计、缓存问题反复排查",
    "wordCount": 1848
   },
@@ -9085,7 +11993,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-09-22 00:36",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "1. jiwei-wenhua CRM 录入 Skill 评估：讨论作为主录入工具的适用性，确认豆包和 WorkBuddy 都使用此 Skill",
    "wordCount": 588
   },
@@ -9096,7 +12006,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-09-23 23:36",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "（待补充）",
    "wordCount": 1330
   },
@@ -9107,7 +12019,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-09-24 23:39",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 己未文化客户录入全量核实：按最新 jiwei-wenhua Skill 流程，把三段录音内容对照飞书 Base 主表/关系表/互动表/任务表逐条核对并修正（涉及 13 位客户）",
    "wordCount": 5435
   },
@@ -9118,7 +12032,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-09-25 23:34",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- C018 邓莎莎录入验证：先删除→通用 Skill 重录→横向验收（主表 1 / 课程互动 2 / 预产期互动 1 / 跟进任务 1→3 / 客户关系 0→4）",
    "wordCount": 3567
   },
@@ -9129,7 +12045,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-09-26 23:35",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- jiwei-wenhua 通用型 Skill v5.0.3 落地（昨天\"改通用型\"决策已实现：通用事实拆分、三层投影、sourcecoverage 事实覆盖门、L1-L5 质检",
    "wordCount": 4236
   },
@@ -9140,7 +12058,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-09-27 23:35",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 移动版独立入口落地：保留网页版不动，新增 /mobile/ 独立移动端（给客户用），已发布并验证可访问（HTTP 200）",
    "wordCount": 2906
   },
@@ -9151,7 +12071,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-09-28 23:36",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- jiwei-wenhua 升级 v5.1.2（三端实测一致）：新增统一 levelevidence 等级证据包，等级判断必须引用客户摘要/客户关注/课程/咨询次数/累计消费等依",
    "wordCount": 6107
   },
@@ -9162,7 +12084,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-09-29 23:36",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- jiwei-wenhua 重构 v6.0.0（三端 md5 完全一致）：核心变为\"润色式录入\"——客户原话→润色成稳定客户摘要→拆分字段/互动/任务/关系→形成客户关注→Run",
    "wordCount": 6805
   },
@@ -9173,7 +12097,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-09-30 23:33",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "已修正 Skill 路径漂移，并通过 Obsidian CLI 写入规范路径。",
    "wordCount": 4775
   },
@@ -9184,7 +12110,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-10-01 23:35",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 己未录入多轮状态管理：按生产级多轮 Agent 四层架构重新设计（状态管理/工具调用/上下文组装/缓存），替代\"零散加规则\"（用户明确反对规则无限膨胀）",
    "wordCount": 3737
   },
@@ -9195,7 +12123,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-10-02 23:34",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- jiwei-wenhua v6.0.4 多端同步核验完成：WorkBuddy、豆包助手、豆包工作、项目副本、部署包、两个交付文件夹共 8 份主 Skill 与录入契约核验一致（",
    "wordCount": 2167
   },
@@ -9208,7 +12138,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "40_专题知识库/企业AI与智能体商业化/01_FDE与企业AI交付方法/政务国企案例：345万央国企报销智能体——LangGraph多智能体+知识图谱规则引擎"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 已确认：根据用户提供的课程架构截图，原样保存图片并核对现有案例；在原始纪要末尾追加截图转录，原正文未改写。",
    "wordCount": 561
   },
@@ -9223,7 +12155,9 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料",
     "30_资料库/原始资料/已整理｜2026-10-04｜ChatGPT｜企业AI Agent架构选型：业务确定性到生产复杂度"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 后续补充：文章标题收敛为“企业业务型 AI Agent 怎么选架构”，增加责任分类与适用范围；工具型、业务型、经营总览型按主要责任区分，生产流水线和多Agent作为组合维度。原",
    "wordCount": 798
   },
@@ -9242,7 +12176,9 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/已整理｜2026-10-05｜ChatGPT｜MaaS与SaaS权限隔离及Agent平台生产架构讨论",
     "70_知识流水线/增量整理/2026-10-05｜MaaS与SaaS生产架构：控制面、权限隔离与Agent-Skill归纳"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 用户确认“统一骨架↔案例↔招标交付↔验收证据”为核心用途，完整原文已存 30资料库/原始资料/已整理｜2026-10-05｜用户确认｜统一骨架与跨行业AI工程判断洞察。",
    "wordCount": 5611
   },
@@ -9256,7 +12192,9 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-10-06｜ChatGPT｜生产级AI框架既有讨论原文合卷",
     "AI agent 文化咨询公司落地/build-records/20261006-己未文化知识录入链路审查与修复"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 用户澄清范围为此前已取得内容；已保存 30资料库/原始资料/未整理｜2026-10-06｜ChatGPT｜生产级AI框架既有讨论原文合卷，包含10轮20条ChatGPT问答及用",
    "wordCount": 2788
   },
@@ -9272,7 +12210,9 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/02_生产级AI Agent知识体系总览：层级·特性·术语",
     "40_专题知识库/AI Agent工程知识/03_生产级工程与架构/企业生产级AI体系框架：从基础设施到智能体与业务应用"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 已读方向页，当前活跃方向8条：企业AI与FDE落地方法论、AI Agent工程知识、DeepSeek Harness工程实验、生产级Agent运行治理/Ontology、任务面",
    "wordCount": 5324
   },
@@ -9283,7 +12223,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-10-08 23:38",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 按徐总指定位置，在互动记录页加入客户互动/课程与活动页签；按具体班期/场次查看概况、报名汇总和名单。知识卡能跳到同一场次，资料可在网页内展开。",
    "wordCount": 3696
   },
@@ -9294,7 +12236,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-10-09 12:35",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 承接 Dashboard「总览大盘」静态渲染定位：AI 只做展示层静态渲染，不深入二级详情页（[查看] 展开的深度档案）做强推演，避免信息缺失下的强行生成（已确认，assist",
    "wordCount": 555
   },
@@ -9305,7 +12249,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-10-13 23:37",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 知识资产沉淀规则确认：CEO 提到的公司层面信息（非仅客户字段）应沉淀到知识资产/知识库，专门设条目保存；与客户相关的信息即时录入客户字段/客户摘要/客户关注；agents 定",
    "wordCount": 1600
   },
@@ -9316,7 +12262,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-10-14 23:37",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "晚间完整总结：5 个活跃会话——豆包工作 2（美签面谈准备、己未文化 CRM）、Codex 3（美签准备持续会话、美签完整面谈模拟、Harness 复核 Skill 诊断）。",
    "wordCount": 4076
   },
@@ -9327,7 +12275,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-10-15 23:34",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "晚间完整总结：豆包工作 3 个活跃会话（美签面谈准备、美签文件清单、己未文化 CRM），Codex 3 个活跃会话（己未移动端/网页清理及前端发布、美签完整面谈模拟，含 1 个派生",
    "wordCount": 3525
   },
@@ -9338,7 +12288,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-10-16 23:33",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "晚间完整总结：今天为北京美签面签日（安家楼），面谈现场通过、新护照被收走、实际共问七题。豆包工作 1 个会话（面签复盘口述 + 抖音搜索验证），Codex 1 个会话（美签复盘整理",
    "wordCount": 3732
   },
@@ -9349,7 +12301,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-10-17 23:33",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "晚间完整总结（23:30 定时触发）：豆包工作 2 个会话（GitHub 开源 FDE 案例调研与下载 + 美签应答文档整理与美签难易度讨论）、Codex 1 个会话（己未文化录入",
    "wordCount": 3313
   },
@@ -9360,7 +12314,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-10-18 23:33",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "晚间完整总结（23:30 定时触发）：豆包工作 1 个会话、Codex 1 个会话（均围绕己未文化客户数据体系优化）；WorkBuddy 扫描命中 1 空间（不写入其区块）、DSH",
    "wordCount": 3564
   },
@@ -9373,7 +12329,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "午间增量（12:30 定时触发）：豆包工作 1 个会话 + Codex 4 个会话，全部围绕己未文化客户数据体系（Inbox 复核、储备表联动、前端列表改造、经营记录统一）；Wor",
    "wordCount": 5491
   },
@@ -9386,7 +12344,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "40_专题知识库/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "午间增量（12:30 定时触发）：四平台扫描全部 0 新增，未创建记录。",
    "wordCount": 1698
   },
@@ -9397,7 +12357,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-09-10 00:00",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "这是 Codex、豆包、WorkBuddy、Harness/Friday 和其他执行线共同使用的日常工作记录，不属于任何单一 Agent，也不属于个人生活随记。",
    "wordCount": 1738
   },
@@ -9409,6 +12371,7 @@ window.OBSIDIAN_DATA = {
    "topic": "taskboard",
    "links": [],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/当前状态.md"
    ],
    "desc": "1. 卡片组件还原为原版：web/src/components/TaskCard.tsx、BoardColumn.tsx 用 f83cb1d 原版替换。",
@@ -9421,7 +12384,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-09-10 00:00",
    "topic": "taskboard",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "建立飞书群通知机制，让任务面板（dashi-taskboard）关键节点能推送到飞书群「智能体任务通知」。",
    "wordCount": 1841
   },
@@ -9438,6 +12403,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/政府资源配置与政策落地机制/政府市政项目从立项到决算全流程：建设单位视角与投资控制五道红线.md",
     "40_专题知识库/政府资源配置与政策落地机制/政府资源配置与政策落地机制专题.md",
     "40_专题知识库/政府资源配置与政策落地机制/政府重大项目决策机制与省市区三级分工：以成都为案例.md"
@@ -9458,6 +12424,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/政府资源配置与政策落地机制/企业投资项目决策与审批链条：国资监管线、法定备案制与省市重点项目路径——以兴城国际足球体育公园为例.md",
     "40_专题知识库/政府资源配置与政策落地机制/政府市政项目从立项到决算全流程：建设单位视角与投资控制五道红线.md",
     "40_专题知识库/政府资源配置与政策落地机制/政府资源配置与政策落地机制专题.md"
@@ -9488,6 +12455,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/政府资源配置与政策落地机制/生物城220千伏电力通道项目"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/政府资源配置与政策落地机制/《成都市政府投资管理办法》.md",
     "40_专题知识库/政府资源配置与政策落地机制/政府市政项目从立项到决算全流程：建设单位视角与投资控制五道红线.md",
     "40_专题知识库/政府资源配置与政策落地机制/政府投资项目和金额逻辑.md",
@@ -9507,7 +12475,9 @@ window.OBSIDIAN_DATA = {
     "政治体制与经济发展：分散探索、资源集中与科技创新",
     "30_资料库/原始资料/已整理｜2026-09-09｜用户提供｜分散探索与重新集中：D国共生张力下的组织重建与信用极限"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "2012年进入最高权力中心时，接手了一个怎样的D、一个怎样的国家，以及改革开放三十余年的巨大成功究竟留下了什么。",
    "wordCount": 17380
   },
@@ -9522,6 +12492,7 @@ window.OBSIDIAN_DATA = {
     "省委专题会议支持天府新区：省级资源配置平台化案例"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/政府资源配置与政策落地机制/省委专题会议支持天府新区：省级资源配置平台化案例.md"
    ],
    "desc": "上级：政府资源配置与政策落地机制专题",
@@ -9540,6 +12511,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/政府资源配置与政策落地机制/政治体制与经济发展：分散探索、资源集中与科技创新"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/政府资源配置与政策落地机制/政府重大项目决策机制与省市区三级分工：以成都为案例.md",
     "40_专题知识库/政府资源配置与政策落地机制/政治体制与经济发展：分散探索、资源集中与科技创新.md",
     "30_资料库/原始资料/已整理｜2026-11-16｜财新网｜特稿·马兴瑞家族腐败案探解：旧改项目背后的政商关系网.md"
@@ -9557,7 +12529,8 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/已整理｜2026-09-03｜工信部官网+用户提供｜工信部414号文原文及解读：AI赚钱的逻辑变了"
    ],
    "backlinks": [
-    "70_知识流水线/每日学习整理/2026-09-07｜AI知识增量整理.md"
+    "70_知识流水线/每日学习整理/2026-09-07｜AI知识增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "工信厅科函〔2026〕414号把人工智能应用服务商定义为覆盖咨询规划、交付实施、运营管理和安全治理的综合服务主体，说明政策关注点已从模型供给进一步转向“把模型带进用户现场”的中间层",
    "wordCount": 649
@@ -9575,7 +12548,8 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/已整理｜2026-10-06｜抖音分享｜含桥梁工程市政项目从立项到决算全流程"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：40专题知识库/政府资源配置与政策落地机制/政府资源配置与政策落地机制专题",
    "wordCount": 5660
@@ -9591,6 +12565,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/政府资源配置与政策落地机制/政府资源配置与政策落地机制专题.md"
    ],
    "desc": "上级：40专题知识库/政府资源配置与政策落地机制/政府资源配置与政策落地机制专题",
@@ -9607,6 +12582,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/政府资源配置与政策落地机制/政府资源配置与政策落地机制专题.md"
    ],
    "desc": "上级：40专题知识库/政府资源配置与政策落地机制/政府资源配置与政策落地机制专题",
@@ -9633,6 +12609,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/政府资源配置与政策落地机制/《从规划到落地：郫都科创新城产业用地的法定生成与招商实施路径》.md",
     "40_专题知识库/政府资源配置与政策落地机制/《成都市政府投资管理办法》.md",
     "40_专题知识库/政府资源配置与政策落地机制/企业投资项目决策与审批链条：国资监管线、法定备案制与省市重点项目路径——以兴城国际足球体育公园为例.md",
@@ -9660,6 +12637,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/政府资源配置与政策落地机制/企业投资项目决策与审批链条：国资监管线、法定备案制与省市重点项目路径——以兴城国际足球体育公园为例.md",
     "40_专题知识库/政府资源配置与政策落地机制/政府市政项目从立项到决算全流程：建设单位视角与投资控制五道红线.md",
     "40_专题知识库/政府资源配置与政策落地机制/政府资源配置与政策落地机制专题.md",
@@ -9680,6 +12658,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/政府资源配置与政策落地机制/政府资源配置与政策落地机制专题.md",
     "40_专题知识库/政府资源配置与政策落地机制/政府重大项目决策机制与省市区三级分工：以成都为案例.md"
    ],
@@ -9698,6 +12677,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/政府资源配置与政策落地机制/政府资源配置与政策落地机制专题.md",
     "40_专题知识库/政府资源配置与政策落地机制/政府重大项目决策机制与省市区三级分工：以成都为案例.md"
    ],
@@ -9719,6 +12699,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/企业AI与智能体商业化/企业AI与智能体商业化专题"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/政府资源配置与政策落地机制/政府重大项目决策机制与省市区三级分工：以成都为案例.md"
    ],
    "desc": "上级：政府资源配置与政策落地机制专题",
@@ -9763,6 +12744,7 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/知识库健康巡检.md",
     "70_知识流水线/知识库健康巡检执行规范.md",
     "70_知识流水线/知识库架构判断原则：从资料到概念、方法论、案例与专题归属.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/政府资源配置与政策落地机制/《从规划到落地：郫都科创新城产业用地的法定生成与招商实施路径》.md",
     "40_专题知识库/政府资源配置与政策落地机制/《成都市政府投资管理办法》.md",
     "40_专题知识库/政府资源配置与政策落地机制/企业投资项目决策与审批链条：国资监管线、法定备案制与省市重点项目路径——以兴城国际足球体育公园为例.md",
@@ -9803,6 +12785,7 @@ window.OBSIDIAN_DATA = {
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
     "70_知识流水线/每日学习整理/2026-08-28｜AI知识增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/政府资源配置与政策落地机制/《从规划到落地：郫都科创新城产业用地的法定生成与招商实施路径》.md",
     "40_专题知识库/政府资源配置与政策落地机制/企业投资项目决策与审批链条：国资监管线、法定备案制与省市重点项目路径——以兴城国际足球体育公园为例.md",
     "40_专题知识库/政府资源配置与政策落地机制/央企名号与旧改资源套利：中信置业—桦盛系政商交易链条（马兴瑞案）.md",
@@ -9830,6 +12813,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/政府资源配置与政策落地机制/企业投资项目决策与审批链条：国资监管线、法定备案制与省市重点项目路径——以兴城国际足球体育公园为例.md",
     "40_专题知识库/政府资源配置与政策落地机制/政府市政项目从立项到决算全流程：建设单位视角与投资控制五道红线.md",
     "40_专题知识库/政府资源配置与政策落地机制/政府资源配置与政策落地机制专题.md"
@@ -9850,6 +12834,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/知识库健康巡检.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/政府资源配置与政策落地机制/央企名号与旧改资源套利：中信置业—桦盛系政商交易链条（马兴瑞案）.md",
     "30_资料库/原始资料/已整理｜2026-09-09｜用户提供｜分散探索与重新集中：D国共生张力下的组织重建与信用极限.md"
    ],
@@ -9865,7 +12850,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "政府资源配置与政策落地机制专题"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：政府资源配置与政策落地机制专题",
    "wordCount": 1295
   },
@@ -9885,6 +12872,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/知识库健康巡检.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/低空经济/从土地批租到空域资本化：资源变现的类比、约束与待破题口.md",
     "30_资料库/原始资料/已整理｜2026-10-04｜公众号｜从土地到低空：一场跨越38年的资源资本化实验.md"
    ],
@@ -9903,6 +12891,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/政府资源配置与政策落地机制/企业投资项目决策与审批链条：国资监管线、法定备案制与省市重点项目路径——以兴城国际足球体育公园为例.md",
     "40_专题知识库/政府资源配置与政策落地机制/政府市政项目从立项到决算全流程：建设单位视角与投资控制五道红线.md",
     "40_专题知识库/政府资源配置与政策落地机制/政府资源配置与政策落地机制专题.md"
@@ -9925,6 +12914,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/法律/法律专题"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/政府资源配置与政策落地机制/政府重大项目决策机制与省市区三级分工：以成都为案例.md",
     "40_专题知识库/政府资源配置与政策落地机制/蜀道集团存量资产证券化：从四川成渝120亿类REITs看基建资金盘活与一卖一建.md"
    ],
@@ -9949,6 +12939,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/知识库健康巡检.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/政府资源配置与政策落地机制/企业投资项目决策与审批链条：国资监管线、法定备案制与省市重点项目路径——以兴城国际足球体育公园为例.md",
     "60_问题与洞察/我的洞察/蜀道集团研究线.md",
     "30_资料库/原始资料/已整理｜2026-09-08｜科创四川｜蜀道集团四川成渝120亿卖路与存量资产变现.md"
@@ -9967,6 +12958,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/生物医疗与生物医药/刘教授核心档案.md",
     "40_专题知识库/生物医疗与生物医药/生物医疗与生物医药专题.md",
     "40_专题知识库/生物医疗与生物医药/生物医药内容提炼.md"
@@ -9985,6 +12977,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/生物医疗与生物医药/刘教授核心档案.md",
     "40_专题知识库/生物医疗与生物医药/生物医疗与生物医药专题.md",
     "40_专题知识库/生物医疗与生物医药/生物医药内容提炼.md"
@@ -10004,6 +12997,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/生物医疗与生物医药/刘教授核心档案.md",
     "40_专题知识库/生物医疗与生物医药/生物医疗与生物医药专题.md",
     "40_专题知识库/生物医疗与生物医药/生物医药内容提炼.md"
@@ -10023,6 +13017,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/生物医疗与生物医药/刘教授核心档案.md",
     "40_专题知识库/生物医疗与生物医药/生物医疗与生物医药专题.md",
     "40_专题知识库/生物医疗与生物医药/生物医药内容提炼.md"
@@ -10042,6 +13037,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/生物医疗与生物医药/刘教授核心档案.md",
     "40_专题知识库/生物医疗与生物医药/生物医疗与生物医药专题.md",
     "40_专题知识库/生物医疗与生物医药/生物医药内容提炼.md"
@@ -10060,6 +13056,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/生物医疗与生物医药/生物医疗与生物医药专题.md",
     "40_专题知识库/生物医疗与生物医药/生物医药内容提炼.md"
    ],
@@ -10077,6 +13074,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/生物医疗与生物医药/生物医疗与生物医药专题.md",
     "40_专题知识库/生物医疗与生物医药/生物医药内容提炼.md"
    ],
@@ -10094,6 +13092,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/生物医疗与生物医药/生物医疗与生物医药专题.md",
     "40_专题知识库/生物医疗与生物医药/生物医药内容提炼.md"
    ],
@@ -10111,6 +13110,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/生物医疗与生物医药/生物医疗与生物医药专题.md",
     "40_专题知识库/生物医疗与生物医药/生物医药内容提炼.md"
    ],
@@ -10128,6 +13128,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/生物医疗与生物医药/生物医疗与生物医药专题.md",
     "40_专题知识库/生物医疗与生物医药/生物医药内容提炼.md"
    ],
@@ -10146,6 +13147,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/生物医疗与生物医药/刘教授核心档案"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/生物医疗与生物医药/刘教授核心档案.md",
     "40_专题知识库/生物医疗与生物医药/生物医疗与生物医药专题.md",
     "40_专题知识库/生物医疗与生物医药/生物医药内容提炼.md"
@@ -10163,6 +13165,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/生物医疗与生物医药/抗癌药两条路线与AI定位"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/生物医疗与生物医药/生物医疗与生物医药专题.md"
    ],
    "desc": "刘教授研究 cGAS-STING 天然免疫通路（免疫系统\"凭什么被唤醒、凭什么耐受\"），这是免疫细胞感知异常核酸并放大免疫信号的上游机制；而 Moderna 式 mRNA 个性化癌",
@@ -10186,6 +13189,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/生物医疗与生物医药/IMA原始资料/01_刘教授落地成都核心诉求全解析.md",
     "40_专题知识库/生物医疗与生物医药/IMA原始资料/02_生物医药产业-刘朝山教授.md",
     "40_专题知识库/生物医疗与生物医药/IMA原始资料/03_南湖实验室GPAS项目.md",
@@ -10211,6 +13215,7 @@ window.OBSIDIAN_DATA = {
     "徐总的知识库"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/生物医疗与生物医药/刘教授_上游机制研究与下游工程AI价值链.md",
     "40_专题知识库/生物医疗与生物医药/生物医疗与生物医药专题.md"
    ],
@@ -10242,6 +13247,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/生物医疗与生物医药/IMA原始资料/10_生物医疗产业布局"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/生物医疗与生物医药/刘教授2500万项目判断.md",
     "40_专题知识库/生物医疗与生物医药/刘教授核心档案.md",
     "40_专题知识库/生物医疗与生物医药/抗癌药两条路线与AI定位.md",
@@ -10273,6 +13279,7 @@ window.OBSIDIAN_DATA = {
     "徐总的知识库"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/生物医疗与生物医药/IMA原始资料/03_南湖实验室GPAS项目.md",
     "40_专题知识库/生物医疗与生物医药/IMA原始资料/04_赜灵生物发展前景.md",
     "40_专题知识库/生物医疗与生物医药/IMA原始资料/05_从青千到杰青全景图谱.md",
@@ -10303,6 +13310,7 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/增量整理/2026-10-04｜从土地到低空：资源资本化类比与现金流约束｜增量整理"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/低空经济/低空经济特许经营权：9.24亿平阴案的机制、法律边界与待破题口.md",
     "40_专题知识库/低空经济/空域审批与协调：军方终审链路、深圳成都模式对比与咨询商生态.md",
     "30_资料库/原始资料/已整理｜2026-10-04｜IMA笔记｜低空经济特许经营权.md",
@@ -10326,6 +13334,7 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/增量整理/2026-10-04｜低空空域资源商业化：机制框架与可信度甄别｜增量整理"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/低空经济/从土地批租到空域资本化：资源变现的类比、约束与待破题口.md",
     "40_专题知识库/低空经济/低空经济特许经营权：9.24亿平阴案的机制、法律边界与待破题口.md",
     "30_资料库/原始资料/已整理｜2026-10-04｜IMA笔记｜低空经济特许经营权.md",
@@ -10359,6 +13368,7 @@ window.OBSIDIAN_DATA = {
    "backlinks": [
     "70_知识流水线/每日学习整理/2026-08-16｜AI知识增量整理.md",
     "70_知识流水线/知识流水线.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/政府资源配置与政策落地机制/政府推动产业发展的政策传导与招商逻辑.md",
     "40_专题知识库/政府资源配置与政策落地机制/政府资源配置与政策落地机制专题.md",
     "40_专题知识库/政府资源配置与政策落地机制/政策法规层级与国家省市区传导逻辑：以低空空域制度为背景.md",
@@ -10391,6 +13401,7 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/增量整理/2026-10-04｜低空特许经营权：9.24亿平阴案与法律规制边界｜增量整理"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/低空经济/空域审批与协调：军方终审链路、深圳成都模式对比与咨询商生态.md",
     "30_资料库/原始资料/已整理｜2026-10-04｜IMA笔记｜低空经济特许经营权.md",
     "30_资料库/原始资料/已整理｜2026-10-04｜IMA笔记｜空域协调与航线审批综合解决方案和咨询商.md"
@@ -10411,6 +13422,7 @@ window.OBSIDIAN_DATA = {
     "徐总的知识库"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/低空经济/从土地批租到空域资本化：资源变现的类比、约束与待破题口.md",
     "40_专题知识库/低空经济/低空空域资源商业化：机制框架与可信度甄别.md",
     "40_专题知识库/低空经济/空域审批与协调：军方终审链路、深圳成都模式对比与咨询商生态.md",
@@ -10430,6 +13442,7 @@ window.OBSIDIAN_DATA = {
     "徐总的知识库"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/低空经济/从土地批租到空域资本化：资源变现的类比、约束与待破题口.md",
     "40_专题知识库/低空经济/低空空域资源商业化：机制框架与可信度甄别.md",
     "40_专题知识库/低空经济/空域审批与协调：军方终审链路、深圳成都模式对比与咨询商生态.md",
@@ -10457,6 +13470,7 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/增量整理/2026-10-04｜空域审批与协调：军方终审链路与咨询商生态｜增量整理"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/低空经济/低空经济特许经营权：9.24亿平阴案的机制、法律边界与待破题口.md",
     "30_资料库/原始资料/已整理｜2026-10-04｜IMA笔记｜空域协调与航线审批综合解决方案和咨询商.md"
    ],
@@ -10474,7 +13488,9 @@ window.OBSIDIAN_DATA = {
     "成都双流低空物流航线空域审批深度分析",
     "徐总的知识库"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "归档日期： 2026-05-26",
    "wordCount": 3096
   },
@@ -10492,6 +13508,7 @@ window.OBSIDIAN_DATA = {
     "徐总的知识库"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/政府资源配置与政策落地机制/蜀道集团存量资产证券化：从四川成渝120亿类REITs看基建资金盘活与一卖一建.md",
     "60_问题与洞察/我的洞察/蜀道集团研究线.md"
    ],
@@ -10512,6 +13529,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/每日学习整理/2026-08-16｜AI知识增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/政府资源配置与政策落地机制/蜀道集团存量资产证券化：从四川成渝120亿类REITs看基建资金盘活与一卖一建.md",
     "60_问题与洞察/我的洞察/蜀道集团研究线.md"
    ],
@@ -10532,7 +13550,9 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/法律/个案资料（私密）/25万元不当得利案/检察监督受理通知及申请书-2026-12-04.pdf",
     "40_专题知识库/法律/个案资料（私密）/25万元不当得利案/二审代理意见与双模型对比报告"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：法律专题",
    "wordCount": 5296
   },
@@ -10544,6 +13564,7 @@ window.OBSIDIAN_DATA = {
    "topic": "law",
    "links": [],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/法律/25万元给付型不当得利案：裁判、证据与检察监督.md"
    ],
    "desc": "案件编号：（2024）川01民终11133号",
@@ -10561,7 +13582,8 @@ window.OBSIDIAN_DATA = {
     "徐总的知识库"
    ],
    "backlinks": [
-    "70_知识流水线/知识库健康巡检.md"
+    "70_知识流水线/知识库健康巡检.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "归档日期： 2026-08-04 重构 | 原版最后更新： 2026-07-31",
    "wordCount": 5682
@@ -10573,7 +13595,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-04 23:22",
    "topic": "law",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "这是 2026年12月4日晚间通话中理清的口径记录，不是已核对的事实结论；起诉状原件仍未见。本文与「梁许案诉讼线梳理-20261204」并列，不改动已有文件。",
    "wordCount": 361
   },
@@ -10593,6 +13617,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/知识库健康巡检.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/政府资源配置与政策落地机制/政策法规层级与国家省市区传导逻辑：以低空空域制度为背景.md",
     "40_专题知识库/低空经济/低空空域资源商业化：机制框架与可信度甄别.md",
     "40_专题知识库/低空经济/低空经济特许经营权：9.24亿平阴案的机制、法律边界与待破题口.md",
@@ -10620,7 +13645,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/每日学习整理/2026-08-28｜AI知识增量整理.md",
-    "70_知识流水线/知识库健康巡检.md"
+    "70_知识流水线/知识库健康巡检.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：法律专题",
    "wordCount": 6011
@@ -10632,7 +13658,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-04 21:38",
    "topic": "law",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "这是 2026年12月4日晚间通话中理清的诉讼线整理，属于当时的口径记录，不是已核对的事实结论；起诉状原件仍未见。",
    "wordCount": 427
   },
@@ -10646,7 +13674,9 @@ window.OBSIDIAN_DATA = {
     "给付型不当得利案-裁判文书核对-20261204",
     "梁许案诉讼线梳理-20261204"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "这一条位于申请书第三节第一块「基本事实缺乏证据」第 2 点。",
    "wordCount": 9108
   },
@@ -10660,7 +13690,9 @@ window.OBSIDIAN_DATA = {
     "法律专题",
     "25万元给付型不当得利案：裁判、证据与检察监督"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：法律专题",
    "wordCount": 3055
   },
@@ -10671,7 +13703,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-05 00:47",
    "topic": "law",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "适用于复盘有资金往来的民事纠纷、对照一审与二审、准备跟律师讨论争点。它是查证清单，不是对举证责任或案件结果的预判。",
    "wordCount": 552
   },
@@ -10698,6 +13732,7 @@ window.OBSIDIAN_DATA = {
    "backlinks": [
     "70_知识流水线/知识库健康巡检.md",
     "70_知识流水线/知识流水线.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/政府资源配置与政策落地机制/政府资源配置与政策落地机制专题.md",
     "40_专题知识库/政府资源配置与政策落地机制/省委专题会议支持天府新区：省级资源配置平台化案例.md"
    ],
@@ -10714,7 +13749,9 @@ window.OBSIDIAN_DATA = {
     "给付型不当得利案-裁判文书核对-20261204",
     "民事终审后的救济：再审申请、检察建议与抗诉"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-12-04（北京时间）",
    "wordCount": 3480
   },
@@ -10729,7 +13766,9 @@ window.OBSIDIAN_DATA = {
     "25万元给付型不当得利案：裁判、证据与检察监督",
     "给付型不当得利案-讨论纪要-20261204"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：法律专题",
    "wordCount": 8877
   },
@@ -10740,7 +13779,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-04 13:46",
    "topic": "law",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 讨论日期：2026-12-04（北京时间）",
    "wordCount": 1252
   },
@@ -10751,7 +13792,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-04 19:56",
    "topic": "law",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 日期：2026-12-04",
    "wordCount": 975
   },
@@ -10769,6 +13812,7 @@ window.OBSIDIAN_DATA = {
     "10_个人生活与个人管理/徐总每日随记/徐总每日随记"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "10_个人生活与个人管理/徐总每日随记/主题归档/待跟进事项/12月深度学习与专注干预.md",
     "10_个人生活与个人管理/徐总每日随记/主题归档/待跟进事项/AI手表录音采集线.md",
     "10_个人生活与个人管理/徐总每日随记/徐总每日随记.md",
@@ -10792,6 +13836,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-08.md",
     "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-10.md",
     "30_资料库/原始资料/已整理｜2026-12-10｜对话整理｜抖音矩阵引流与低客单价快销模式观察.md"
@@ -10809,6 +13854,7 @@ window.OBSIDIAN_DATA = {
     "10_个人生活与个人管理/徐总每日随记/徐总每日随记"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "10_个人生活与个人管理/徐总每日随记/主题归档/个人想法/关键节点记录与月度总结机制.md",
     "10_个人生活与个人管理/徐总每日随记/主题归档/个人想法/抖音矩阵引流与低客单价快销模式观察.md",
     "10_个人生活与个人管理/徐总每日随记/主题归档/待跟进事项/12月深度学习与专注干预.md",
@@ -10836,6 +13882,7 @@ window.OBSIDIAN_DATA = {
     "10_个人生活与个人管理/徐总每日随记/徐总每日随记"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-02.md",
     "10_个人生活与个人管理/徐总每日随记/徐总每日随记.md"
    ],
@@ -10857,6 +13904,7 @@ window.OBSIDIAN_DATA = {
     "10_个人生活与个人管理/徐总每日随记/徐总每日随记"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "10_个人生活与个人管理/徐总每日随记/主题归档/待跟进事项/12月深度学习与专注干预.md",
     "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-02.md",
     "10_个人生活与个人管理/徐总每日随记/徐总每日随记.md"
@@ -10876,6 +13924,7 @@ window.OBSIDIAN_DATA = {
     "10_个人生活与个人管理/徐总每日随记/徐总每日随记"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "10_个人生活与个人管理/徐总每日随记/主题归档/待跟进事项/12月深度学习与专注干预.md",
     "10_个人生活与个人管理/徐总每日随记/当日记录/2026-11-19.md",
     "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-02.md",
@@ -10893,7 +13942,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "10_个人生活与个人管理/徐总每日随记/徐总每日随记"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：10个人生活与个人管理/徐总每日随记/徐总每日随记",
    "wordCount": 3369
   },
@@ -10904,7 +13955,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-08-26 20:12",
    "topic": "notes",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- WorkBuddy 搭建干食记智能体，整体流程和落地效果不错",
    "wordCount": 614
   },
@@ -10915,7 +13968,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-08-26 20:12",
    "topic": "notes",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "今日工作计划与想法：",
    "wordCount": 276
   },
@@ -10926,7 +13981,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-08-26 20:12",
    "topic": "notes",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 和合伙人、电力工程哥老关一起喝咖啡",
    "wordCount": 440
   },
@@ -10937,7 +13994,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-08-26 20:12",
    "topic": "notes",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "哎呀，昨天正式启动了美签的这样一个过程。主要是填表和照片，然后再去官网上预约拿新的这个申请表。但昨天在平板 Codex 有个非常好的功能，就是基本上你把护照的照片放在文件夹里面，加",
    "wordCount": 753
   },
@@ -10948,7 +14007,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-08-26 20:12",
    "topic": "notes",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "6 月 7 号 还是要解决这个美签签证的这个事情 不断在关心一个整个签证的动态 才知道整个系统其实目前波动比较大，名额比较少。不是像我以前说的，你填好资料随时预约，而是要等名额出来",
    "wordCount": 302
   },
@@ -10961,7 +14022,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/03_WorkBuddy与Agent平台/多智能体双向连接架构_20260610"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "这两天主要的还是美签的这个申请过程，反正孩子和徐驰现在已经申请到了。8 月 14 号在沈阳的面签 到时候可能会提前去做一些资料的准备，希望一切能顺利",
    "wordCount": 420
   },
@@ -10972,7 +14035,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-08-26 20:12",
    "topic": "notes",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "反正这几天没有更新日志，是因为这几天确实没有什么额外的事发生。",
    "wordCount": 484
   },
@@ -10986,7 +14051,9 @@ window.OBSIDIAN_DATA = {
     "全局记忆/02_系统架构",
     "全局记忆/09_全域智能体记忆体系"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "今天 OpenClaw 的微信直聊入口突然出现反复 Auto-compaction / context overflow，表现为微信消息无法正常进入当前主会话。",
    "wordCount": 904
   },
@@ -10998,6 +14065,7 @@ window.OBSIDIAN_DATA = {
    "topic": "notes",
    "links": [],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-09.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-10.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-11.md",
@@ -11030,7 +14098,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-08-26 20:12",
    "topic": "notes",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 去蜀道集团办公地点参观，吃了午饭",
    "wordCount": 660
   },
@@ -11041,7 +14111,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-08-26 20:12",
    "topic": "notes",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "最近这几天，确实效率非常低。从大半个月前开始，我一直在做甘食记\"经营系统\"的所谓落地。",
    "wordCount": 605
   },
@@ -11053,6 +14125,7 @@ window.OBSIDIAN_DATA = {
    "topic": "notes",
    "links": [],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "10_个人生活与个人管理/徐总每日随记/当日记录/2026-06-29.md"
    ],
    "desc": "重大突破：Mac 端 Codex 终于用上 OpenAI Plus 官方模型",
@@ -11067,7 +14140,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "10_个人生活与个人管理/徐总每日随记/当日记录/2026-06-28"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "客户高频提问的回答沉淀：「有了 Aily / WorkBuddy，为什么还要做定制 Agent」",
    "wordCount": 1833
   },
@@ -11083,7 +14158,9 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE商业级智能体交付框架",
     "90_系统与协作/Codex工作区/多端 Codex 协作架构"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "继续更新 Obsidian 中“生产级 AI Agent”知识体系，并测试成功手机 / 平板 ChatGPT 连接 Mac Codex。",
    "wordCount": 1745
   },
@@ -11100,7 +14177,9 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/02_生产级AI Agent知识体系总览：层级·特性·术语",
     "70_知识流水线/企业AI专题工作记录/企业AI资料池"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "今天围绕美团商家 AI 工具矩阵，补充更新了生产级 AI Agent 和甘食记经营系统的理解。",
    "wordCount": 1036
   },
@@ -11120,6 +14199,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI Agent工程知识/04_知识库与记忆/显性知识与隐性知识的工程化入库机制"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-09.md"
    ],
    "desc": "- 类型：个人想法 / 学习记录 / AI Agent 工程认知",
@@ -11138,6 +14218,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI Agent工程知识/04_知识库与记忆/生产级AI Agent记忆系统与Context调度"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-09.md"
    ],
    "desc": "- 类型：个人想法 / 学习记录 / AI Agent 工程认知",
@@ -11155,6 +14236,7 @@ window.OBSIDIAN_DATA = {
     "全局记忆/12_Codex跨项目永久记忆与自动复盘"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-10.md"
    ],
    "desc": "- 类型：工作流更新 / 平台认知 / 多端协作记录",
@@ -11173,6 +14255,7 @@ window.OBSIDIAN_DATA = {
     "10_个人生活与个人管理/徐总每日随记/主题归档/健康身体"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-14.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-15.md"
    ],
@@ -11189,6 +14272,7 @@ window.OBSIDIAN_DATA = {
     "10_个人生活与个人管理/个人健康/体重管理"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-23.md"
    ],
    "desc": "- 7 月 23 号早上：空腹 76.5",
@@ -11204,6 +14288,7 @@ window.OBSIDIAN_DATA = {
     "10_个人生活与个人管理/个人健康/体重管理"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-25.md"
    ],
    "desc": "（数据已迁移至 10个人生活与个人管理/个人健康/体重管理，本页不再重复记录。）",
@@ -11220,6 +14305,7 @@ window.OBSIDIAN_DATA = {
     "10_个人生活与个人管理/个人车辆/个人车辆"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-28.md"
    ],
    "desc": "详见 10个人生活与个人管理/个人健康/体重管理（今日空腹 76.5 kg，9 日均 ≈ 76.31 kg）",
@@ -11234,7 +14320,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "10_个人生活与个人管理/个人健康/体重管理"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 7 月 30 日早晨空腹：75.7 kg",
    "wordCount": 789
   },
@@ -11248,7 +14336,9 @@ window.OBSIDIAN_DATA = {
     "10_个人生活与个人管理/个人健康/体重管理",
     "10_个人生活与个人管理/个人车辆/个人车辆"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "背景：最近与一位女性朋友频繁相处。她家里养了一只比熊犬，最近狗狗怀孕了。每次去她那里都感觉在\"逃避整个世界\"。",
    "wordCount": 3602
   },
@@ -11260,6 +14350,7 @@ window.OBSIDIAN_DATA = {
    "topic": "notes",
    "links": [],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-05.md"
    ],
    "desc": "原话：",
@@ -11272,7 +14363,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-08-26 20:12",
    "topic": "notes",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 来源：OpenClaw / 用户口述",
    "wordCount": 3361
   },
@@ -11285,7 +14378,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "30_资料库/原始资料/已整理｜2026-08-11｜走访｜游戏公司AI组织落地"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 下午走访游戏公司（AI 落地咨询），晚间与伊森讨论游戏公司 AI 落地路径、员工使用习惯、本体论试点。",
    "wordCount": 3551
   },
@@ -11296,7 +14391,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-08-26 20:12",
    "topic": "notes",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 今天去己未文化（文化咨询公司）当面谈 AI 落地。首次碰撞：重点是建立对方对 AI 的认知 + 产品认可，不急于梳理业务全貌。",
    "wordCount": 1405
   },
@@ -11309,7 +14406,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "10_个人生活与个人管理/徐总每日随记/随记收件箱/随记收件箱说明"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 连续两天（08-16/17）密集研究 DeepSeek Harness：搭建、评估其系统成熟度，一度想把整个插件化系统融入体系、变成控制中心，探索\"AI 交付中间层\"的落地产框",
    "wordCount": 2399
   },
@@ -11323,6 +14422,7 @@ window.OBSIDIAN_DATA = {
     "10_个人生活与个人管理/徐总每日随记/随记收件箱/随记收件箱说明"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness项目记录.md"
    ],
    "desc": "- 与之前的资源合伙人吃饭（很久没见面）。见面原因之前应已阐述过——包括合作、对一些事情的看法，以及他表露出来的态度。",
@@ -11338,6 +14438,7 @@ window.OBSIDIAN_DATA = {
     "10_个人生活与个人管理/徐总每日随记/随记收件箱/随记收件箱说明"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness项目记录.md"
    ],
    "desc": "- 贵州旅游路书精简版发布到飞书妙搭，公网可访问。去掉老人后通篇调整了底层逻辑（不只是删关键词）。",
@@ -11350,7 +14451,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-08-27 00:23",
    "topic": "notes",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 实际出行：2026-08-22（周六）— 08-26（周三），D5 当天从龙宫返蓉，提前 3 天收官",
    "wordCount": 3846
   },
@@ -11361,7 +14464,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-08-31 11:19",
    "topic": "notes",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "---",
    "wordCount": 2451
   },
@@ -11374,7 +14479,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "20_工作与项目/多智能体协作任务/KNOWLEDGEPIP-144-AI-Office多办公位智能体办公室搭建"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "本日记录由豆包助手整理，2026-09-01",
    "wordCount": 147
   },
@@ -11388,6 +14495,7 @@ window.OBSIDIAN_DATA = {
     "10_个人生活与个人管理/徐总每日随记/徐总每日随记"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-09-08.md"
    ],
    "desc": "- 从贵州回来后仍按以往节奏；名义上每天在学 AI agents，但怀疑这种节奏对个人确实有不好的影响——没人沟通、没有在工作的环境下，很多能力没得到锻炼。",
@@ -11400,7 +14508,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-09-14 15:04",
    "topic": "notes",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 可售座位：1.8 万座馆，四面台 + 控台 + 遮挡后，按经验取 1.2–1.5 万（媒体口径\"万人赴约\"）。",
    "wordCount": 7364
   },
@@ -11411,7 +14521,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-09-20 02:25",
    "topic": "notes",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "背景：正在对接己未文化咨询的 AI 项目。前期暴露出来的最大问题，不是方案、不是模型能力，而是数据的整个统一和录入。",
    "wordCount": 2165
   },
@@ -11422,7 +14534,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-09-21 17:24",
    "topic": "notes",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "原始设计（正确）：",
    "wordCount": 774
   },
@@ -11436,6 +14550,7 @@ window.OBSIDIAN_DATA = {
     "10_个人生活与个人管理/徐总每日随记/徐总每日随记"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "10_个人生活与个人管理/徐总每日随记/当日记录/2026-09-30.md"
    ],
    "desc": "- 情绪判断（原话）：\"最近不知道哪根筋不对，又开始花钱了，请别人吃饭。\"",
@@ -11451,7 +14566,9 @@ window.OBSIDIAN_DATA = {
     "10_个人生活与个人管理/徐总每日随记/当日记录/2026-09-29",
     "10_个人生活与个人管理/徐总每日随记/徐总每日随记"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 外貌：徐总判断\"长相还是蛮符合我喜欢的那种感觉……虽然不是特别的圆润，但我觉得长得还可以\"。",
    "wordCount": 3928
   },
@@ -11464,7 +14581,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "10_个人生活与个人管理/徐总每日随记/徐总每日随记"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 今天是 40 岁生日（原话：\"我都是已经 40 岁的人了，真的感慨万千\"）。",
    "wordCount": 2943
   },
@@ -11479,6 +14598,7 @@ window.OBSIDIAN_DATA = {
     "10_个人生活与个人管理/徐总每日随记/徐总每日随记"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "10_个人生活与个人管理/徐总每日随记/当日记录/2026-10-30.md",
     "10_个人生活与个人管理/徐总每日随记/徐总每日随记.md"
    ],
@@ -11499,7 +14619,9 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/已整理｜2026-10-30｜用户提供｜成都荟锦路交通事故及保险理赔争议总结（机动车保险事故案例）",
     "10_个人生活与个人管理/个人车辆/交通事故处理/交通事故处理专题"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "已确认事实",
    "wordCount": 3673
   },
@@ -11512,7 +14634,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "10_个人生活与个人管理/徐总每日随记/当日记录/2026-11-19"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "只读盘点，未对手机做任何删除、改名、移动；设备侧只有读权限，实际清理需在手机手动执行。取数通道：Android MediaStore 索引分页（图片扫描 2600 条、去重后 26",
    "wordCount": 2369
   },
@@ -11527,6 +14651,7 @@ window.OBSIDIAN_DATA = {
     "10_个人生活与个人管理/徐总每日随记/徐总每日随记"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "10_个人生活与个人管理/徐总每日随记/主题归档/待跟进事项/电话叫醒.md",
     "10_个人生活与个人管理/徐总每日随记/当日记录/2026-11-18.md",
     "10_个人生活与个人管理/徐总每日随记/徐总每日随记.md"
@@ -11546,6 +14671,7 @@ window.OBSIDIAN_DATA = {
     "10_个人生活与个人管理/徐总每日随记/徐总每日随记"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-02.md"
    ],
    "desc": "- 类型：健康身体 / 状态记录",
@@ -11571,6 +14697,7 @@ window.OBSIDIAN_DATA = {
     "10_个人生活与个人管理/徐总每日随记/徐总每日随记"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "10_个人生活与个人管理/徐总每日随记/主题归档/个人想法/关键节点记录与月度总结机制.md",
     "10_个人生活与个人管理/徐总每日随记/主题归档/待跟进事项/12月深度学习与专注干预.md",
     "10_个人生活与个人管理/徐总每日随记/主题归档/待跟进事项/AI手表录音采集线.md",
@@ -11591,6 +14718,7 @@ window.OBSIDIAN_DATA = {
     "10_个人生活与个人管理/徐总每日随记/徐总每日随记"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "10_个人生活与个人管理/徐总每日随记/主题归档/个人想法/抖音矩阵引流与低客单价快销模式观察.md",
     "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-10.md",
     "60_问题与洞察/我的洞察/会话洞察/2026-12-08-线下实体商家获客：AI渗透差与到店转化三件套.md",
@@ -11612,6 +14740,7 @@ window.OBSIDIAN_DATA = {
     "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-08"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/已整理｜2026-12-10｜对话整理｜抖音矩阵引流与低客单价快销模式观察.md"
    ],
    "desc": "- 类型：个人想法 / 商业案例观察 / 外部模式对照。",
@@ -11624,7 +14753,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-13 23:38",
    "topic": "notes",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 类型：外部事务 / 协助整理。与徐总本人无直接关系，按随记归档，不单建专题。",
    "wordCount": 3364
   },
@@ -11637,7 +14768,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "40_专题知识库/房地产与城市财政/案例复盘：成都招商玺业主沟通会——降价担忧、交付品质谈判与合同约束边界"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 类型：生活事件 / 消费财务风险观察 / 人际关系（陪朋友）",
    "wordCount": 6018
   },
@@ -11652,6 +14785,7 @@ window.OBSIDIAN_DATA = {
     "10_个人生活与个人管理/徐总每日随记/随记收件箱/随记收件箱说明"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-07-14.md",
     "10_个人生活与个人管理/徐总每日随记/当日记录/2026-07-14.md",
     "10_个人生活与个人管理/徐总每日随记/徐总每日随记.md"
@@ -11682,6 +14816,7 @@ window.OBSIDIAN_DATA = {
     "10_个人生活与个人管理/徐总每日随记/月度复盘/月度复盘说明"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "10_个人生活与个人管理/徐总每日随记/主题归档/个人想法/关键节点记录与月度总结机制.md",
     "10_个人生活与个人管理/徐总每日随记/主题归档/个人想法/抖音矩阵引流与低客单价快销模式观察.md",
     "10_个人生活与个人管理/徐总每日随记/主题归档/主题归档说明.md",
@@ -11722,6 +14857,7 @@ window.OBSIDIAN_DATA = {
     "10_个人生活与个人管理/徐总每日随记/主题归档/个人想法/关键节点记录与月度总结机制"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "10_个人生活与个人管理/徐总每日随记/主题归档/个人想法/关键节点记录与月度总结机制.md",
     "10_个人生活与个人管理/徐总每日随记/主题归档/待跟进事项/12月深度学习与专注干预.md",
     "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-02.md",
@@ -11741,6 +14877,7 @@ window.OBSIDIAN_DATA = {
     "10_个人生活与个人管理/徐总每日随记/随记收件箱/随记收件箱说明"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "10_个人生活与个人管理/徐总每日随记/主题归档/个人想法/关键节点记录与月度总结机制.md",
     "10_个人生活与个人管理/徐总每日随记/徐总每日随记.md",
     "10_个人生活与个人管理/徐总每日随记/月度复盘/2026-11月度复盘.md"
@@ -11758,6 +14895,7 @@ window.OBSIDIAN_DATA = {
     "10_个人生活与个人管理/徐总每日随记/徐总每日随记"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "10_个人生活与个人管理/徐总每日随记/当日记录/2026-08-18.md",
     "10_个人生活与个人管理/徐总每日随记/当日记录/2026-08-19.md",
     "10_个人生活与个人管理/徐总每日随记/当日记录/2026-08-20.md",
@@ -11780,6 +14918,7 @@ window.OBSIDIAN_DATA = {
     "10_个人生活与个人管理/徐总每日随记/随记收件箱/随记收件箱说明"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "10_个人生活与个人管理/徐总每日随记/徐总每日随记.md"
    ],
    "desc": "上级：10个人生活与个人管理/徐总每日随记/徐总每日随记",
@@ -11793,6 +14932,7 @@ window.OBSIDIAN_DATA = {
    "topic": "doubao",
    "links": [],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness项目记录.md"
    ],
    "desc": "通过 47900 端口的 DSH JSON-RPC API，直接给 Harness Web 端的指定会话发消息，无需打开浏览器。",
@@ -11807,7 +14947,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "90_系统与协作/任务面板与知识库/任务卡/Alpha-Friday搭建与会话修复-20260830"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "",
    "wordCount": 6513
   },
@@ -11825,6 +14967,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/知识库健康巡检.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/豆包工作区/豆包工作区.md"
    ],
    "desc": "上级：70知识流水线/知识流水线",
@@ -11845,7 +14988,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/知识库架构判断原则：从资料到概念、方法论、案例与专题归属"
    ],
    "backlinks": [
-    "70_知识流水线/知识库健康巡检.md"
+    "70_知识流水线/知识库健康巡检.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：知识库索引",
    "wordCount": 1577
@@ -11857,7 +15001,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-08-26 20:12",
    "topic": "aitools",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "经 6-18 验证，以下链路已打通：",
    "wordCount": 2843
   },
@@ -11872,7 +15018,9 @@ window.OBSIDIAN_DATA = {
     "60_问题与洞察/我的洞察/AI交互有利性偏差研究线：从偏袒式答案到可验证的客观结论",
     "30_资料库/原始资料/已整理｜2026-10-30｜用户提供｜成都荟锦路交通事故及保险理赔争议总结（机动车保险事故案例）"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "text",
    "wordCount": 2439
   },
@@ -11887,7 +15035,9 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI Agent工程知识/07_案例复盘与面试/AI咨询的系统性偏差复盘：从能论证观点到已解决问题——确认偏误、反向验证与提问框架",
     "60_问题与洞察/我的洞察/AI交互有利性偏差研究线：从偏袒式答案到可验证的客观结论"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "它给的是辩方材料，不是判决书。",
    "wordCount": 1333
   },
@@ -11898,7 +15048,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-11-03 08:53",
    "topic": "aitools",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "1. 已接入：自带 Key 走腾讯位置服务 WebService API，不依赖 WorkBuddy 官方「腾讯地图」连接器的托管配额。",
    "wordCount": 1887
   },
@@ -11911,7 +15063,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "70_知识流水线/AI知识系统：从原始资料到可调用知识与反馈循环"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "这是 Obsidian 官方发布的 Agent Skills / Connector 包，教 Agent 按 Obsidian 的开放文件格式和 CLI 操作本地知识库。它不是 O",
    "wordCount": 1466
   },
@@ -11922,7 +15076,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-15 15:29",
    "topic": "aitools",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 入口：https://www.feishu.cn/practicetemplate",
    "wordCount": 450
   },
@@ -11940,7 +15096,9 @@ window.OBSIDIAN_DATA = {
     "2026-11-03-腾讯位置服务（LBS）接入与Key配置",
     "2026-12-15-飞书多维表格模板案例库入口"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 2026-11-28-Obsidian官方Agent连接器技能包 — Obsidian 官方 7 项 Agent Skills；Mac Codex 已安装并启用 v1.2.0，",
    "wordCount": 795
   },
@@ -11957,6 +15115,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-05｜P1证据摘记｜黑五 AI 购物：比价并不一定比人更省时"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/README.md"
    ],
    "desc": "核心判断： 能被 AI 推荐只是曝光；商家值得投钱的是能产生额外净订单的渠道。入口做自己的还是开放给外部代理，取决于谁能贡献新客，而不是谁的聊天框更好看。",
@@ -11973,6 +15132,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-08｜P1证据摘记｜AI短剧出海：产能翻7倍但爆款率与ROI崩塌"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/README.md"
    ],
    "desc": "核心判断： 便宜的是候选，不一定是可用资产。生成越便宜，筛选、角色一致性和返工越可能吃掉省下来的钱。真正的竞争力是更少轮次交出能给下游用的东西。",
@@ -11990,6 +15150,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-10｜P1证据摘记｜四川航空豆包客服：日均1.2万通中AI独立办结1500通"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/README.md"
    ],
    "desc": "首轮验收看 Agent 能否按现行口径办事；第二次验收看客户能否在不找交付方的情况下安全改一条口径。 这比交一套文档更能区分持续交付能力和长期驻场依赖。也不是让业务方直接改 Pro",
@@ -12019,6 +15180,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/2026-12-18｜从失败样本提取隐性业务规则.md",
     "60_问题与洞察/我的洞察/README.md"
    ],
@@ -12036,6 +15198,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-10｜P1证据摘记｜MiniMax BYOB协议：多Agent共桌但桌不托管任何bot"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/README.md"
    ],
    "desc": "日历提醒是为了准时，个人助理交付的是到时不必重新找上下文就能行动。 新的验收问题不是「又接了几个 App」，而是「打开这条提醒，能否直接接上商量好的那一步」。",
@@ -12054,6 +15217,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/README.md"
    ],
    "desc": "与其先问专家「把经验都讲一遍」，不如给他看两笔长得像、却要办成不同结果的真实事项。 让他指出哪些证据改变了他的判断，哪些是长期口径，哪些只适用于这笔。这样沉淀下来的不是例子本身，而",
@@ -12071,6 +15235,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-12｜P1证据摘记｜浪潮信息观点：企业转型不能只给个人提效"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/README.md"
    ],
    "desc": "核心判断： 节省工时不是交付收益。一个环节变快后，原来吃得下的审核、材料补齐或发布队列，可能变成新的瓶颈。立项时要指定释放的时间准备换成什么，不然只能得到一张漂亮的提效报表。",
@@ -12088,6 +15253,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-11｜P1证据摘记｜Moras：按成交分佣需要可归因和退货结算"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/README.md"
    ],
    "desc": "核心判断： 可对账的结果未必是可承诺的结果。即使客户能看到成交，若价格、客户响应或审批归别人控制，把全部收入押在成交上，就是替客户承担你控制不了的波动。",
@@ -12105,6 +15271,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-11｜P1证据摘记｜智慧电箱：把现场签字与实际用量绑在同一对象上"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/README.md"
    ],
    "desc": "核心判断： 数据治理第一步不是换数据库，而是让页面、业务人员和 Agent 回答同一个经营问题时，用同一份事实、同一口径，且能解释差额。",
@@ -12122,6 +15289,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-13｜P1证据摘记｜专家子代理并非默认收益：先验任务质量是否提高"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/README.md"
    ],
    "desc": "核心判断： 把帮模型思考的提示、岗位和交接，与保障业务结果的权限、防重、写后回读分开。前一类要用业务表现决定去留；后一类不依赖模型变强。",
@@ -12137,6 +15305,7 @@ window.OBSIDIAN_DATA = {
     "AI商业化生态研究线：从六种形态到三条路径的商业判断"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/企业AI交互设计研究线：从五种交互模式到业务动作契约.md",
     "30_资料库/原始资料/已整理｜2026-10-21｜用户提供｜AGI认知框架：从行业定义分歧到三位一体硅基生命形态.md"
    ],
@@ -12154,6 +15323,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI Agent工程知识/07_案例复盘与面试/AI咨询的系统性偏差复盘：从能论证观点到已解决问题——确认偏误、反向验证与提问框架"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "50_资产库/AI工具与自动化资产/2026-10-30-重要问题客观答案四段式提示词.md",
     "50_资产库/AI工具与自动化资产/2026-10-31-AI判断阅读守则：把回答当证据不当结论.md",
     "60_问题与洞察/我的洞察/README.md",
@@ -12185,6 +15355,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/AI趋势判断框架：从能力出现到真正被采用.md",
     "60_问题与洞察/我的洞察/README.md",
     "60_问题与洞察/我的洞察/企业AI交互设计研究线：从五种交互模式到业务动作契约.md",
@@ -12234,6 +15405,7 @@ window.OBSIDIAN_DATA = {
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
     "70_知识流水线/知识库健康巡检.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/任务面板与知识库/任务卡/AI趋势与AI泡沫持续跟踪卡.md",
     "60_问题与洞察/我的洞察/README.md",
     "60_问题与洞察/我的洞察/会话洞察/2026-12-09-Personal Bot：从接应用到替人接住事情.md",
@@ -12281,6 +15453,7 @@ window.OBSIDIAN_DATA = {
     "60_问题与洞察/我的洞察/会话洞察/2026-12-08-线下实体商家获客：AI渗透差与到店转化三件套"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/AI趋势判断框架：从能力出现到真正被采用.md",
     "60_问题与洞察/我的洞察/会话洞察/2026-10-05-统一骨架如何形成跨行业AI架构识别与生产判断力.md",
     "60_问题与洞察/我的洞察/会话洞察/2026-11-19-AI客服意图分类边界：从医院电话咨询看标准化客服的能力天花板.md",
@@ -12307,6 +15480,7 @@ window.OBSIDIAN_DATA = {
     "60_问题与洞察/我的洞察/企业AI自然语言交互与业务执行机制研究线：从五种业务意图模式到有依据的业务行为"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/企业AI自然语言交互与业务执行机制研究线：从五种业务意图模式到有依据的业务行为.md",
     "60_问题与洞察/我的洞察/己未CRM工程演进研究线：从V1直写Base到V4异步Worker的四阶段复盘与三维度归因.md",
     "30_资料库/原始资料/已整理｜2026-10-27｜用户提供｜企业AI自然语言交互与业务执行机制：把自然语言转换为有依据的业务行为.md"
@@ -12329,6 +15503,7 @@ window.OBSIDIAN_DATA = {
     "60_问题与洞察/我的洞察/己未CRM工程演进研究线：从V1直写Base到V4异步Worker的四阶段复盘与三维度归因"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/企业AI交互设计研究线：从五种交互模式到业务动作契约.md",
     "60_问题与洞察/我的洞察/会话洞察/2026-11-19-AI客服意图分类边界：从医院电话咨询看标准化客服的能力天花板.md",
     "60_问题与洞察/我的洞察/己未CRM工程演进研究线：从V1直写Base到V4异步Worker的四阶段复盘与三维度归因.md",
@@ -12350,7 +15525,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "从daily-work-summary实践看生产级AI工程化的通用标准"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "做 daily-work-summary 工程化改造时，加了统一入口、Schema 校验、自动化测试、失败告警、游标后移这些东西。突然意识到：这些到底是所有生产级 AI 都该做的通",
    "wordCount": 1235
   },
@@ -12373,6 +15550,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-10-05.md",
     "60_问题与洞察/我的洞察/README.md",
     "30_资料库/原始资料/已整理｜2026-10-05｜用户确认｜统一骨架与跨行业AI工程判断洞察.md"
@@ -12394,6 +15572,7 @@ window.OBSIDIAN_DATA = {
     "10_个人生活与个人管理/个人健康/成都市第一人民医院就诊经验"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/README.md",
     "60_问题与洞察/我的洞察/会话洞察/2026-11-20-视觉陪诊Agent产品方案：医伴（MedMate）.md"
    ],
@@ -12410,6 +15589,7 @@ window.OBSIDIAN_DATA = {
     "60_问题与洞察/我的洞察/会话洞察/2026-11-20-视觉陪诊Agent产品方案：医伴（MedMate）"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/README.md",
     "60_问题与洞察/我的洞察/会话洞察/2026-11-20-视觉陪诊Agent产品方案：医伴（MedMate）.md"
    ],
@@ -12428,6 +15608,7 @@ window.OBSIDIAN_DATA = {
     "60_问题与洞察/我的洞察/会话洞察/2026-11-20-医伴MVP实施清单"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/README.md",
     "60_问题与洞察/我的洞察/会话洞察/2026-11-19-AI客服意图分类边界：从医院电话咨询看标准化客服的能力天花板.md",
     "60_问题与洞察/我的洞察/会话洞察/2026-11-20-医伴MVP实施清单.md"
@@ -12450,6 +15631,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/README.md",
     "60_问题与洞察/我的洞察/会话洞察/2026-12-08-代运营：教老板用AI与替老板用AI的路线判断.md",
     "60_问题与洞察/我的洞察/会话洞察/2026-12-08-线下实体商家获客：AI渗透差与到店转化三件套.md",
@@ -12473,6 +15655,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/README.md",
     "60_问题与洞察/我的洞察/会话洞察/2026-12-08-线下实体商家获客：AI渗透差与到店转化三件套.md",
     "60_问题与洞察/我的洞察/会话洞察/2026-12-09-Personal Bot：从接应用到替人接住事情.md",
@@ -12500,6 +15683,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/README.md",
     "60_问题与洞察/我的洞察/会话洞察/2026-12-13-个人AI轻资产：一人代理商技能文件夹与反订阅买断微软件.md",
     "30_资料库/原始资料/已整理｜2026-12-08｜用户提供｜长沙代运营内训观察：线下人工堆人头与实体商家获客三件套.md"
@@ -12524,6 +15708,7 @@ window.OBSIDIAN_DATA = {
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
     "70_知识流水线/知识库健康巡检.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/任务面板与知识库/任务卡/AI趋势与AI泡沫持续跟踪卡.md",
     "60_问题与洞察/我的洞察/AI趋势判断框架：从能力出现到真正被采用.md",
     "60_问题与洞察/我的洞察/README.md",
@@ -12551,6 +15736,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/README.md",
     "60_问题与洞察/我的洞察/会话洞察/2026-12-14-跨境独立站一人AI作战室：四系统编排与人机边界.md",
     "30_资料库/原始资料/已整理｜2026-12-13｜公开资料｜零员工40k月收：普通人下场的两条AI轻资产路径与七条路子.md",
@@ -12576,6 +15762,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/README.md",
     "60_问题与洞察/我的洞察/会话洞察/2026-12-13-个人AI轻资产：一人代理商技能文件夹与反订阅买断微软件.md",
     "30_资料库/原始资料/已整理｜2026-12-14｜网页文章｜跨境独立站AI一人作战系统：四大作战系统与三条保命底线.md"
@@ -12595,6 +15782,7 @@ window.OBSIDIAN_DATA = {
     "60_问题与洞察/我的洞察/企业AI交互设计研究线：从五种交互模式到业务动作契约"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/企业AI自然语言交互与业务执行机制研究线：从五种业务意图模式到有依据的业务行为.md",
     "30_资料库/原始资料/已整理｜2026-10-29｜用户提供｜己未CRM的大厂FDE标准评估：从OpenAI FDE岗位要求看己未的工程定位与面试价值.md",
     "30_资料库/原始资料/已整理｜2026-10-29｜用户提供｜己未RC16大厂逐项工程对标与企业AI生产级架构八层体系.md"
@@ -12611,7 +15799,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "FDE（前线部署工程师）学习与研究"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "AI Agent 的商业化路径不是单一的，而是有多个层次。工具型 AI Agent 最容易被替代，真正有壁垒的是深入企业业务流程、沉淀标准化方法论、并能以 FDE 方式嵌入企业生产",
    "wordCount": 1054
   },
@@ -12627,7 +15817,9 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI产业链与数字基础设施/AI时代演进史与数字基础设施总纲",
     "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/迈富时FDE落地框架拆解：五步闭环与三门一表权责治理"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "FDE不是凭空冒出来的新职业，它是基础模型能力趋同之后，把模型变成可托付产品的关键角色。FDE是连接政策资金、技术能力和真实业务场景的翻译器和执行者。",
    "wordCount": 1879
   },
@@ -12648,6 +15840,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/已整理｜2026-09-08｜科创四川｜蜀道集团四川成渝120亿卖路与存量资产变现"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/政府资源配置与政策落地机制/蜀道集团存量资产证券化：从四川成渝120亿类REITs看基建资金盘活与一卖一建.md",
     "40_专题知识库/低空经济/蜀道集团低空经济：无人机巡检·招投标采购与产业协作体系.md",
     "40_专题知识库/低空经济/蜀道集团大疆无人机巡检：采购投资与融资租赁测算.md",
@@ -12664,7 +15857,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "自 2022 年底以来，以 ChatGPT 为代表的大语言模型（Large Language Model, LLM）如同一场技术海啸，彻底改变了我们与人工智能交互的方式。LLM 强",
    "wordCount": 1859
@@ -12676,7 +15870,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-07 11:45",
    "topic": "raw",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "欢迎来到智能体的世界！在人工智能浪潮席卷全球的今天，<strong>智能体（Agent）</strong>已成为驱动技术变革与应用创新的核心概念之一。无论你的志向是成为 AI 领域",
    "wordCount": 24764
   },
@@ -12687,7 +15883,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-07 11:45",
    "topic": "raw",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "为了深刻理解现代智能体为何呈现出如今的形态，以及其核心设计思想的由来，本章将回溯历史：从人工智能领域的古典时代出发，探寻最早的“智能”如何在逻辑与符号的规则体系中被定义；继而见证从",
    "wordCount": 25785
   },
@@ -12701,7 +15899,9 @@ window.OBSIDIAN_DATA = {
     "151644, 8948, 198, 2610, 525, 264,  10950, 17847, 13,151645, 198, 151644, 872, 198, 108386, 37945, 100157, 107828,1773, 151645, 198, 151644, 77091, 198",
     "1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "前两章分别介绍了智能体的定义和发展历史，本章将完全聚焦于大语言模型本身解答一个关键问题：现代智能体是如何工作的？我们将从语言模型的基本定义出发，通过对这些原理的学习，为理解LLM如",
    "wordCount": 38956
   },
@@ -12712,7 +15912,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-07 11:45",
    "topic": "raw",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "在上一章中，我们深入探讨了作为现代智能体“大脑”的大语言模型。我们了解了其内部的Transformer架构、与之交互的方法，以及它的能力边界。现在，是时候将这些理论知识转化为实践，",
    "wordCount": 35281
   },
@@ -12723,7 +15925,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-07 11:45",
    "topic": "raw",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "在前一章中，通过编写 Python 代码，从零开始实现了 ReAct、Plan-and-Solve 和 Reflection 多种经典的智能体工作流。这个过程为我们打下了坚实的技术",
    "wordCount": 45847
   },
@@ -12734,7 +15938,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-07 11:45",
    "topic": "raw",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "在第四章中，我们通过编写原生代码，实现了 ReAct、Plan-and-Solve 和 Reflection 这几种智能体的核心工作流。这个过程让我们对智能体的内在执行逻辑有了理解",
    "wordCount": 39824
   },
@@ -12745,7 +15951,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-07 11:45",
    "topic": "raw",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "在前面的章节中，我们讲解了智能体的基础知识，并体验了主流框架带来的开发便利。从本章开始，我们将进入一个更具挑战也更有价值的阶段：从零开始，逐步构建一个智能体框架——HelloAge",
    "wordCount": 50302
   },
@@ -12756,7 +15964,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-07 11:45",
    "topic": "raw",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "在前面的章节中，我们构建了HelloAgents框架的基础架构，实现了多种智能体范式和工具系统。不过，我们的框架还缺少一个关键能力：<strong>记忆</strong>。如果智能",
    "wordCount": 51666
   },
@@ -12767,7 +15977,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-07 11:45",
    "topic": "raw",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "在前面的章节中，我们已经为智能体引入了记忆系统与RAG。然而，要让智能体在真实复杂场景中稳定地“思考”与“行动”，仅有记忆与检索还不够——我们需要一套工程化方法，持续、系统地为模型",
    "wordCount": 53445
   },
@@ -12778,7 +15990,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-07 11:45",
    "topic": "raw",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "在前面的章节中，我们构建了功能完备的单体智能体，它们具备推理、工具调用和记忆能力。然而，当我们尝试构建更复杂的 AI 系统时，自然会有疑问：<strong>如何让智能体与外部世界高",
    "wordCount": 53952
   },
@@ -12789,7 +16003,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-07 11:45",
    "topic": "raw",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "在前面的章节中，我们实现了多种智能体范式和通信协议。不过智能体处理更复杂的任务时表现不佳，自然会有疑问:<strong>如何让智能体具备更强的推理能力?如何让智能体学会更好地使用工",
    "wordCount": 64432
   },
@@ -12800,7 +16016,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-07 11:45",
    "topic": "raw",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "在前面的章节中，我们构建了 HelloAgents 框架的核心功能，实现了多种智能体范式、工具系统、记忆机制和强化学习训练等。在构建智能体系统时，我们还需要解决一个核心问题：<st",
    "wordCount": 65131
   },
@@ -12811,7 +16029,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-07 11:45",
    "topic": "raw",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "在前面的章节中，我们从零开始构建了 HelloAgents 框架，实现了多种智能体范式、工具系统、记忆机制、协议通信和性能评估等核心功能。从本章开始，我们将进入一个全新的阶段：<s",
    "wordCount": 39544
   },
@@ -12822,7 +16042,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-07 11:45",
    "topic": "raw",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "在第十三章的旅行助手项目中，我们体验了如何将 HelloAgents 应用于一个多智能体产品。本章我们继续向前，聚焦「知识密集型应用」：<strong>构建一个能够自动化执行深度研",
    "wordCount": 40958
   },
@@ -12833,7 +16055,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-07 11:45",
    "topic": "raw",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "这一章，我们将探索一个全新的方向：<strong>将智能体技术与游戏引擎结合，构建一个充满生命力的 AI 小镇</strong>。",
    "wordCount": 46836
   },
@@ -12844,7 +16068,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-07 11:45",
    "topic": "raw",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "恭喜你来到 Hello-Agents 教程的最后一章！在前面的 15 章中，我们从零开始构建了 HelloAgents 框架，学习了智能体的核心概念、多种范式、工具系统、记忆机制、",
    "wordCount": 16132
   },
@@ -12858,7 +16084,8 @@ window.OBSIDIAN_DATA = {
     "全局记忆/13_Obsidian新增更新内容强制收口协作规则"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：全局记忆/13Obsidian新增更新内容强制收口协作规则",
    "wordCount": 1431
@@ -12879,7 +16106,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/每日学习整理/2026-07-31｜AI知识增量整理.md"
+    "70_知识流水线/每日学习整理/2026-07-31｜AI知识增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：徐总的知识库",
    "wordCount": 3721
@@ -12898,7 +16126,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/每日学习整理/2026-08-02｜AI知识增量整理.md"
+    "70_知识流水线/每日学习整理/2026-08-02｜AI知识增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 3936
@@ -12917,7 +16146,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/每日学习整理/2026-08-02｜AI知识增量整理.md"
+    "70_知识流水线/每日学习整理/2026-08-02｜AI知识增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 2133
@@ -12936,7 +16166,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/每日学习整理/2026-08-02｜AI知识增量整理.md"
+    "70_知识流水线/每日学习整理/2026-08-02｜AI知识增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 1506
@@ -12956,7 +16187,8 @@ window.OBSIDIAN_DATA = {
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
     "70_知识流水线/每周知识复盘/2026-W31｜AI知识学习架构.md",
-    "70_知识流水线/每日学习整理/2026-08-02｜AI知识增量整理.md"
+    "70_知识流水线/每日学习整理/2026-08-02｜AI知识增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 2305
@@ -12976,7 +16208,8 @@ window.OBSIDIAN_DATA = {
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
     "70_知识流水线/每周知识复盘/2026-W31｜AI知识学习架构.md",
-    "70_知识流水线/每日学习整理/2026-08-02｜AI知识增量整理.md"
+    "70_知识流水线/每日学习整理/2026-08-02｜AI知识增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 2011
@@ -12994,7 +16227,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI产业链与数字基础设施/AI产业链与数字基础设施专题"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 2550
@@ -13012,7 +16246,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI产业链与数字基础设施/AI产业链与数字基础设施专题"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 2692
@@ -13030,7 +16265,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI产业链与数字基础设施/AI产业链与数字基础设施专题"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 2516
@@ -13048,7 +16284,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI产业链与数字基础设施/AI产业链与数字基础设施专题"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 2479
@@ -13066,7 +16303,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI产业链与数字基础设施/AI产业链与数字基础设施专题"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 2395
@@ -13084,7 +16322,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI产业链与数字基础设施/AI产业链与数字基础设施专题"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 2185
@@ -13103,7 +16342,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/知识库健康巡检.md"
+    "70_知识流水线/知识库健康巡检.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 2533
@@ -13121,7 +16361,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI产业链与数字基础设施/AI产业链与数字基础设施专题"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 1838
@@ -13138,7 +16379,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/企业AI与智能体商业化/企业AI与智能体商业化专题"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 2773
@@ -13156,7 +16398,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI产业链与数字基础设施/AI产业链与数字基础设施专题"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 4667
@@ -13174,7 +16417,8 @@ window.OBSIDIAN_DATA = {
     "知识库索引"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 1892
@@ -13189,7 +16433,8 @@ window.OBSIDIAN_DATA = {
     "10_个人生活与个人管理/个人能力提升/组织信任与闭环执行：从执行者到共谋者"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "你这段话背后的核心，其实不是简单的\"多做一点事情\"，而是一种更高阶的组织信任建立能力。",
    "wordCount": 1807
@@ -13207,7 +16452,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/企业AI与智能体商业化/05_行业案例与外部证据/案例-美团小团Agent工程化差距分析"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 756
@@ -13227,7 +16473,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/AI知识学习与复盘工作台.md",
     "70_知识流水线/A_原始资料.md",
     "70_知识流水线/个人工作台设计与部署方法论.md",
-    "70_知识流水线/每日学习整理/2026-08-06｜AI知识增量整理.md"
+    "70_知识流水线/每日学习整理/2026-08-06｜AI知识增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "这个页面是整个 Knowledge OS 的知识中心（Knowledge Center）页面。它不是简单展示笔记，而是在展示\"知识资产管理层\"。",
    "wordCount": 2665
@@ -13247,6 +16494,7 @@ window.OBSIDIAN_DATA = {
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
     "70_知识流水线/每日学习整理/2026-08-07｜AI知识增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/已整理｜2026-10-04｜用户上传｜Agent系统架构模式选型原稿.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
@@ -13264,7 +16512,8 @@ window.OBSIDIAN_DATA = {
     "10_个人生活与个人管理/个人健康/个人健康"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 2061
@@ -13281,7 +16530,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/每日学习整理/2026-08-07｜AI知识增量整理.md"
+    "70_知识流水线/每日学习整理/2026-08-07｜AI知识增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 2156
@@ -13297,7 +16547,8 @@ window.OBSIDIAN_DATA = {
     "10_个人生活与个人管理/个人健康/体重管理"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 1764
@@ -13315,7 +16566,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/每日学习整理/2026-08-07｜AI知识增量整理.md"
+    "70_知识流水线/每日学习整理/2026-08-07｜AI知识增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 2376
@@ -13332,7 +16584,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI产业链与数字基础设施/有效算力与智算中心项目核验清单：从MFU到商业利用率"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 1805
@@ -13350,7 +16603,8 @@ window.OBSIDIAN_DATA = {
     "10_个人生活与个人管理/个人能力提升/组织信任与闭环执行：从执行者到共谋者"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 1659
@@ -13366,7 +16620,8 @@ window.OBSIDIAN_DATA = {
     "10_个人生活与个人管理/个人能力提升/谈判与沟通/沟通与谈判能力框架：结构控制、节奏管理与博弈表达"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 1543
@@ -13382,7 +16637,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI Agent工程知识/02_业务语义与Ontology/Ontology基础概念：从本体论到企业业务对象"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 2275
@@ -13399,7 +16655,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI产业链与数字基础设施/算力工厂与算力出海：从基础设施到跨境交付的完整链路"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 2067
@@ -13418,6 +16675,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-12.md",
     "30_资料库/原始资料/已整理｜2026-09-08｜李开复｜AI现状与未来深度对话原始稿索引.md"
    ],
@@ -13436,6 +16694,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-11.md",
     "20_工作与项目/DeepSeek Harness项目/游戏角色设计定版智能体-能力包设计草案V1.md",
     "10_个人生活与个人管理/徐总每日随记/当日记录/2026-08-11.md"
@@ -13454,7 +16713,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/任务闭环与业务闭环分离：数字岗位Agent与经营Agent的两条路线"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 3539
@@ -13470,7 +16730,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/ANC方法论：FDE如何用AI原生组织承接企业落地"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 3733
@@ -13489,6 +16750,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "10_个人生活与个人管理/徐总每日随记/主题归档/待跟进事项/AI手表录音采集线.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
@@ -13507,6 +16769,7 @@ window.OBSIDIAN_DATA = {
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
     "70_知识流水线/每日学习整理/2026-08-13｜AI知识增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-13.md",
     "90_系统与协作/Codex工作区/每日跨项目复盘/2026-08-14.md"
    ],
@@ -13525,7 +16788,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/企业AI与智能体商业化/企业AI与智能体商业化专题"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 2521
@@ -13542,6 +16806,7 @@ window.OBSIDIAN_DATA = {
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
     "70_知识流水线/知识库健康巡检.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "20_工作与项目/DeepSeek Harness项目/DeepSeek Harness项目索引.md",
     "30_资料库/原始资料/未整理｜2026-11-27｜澎湃政务（中国信通院）｜AI-1127-25｜智能体Harness工程能力标准与评估.md"
    ],
@@ -13556,7 +16821,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "在森马看到的数字员工，它一直都是自己在抓数据是吧？",
    "wordCount": 6809
@@ -13569,7 +16835,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "用AI省了多少钱？",
    "wordCount": 4859
@@ -13582,7 +16849,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "企业AI知识库搭建",
    "wordCount": 3561
@@ -13595,7 +16863,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "Jarvis Office 的第一条业务链路是：接收完整全文，保留原文，标记为未整理，并把后续整理交给下一阶段。",
    "wordCount": 170
@@ -13608,7 +16877,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "四人团队靠AI一个月逆袭，营收21万，融资420万美金，同时拿下了12个电商快销品牌的合作。最夸张的是，从签下第一单客户到服务满12个品牌，他们只用了短短5个星期。就在今年5月，这",
    "wordCount": 988
@@ -13621,7 +16891,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "Jarvis Office 不是单纯的资料整理聊天框，而是一个由 DeepSeek Harness 驱动的知识增长执行体：把资料保存、内容提炼、专题整合、知识库巡检和后续研究建议串",
    "wordCount": 2217
@@ -13634,7 +16905,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "Qwen-UI-Agent 可能不只是浏览器控制能力，还覆盖手机 App、桌面电脑、浏览器、跨设备流程以及 GUI 与 CLI 混合执行。未来可研究是否把它接入 DeepSeek ",
    "wordCount": 1030
@@ -13650,7 +16922,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI Agent工程知识/08_项目运行记录/DeepSeek Harness 插件与模式设计规范 V1.2"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "DeepSeek Harness 是一个插件化的智能体运行框架。它通过 Host Service、Agent Consumer、Agent Preset 和 Client UI 共",
    "wordCount": 522
@@ -13665,7 +16938,8 @@ window.OBSIDIAN_DATA = {
     "未整理｜2026-08-21｜抖音DeepSeek Harness系列文案.txt"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "原始完整文案已保存在：未整理｜2026-08-21｜抖音DeepSeek Harness系列文案.txt。",
    "wordCount": 1027
@@ -13681,6 +16955,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/已整理｜2026-08-21｜红杉Eval判断落地｜把行业经验变成打分规则与闭环迭代.md"
    ],
    "desc": "- 过去 AI 产业格局：模型公司垄断智能能力，应用公司通过接 API 赚取差价。",
@@ -13697,6 +16972,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/已整理｜2026-08-21｜红杉AI闭门会解读｜AI产业下半场：应用反攻模型层与Eval护城河.md"
    ],
    "desc": "红杉的核心逻辑是：AI 产业的竞争已经从\"谁能做出更强的模型\"，转向\"谁能定义什么是好的结果\"。",
@@ -13710,7 +16986,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "你可以把它理解成阿里云搭建的、专门用来跑\"超大规模大模型\"的超级算力集群，不是单台服务器，而是把 64 颗自研 AI 芯片通过高速互联技术拼成的\"一台超级计算机\"，专门解决\"2 万",
    "wordCount": 3423
@@ -13729,7 +17006,8 @@ window.OBSIDIAN_DATA = {
     "chatgpt-conversation://6a2a3141-6278-83e8-b95b-b6f5bf5bf2f1"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 2026-08-28：结合 ChatGPT 会话《生产级AI agent 框架》完成二次整理。",
    "wordCount": 5733
@@ -13742,7 +17020,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "中美的AI竞赛，你觉得最后拼的到底是什么？是芯片、算法还是大模型？最近高盛发布了一份中国算力研报，抛出了一个重磅的信号。今年上半年乌兰察布签约的算力负荷规模干到了12.5GW，什么",
    "wordCount": 2867
@@ -13757,7 +17036,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 5849
@@ -13772,7 +17052,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 5918
@@ -13787,7 +17068,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 4993
@@ -13802,7 +17084,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 3849
@@ -13815,7 +17098,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "企业级 AI Agent / RAG 上线后，是否必须搭建完整的 BadCase 闭环（埋点→筛选→评审→修复→回归）？工程化每个细节都\"麻烦\"，企业级是否一定要做满？",
    "wordCount": 821
@@ -13828,7 +17112,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "RAG/Agent 上线后，必须搭建完整的 BadCase 闭环，这是系统持续迭代的关键。缺少闭环会导致系统效果越来越差（错误累积、无法定位根因）。",
    "wordCount": 621
@@ -13844,7 +17129,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/AI原生组织与多Agent工作空间增量整理（2026-08-28）.md",
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 33768
@@ -13859,7 +17145,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 4716
@@ -13873,7 +17160,8 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/AI原生组织与多Agent工作空间增量整理（2026-08-28）.md",
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "\"Omnigent is an open-source meta-harness that gives you a common orchestration layer over ",
    "wordCount": 2527
@@ -13888,7 +17176,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 2270
@@ -13903,7 +17192,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 4451
@@ -13918,7 +17208,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 3655
@@ -13933,7 +17224,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 5281
@@ -13947,7 +17239,8 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/AI原生组织与多Agent工作空间增量整理（2026-08-28）.md",
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "ok，各位，这可能是我今年最推荐的一款工具，叫 micro，今天它来了。我把它翻译成中文，中文给大家看一下，可能会有点不准确，但是我觉得特别，大家一定要去选择这款叫 micro，它",
    "wordCount": 2890
@@ -13961,7 +17254,8 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/AI原生组织与多Agent工作空间增量整理（2026-08-28）.md",
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "YC刚刚把自己的内部 Agent 开源了，代号 QM。这不是玩具，是 YC 在产品、市场、工程等部门真刀真枪跑了几个月的多 Agent 协助系统。想要进化成 AI 原生团队的可以闭",
    "wordCount": 496
@@ -13977,7 +17271,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/AI原生组织与多Agent工作空间增量整理（2026-08-28）.md",
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 18746
@@ -13993,6 +17288,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/未整理｜2026-11-27｜澎湃政务（中国信通院）｜AI-1127-25｜智能体Harness工程能力标准与评估.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
@@ -14007,7 +17303,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "70_知识流水线/A_原始资料"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 5054
   },
@@ -14021,7 +17319,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 2057
@@ -14037,6 +17336,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/政府资源配置与政策落地机制/政府市政项目从立项到决算全流程：建设单位视角与投资控制五道红线.md",
     "40_专题知识库/政府资源配置与政策落地机制/政府重大项目决策机制与省市区三级分工：以成都为案例.md",
     "30_资料库/原始资料/已整理｜2026-10-06｜抖音分享｜含桥梁工程市政项目从立项到决算全流程.md"
@@ -14054,7 +17354,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 3306
@@ -14069,7 +17370,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 2999
@@ -14087,7 +17389,8 @@ window.OBSIDIAN_DATA = {
     "知识库索引"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "讨论 Codex、WorkBuddy、豆包助手和 DeepSeek Harness 之间的关系：是否必须由 Codex 统一主控；Harness 外是否需要增加一层稳定 Agent",
    "wordCount": 1015
@@ -14102,7 +17405,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 1706
@@ -14120,6 +17424,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/政府资源配置与政策落地机制/工信部414号文：人工智能应用服务商培育与FDE中间层机会.md"
    ],
    "desc": "昨天下午工信部发了一个重磅的行业文件，就关于人工智能应用服务商的政策414号文件。其实所有AI应用的伙伴们都感受到了利好，但是到底利好谁？什么时候兑现？谁会出局？对谁是有重大的战略",
@@ -14135,7 +17440,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 5926
@@ -14152,7 +17458,8 @@ window.OBSIDIAN_DATA = {
     "AI Agent工程知识"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 5707
@@ -14165,7 +17472,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "如果AI需求才刚刚开始，为什么全世界已经在抢芯片、抢电力，连电工和水管工都成了稀缺资源？",
    "wordCount": 4148
@@ -14178,7 +17486,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "这不是让大模型\"自由发挥\"，而是在代码层面构建一道\"安检门\"。",
    "wordCount": 5958
@@ -14192,7 +17501,8 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/AI知识系统：从原始资料到可调用知识与反馈循环.md",
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "我就纳了闷了，往一个文件夹里塞几百篇文章，怎么就成AI知识库了？它照样不知道该用哪一篇。因为你搭的可能根本不是知识系统，只是一个高级收藏夹。",
    "wordCount": 3072
@@ -14211,7 +17521,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/企业AI与智能体商业化/FDE面试通关手册：五重身份、八关流程与分轮真题答法"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "企业AI真的太难做了。做到最后你会发现，自己根本不是在搞AI，更像是在帮企业把以前管理留下的坑一个个给填上。",
    "wordCount": 3270
@@ -14230,6 +17541,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/已整理｜2026-08-11｜访谈｜李开复AI现状与未来深度对话.md"
    ],
    "desc": "这是徐总于 2026-08-11 提供的李开复深度访谈转写稿，约 3.38 万字。它与腾讯 FDE PDF 不同：腾讯 FDE 偏“企业 AI 如何交付和规模化”，本资料偏“企业为",
@@ -14246,6 +17558,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/政府资源配置与政策落地机制/蜀道集团存量资产证券化：从四川成渝120亿类REITs看基建资金盘活与一卖一建.md",
     "60_问题与洞察/我的洞察/蜀道集团研究线.md"
    ],
@@ -14263,7 +17576,8 @@ window.OBSIDIAN_DATA = {
     "60_问题与洞察/徐总问题专题库/02_企业AI与商业化/2026-08-31_腾讯FDE报告与生产级Agent横纵轴判断"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "这是腾讯研究院《FDE 模式行业观察与实践》原始 PDF，不是《超级个体时代》报告。",
    "wordCount": 641
@@ -14280,6 +17594,7 @@ window.OBSIDIAN_DATA = {
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
     "70_知识流水线/知识库健康巡检.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/政府资源配置与政策落地机制/分散探索与重新集中：D国共生张力下的组织重建与信用极限（原文）.md",
     "40_专题知识库/政府资源配置与政策落地机制/政治体制与经济发展：分散探索、资源集中与科技创新.md"
    ],
@@ -14301,7 +17616,8 @@ window.OBSIDIAN_DATA = {
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
     "70_知识流水线/增量整理/2026-09-10｜828房地产新政专题｜增量整理.md",
-    "70_知识流水线/知识库Skills统一入口与分层.md"
+    "70_知识流水线/知识库Skills统一入口与分层.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料、30资料库/资料库V3导航",
    "wordCount": 9250
@@ -14315,7 +17631,8 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-09-10｜企业AI落地5环节诊断框架｜增量整理.md"
+    "70_知识流水线/增量整理/2026-09-10｜企业AI落地5环节诊断框架｜增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "所以你会发现，真正的企业AI落地，它一直都不是说买一个AI工具，然后让员工开始用。",
    "wordCount": 1626
@@ -14329,7 +17646,8 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-09-11｜工信部414号文AI应用服务商培育专项行动｜增量整理.md"
+    "70_知识流水线/增量整理/2026-09-11｜工信部414号文AI应用服务商培育专项行动｜增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "工信厅科函〔2026〕414号",
    "wordCount": 5033
@@ -14343,7 +17661,8 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-09-11｜FDE第6课从能跑到敢用上线安全清单｜增量整理.md"
+    "70_知识流水线/增量整理/2026-09-11｜FDE第6课从能跑到敢用上线安全清单｜增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- Demo关注能否得到正确结果，生产系统还要回答四件事：什么时候结果不可信、谁有权执行、发生了什么能否追溯、失败后能否恢复",
    "wordCount": 1130
@@ -14357,7 +17676,8 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-09-11｜知识管理与认知内化｜增量整理.md"
+    "70_知识流水线/增量整理/2026-09-11｜知识管理与认知内化｜增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "本文与知识库中以下内容高度相关，后续蒸馏时应融合：",
    "wordCount": 1115
@@ -14371,7 +17691,8 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-09-11｜制造业AI落地隐性鸿沟与AI中间层｜增量整理.md"
+    "70_知识流水线/增量整理/2026-09-11｜制造业AI落地隐性鸿沟与AI中间层｜增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 不是没有系统（CRM/ERP/仓储系统全有）",
    "wordCount": 781
@@ -14385,7 +17706,8 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-09-11｜8.28楼市新政房地产信贷逻辑变化｜增量整理.md"
+    "70_知识流水线/增量整理/2026-09-11｜8.28楼市新政房地产信贷逻辑变化｜增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "1. 开发贷款期限大幅拉长：预售3-5年，现房5-7年，商业地产7年；首次还本在竣工备案之后",
    "wordCount": 869
@@ -14399,7 +17721,8 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-09-11｜摩根士丹利现房销售报告｜增量整理.md"
+    "70_知识流水线/增量整理/2026-09-11｜摩根士丹利现房销售报告｜增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "第一，现房销售的核心是一种供给侧改革，它会从根本上改变房地产行业的商业模式，它不再鼓励高杠杆高周转的玩法，而是强制开发商必须卖完再建，这会极大地考验开发商的资金实力和管理能力。",
    "wordCount": 498
@@ -14415,7 +17738,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-09-12｜摩根士丹利与花旗联合研报现房销售真实账单｜增量整理.md"
+    "70_知识流水线/增量整理/2026-09-12｜摩根士丹利与花旗联合研报现房销售真实账单｜增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 花旗定义：这是继1998年房改、2002年土地招拍挂之后的第三次制度革命",
    "wordCount": 1091
@@ -14429,7 +17753,8 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-09-14｜中国金融体系75年演变｜增量整理.md"
+    "70_知识流水线/增量整理/2026-09-14｜中国金融体系75年演变｜增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "1. 大一统时期（1948-1979）：人行唯一银行，统存统贷，计划经济",
    "wordCount": 1723
@@ -14443,7 +17768,8 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/每日学习整理/2026-09-20｜AI知识增量整理.md"
+    "70_知识流水线/每日学习整理/2026-09-20｜AI知识增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 需核实事实：杭州市财政局 2026-09-08 公告原文、起草说明原文、征求意见截止日期（2026-10-07）、原措施文号与有效期、335 万元补贴数据、30 亿元基金与 2",
    "wordCount": 391
@@ -14462,7 +17788,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-09-22｜四川算电一体与算力政策｜增量整理.md"
+    "70_知识流水线/增量整理/2026-09-22｜四川算电一体与算力政策｜增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料、30资料库/资料库V3导航",
    "wordCount": 2253
@@ -14481,7 +17808,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-09-22｜电网侧AI与新电力系统｜增量整理.md"
+    "70_知识流水线/增量整理/2026-09-22｜电网侧AI与新电力系统｜增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料、30资料库/资料库V3导航",
    "wordCount": 3002
@@ -14500,7 +17828,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-09-22｜资本支出链补充四源：六张网、内存股、算力组织方式、产业信用｜增量整理.md"
+    "70_知识流水线/增量整理/2026-09-22｜资本支出链补充四源：六张网、内存股、算力组织方式、产业信用｜增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料、30资料库/资料库V3导航",
    "wordCount": 5552
@@ -14519,7 +17848,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-09-22｜资本支出链补充四源：六张网、内存股、算力组织方式、产业信用｜增量整理.md"
+    "70_知识流水线/增量整理/2026-09-22｜资本支出链补充四源：六张网、内存股、算力组织方式、产业信用｜增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料、30资料库/资料库V3导航",
    "wordCount": 4719
@@ -14538,7 +17868,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-09-22｜算力出海成都节点实证｜增量整理.md"
+    "70_知识流水线/增量整理/2026-09-22｜算力出海成都节点实证｜增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料、30资料库/资料库V3导航",
    "wordCount": 5063
@@ -14557,7 +17888,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-09-22｜Token工厂源稿校正与补强｜增量整理.md"
+    "70_知识流水线/增量整理/2026-09-22｜Token工厂源稿校正与补强｜增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料、30资料库/资料库V3导航",
    "wordCount": 31516
@@ -14576,7 +17908,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-09-22｜算力金融化资本侧证据链与源稿校正｜增量整理.md"
+    "70_知识流水线/增量整理/2026-09-22｜算力金融化资本侧证据链与源稿校正｜增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料、30资料库/资料库V3导航",
    "wordCount": 4121
@@ -14595,7 +17928,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-09-22｜资本支出链补充四源：六张网、内存股、算力组织方式、产业信用｜增量整理.md"
+    "70_知识流水线/增量整理/2026-09-22｜资本支出链补充四源：六张网、内存股、算力组织方式、产业信用｜增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料、30资料库/资料库V3导航",
    "wordCount": 2917
@@ -14614,7 +17948,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-09-22｜资本支出链补充四源：六张网、内存股、算力组织方式、产业信用｜增量整理.md"
+    "70_知识流水线/增量整理/2026-09-22｜资本支出链补充四源：六张网、内存股、算力组织方式、产业信用｜增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料、30资料库/资料库V3导航",
    "wordCount": 12025
@@ -14633,7 +17968,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-09-22｜算力金融化资本侧证据链与源稿校正｜增量整理.md"
+    "70_知识流水线/增量整理/2026-09-22｜算力金融化资本侧证据链与源稿校正｜增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料、30资料库/资料库V3导航",
    "wordCount": 2677
@@ -14652,7 +17988,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-09-22｜乌兰察布东数西算与算电协同｜增量整理.md"
+    "70_知识流水线/增量整理/2026-09-22｜乌兰察布东数西算与算电协同｜增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料、30资料库/资料库V3导航",
    "wordCount": 2123
@@ -14689,7 +18026,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-09-22｜四川算电一体与算力政策｜增量整理.md"
+    "70_知识流水线/增量整理/2026-09-22｜四川算电一体与算力政策｜增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料、30资料库/资料库V3导航",
    "wordCount": 42677
@@ -14708,7 +18046,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-09-22｜AI经济范式迁移从流量逻辑到任务逻辑｜增量整理.md"
+    "70_知识流水线/增量整理/2026-09-22｜AI经济范式迁移从流量逻辑到任务逻辑｜增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料、30资料库/资料库V3导航",
    "wordCount": 3860
@@ -14727,7 +18066,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-09-22｜电网侧AI与新电力系统｜增量整理.md"
+    "70_知识流水线/增量整理/2026-09-22｜电网侧AI与新电力系统｜增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料、30资料库/资料库V3导航",
    "wordCount": 2747
@@ -14746,7 +18086,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-09-22｜算力金融化资本侧证据链与源稿校正｜增量整理.md"
+    "70_知识流水线/增量整理/2026-09-22｜算力金融化资本侧证据链与源稿校正｜增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料、30资料库/资料库V3导航",
    "wordCount": 2093
@@ -14765,7 +18106,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-09-22｜四川算电一体与算力政策｜增量整理.md"
+    "70_知识流水线/增量整理/2026-09-22｜四川算电一体与算力政策｜增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料、30资料库/资料库V3导航",
    "wordCount": 6836
@@ -14784,7 +18126,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-09-22｜四川算电一体与算力政策｜增量整理.md"
+    "70_知识流水线/增量整理/2026-09-22｜四川算电一体与算力政策｜增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料、30资料库/资料库V3导航",
    "wordCount": 1504
@@ -14803,7 +18146,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-09-22｜四川算电一体与算力政策｜增量整理.md"
+    "70_知识流水线/增量整理/2026-09-22｜四川算电一体与算力政策｜增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料、30资料库/资料库V3导航",
    "wordCount": 2240
@@ -14822,7 +18166,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-09-22｜Token工厂源稿校正与补强｜增量整理.md"
+    "70_知识流水线/增量整理/2026-09-22｜Token工厂源稿校正与补强｜增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料、30资料库/资料库V3导航",
    "wordCount": 2100
@@ -14841,7 +18186,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-09-22｜电网侧AI与新电力系统｜增量整理.md"
+    "70_知识流水线/增量整理/2026-09-22｜电网侧AI与新电力系统｜增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料、30资料库/资料库V3导航",
    "wordCount": 4387
@@ -14860,7 +18206,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-09-22｜庆阳央视口径词元工厂实证｜增量整理.md"
+    "70_知识流水线/增量整理/2026-09-22｜庆阳央视口径词元工厂实证｜增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料、30资料库/资料库V3导航",
    "wordCount": 2652
@@ -14879,7 +18226,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-09-22｜乌兰察布东数西算与算电协同｜增量整理.md"
+    "70_知识流水线/增量整理/2026-09-22｜乌兰察布东数西算与算电协同｜增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料、30资料库/资料库V3导航",
    "wordCount": 1784
@@ -14898,7 +18246,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-09-22｜算力三级分工与国产十万卡集群｜增量整理.md"
+    "70_知识流水线/增量整理/2026-09-22｜算力三级分工与国产十万卡集群｜增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料、30资料库/资料库V3导航",
    "wordCount": 6718
@@ -14917,7 +18266,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-09-22｜电网侧AI与新电力系统｜增量整理.md"
+    "70_知识流水线/增量整理/2026-09-22｜电网侧AI与新电力系统｜增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料、30资料库/资料库V3导航",
    "wordCount": 2836
@@ -14936,7 +18286,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-09-22｜电网侧AI与新电力系统｜增量整理.md"
+    "70_知识流水线/增量整理/2026-09-22｜电网侧AI与新电力系统｜增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料、30资料库/资料库V3导航",
    "wordCount": 2184
@@ -14955,7 +18306,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-09-22｜算力金融化资本侧证据链与源稿校正｜增量整理.md"
+    "70_知识流水线/增量整理/2026-09-22｜算力金融化资本侧证据链与源稿校正｜增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料、30资料库/资料库V3导航",
    "wordCount": 6227
@@ -14974,7 +18326,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-09-22｜电网侧AI与新电力系统｜增量整理.md"
+    "70_知识流水线/增量整理/2026-09-22｜电网侧AI与新电力系统｜增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料、30资料库/资料库V3导航",
    "wordCount": 1084
@@ -14993,7 +18346,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-09-22｜四川算电一体与算力政策｜增量整理.md"
+    "70_知识流水线/增量整理/2026-09-22｜四川算电一体与算力政策｜增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料、30资料库/资料库V3导航",
    "wordCount": 2219
@@ -15012,7 +18366,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-09-22｜乌兰察布东数西算与算电协同｜增量整理.md"
+    "70_知识流水线/增量整理/2026-09-22｜乌兰察布东数西算与算电协同｜增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料、30资料库/资料库V3导航",
    "wordCount": 3298
@@ -15031,7 +18386,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-09-22｜乌兰察布东数西算与算电协同｜增量整理.md"
+    "70_知识流水线/增量整理/2026-09-22｜乌兰察布东数西算与算电协同｜增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料、30资料库/资料库V3导航",
    "wordCount": 1863
@@ -15050,7 +18406,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-09-22｜算力三级分工与国产十万卡集群｜增量整理.md"
+    "70_知识流水线/增量整理/2026-09-22｜算力三级分工与国产十万卡集群｜增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料、30资料库/资料库V3导航",
    "wordCount": 1741
@@ -15063,7 +18420,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "来源：抖音「AI豪有理」视频文案",
    "wordCount": 1214
@@ -15076,7 +18434,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "---|------|",
    "wordCount": 1496
@@ -15089,7 +18448,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 这是一个\"职场语言升维\"的典型案例，可用于：",
    "wordCount": 331
@@ -15105,7 +18465,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/AI落地门槛悖论：低门槛入场与工程化难度被掩盖的隐忧"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 来源：抖音口播视频，经 ChatGPT 对话提取",
    "wordCount": 1246
@@ -15118,7 +18479,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "核心观察：",
    "wordCount": 957
@@ -15131,7 +18493,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 核心洞察：AI原生组织不是\"AI+传统组织\"，而是从底层单元（岗位→任务）开始的重构",
    "wordCount": 379
@@ -15144,7 +18507,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "这篇内容解决的是生产级Agent中一个非常具体但极其重要的问题：多轮对话中，大模型理解了上下文，但工具调用执行端没有理解，导致参数提取错误、调用失败。",
    "wordCount": 673
@@ -15162,7 +18526,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-10-03｜旅游AI攻略失效场景｜增量整理.md"
+    "70_知识流水线/增量整理/2026-10-03｜旅游AI攻略失效场景｜增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 7892
@@ -15178,7 +18543,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/政务国企案例：345万央国企报销智能体——LangGraph多智能体+知识图谱规则引擎"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 项目类型：央国企报销智能体",
    "wordCount": 2519
@@ -15195,6 +18561,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-10-04.md"
    ],
    "desc": "归属：40专题知识库/AI/AI Agent工程知识/AI Agent工程知识专题",
@@ -15217,6 +18584,7 @@ window.OBSIDIAN_DATA = {
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
     "70_知识流水线/增量整理/2026-10-04｜低空特许经营权：9.24亿平阴案与法律规制边界｜增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/低空经济/低空经济特许经营权：9.24亿平阴案的机制、法律边界与待破题口.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
@@ -15240,6 +18608,7 @@ window.OBSIDIAN_DATA = {
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
     "70_知识流水线/增量整理/2026-10-04｜空域审批与协调：军方终审链路与咨询商生态｜增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/低空经济/空域审批与协调：军方终审链路、深圳成都模式对比与咨询商生态.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
@@ -15262,6 +18631,7 @@ window.OBSIDIAN_DATA = {
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
     "70_知识流水线/增量整理/2026-10-04｜从土地到低空：资源资本化类比与现金流约束｜增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/低空经济/从土地批租到空域资本化：资源变现的类比、约束与待破题口.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
@@ -15284,6 +18654,7 @@ window.OBSIDIAN_DATA = {
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
     "70_知识流水线/增量整理/2026-10-04｜低空空域资源商业化：机制框架与可信度甄别｜增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/低空经济/低空空域资源商业化：机制框架与可信度甄别.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
@@ -15302,7 +18673,8 @@ window.OBSIDIAN_DATA = {
     "政务国企案例：345万央国企报销智能体——LangGraph多智能体+知识图谱规则引擎"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "来源：视频分享\"桓昭说企业增长\"，标题《FDE（前线部署工程师）的4项核心能力》。核心围绕 AI 企业落地项目中，合格 FDE 必须具备的 4 项关键能力展开。原始内容为完整提炼，",
    "wordCount": 1391
@@ -15325,7 +18697,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未文化咨询公司 FDE 落地与生产级 Agent 实战手册"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "归属：40专题知识库/AI/AI Agent工程知识/AI Agent工程知识专题",
    "wordCount": 8546
@@ -15341,7 +18714,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI Agent工程知识/03_生产级工程与架构/Agent系统架构模式选型：从单Agent到Graph Workflow"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "归属：40专题知识库/AI/AI Agent工程知识/AI Agent工程知识专题",
    "wordCount": 1633
@@ -15361,6 +18735,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-10-05.md",
     "30_资料库/原始资料/已整理｜2026-10-06｜ChatGPT｜生产级AI框架既有讨论原文合卷.md"
    ],
@@ -15382,6 +18757,7 @@ window.OBSIDIAN_DATA = {
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
     "70_知识流水线/增量整理/2026-10-05｜MaaS与SaaS生产架构：控制面、权限隔离与Agent-Skill归纳.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-10-05.md",
     "30_资料库/原始资料/已整理｜2026-10-05｜ChatGPT与用户确认｜企业AI体系框架相关片段与服务层级骨架.md",
     "30_资料库/原始资料/已整理｜2026-10-06｜ChatGPT｜生产级AI框架既有讨论原文合卷.md"
@@ -15404,7 +18780,8 @@ window.OBSIDIAN_DATA = {
     "己未文化咨询公司 FDE 落地与生产级 Agent 实战手册"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "来源：2026-10-05 徐总与豆包的深度对话整理。核心围绕\"MaaS到底是什么、怎么搭、什么时候需要、市场上有什么工具可以用\"展开，通过六个实际案例（己未文化、科技咨询公司、U",
    "wordCount": 12453
@@ -15423,7 +18800,8 @@ window.OBSIDIAN_DATA = {
     "Agent系统架构模式选型：从单Agent到Graph Workflow"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "来源：视频分享，标题《有了WorkBuddy，企业还需要定制Agent吗？》。核心围绕 WorkBuddy 等平台型AI工具已经很强的情况下，企业是否还需要定制Agent展开。原始",
    "wordCount": 2253
@@ -15441,6 +18819,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-10-05.md",
     "60_问题与洞察/我的洞察/会话洞察/2026-10-05-统一骨架如何形成跨行业AI架构识别与生产判断力.md",
     "30_资料库/原始资料/已整理｜2026-10-06｜ChatGPT｜生产级AI框架既有讨论原文合卷.md"
@@ -15467,6 +18846,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/已整理｜2026-10-05｜ChatGPT与用户确认｜企业AI体系框架相关片段与服务层级骨架.md",
     "30_资料库/原始资料/已整理｜2026-10-05｜ChatGPT｜MaaS与SaaS权限隔离及Agent平台生产架构讨论.md",
     "30_资料库/原始资料/已整理｜2026-10-05｜用户确认｜统一骨架与跨行业AI工程判断洞察.md"
@@ -15485,6 +18865,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/政府资源配置与政策落地机制/总包拿项目与项目运作全流程：从中标摸底到质保金回收.md",
     "40_专题知识库/政府资源配置与政策落地机制/政府市政项目从立项到决算全流程：建设单位视角与投资控制五道红线.md",
     "30_资料库/原始资料/已整理｜2026-10-06｜抖音分享｜总包拿项目与项目运作全流程：从中标摸底到质保金回收.md"
@@ -15504,6 +18885,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/政府资源配置与政策落地机制/总包拿项目与项目运作全流程：从中标摸底到质保金回收.md"
    ],
    "desc": "- 来源：抖音视频口播文案，用户2026-10-06粘贴录入",
@@ -15521,6 +18903,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-10-07.md"
    ],
    "desc": "整理结果：40专题知识库/AI/02生产级AI Agent知识体系总览：层级·特性·术语。",
@@ -15537,6 +18920,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/任务面板与知识库/每日工作记录-备份（停更于2026-10-20）/2026-10-07.md"
    ],
    "desc": "整理结果：40专题知识库/AI/02生产级AI Agent知识体系总览：层级·特性·术语。",
@@ -15556,7 +18940,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/央国企智能体落地难：90%项目被砍掉的四大工程痛点与生产级解法"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 来源：抖音视频口播文案，用户粘贴提供",
    "wordCount": 3052
@@ -15577,7 +18962,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/央国企AI落地专题：从工程痛点到组织体系的完整框架"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 来源：用户提供的研讨会/论坛整理稿",
    "wordCount": 5552
@@ -15597,7 +18983,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/政务案例：车管所材料审核智能体——从遗留系统运维到OCR+大模型+RPA自动化的FDE实战"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 来源：用户提供的案例分享，版权归datawill温州市原真数字科技有限公司创始人陈景钗所有",
    "wordCount": 6379
@@ -15617,6 +19004,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/AI商业化生态研究线：从六种形态到三条路径的商业判断.md"
    ],
    "desc": "- 来源：用户提供的完整文章",
@@ -15635,7 +19023,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/企业AI项目认知体系：四个关键问题看透任何AI项目本质"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 来源：徐总与豆包关于企业AI落地分类框架的深入对话整理",
    "wordCount": 7072
@@ -15651,7 +19040,9 @@ window.OBSIDIAN_DATA = {
     "60_问题与洞察/我的洞察/AGI认知研究线：从定义分歧到技术范式局限",
     "40_专题知识库/AI/企业AI与智能体商业化/2026年AI商业化生态认知框架：从六种形态到三条路径的商业判断"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 视频来源：曜瀚极刃关于真正通用人工智能（AGI）的深度科普视频",
    "wordCount": 5149
   },
@@ -15666,7 +19057,9 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI Agent工程知识/03_生产级工程与架构/生产级Agent六大治理模块与工程骨架",
     "40_专题知识库/AI/02_生产级AI Agent知识体系总览：层级·特性·术语"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "用户提供的Agent意图识别工程化实现方案，来源为用户口述整理（豆包整理为工程方案），完整性为全文。属于AI Agent工程知识领域，聚焦意图识别的工程化设计。",
    "wordCount": 2819
   },
@@ -15682,7 +19075,9 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI Agent工程知识/06_企业落地与FDE/FDE业务输出到后端工程的翻译映射：从业务对象到工程实现",
     "40_专题知识库/AI/企业AI与智能体商业化/2026年AI商业化生态认知框架：从六种形态到三条路径的商业判断"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "徐总口述的企业级AI产品设计方法论（豆包整理），聚焦\"企业引入AI时人与AI、业务系统之间应如何交互\"这一根本问题，并基于Salesforce、Microsoft Dynamics",
    "wordCount": 5623
   },
@@ -15698,7 +19093,9 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/企业AI与智能体商业化/2026年AI商业化生态认知框架：从六种形态到三条路径的商业判断",
     "60_问题与洞察/我的洞察/企业AI交互设计研究线：从五种交互模式到业务动作契约"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "用户提供的完整论述，聚焦跨行业企业Agent的核心机制——\"把自然语言转换为有依据的业务行为\"，并明确该主题的定位：不是\"己未CRM录入优化\"，而是企业AI自然语言交互与业务执行机",
    "wordCount": 5870
   },
@@ -15716,7 +19113,9 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI Agent工程知识/03_生产级工程与架构/企业AI交互与业务执行架构：从五种交互模式到Business Action Layer",
     "60_问题与洞察/我的洞察/企业AI自然语言交互与业务执行机制研究线：从五种业务意图模式到有依据的业务行为"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "用户提供的完整复盘论述，作为己未项目第一次系统性总结。核心内容：己未CRM经历的V1→V4四个阶段演进、问题归因的三个维度（语义准确性/执行可靠性/交互体验）、对V4成果的辩证评价",
    "wordCount": 4756
   },
@@ -15732,7 +19131,9 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI Agent工程知识/03_生产级工程与架构/企业AI生产级架构八层与工程深度分级：从业务目标到真实交付的通用底座",
     "60_问题与洞察/我的洞察/企业AI自然语言交互与业务执行机制研究线：从五种业务意图模式到有依据的业务行为"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "用户口述（豆包整理），2026-10-29。完整保留本次实际取得的内容。这是用户提出的参考设计，不是现成产品或行业统一标准。2026-10-29 补充：用户再次提供完整原文（含新增",
    "wordCount": 15566
   },
@@ -15749,7 +19150,9 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未文化咨询公司 FDE 落地与生产级 Agent 实战手册",
     "60_问题与洞察/我的洞察/己未CRM工程演进研究线：从V1直写Base到V4异步Worker的四阶段复盘与三维度归因"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "用户提供的完整评估论述。核心内容：用OpenAI等大厂FDE岗位要求和技术面试标准，评价己未CRM一个多月的研发成果处于什么水平、能否作为FDE项目案例参加面试、体现怎样的工程能力",
    "wordCount": 5110
   },
@@ -15768,7 +19171,9 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI Agent工程知识/03_生产级工程与架构/生产级AI Agent工程体系的完整链路",
     "60_问题与洞察/我的洞察/己未CRM工程演进研究线：从V1直写Base到V4异步Worker的四阶段复盘与三维度归因"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "用户提供的完整论述（豆包辅助整理），分两部分：",
    "wordCount": 13455
   },
@@ -15784,6 +19189,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI Agent工程知识/07_案例复盘与面试/智能体使用逻辑问题复盘-垂直任务实践（旅行案例）"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/已整理｜2026-10-30｜用户提供｜成都荟锦路交通事故及保险理赔争议总结（机动车保险事故案例）.md"
    ],
    "desc": "用户提供（2026-10-30）。内容为用户在使用 ChatGPT 等 AI 进行机动车保险事故法律咨询时，AI 输出的系统性偏差自我检讨原文，用户要求完整记录并总结为可复用的提问",
@@ -15802,6 +19208,7 @@ window.OBSIDIAN_DATA = {
     "60_问题与洞察/我的洞察/AI交互有利性偏差研究线：从偏袒式答案到可验证的客观结论"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "10_个人生活与个人管理/徐总每日随记/当日记录/2026-10-30.md",
     "50_资产库/AI工具与自动化资产/2026-10-30-重要问题客观答案四段式提示词.md",
     "60_问题与洞察/我的洞察/AI交互有利性偏差研究线：从偏袒式答案到可验证的客观结论.md"
@@ -15818,7 +19225,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "10_个人生活与个人管理/个人出行/美签/美签管理"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 来源：抖音视频口播逐字稿（用户提供，无链接）",
    "wordCount": 1947
   },
@@ -15832,7 +19241,9 @@ window.OBSIDIAN_DATA = {
     "10_个人生活与个人管理/个人出行/美签/美签管理",
     "10_个人生活与个人管理/个人出行/美签/美签面签底层逻辑-抖音三篇整合-20261103"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 来源：抖音视频（用户提供短链 https://v.douyin.com/1ABbkfgFZk8/）",
    "wordCount": 1967
   },
@@ -15846,7 +19257,9 @@ window.OBSIDIAN_DATA = {
     "10_个人生活与个人管理/个人出行/美签/美签管理",
     "10_个人生活与个人管理/个人出行/美签/美签面签底层逻辑-抖音三篇整合-20261103"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 来源：抖音视频（用户提供短链 https://v.douyin.com/HTqSVfVa9u8/）",
    "wordCount": 1543
   },
@@ -15861,7 +19274,9 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI Agent工程知识/05_多Agent与运行治理/工业级多智能体协作系统设计：任务编排、依赖治理与结果对齐",
     "40_专题知识库/AI/AI Agent工程知识/05_多Agent与运行治理/多Agent架构选型决策卡：Manager-Handoff-Agent-as-Tool"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 来源：抖音博主\"小白debuq\"对 DeepSeek Super-Agent 的深度讲解视频，用户已完成抖音提取（反爬后改用搜索渠道获取同主题内容），并整理为文字。",
    "wordCount": 3220
   },
@@ -15875,7 +19290,9 @@ window.OBSIDIAN_DATA = {
     "10_个人生活与个人管理/个人出行/美签/美签管理",
     "10_个人生活与个人管理/个人出行/美签/美签面签底层逻辑-抖音三篇整合-20261103"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 来源：抖音账号\"美国生存指南\"，系列《美签三部曲》第一集《一、美签的底层逻辑》。",
    "wordCount": 1594
   },
@@ -15889,7 +19306,9 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI技术哲学与未来展望/从OpenClaw到Grok Bot：AI Agent产品范式从任务执行到持久化数字工作主体",
     "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/任务闭环与业务闭环分离：数字岗位Agent与经营Agent的两条路线"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 来源：用户提供的对话整理稿（原始文件名\"思考了 16s 对，你现在问到了一个真正区分 Bot 产品创新 和 Agent 底层架构创新 的问.md\"）。",
    "wordCount": 4518
   },
@@ -15903,7 +19322,9 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI技术哲学与未来展望/从OpenClaw到Grok Bot：AI Agent产品范式从任务执行到持久化数字工作主体",
     "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/任务闭环与业务闭环分离：数字岗位Agent与经营Agent的两条路线"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 来源：用户于 2026-11-07 提供全文，属对话整理产出（文中含\"你前面一直质疑的……\"等对话指向），作者未署名。",
    "wordCount": 4993
   },
@@ -15917,7 +19338,9 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料",
     "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/企业级办公Agent：从个人提效到对经营结果负责（2026年11月行业观察）"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 6245
   },
@@ -15931,7 +19354,9 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料",
     "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/企业级办公Agent：从个人提效到对经营结果负责（2026年11月行业观察）"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 2182
   },
@@ -15945,7 +19370,9 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料",
     "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/企业级办公Agent：从个人提效到对经营结果负责（2026年11月行业观察）"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 5205
   },
@@ -15959,7 +19386,9 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料",
     "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/企业级办公Agent：从个人提效到对经营结果负责（2026年11月行业观察）"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 3014
   },
@@ -15973,7 +19402,9 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料",
     "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/企业级办公Agent：从个人提效到对经营结果负责（2026年11月行业观察）"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 4895
   },
@@ -15987,7 +19418,9 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料",
     "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/企业级办公Agent：从个人提效到对经营结果负责（2026年11月行业观察）"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 5231
   },
@@ -16001,7 +19434,9 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料",
     "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/企业级办公Agent：从个人提效到对经营结果负责（2026年11月行业观察）"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 3836
   },
@@ -16015,7 +19450,9 @@ window.OBSIDIAN_DATA = {
     "10_个人生活与个人管理/个人出行/美签/美签管理",
     "10_个人生活与个人管理/个人出行/美签/美签面签底层逻辑-抖音三篇整合-20261103"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 来源：抖音视频，账号「老蔡说美签」；短链 https://v.douyin.com/AlYcmfwcdkE/ ，分享页 https://www.iesdouyin.com/sh",
    "wordCount": 4212
   },
@@ -16033,7 +19470,9 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/Personal Agents个人智能体/技术分析：个人智能体偏好认知——行为任务数据与表达数据的价值分层及数据源面",
     "40_专题知识库/AI/Personal Agents个人智能体/Personal Agents个人智能体专题导航"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 来源：抖音视频，账号「易论AI」；对谈形式，主持人亚婷，嘉宾杨攀、宋勰睿。",
    "wordCount": 3417
   },
@@ -16048,6 +19487,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/政府资源配置与政策落地机制/政府市政项目从立项到决算全流程：建设单位视角与投资控制五道红线"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/政府资源配置与政策落地机制/企业投资项目决策与审批链条：国资监管线、法定备案制与省市重点项目路径——以兴城国际足球体育公园为例.md"
    ],
    "desc": "- 来源：用户与助手的对话讨论整理，非公开报道原文、非政府文件。",
@@ -16064,7 +19504,9 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/02_生产级AI Agent知识体系总览：层级·特性·术语",
     "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/企业AI平台架构：业务工作台、统一控制面与运行服务"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "归属：40专题知识库/AI/AI Agent工程知识/AI Agent工程知识专题。整理结果：40专题知识库/AI/02生产级AI Agent知识体系总览：层级·特性·术语；业务平",
    "wordCount": 15240
   },
@@ -16080,7 +19522,9 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI Agent工程知识/03_生产级工程与架构/生产级AI Agent工程纪律稳定层方法论：埋点·日志·BadCase管理·回归测试（不随模型过时的底座）",
     "40_专题知识库/AI/Personal Agents个人智能体/Personal Agents个人智能体专题导航"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 来源：抖音账号「AI樟榆树」作品（口令标题：《Grok Bot土豆姐1个月600次训练方法论 A...》）。",
    "wordCount": 5477
   },
@@ -16091,7 +19535,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-13 22:33",
    "topic": "raw",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "访问日期统一为 2026-11-16（Asia/Shanghai）。下文只引用本次实际打开过的页面；未能打开的链接不作为事实依据。本报告只补充外部证据，不改写已有内部分类、任务契约",
    "wordCount": 24980
   },
@@ -16108,7 +19554,9 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/附件/20261116-资金涌入算力中心-图1.jpg",
     "30_资料库/原始资料/附件/20261116-资金涌入算力中心-图2.jpg"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 11541
   },
@@ -16123,6 +19571,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/政府资源配置与政策落地机制/央企名号与旧改资源套利：中信置业—桦盛系政商交易链条（马兴瑞案）"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "40_专题知识库/政府资源配置与政策落地机制/央企名号与旧改资源套利：中信置业—桦盛系政商交易链条（马兴瑞案）.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
@@ -16144,6 +19593,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/已整理｜2026-11-29｜ChatGPT（用户提供）｜己未CRM简单业务与生产级工程复杂度讨论.md",
     "30_资料库/原始资料/已整理｜2026-11-29｜ChatGPT（用户提供）｜生产级AI知识体系的三种应用方式：工程师、销售商务与案例评估.md"
    ],
@@ -16161,6 +19611,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI Agent工程知识/08_项目运行记录/基于DeepSeek Harness的企业级Agent平台：MOVO社区版的产品增强层与多用户运行时治理"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/未整理｜2026-11-27｜澎湃政务（中国信通院）｜AI-1127-25｜智能体Harness工程能力标准与评估.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
@@ -16176,7 +19627,9 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料",
     "40_专题知识库/AI/AI Agent工程知识/08_项目运行记录/基于DeepSeek Harness的企业级Agent平台：MOVO社区版的产品增强层与多用户运行时治理"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 4465
   },
@@ -16193,7 +19646,9 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI Agent工程知识/03_生产级工程与架构/生产级AI Agent工程纪律稳定层方法论：埋点·日志·BadCase管理·回归测试（不随模型过时的底座）",
     "40_专题知识库/AI/AI产业链与数字基础设施/AI时代演进史与数字基础设施总纲"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 来源：抖音账号「叫我Ryder就好」作品（口令标题：《创新还是套壳？一个视频讲透 Agent 这几年的发...》）。",
    "wordCount": 9459
   },
@@ -16206,7 +19661,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "40_专题知识库/AI/AI产业链与数字基础设施/APEC 2026 亚太工商领袖的AI判断：原话与产业含义"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "3250",
    "wordCount": 3673
   },
@@ -16219,7 +19676,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/企业级办公Agent：从个人提效到对经营结果负责（2026年11月行业观察）"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "文章来源：云猢客AI（公众号）2026年11月16日 20:13 北京",
    "wordCount": 4006
   },
@@ -16235,7 +19694,9 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/企业AI知识资产：从知识库到组织能力与AI复利",
     "40_专题知识库/AI/企业AI与智能体商业化/03_WorkBuddy与Agent平台/WorkBuddy与MCP落地业务场景的通用失败模式与治理框架"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 来源：抖音账号「火星FDE（企业AI落地应用）」作品（口令标题：《企业数据没整理好，是不是只能等全部治理完，才能开始...》）。",
    "wordCount": 4336
   },
@@ -16250,7 +19711,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "来源：全天候科技（腾讯新闻转载）｜发布日期：2026-11-24",
    "wordCount": 4940
@@ -16269,7 +19731,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
-    "70_知识流水线/01_选题缺口台账.md"
+    "70_知识流水线/01_选题缺口台账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 来源：2026-11-25 徐总对话口述，豆包整理并补充框架元素；通道 B，不发 WorkBuddy 牌号。",
    "wordCount": 3350
@@ -16285,7 +19748,9 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/央国企智能体落地难：90%项目被砍掉的四大工程痛点与生产级解法",
     "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/企业AI六维度正交分析框架：跨行业架构识别对标与生产级判断"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 来源：用户在对话中粘贴的一段一线 FDE 驻场观察（律所、教育、传统企业），随后附本人口述点评；通道 B，不发 WorkBuddy 牌号。",
    "wordCount": 3048
   },
@@ -16301,7 +19766,9 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI产业链与数字基础设施/算力工厂与算力出海：从基础设施到跨境交付的完整链路",
     "40_专题知识库/AI/AI产业链与数字基础设施/行业研究：国产开源大模型算力瓶颈——训练规模、出口管制与国产替代路径"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 来源：用户在对话中直接粘贴的一篇外部分析长文（通道 B，不发 WorkBuddy 牌号）；原文未署名，无原始链接与发布时间，作者与出处 unknown / 待核。",
    "wordCount": 6703
   },
@@ -16314,7 +19781,8 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "来源：笔记侠（腾讯新闻转载）｜2026-11-25 21:26｜张涛校园演讲整理稿",
    "wordCount": 10567
@@ -16328,6 +19796,7 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/已整理｜2026-12-11｜微信公众号｜第二大脑系统开源思考：不变的语料上下文与三类知识资产架构（黄有璨）.md"
    ],
    "desc": "- 场景：中关村女性成长专委会、北大承长读书会、进化家联合主办「IP打造+AI增速」第 2 期，2026-09-03 20:00，黄有璨主讲。",
@@ -16341,7 +19810,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 形态：陆新之（商界 AI 总编、央媒财经评论员）对话黄有璨，内容来源江苏广电财富天下频道《商谈CEO TALK》。",
    "wordCount": 879
@@ -16354,7 +19824,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 形态：虎嗅智库对黄有璨的 Q&A 访谈，问答体，共 Q1–Q11。",
    "wordCount": 2494
@@ -16367,7 +19838,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 原始发布：微信公众号「黄有璨」，2026-11-19 18:14，北京。署名「原创 黄有璨」。",
    "wordCount": 4143
@@ -16380,7 +19852,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 原始发布：微信公众号「黄有璨」，2026-08-06 18:43。系列第 2 篇，第 1 篇为三件事（个人AI化／业务AI化／组织协作AI化）的总体框架。",
    "wordCount": 3049
@@ -16393,7 +19866,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 系列第 3 篇：第 1 篇讲三件事框架，第 2 篇讲 10 倍+ 的三个支柱，本篇讲老板/1号位怎么切入。",
    "wordCount": 2909
@@ -16406,7 +19880,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 平板微信星标列表标题：猜想：如果微信要做AI，它不会比谁更猛，只会比谁更克制，栏目「老黄商业笔记」。",
    "wordCount": 868
@@ -16419,7 +19894,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 原始发布：微信公众号「黄有璨」，2026-07-14 23:50；本篇取自虎嗅转载全文页，段落与原文一致。",
    "wordCount": 2326
@@ -16432,7 +19908,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 原始发布：微信公众号「黄有璨」，2026-07-15 01:21；本篇取自今日头条同步全文页，01–07 节齐全。",
    "wordCount": 4972
@@ -16445,7 +19922,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 原始发布：微信公众号「黄有璨」，2026-08-05 20:22。系列第 1 篇，第 2 篇（2026-08-06）已入库为 HYC-02。",
    "wordCount": 5090
@@ -16458,7 +19936,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 原始发布：微信公众号「黄有璨」，2026-06-09 12:21。文中\"昨天\"指 2026-06-08 微信公开课发布《关于开发者接入微信 AI 生态的指引》、向小程序开发者开",
    "wordCount": 1738
@@ -16471,7 +19950,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 原始发布：微信公众号「黄有璨」，2026-06-04 03:21。正文 01–06 节齐全（full）。",
    "wordCount": 3266
@@ -16488,6 +19968,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/已整理｜2026-11-17｜ChatGPT｜企业AI主框架核心讨论原文.md"
    ],
    "desc": "- 来源：徐总提供的 ChatGPT 对话完整文本，原文保存在下方。",
@@ -16505,6 +19986,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/已整理｜2026-11-17｜ChatGPT｜企业AI主框架核心讨论原文.md"
    ],
    "desc": "- 来源：徐总提供的 ChatGPT 对话完整文本，原文保存在下方。",
@@ -16519,7 +20001,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "70_知识流水线/A_原始资料"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 2113
   },
@@ -16532,7 +20016,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "70_知识流水线/A_原始资料"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 3955
   },
@@ -16546,7 +20032,9 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料",
     "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/企业AI落地的伴生技术与流程重构框架.md"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 48971
   },
@@ -16559,7 +20047,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "70_知识流水线/A_原始资料"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 4291
   },
@@ -16571,7 +20061,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "腾讯三季度财报会上，刘炽平谈到企业级AI时提到：AI改变了腾讯对中国企业软件市场的判断。",
    "wordCount": 5409
@@ -16595,6 +20086,7 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料.md",
     "70_知识流水线/增量整理/2026-11-30｜AI泡沫三层传导与AI债务反身性｜增量整理.md",
     "70_知识流水线/增量整理/2026-11-30｜冯骥后AI时代逻辑与普通人IP窗口期｜增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/已整理｜2026-11-30｜抖音分享｜AI泡沫要爆了吗：AI泡沫产业债务股市三层拆解与传导（黄大圣叨叨叨）.md"
    ],
    "desc": "- 通道：通道 A（WorkBuddy 日更 Discovery feed 点选），候选号 displayId: AI-1129-31；feed 内部条目 id/itemid: w",
@@ -16617,7 +20109,9 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-11-30｜抖音分享｜后AI时代最重要问题的解方：冯骥AI观点与普通人5-10年AI做IP窗口期（AI逼逼叨）",
     "30_资料库/原始资料/已整理｜2026-11-30｜AI-1129-31｜虎嗅｜AI时代的十种破局模式：十种靠AI赚钱的路子"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 13849
   },
@@ -16636,7 +20130,9 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI Agent工程知识/03_生产级工程与架构/Agent系统架构模式选型：从单Agent到Graph Workflow",
     "40_专题知识库/AI/AI Agent工程知识/01_基础概念与术语/AI Agent专业术语词典"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 18337
   },
@@ -16649,7 +20145,8 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "“我带了个哈佛的学生来给你装龙虾。”",
    "wordCount": 7183
@@ -16663,7 +20160,8 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "入职第一天，虎嗅的活动统筹小王接到了一个不小的任务：牵头负责今年的FM创新节。",
    "wordCount": 6328
@@ -16682,7 +20180,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/企业AI与智能体商业化/战略判断：从AI研究者到用AI的经营者——交易优先、路径B优先与商业闭环"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 来源：用户在对话中贴入的 AI 对话整理稿（自问「那你觉得该如何转变呢」后的回答）。",
    "wordCount": 5797
@@ -16700,7 +20199,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/企业AI知识资产：从知识库到组织能力与AI复利"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 来源：X（Twitter）账号 oops073111 公开发布的 FDE 社群答疑长帖；徐总 2026-12-03 在对话中直录完整文本。",
    "wordCount": 9714
@@ -16715,7 +20215,8 @@ window.OBSIDIAN_DATA = {
     "10_个人生活与个人管理/个人能力提升/AI做界面方法论：先搭功能骨架再定UI风格"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 来源：抖音（徐总 2026-12-04 发来短链 https://v.douyin.com/d2fc2cCkOb0/ ）",
    "wordCount": 5955
@@ -16733,7 +20234,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/生产级AI Agent成熟度评估框架：八维五阶评估模型与行业适配"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 来源：抖音（徐总 2026-12-04 发来短链 https://v.douyin.com/wVlAqeB0NTU/ ）",
    "wordCount": 19994
@@ -16749,7 +20251,8 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/附件/2026-12-04-抖音-七张卡截图收藏-给Agent的设计提示词.jpg"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 渠道：抖音（徐总截图收藏，未提供原帖链接）",
    "wordCount": 3517
@@ -16769,6 +20272,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/已整理｜2026-12-07｜微信公众号｜大肥鱼 Harness：基于 DeepSeek Harness 底座的企业级多人×多Agent协同系统（考拉的AI日课）.md"
    ],
    "desc": "- 对话背景：2026-12-06 围绕微信收藏文章《DeepSeek Harness 上线办公全家桶、飞书QQ能派活。下一个 WorkBuddy 来了？》展开讨论，本文保存对话形",
@@ -16785,7 +20289,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/02_生产级AI Agent知识体系总览：层级·特性·术语"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 范围：ChatGPT「生产级AI agent 框架」2026-12-06 至 12-07（成都时间）本主题前六轮及其后一轮复核（共七轮），保存双方可读取的逐轮文字，不是整个历史",
    "wordCount": 28893
@@ -16802,7 +20307,8 @@ window.OBSIDIAN_DATA = {
     "技术分析：大模型训练过程——预训练、微调原理与工程细节"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 来源：豆包主对话（会话 ID 84248981782018），2026-12-07 13:48 至 22:22（成都时间）本主题相关轮次；仅保存本次取得的对话文字，非整段会话历",
    "wordCount": 4404
@@ -16823,7 +20329,8 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-06｜政策文件｜工信部智赋万企通知明确前线部署工程师复合型人才培养与驻企服务模式"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 获取方式：2026-12-07 经平板 ADB 连接微信，从公众号收藏夹进入文章正文，逐屏滚动截图（共 39 屏）后 OCR 摘出全文要点；非网页原文抓取。",
    "wordCount": 13746
@@ -16845,7 +20352,8 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-11-28｜腾讯新闻｜AI-1126-10｜蔚来 7500 个 Agent 上岗一年：研发人效+13%、保供成本-20%，把 AI 嵌进真实经营链路"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 来源：抖音视频，作者「王自如AI」，itemid 7715107800757619987；分享链接见 frontmatter sourceurl。",
    "wordCount": 27149
@@ -16864,7 +20372,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE售前商务与销售推进：信任建立、需求翻译、定价回款与责任保密"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 来源：X 长帖，作者奔跑的大毛腿（@runmaotui；作者自述港科大背景、腾讯阿里 10 年产品经理，一线做 AI 产品）；2026-12-08 在本机 Ego Lite 浏",
    "wordCount": 9152
@@ -16880,7 +20389,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/FDE中国市场现状：报价区间、信任门槛与三种交付陷阱"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 来源：X Space 两小时对谈的文字整理帖，作者何境舟（@hejingzhouai；简介：宁波 AI 公司创始人、FDE 传道者、连续创业者、商业洞察）；主持为大黄（@rea",
    "wordCount": 4623
@@ -16897,7 +20407,8 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-07｜公开资料｜智赋万企五项创业机会判断"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 来源：X 长帖，作者司徒K（@situking，自述长期从事互联网创业与企业服务，主攻 GEO 与企业 AI 落地）；2026-12-08 14:31（Asia/Shangha",
    "wordCount": 8281
@@ -16915,7 +20426,9 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/已整理｜2026-12-08｜微信公众号｜WorkBuddy被反超：AI办公Agent的真相在这里",
     "30_资料库/原始资料/未整理｜2026-12-08｜微信公众号｜看千问办公是怎么适配垂类场景的"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 来源类型：本机一手实测 + 对话整理，不是外部媒体摘录。证据等级高于同批 raw-002／003／004（三篇公众号均为博主归纳）。",
    "wordCount": 7881
   },
@@ -16930,6 +20443,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/已整理｜2026-12-08｜对话整理｜千问办公专家套件与行业模式装配机制本机实测.md"
    ],
    "desc": "- 来源：平板微信公众号收藏文章；作者三哥，公众号「产品笔记」；发布时间 2026-12-08；互动数据：赞 47、转发 150、收藏 8、评论 55；阅读 4683。",
@@ -16946,6 +20460,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/已整理｜2026-12-08｜对话整理｜千问办公专家套件与行业模式装配机制本机实测.md"
    ],
    "desc": "- 来源：平板微信公众号收藏文章；作者 IT运维小课堂；发布时间 2026-11-06；阅读 443。",
@@ -16963,7 +20478,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/01_企业AI与生产级Agent总框架"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 来源：抖音收藏视频，作者 KennyAI（签名：AI 参谋、CAIO 顾问、AI 原生组织；Palantir Ontology 方法论与产品创新；AI-ERP 智能体架构设计规",
    "wordCount": 3304
@@ -16981,6 +20497,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/会话洞察/2026-12-08-代运营：教老板用AI与替老板用AI的路线判断.md"
    ],
    "desc": "- 来源：对话直录（通道 B，不经 WorkBuddy feed，无 AI- 牌号）；徐总在聊天中直接贴入的一段口播/推文转述稿",
@@ -17000,7 +20517,8 @@ window.OBSIDIAN_DATA = {
     "60_问题与洞察/我的洞察/会话洞察/2026-12-08-线下实体商家获客：AI渗透差与到店转化三件套"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 来源：对话直录（通道 B，不经 WorkBuddy feed，无 AI- 牌号）；徐总在聊天中直接贴入的一段内训后口述",
    "wordCount": 2144
@@ -17017,7 +20535,8 @@ window.OBSIDIAN_DATA = {
     "60_问题与洞察/我的洞察/会话洞察/2026-12-08-GEO与AI信源建设：品牌数据资产进入AI消费决策链"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 来源：X（Twitter）帖子配图链接，正文为中文口播/推文转述稿；通道 B 对话直录（不经 WorkBuddy feed，无 AI- 牌号）",
    "wordCount": 3992
@@ -17037,6 +20556,7 @@ window.OBSIDIAN_DATA = {
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
     "70_知识流水线/知识库健康巡检.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/AI趋势判断框架：从能力出现到真正被采用.md",
     "60_问题与洞察/我的洞察/会话洞察/2026-12-09-Personal Bot：从接应用到替人接住事情.md"
    ],
@@ -17054,7 +20574,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/电商与跨境电商与AI/电商与跨境电商与AI专题"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 作者：yrzhe.top（[X @yrzhetop](https://x.com/yrzhetop)）",
    "wordCount": 934
@@ -17070,7 +20591,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/电商与跨境电商与AI/电商与跨境电商与AI专题"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 作者：妍妍出海记（[X @RR62218](https://x.com/RR62218)）",
    "wordCount": 1054
@@ -17086,7 +20608,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/电商与跨境电商与AI/电商与跨境电商与AI专题"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 作者：雪踏乌云（[X @Pluvio9yte](https://x.com/Pluvio9yte)）",
    "wordCount": 3273
@@ -17102,7 +20625,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/电商与跨境电商与AI/电商与跨境电商与AI专题"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 作者：zhifu2021 xu（[X @zhifu202183102](https://x.com/zhifu202183102)）。正文是第一人称，自称做了 11 年电商美工",
    "wordCount": 957
@@ -17118,7 +20642,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/01_企业AI与生产级Agent总框架"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 发帖人：刘老板（赛博版）（[X @bossleoliu](https://x.com/bossleoliu)）。帖子正文是他读完后的推荐，不是访谈本身。",
    "wordCount": 4691
@@ -17138,6 +20663,7 @@ window.OBSIDIAN_DATA = {
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
     "70_知识流水线/每日学习整理/2026-12-09｜AI知识增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "10_个人生活与个人管理/徐总每日随记/主题归档/个人想法/抖音矩阵引流与低客单价快销模式观察.md",
     "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-10.md"
    ],
@@ -17157,7 +20683,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI产业链与数字基础设施/算力成为新一代房产——Token贷算力贷与算力金融化的中美双线观察"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 扫描编号：A1210-02；公众号星标扫描留底见 30资料库/每日扫描留底/公众号星标/2026-12-10.md。",
    "wordCount": 6048
@@ -17171,7 +20698,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "40_专题知识库/AI/电商与跨境电商与AI/电商引流成交链路：外卖券社群CPS返利拆解与AI打通方案"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 目标群：微信群「进群领外卖优惠｜看群公告⁰⁸²」（chatroom 号略，本地库留存）。",
    "wordCount": 3653
   },
@@ -17188,6 +20717,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/未整理｜2026-12-11｜抖音分享｜EP04我给自己做了一个AI工作台（小张冲刺FDE）.md"
    ],
    "desc": "- 原始发布：微信公众号「运营之光黄有璨」，标题《打算把我折腾了大半年的“第二大脑系统”，尝试开源》，发布时间 2026-12-11 00:22（今日头条镜像页时间口径）。",
@@ -17204,7 +20734,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/游戏公司AI落地通用执行框架：从生产侧库到组织记忆"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 来源：本机微信本地库提取的 2026-12-12 对话；聊天窗口时间为 14:40:10–20:16:23，共 186 条消息。",
    "wordCount": 4755
@@ -17223,7 +20754,9 @@ window.OBSIDIAN_DATA = {
     "60_问题与洞察/我的洞察/AI商业化生态研究线：从六种形态到三条路径的商业判断",
     "60_问题与洞察/我的洞察/会话洞察/2026-12-13-个人AI轻资产：一人代理商技能文件夹与反订阅买断微软件"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 来源：对话直录（通道 B，不经 WorkBuddy feed，无 AI- 牌号）；徐总贴入的一篇 X 转述/整理稿，稿件作者未署名",
    "wordCount": 5767
   },
@@ -17239,7 +20772,8 @@ window.OBSIDIAN_DATA = {
     "FDE与AI架构师核心资产能力"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 来源：Anthropic 官方 News / Announcements，Topics: Education、Funding、Partnerships、Claude for E",
    "wordCount": 3120
@@ -17259,6 +20793,7 @@ window.OBSIDIAN_DATA = {
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
     "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/2026-12-18｜P1 提炼：企业 Agent 的四个验收单位.md",
     "30_资料库/原始资料/已整理｜2026-12-13｜微信公众号｜重磅！Anthropic公开企业Agent落地手册.md"
    ],
@@ -17278,7 +20813,8 @@ window.OBSIDIAN_DATA = {
     "FDE售前商务与销售推进：信任建立、需求翻译、定价回款与责任保密"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 来源：平板微信收藏夹逐屏截图采集；公众号账号为 Datawhale，首屏标注「原创」。",
    "wordCount": 3850
@@ -17297,7 +20833,8 @@ window.OBSIDIAN_DATA = {
     "FDE四项核心工程能力：从做出智能体到做出生产级系统"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 来源：平板微信收藏夹逐屏截图采集；公众号账号为 Datawhale，首屏标注「原创」。",
    "wordCount": 3473
@@ -17316,7 +20853,9 @@ window.OBSIDIAN_DATA = {
     "60_问题与洞察/我的洞察/会话洞察/2026-12-14-跨境独立站一人AI作战室：四系统编排与人机边界",
     "60_问题与洞察/我的洞察/会话洞察/2026-12-13-个人AI轻资产：一人代理商技能文件夹与反订阅买断微软件"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 来源：对话直录（通道 B，不经 WorkBuddy feed，无 AI- 牌号）；徐总贴入的一篇 X 文章，作者 Stanley（@Stanleysobest）",
    "wordCount": 8151
   },
@@ -17333,7 +20872,9 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI产业链与数字基础设施/算力中心投资潮：优质资产稀缺、壳芯成本结构与资本退出路径（财新周刊2026年11月封面报道）",
     "40_专题知识库/金融体系与资本市场/02_银行体系与货币政策/产业金融与融资租赁：蜀道集团案例集"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 来源：微信公众号「租赁观察员」（原创，2026-12-15 15:06，上海）；2026-12-15 通过平板微信收藏夹 ADB 逐屏截图采集，共 10 屏；无公开分享链接留存",
    "wordCount": 7113
   },
@@ -17350,7 +20891,8 @@ window.OBSIDIAN_DATA = {
     "行业研究：中资海外项目融资——政策性银行出海、EPC打包、担保保险结构与跨境风险"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 来源：本机 macOS 微信本地库（wx-cli 解密读取），对话对象联系人「波鹰」（wxid shenboying），对话日期 2026-12-16。",
    "wordCount": 12228
@@ -17367,6 +20909,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/2026-12-18｜P1 提炼：企业 Agent 的四个验收单位.md"
    ],
    "desc": "- 来源：抖音账号「程泓宁宇宙ebike（少年感中登）」发布的视频；对话直录（通道 B，不发 WorkBuddy 牌号）。",
@@ -17383,7 +20926,9 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/已整理｜2026-12-16｜网页文章｜阿里云百炼跨层定位：MaaS、Agent开发治理与托管运行对照WMA",
     "30_资料库/原始资料/已整理｜2026-12-16｜网页文章｜成都智算中心双点位分工与云厂商分层服务：阿里云基地、天府云产业园与WMA层级判断"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 来源：ima 对话分享页（https://ima.qq.com/share//ai-chat/YWiRr8fsT，分享 ID YWiRr8fsT）；通道 B 对话直录，不发 W",
    "wordCount": 14024
   },
@@ -17399,6 +20944,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI产业链与数字基础设施/AI基础设施发展路径：从服务器到智算中心再到AI算力网络"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/已整理｜2026-12-16｜网页文章｜PaaS客户分层与模型自主程度阶梯：PAI工具链、MaaS微调边界与自建分界.md",
     "30_资料库/原始资料/已整理｜2026-12-16｜网页文章｜阿里云百炼跨层定位：MaaS、Agent开发治理与托管运行对照WMA.md"
    ],
@@ -17419,6 +20965,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/已整理｜2026-12-16｜网页文章｜成都智算中心双点位分工与云厂商分层服务：阿里云基地、天府云产业园与WMA层级判断"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/已整理｜2026-12-16｜网页文章｜PaaS客户分层与模型自主程度阶梯：PAI工具链、MaaS微调边界与自建分界.md",
     "30_资料库/原始资料/已整理｜2026-12-16｜网页文章｜成都智算中心双点位分工与云厂商分层服务：阿里云基地、天府云产业园与WMA层级判断.md"
    ],
@@ -17436,7 +20983,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI产业链与数字基础设施/APEC 2026 亚太工商领袖的AI判断：原话与产业含义"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 来源：微信公众号「钛媒体」（署名「原创 科技指北 钛媒体」），文章首发于钛媒体 APP。",
    "wordCount": 3855
@@ -17454,6 +21002,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI Agent工程知识/03_生产级工程与架构/企业生产级AI体系框架：从基础设施到智能体与业务应用"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/未整理｜2026-12-20｜抖音分享｜谷歌反重力AI会员：5个隐藏福利与档位选择.md",
     "30_资料库/原始资料/未整理｜2026-12-20｜抖音分享｜谷歌反重力Antigravity保姆级教程：零基础一次讲透.md"
    ],
@@ -17469,7 +21018,9 @@ window.OBSIDIAN_DATA = {
    "links": [
     "企业AI与智能体商业化专题"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "来源：MX狗哥（@RachidSettas）",
    "wordCount": 2892
   },
@@ -17481,7 +21032,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://www.163.com/dy/article/LDJ9DFQI05118PFV.html>)；网易转笔记侠，据 2026-10-15~18 杭州【",
    "wordCount": 789
@@ -17494,7 +21046,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "文章来源：虎嗅APP（公众号）2026年11月6日 08:16 北京",
    "wordCount": 5730
@@ -17508,6 +21061,7 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/未整理｜2026-11-24｜抖音分享｜一大批企业软件已无存在意义（易论AI对谈马春荃）.md"
    ],
    "desc": "- 来源：抖音视频，账号「易论AI」；双人对谈 + 主持人形式，完整播客访谈切片。",
@@ -17522,6 +21076,7 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/部分回流｜2026-11-25｜用户提供｜个人Agent形态研究时间线：从小龙虾大厂助手到Harness·Bot·Personal Agent与生产级底座（对话整理稿）.md"
    ],
    "desc": "- 公众号：极客公园｜作者：连冉｜编辑：郑玄",
@@ -17535,7 +21090,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "随着企业对统一管理、稳定运行和安全治理智能体的要求持续提高，今年以来，互联网巨头正在企业AI入口相遇。",
    "wordCount": 4039
@@ -17548,7 +21104,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 来源：抖音视频，账号「小Lin说」；产业揭秘类出镜访谈，含机房/风电场/园区外景实地画面与一位男嘉宾受访片段。",
    "wordCount": 2356
@@ -17564,7 +21121,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "以数据治理手艺拆解FDE热词，给数据人留实用启示。",
    "wordCount": 6059
@@ -17580,7 +21138,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "作者：Abhinav Gupta｜阅读约 16 分钟",
    "wordCount": 10743
@@ -17596,7 +21155,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "旧金山，2026 年 11 月 23 日（环球通讯社）——个人 AI 智能体成为今年消费科技领域最大的突破。Levenza 正把它带进企业。",
    "wordCount": 7779
@@ -17611,7 +21171,8 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-11-20｜抖音分享｜2027年AI应用将爆发：AI应用是不是一门好生意（易论AI对谈许丹青×马春荃）"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 来源：抖音视频，账号「易论AI」；演播室三人对谈切片（主持人亚婷，嘉宾许丹青、马春荃）。",
    "wordCount": 2091
@@ -17624,7 +21185,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 来源：抖音视频，账号「元探长」；出镜讲解 + PPT 演示的 AI 工具教程类视频。",
    "wordCount": 3846
@@ -17638,6 +21200,7 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/已整理｜2026-12-01｜抖音分享｜Agent开发架构怎么选：7个代表项目系统对比（AI产品千媚）.md"
    ],
    "desc": "- 来源：抖音视频，账号「九目AI🌈」；AI 工程工具使用教程类，出镜讲解 + 代码/PPT 演示。",
@@ -17654,7 +21217,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "来源：科技日报｜记者：崔爽｜2026-11-23 20:16",
    "wordCount": 2059
@@ -17670,7 +21234,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "11 月 3 日，在 2026 年世界互联网大会\"互联网之光\"博览会上，曙光云正式发布智能体协作平台 OneBox，入选大会\"新光\"产品，定位\"首个政企可信桌面级 AI 智能体\"，",
    "wordCount": 2822
@@ -17686,7 +21251,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "来源：通信产业报｜作者：王啸涛、王欢｜编辑：夏天｜2026-11-24 07:19",
    "wordCount": 3024
@@ -17701,7 +21267,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "来源：南方财经 21世纪经济报道（腾讯新闻转载）｜记者吴斌｜2026-11-24 16:03",
    "wordCount": 2796
@@ -17717,7 +21284,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "来源：AI实验工场（网易订阅）｜发布日期：2026-11-25",
    "wordCount": 2947
@@ -17733,7 +21301,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "来源：IT之家｜发布日期：2026-11-25",
    "wordCount": 5240
@@ -17748,7 +21317,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "来源：InfoQ 官方账号（腾讯新闻转载）｜2026-11-24 13:58｜整理自 AICon 2026 深圳站演讲实录",
    "wordCount": 3053
@@ -17761,7 +21331,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://app.caac.gov.cn/PHONE/HDJL/YJZJ/202611/t20261126232134.html>)；中国民航局，民航局低空",
    "wordCount": 1115
@@ -17776,7 +21347,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "来源：中宏网（河北青年报）｜2026-11-24 16:27｜首届虹桥国际科技周主舞台 AI Stage 演讲《每日进化，从 DI 到 AI》",
    "wordCount": 2060
@@ -17793,6 +21365,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/未整理｜2026-11-25｜亿欧（网易转载）｜AI-1125-28｜FDE从私房菜到标准化菜单.md"
    ],
    "desc": "来源：亿欧网官方账号（腾讯新闻转载）｜2026-11-25 00:19",
@@ -17811,6 +21384,7 @@ window.OBSIDIAN_DATA = {
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/未整理｜2026-11-25｜亿欧网｜AI-1125-04｜FDE标准化菜单与真假判据.md"
    ],
    "desc": "来源：亿欧（网易转载）｜发布日期：2026-11-25",
@@ -17828,7 +21402,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI Agent工程知识/07_案例复盘与面试/智能体使用逻辑问题复盘-垂直任务实践（旅行案例）"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 来源：抖音视频，账号「珍妮丁丁说」；个人生活场景实拍口播，记录旅行途中 Personal Agent 如何辅助出行安排、待办协同与临时工作。",
    "wordCount": 4562
@@ -17844,7 +21419,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "来源：搜狐网｜发布日期：2026-11-25",
    "wordCount": 6225
@@ -17860,7 +21436,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "来源：文档资源网｜发布日期：未知（采集于2026-11-25，原页面未标发布日期）",
    "wordCount": 6525
@@ -17876,7 +21453,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "来源：新工业网｜发布日期：2026-11-25",
    "wordCount": 3930
@@ -17892,7 +21470,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "来源：澎湃新闻（网易转载）｜发布日期：2026-11-25",
    "wordCount": 1882
@@ -17908,7 +21487,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "来源：稀土掘金（唐悦玮）｜发布日期：2026-11-25",
    "wordCount": 2733
@@ -17924,7 +21504,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "来源：站长之家｜发布日期：2026-11-25",
    "wordCount": 3693
@@ -17940,7 +21521,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "来源：网易订阅｜发布日期：2026-11-25",
    "wordCount": 8704
@@ -17956,6 +21538,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/2026-12-18｜P1 提炼：企业 Agent 的四个验收单位.md"
    ],
    "desc": "来源：腾讯新闻｜2026-11-24 18:07",
@@ -17969,7 +21552,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "来源：腾讯科技（微信公众号）｜2026-11-25｜沈向洋第六届 IDEA 大会演讲实录",
    "wordCount": 1158
@@ -17984,7 +21568,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "来源：至顶网｜毛烁｜2026-11-23｜阅读约 14 分钟",
    "wordCount": 2640
@@ -17997,7 +21582,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "来源：虎嗅APP（微信公众号）｜2026-11-25｜原创",
    "wordCount": 1082
@@ -18015,7 +21601,8 @@ window.OBSIDIAN_DATA = {
     "徐总的知识库"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "本期主题：Agent进入企业核心系统，组织如何重建控制权？",
    "wordCount": 11473
@@ -18032,7 +21619,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "Founden 团队于 2026-11-25 发布的长篇运营指南。本文保留来源链接、结构化摘要和证据边界；不复制整篇网页正文。",
    "wordCount": 612
@@ -18049,7 +21637,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "原文由 Google Developers Blog 发布，作者为 Ritika Nigam、Deepti Sehrawat、Pranav Bhagwat，日期为 2026-11-",
    "wordCount": 762
@@ -18066,7 +21655,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "OpenAI Customer Stories 于 2026-11-24 发布的客户案例。文章描述 iFood Remote Agents Platform；本文保留原始来源链接、",
    "wordCount": 715
@@ -18082,7 +21672,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "The AI Receipts 页面于 2026-11-25 更新，作者为该网站创办者 Cydel Giraudel。本文保留来源链接、可核范围摘要和证据边界；不复制整篇网页正文。",
    "wordCount": 546
@@ -18102,6 +21693,7 @@ window.OBSIDIAN_DATA = {
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
     "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/未整理｜2026-11-27｜齐鲁网财经（华泰研报）｜AI-1127-07｜百融硅基客服岗位化交付与RaaS计费.md"
    ],
    "desc": "人工智能（AI）正在给商业世界带来根本变化，首先体现在生产要素的改变。传统经济围绕土地、劳动、资本和技术组织生产。在智能时代，数据、算力与模型逐渐接近基础设施，智能则成为一种新的核",
@@ -18118,7 +21710,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/Personal Agents个人智能体/Personal Agents个人智能体专题导航"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "人人都是产品经理于 2026-11-25 发布的第三方源码与文档解读，作者 Aine。原文页面可读。本文保留原始链接、结构化摘要和一手项目链接，不复制整篇网页正文。",
    "wordCount": 957
@@ -18135,7 +21728,8 @@ window.OBSIDIAN_DATA = {
     "徐总的知识库"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "当人工智能的风险从\"说错话\"走向\"做错事\"，保险业正被推到AI安全治理的前台。对于蓬勃发展的AI产业而言，保险不仅是事后补偿的工具，更是稳定创新预期、护航技术商业化落地的重要配套机",
    "wordCount": 4526
@@ -18151,7 +21745,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/01_企业AI与生产级Agent总框架"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "北晚在线于 2026-10-12 发布的报道，页面标注来源为“网络”，正文可读。后续转载包括企服科学和公众号“AI创富落地圈”。Feed 编号 AI-1126-35 是 11 月 ",
    "wordCount": 716
@@ -18171,6 +21766,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/已整理｜2026-11-30｜抖音分享｜AI泡沫要爆了吗：AI泡沫产业债务股市三层拆解与传导（黄大圣叨叨叨）.md",
     "30_资料库/原始资料/未整理｜2026-11-28｜抖音分享｜4天完成一家企业AI部署客户成了合伙人：制造业AI工作台报价画图排产实战（菲戈传输）.md",
     "30_资料库/原始资料/未整理｜2026-11-28｜抖音分享｜教会AI然后裁掉我：FDE访谈曲率出逃谈企业AI落地与内部机制（锐驰说RICHTALK）.md",
@@ -18194,6 +21790,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/已整理｜2026-11-30｜抖音分享｜AI泡沫要爆了吗：AI泡沫产业债务股市三层拆解与传导（黄大圣叨叨叨）.md",
     "30_资料库/原始资料/未整理｜2026-11-26｜抖音分享｜FDE制造业AI落地现场实录：客户痛点交付能力主张与推进路径（凯旋Natalie聊AI）.md",
     "30_资料库/原始资料/未整理｜2026-11-28｜抖音分享｜4天完成一家企业AI部署客户成了合伙人：制造业AI工作台报价画图排产实战（菲戈传输）.md",
@@ -18215,7 +21812,8 @@ window.OBSIDIAN_DATA = {
     "徐总的知识库"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "腾讯三季度财报披露，截至11月初，WorkBuddy日活跃用户超过1000万，日均Token消耗量超过100万亿。腾讯称，按照用户每日大语言模型Token消耗总量计算，WorkBu",
    "wordCount": 4475
@@ -18233,6 +21831,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/未整理｜2026-11-29｜腾讯新闻｜AI-1129-15｜Claude争议收窄为过度谨慎：长任务隐式约束膨胀与四类失败归因.md"
    ],
    "desc": "腾讯云开发者社区页面显示为原创文章，发布时间为 2026-11-25，作者显示名为“用户12339161”。原文页面可读。本文保留来源链接和结构化摘要，不复制整篇网页正文。",
@@ -18249,7 +21848,8 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "本轮 Feed 把转载页标成中国日报网四川频道。可读页面的署名与原文链接指向雷峰网徐咪 2026-11-25 报道；中国日报网地址作为转载别名保留，以免把同篇文章再次采集。本文保留",
    "wordCount": 551
@@ -18267,6 +21867,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/未整理｜2026-11-26｜亚布力论坛（新浪财经转载）｜AI-1126-13｜智能体时代三类企业分化.md"
    ],
    "desc": "用户在豆包对话框里说\"帮我找一件冬天穿的羽绒服，预算两千以内，要轻薄款\"。豆包理解意图、拆解条件、生成推荐。然后用户点侧边栏的购物按钮——跳转到抖音商城，商品流已经按刚才的对话条件",
@@ -18286,6 +21887,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/未整理｜2026-11-28｜CSDN（weixin_29051149）｜腾讯Agent Suite办公智能体套件落地复盘.md"
    ],
    "desc": "收录理由成立：这是目前唯一一份把 Harness 从「各家自建的做法」写成可对照、可评估的工程能力清单的官方文件，且四维划分与自建 Harness（DSH／AI Office Ru",
@@ -18304,6 +21906,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/2026-12-18｜P1 提炼：企业 Agent 的四个验收单位.md",
     "30_资料库/原始资料/未整理｜2026-11-28｜CSDN（weixin_29051149）｜腾讯Agent Suite办公智能体套件落地复盘.md",
     "30_资料库/原始资料/未整理｜2026-12-13｜P1证据摘记｜百融岗位化收费：把部署、有效动作和经营结果分开.md"
@@ -18321,7 +21924,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "2026年11月19日至20日，“2026数智化增长与AI新商业领袖峰会”在杭州阿里巴巴西溪园区成功举办。峰会以“AI+·融合·全域增长”为主题，汇聚线下各行各业精英，现场展位直播",
    "wordCount": 6828
@@ -18336,7 +21940,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "Personal Agent是注意力之外的生意",
    "wordCount": 4896
@@ -18351,7 +21956,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "AI拉平了功能，拉不平审美。",
    "wordCount": 3493
@@ -18368,7 +21974,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI Agent工程知识/03_生产级工程与架构/生产级Agent六大治理模块与工程骨架"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "按「内容丰富即收录」处理。收录价值集中在第 4、5 节：接入前三个问题、Agent 定义四要素、评测维度表（意图识别准确率 ≥90%、工具调用成功率 ≥95%、异常兜底不许静默失败",
    "wordCount": 9721
@@ -18383,7 +21990,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "Subscribe to Walmart News Alerts",
    "wordCount": 10574
@@ -18398,7 +22006,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "Founder Story: Ben Broca of Polsia",
    "wordCount": 7001
@@ -18428,7 +22037,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "麻烦交给 AI，生活还给用户。",
    "wordCount": 7820
@@ -18443,7 +22053,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "← All posts",
    "wordCount": 22605
@@ -18458,7 +22069,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "AI Models & Platforms",
    "wordCount": 6260
@@ -18473,7 +22085,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "AI原生超级政务智能体总体架构：从\"回答问题\"到\"解决问题\"",
    "wordCount": 1659
@@ -18503,7 +22116,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- +1",
    "wordCount": 2089
@@ -18518,7 +22132,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "豆包工作的新广告，为什么强调“我们”？",
    "wordCount": 5515
@@ -18533,7 +22148,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "一内一外，从两条线理解百度的治理观",
    "wordCount": 1839
@@ -18548,7 +22164,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "产业智能体的收益模式竞争力：Token底座上的“执行定价”与商业模式的普遍性机遇",
    "wordCount": 9174
@@ -18563,7 +22180,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "词元（Token），大模型世界里的最小计量单位，两年间调用量暴涨数千倍。词元能做什么？普通人对它的最初想象，大多停留在做短剧、写文案、生成海报等内容生成场景里。然而，词元的价值远不",
    "wordCount": 3476
@@ -18578,7 +22196,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "数据要素加速流动，人工智能技术持续演进，新的应用场景、治理模式与合作空间不断涌现。人工智能合规，已不再是产业发展的“可选项”，而是能否行稳致远的“必答题”。",
    "wordCount": 4992
@@ -18593,7 +22212,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "电商平台的考核已经把店铺客服从\"回复快不快\"推向\"办没办好、是否全时段覆盖\"：3分钟人工回复率等指标与活动报名资格、流量分配挂钩，夜间、节假日与大促高峰的承接能力也被纳入服务体验。",
    "wordCount": 10030
@@ -18608,7 +22228,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "截至2026年11月26日，国家数据局综合司就《关于完善数据规则 赋能人工智能创新发展的若干意见（公开征求意见稿）》向社会公开征求意见。征求意见稿中，“建立人工智能企业输出的风险防",
    "wordCount": 4537
@@ -18623,7 +22244,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "当AI Agent从个人桌面走向企业内网，核心命题已从“能不能跑起来”转向“能不能规模化、低成本、安全可控地跑起来”。近日，openJiuwen社区完成企业级分布式蜂群架构Jiuw",
    "wordCount": 7684
@@ -18638,7 +22260,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "百度世界2026：下一幕，智能组织（完整主论坛）",
    "wordCount": 39396
@@ -18653,7 +22276,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "早上八点五十，运营岗的小陈打开第三个系统窗口。客户资金余额在集中交易、法人清算和财务账上各是一个数，离开盘还有十分钟。同一层楼的合规部，另一个人正在适当性名单里逐条核对产品风险等级",
    "wordCount": 2869
@@ -18668,7 +22292,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "原标题：AI面试官上岗，需兼顾效率与公平",
    "wordCount": 3239
@@ -18683,7 +22308,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "导读",
    "wordCount": 11969
@@ -18698,7 +22324,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "一人公司组团接单！青岛檬豆科技搭建供需通道破解县域AI转型落地难题",
    "wordCount": 4333
@@ -18713,7 +22340,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "常州市数据局召开\"人工智能+政务\"工作推进会",
    "wordCount": 1450
@@ -18738,6 +22366,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/已整理｜2026-11-30｜抖音分享｜AI泡沫要爆了吗：AI泡沫产业债务股市三层拆解与传导（黄大圣叨叨叨）.md",
     "30_资料库/原始资料/未整理｜2026-11-30｜抖音分享｜后AI时代最重要问题的解方：冯骥AI观点与普通人5-10年AI做IP窗口期（AI逼逼叨）.md"
    ],
@@ -18763,6 +22392,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/已整理｜2026-11-30｜抖音分享｜AI泡沫要爆了吗：AI泡沫产业债务股市三层拆解与传导（黄大圣叨叨叨）.md",
     "30_资料库/原始资料/未整理｜2026-11-28｜抖音分享｜4天完成一家企业AI部署客户成了合伙人：制造业AI工作台报价画图排产实战（菲戈传输）.md",
     "30_资料库/原始资料/未整理｜2026-11-30｜抖音分享｜后AI时代最重要问题的解方：冯骥AI观点与普通人5-10年AI做IP窗口期（AI逼逼叨）.md"
@@ -18780,7 +22410,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "随着人工智能的普及，AI技术正在迅速渗透到社会治理方方面面，乡镇（街道）、村（社区）作为基层治理的神经末梢、服务群众的前沿阵地，是AI技术落地应用、赋能民生服务、提升治理效能、推动",
    "wordCount": 2012
@@ -18795,7 +22426,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "一家AI公司，为什么要死磕电话三年？",
    "wordCount": 7312
@@ -18810,7 +22442,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "AI时代，招聘平台的生意变大了吗？",
    "wordCount": 5376
@@ -18825,7 +22458,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "智东西（公众号：zhidxcom）",
    "wordCount": 5213
@@ -18840,7 +22474,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "AI进厂，先革企业的命",
    "wordCount": 5203
@@ -18855,7 +22490,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "山钢股份的锅炉房里，高炉煤气、焦炉煤气、转炉煤气三种煤气特性差异大，过去调负荷全凭老师傅经验一轮轮试探。企业自主开发的“基于AI大数据融合的锅炉燃烧模型”，输入发电机组负荷，系统就",
    "wordCount": 4530
@@ -18870,7 +22506,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "大模型收费，不会一直按词元算钱",
    "wordCount": 10063
@@ -18885,7 +22522,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "千万美元ARR的成就，又有AI语言学习App达成？",
    "wordCount": 4299
@@ -18900,7 +22538,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "科技日报记者 俞慧友 滕继濮",
    "wordCount": 1749
@@ -18915,7 +22554,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "AI 写代码，CloudBase 管后端。",
    "wordCount": 5689
@@ -18931,6 +22571,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/已整理｜2026-12-07｜抖音分享｜蔚来NIO IN科技日：CBU经营对象与AI原生组织转型解读.md"
    ],
    "desc": "蔚来李斌：AI能为汽车产业带来超1.2万亿美元商业价值",
@@ -18946,7 +22587,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "11月24日，随着B站交出三季报，二线互联网公司三季报密集披露期正式收官。",
    "wordCount": 6500
@@ -18961,7 +22603,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "2026年11月，美国中期选举尘埃落定，美股AI板块的剧烈震荡与信贷市场的信用利差走阔，正在把华尔街拉入一场关于“AI投资周期持久性”的深度拷问。",
    "wordCount": 5062
@@ -18976,7 +22619,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "导语：",
    "wordCount": 7494
@@ -18991,7 +22635,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "不能再放任Agent闯祸了",
    "wordCount": 7346
@@ -19006,7 +22651,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "从\"上线\"到\"接活\"，21个案例回答AI如何真正落地",
    "wordCount": 4000
@@ -19021,7 +22667,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "AI进厂：上海制造业加快智能化",
    "wordCount": 3569
@@ -19036,7 +22683,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "美股AI硬件一阵风暴后，全球投资者越来越关注几万亿算力投入的回报。",
    "wordCount": 4523
@@ -19051,7 +22699,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "概率、插座与 5000 个爱因斯坦：专访阿里云研发副总裁周琦",
    "wordCount": 7792
@@ -19064,7 +22713,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://www.cac.gov.cn/2026-11/27/c1797537998148556.htm>)；扫描：2026-11-29 / 其他渠道 / ",
    "wordCount": 353
@@ -19088,6 +22738,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/未整理｜2026-11-29｜腾讯新闻｜AI-1129-15｜Claude争议收窄为过度谨慎：长任务隐式约束膨胀与四类失败归因.md"
    ],
    "desc": "- 录入通道：通道 A（WorkBuddy feed 点选）。徐总 2026-11-29 指令「1128-45 可以录入原始资料，并且拆解它的四大模块，对比零一万物和我们现在做的 ",
@@ -19111,6 +22762,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/未整理｜2026-11-30｜用户提供｜己未ADP复盘：从定制工作流到可复制企业AI资产——三层可复制性与FDE商业模式.md"
    ],
    "desc": "- 来源：腾讯新闻转载「通信世界」官方账号文章，页面署名「通信世界 2026-11-29 08:56 发布于北京」；canonicalUrl：<https://news.qq.co",
@@ -19125,7 +22777,8 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://www.zodioo.com/blog/3/aierp-1129-1086>)；广州众谛信息科技，2026-11-29。",
    "wordCount": 1276
@@ -19139,7 +22792,8 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://finance.sina.com.cn/stock/usstock/c/2026-11-28/doc-inkahrch4864460.shtml>",
    "wordCount": 1156
@@ -19153,6 +22807,7 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/2026-12-18｜P1 提炼：企业 Agent 的四个验收单位.md"
    ],
    "desc": "- [主来源](<https://claude.com/resources/articles/introducing-claude-ship>)；扫描：2026-11-30 / 其",
@@ -19176,6 +22831,7 @@ window.OBSIDIAN_DATA = {
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
     "70_知识流水线/增量整理/2026-11-30｜冯骥后AI时代逻辑与普通人IP窗口期｜增量整理.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/已整理｜2026-11-30｜抖音分享｜AI泡沫要爆了吗：AI泡沫产业债务股市三层拆解与传导（黄大圣叨叨叨）.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
@@ -19204,6 +22860,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/已整理｜2026-11-30｜AI-1129-31｜虎嗅｜AI时代的十种破局模式：十种靠AI赚钱的路子.md"
    ],
    "desc": "- 来源：徐总 2026-11-30 在对话中上传的 Markdown 附件（第一人称项目复盘稿），附件下载链接：https://aka.doubaocdn.com/s/lcxqE",
@@ -19218,6 +22875,7 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/2026-12-18｜P1 提炼：企业 Agent 的四个验收单位.md"
    ],
    "desc": "- [主来源](<https://developer.confluent.io/blog/using-agentic-ai-to-create-non-java-clients/>",
@@ -19231,7 +22889,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<http://www.bangson.com.cn/?c=msg&id=1912>)；扫描：2026-12-01 / 其他渠道 / C0647。",
    "wordCount": 250
@@ -19244,7 +22903,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://www.kingdee.com/resources/articles/1569716297484616769>)；扫描：2026-12-01 / ",
    "wordCount": 258
@@ -19259,7 +22919,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 5214
@@ -19272,7 +22933,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 来源：徐总于 2026-12-01 提供的 ChatGPT 对话完整文本；对话标题「己未系统设计」，conversation ID 6a9cd452-bad4-83ea-a46",
    "wordCount": 4769
@@ -19287,7 +22949,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 4740
@@ -19300,7 +22963,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://www.multibagg.ai/market-pulse/articles/aditya-birla-health-insurance-ai-p",
    "wordCount": 861
@@ -19314,6 +22978,7 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/2026-12-18｜局部提速后，经营收益取决于下一个瓶颈.md"
    ],
    "desc": "- [主来源](<https://www.infoq.cn/article/aL0OyeDH84VB9Ygw8RvJ>)；扫描：2026-12-03 / 其他渠道 / B1203-",
@@ -19329,6 +22994,7 @@ window.OBSIDIAN_DATA = {
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
     "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/2026-12-18｜AI 导购先当新渠道试，不先做整套系统.md"
    ],
    "desc": "- [主来源](<https://shuaishou.com/news/86563.html>)；甩手网卖家资讯，2026-12-02 10:06，来源标注「互联网」，文/甩手小智",
@@ -19343,7 +23009,8 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://ex.chinadaily.com.cn/exchange/partners/82/rss/channel/cn/columns/sz8srm/s",
    "wordCount": 1189
@@ -19357,7 +23024,8 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://damodev.csdn.net/6b0f7c8640858c2d881f9729.html>)；CSDN DAMO 开发者矩阵，作者 hey y",
    "wordCount": 1384
@@ -19370,7 +23038,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://www.chinaz.com/ainews/32701.shtml>)；扫描：2026-12-04 / 其他渠道 / B1204-02。",
    "wordCount": 311
@@ -19383,7 +23052,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://hnca.miit.gov.cn/zwgk/zcwj/gfxwj/art/2026/art8c1d5db9d18b4f4882e46c162d23",
    "wordCount": 312
@@ -19397,6 +23067,7 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/2026-12-18｜AI 导购先当新渠道试，不先做整套系统.md"
    ],
    "desc": "- [主来源](<https://news.qq.com/rain/a/20261204A05PXR00>)；扫描：2026-12-05 / 其他渠道 / B1205-01。",
@@ -19411,7 +23082,8 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://news.qq.com/rain/a/20261204A0EFS500>)；腾讯新闻，2026-12-04 22:24，成都商报红星新闻官方账号；",
    "wordCount": 853
@@ -19425,6 +23097,7 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/2026-12-18｜AI 导购先当新渠道试，不先做整套系统.md"
    ],
    "desc": "- [主来源](<https://news.qq.com/rain/a/20261204A0A30J00>)；扫描：2026-12-05 / 其他渠道 / B1205-04。",
@@ -19440,7 +23113,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "上级：70知识流水线/A原始资料",
    "wordCount": 65206
@@ -19455,7 +23129,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 来源：抖音分享，作者「知新AI雷达」；视频 ID 7673114155309681929。",
    "wordCount": 1904
@@ -19470,7 +23145,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 来源：抖音分享，作者「刘润」；视频 ID 7622939003498679552。",
    "wordCount": 7017
@@ -19485,7 +23161,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 来源：抖音分享，作者「研报聚焦」；视频 ID 7623804127134371106。",
    "wordCount": 11305
@@ -19500,7 +23177,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 来源：抖音分享，作者「知新AI雷达」；视频 ID 7684311601205284150。",
    "wordCount": 2879
@@ -19515,7 +23193,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 来源：抖音分享，作者「大卫讲AI词元经济」；视频 ID 7672003403899615473。",
    "wordCount": 5275
@@ -19530,7 +23209,8 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 来源：抖音分享，作者「逆维」；视频 ID 7686861412936830218。",
    "wordCount": 11807
@@ -19547,7 +23227,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI Agent工程知识/04_知识库与记忆/生产级AI Agent记忆系统与Context调度"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 抖音收藏视频：《代码开源｜不是万能提示词，而是15轮对话》，作者 Xuan子。",
    "wordCount": 5089
@@ -19561,6 +23242,7 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/2026-12-18｜脚手架可以简化，写入护栏不能一起减.md"
    ],
    "desc": "- [主来源](<https://www.qbitai.com/2026/12/515599.html>)；量子位，作者 henry，2026-12-06 12:13。",
@@ -19578,6 +23260,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/未整理｜2026-12-06｜蒸馏｜你的野心才是 Agent 的瓶颈（Addy Osmani）.md"
    ],
    "desc": "- 作者：Addy Osmani（[X @addyosmani](https://x.com/addyosmani)），Anthropic Claude Code 团队",
@@ -19595,6 +23278,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/会话洞察/2026-12-13-个人AI轻资产：一人代理商技能文件夹与反订阅买断微软件.md",
     "30_资料库/原始资料/已整理｜2026-12-13｜公开资料｜零员工40k月收：普通人下场的两条AI轻资产路径与七条路子.md",
     "30_资料库/原始资料/未整理｜2026-12-06｜蒸馏｜你的野心才是 Agent 的瓶颈（Addy Osmani）.md"
@@ -19620,6 +23304,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/已整理｜2026-12-07｜微信公众号｜大肥鱼 Harness：基于 DeepSeek Harness 底座的企业级多人×多Agent协同系统（考拉的AI日课）.md",
     "30_资料库/原始资料/未整理｜2026-12-07｜政策文件｜工信部智赋万企人工智能赋能中小企业全国行通知全文.md",
     "30_资料库/原始资料/未整理｜2026-12-07｜理解对照｜智赋万企通知与五项创业机会判断.md"
@@ -19639,6 +23324,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/未整理｜2026-12-06｜蒸馏｜你的野心才是 Agent 的瓶颈（Addy Osmani）.md"
    ],
    "desc": "这篇文章要解决的问题，和「怎样把提示写得更好」不是同一层。它问的是：你交给 Agent 的目标够不够大，以及在产出变便宜之后，你有没有相应的验证、决策和淘汰机制。核心判断是：今天卡",
@@ -19656,6 +23342,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/未整理｜2026-12-06｜蒸馏｜你的野心才是 Agent 的瓶颈（Addy Osmani）.md"
    ],
    "desc": "这篇文章把「会用 Agent」从会开聊天窗口，说成一套可以写下来、可以复用、可以检验的工作方法。核心判断是：大家用的模型差不多，差距在模型周围的设置——任务怎么交代、关于自己和业务",
@@ -19678,6 +23365,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/未整理｜2026-12-06｜公开资料｜你的野心才是 Agent 的瓶颈（Addy Osmani）.md",
     "30_资料库/原始资料/未整理｜2026-12-06｜公开资料｜如何把 AI Agent 用到可怕地好（Greg Isenberg）.md",
     "30_资料库/原始资料/未整理｜2026-12-06｜理解对照｜你的野心才是 Agent 的瓶颈（Addy Osmani）.md",
@@ -19695,7 +23383,8 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://news.qq.com/rain/a/20261207A08C5L00>)；腾讯新闻转载硅星人Pro，作者樊雅婷、孙芮、Yoky，2026-12-",
    "wordCount": 1135
@@ -19709,6 +23398,7 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/2026-12-18｜P1 提炼：企业 Agent 的四个验收单位.md"
    ],
    "desc": "- [主来源](<https://news.qq.com/rain/a/20261204A08Y8000>)；扫描：2026-12-07 / 其他渠道 / B1207-03。",
@@ -19722,7 +23412,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://www.ypxx.net/tech/5077713.shtml>)；扫描：2026-12-07 / 其他渠道 / B1207-02。",
    "wordCount": 240
@@ -19736,7 +23427,8 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "来源：[极客公园（新浪转载）；朱德松演讲、Moonshot 整理](https://t.cj.sina.com.cn/articles/view/1735559201/677288",
    "wordCount": 352
@@ -19751,6 +23443,7 @@ window.OBSIDIAN_DATA = {
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
     "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/2026-12-18｜FDE 的第二次验收：客户能自己改一条业务口径.md"
    ],
    "desc": "- [主来源](<https://www.jiemian.com/article/15416301.html>)；界面新闻，2026-12-07 14:28，未署名；页面标注「本文",
@@ -19769,6 +23462,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/已整理｜2026-12-08｜公开资料｜拆解智赋万企：企业AI服务四类生意怎么切入和交付.md",
     "30_资料库/原始资料/未整理｜2026-12-06｜政策文件｜工信部智赋万企通知明确前线部署工程师复合型人才培养与驻企服务模式.md",
     "30_资料库/原始资料/未整理｜2026-12-07｜政策文件｜工信部智赋万企人工智能赋能中小企业全国行通知全文.md",
@@ -19788,7 +23482,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI政策与服务商生态/AI商业模式：科技混子Chris的十种模式"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 性质：这是自媒体对「普通人如何用 AI 赚钱」的 10 种商业模式通览。不是工信部文件，也不是对「智赋万企」531 号通知的对照解读。原帖图和文字都没有提智赋万企、工信部或该通",
    "wordCount": 4082
@@ -19807,6 +23502,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/已整理｜2026-12-08｜公开资料｜拆解智赋万企：企业AI服务四类生意怎么切入和交付.md",
     "30_资料库/原始资料/未整理｜2026-12-06｜政策文件｜工信部智赋万企通知明确前线部署工程师复合型人才培养与驻企服务模式.md",
     "30_资料库/原始资料/未整理｜2026-12-07｜公开资料｜智赋万企五项创业机会判断.md",
@@ -19829,6 +23525,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/未整理｜2026-12-06｜政策文件｜工信部智赋万企通知明确前线部署工程师复合型人才培养与驻企服务模式.md",
     "30_资料库/原始资料/未整理｜2026-12-07｜公开资料｜智赋万企五项创业机会判断.md",
     "30_资料库/原始资料/未整理｜2026-12-07｜政策文件｜工信部智赋万企人工智能赋能中小企业全国行通知全文.md"
@@ -19845,7 +23542,8 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://mp.weixin.qq.com/s?biz=MzY4NTM0NjkxNw==&mid=2247483679&idx=1&sn=8ec4334dd",
    "wordCount": 1406
@@ -19859,6 +23557,7 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/2026-12-18｜AI 降低生成成本后，游戏资产要按可过审交付算账.md",
     "60_问题与洞察/我的洞察/AI趋势判断框架：从能力出现到真正被采用.md"
    ],
@@ -19874,7 +23573,8 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://www.eet-china.com/mp/a544827.html>)；爱分析 ifenxi，2026-12-08 08:00，电子工程专辑（ee",
    "wordCount": 883
@@ -19887,7 +23587,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://www.huxiu.com/article/4911580.html>)；扫描：2026-12-08 / 其他渠道 / C1341。",
    "wordCount": 241
@@ -19900,7 +23601,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://www.163.com/dy/article/LD9TJIMK05118ARK.html>)；扫描：2026-12-08 / 其他渠道 / C12",
    "wordCount": 607
@@ -19914,6 +23616,7 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/2026-12-18｜P1 提炼：企业 Agent 的四个验收单位.md",
     "60_问题与洞察/我的洞察/AI趋势判断框架：从能力出现到真正被采用.md"
    ],
@@ -19928,7 +23631,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://news.qq.com/rain/a/20261208A0DU0X00>)；扫描：2026-12-08 / 其他渠道 / B1208-01。",
    "wordCount": 241
@@ -19942,6 +23646,7 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/2026-12-18｜经营工作台先统一计算口径，再让 Agent 解读.md"
    ],
    "desc": "- [主来源](<https://mp.weixin.qq.com/s?biz=MzI4Mzc5NjI3MQ==&chksm=ea770b3735ceff8b79e26ea2f6a",
@@ -19956,6 +23661,7 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/2026-12-18｜从失败样本提取隐性业务规则.md"
    ],
    "desc": "- [主来源](<https://www.tmtpost.com/8233169.html>)；扫描：2026-12-08 / 公众号星标 / A1208-01。",
@@ -19969,7 +23675,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://www.163.com/dy/article/LDKGD90A0556DR95.html>)；扫描：2026-12-08 / 其他渠道 / B12",
    "wordCount": 314
@@ -19982,7 +23689,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://www.pencilnews.cn/p/47751.html?from=relevantarticle>)；扫描：2026-12-08 / 公众号",
    "wordCount": 254
@@ -19998,6 +23706,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/已整理｜2026-12-08｜对话整理｜千问办公专家套件与行业模式装配机制本机实测.md"
    ],
    "desc": "- 来源：平板微信公众号收藏文章；作者夏诚，公众号「顿悟时刻AhaTime」；发布时间 2026-12-04 19:00（上海）；原创；互动数据：赞 5、转发 7、收藏 5、评论 ",
@@ -20012,6 +23721,7 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/AI趋势判断框架：从能力出现到真正被采用.md"
    ],
    "desc": "- [主来源](<https://news.qq.com/rain/a/20261206A0D6MS00>)；扫描：2026-12-09 / 其他渠道 / C1347。",
@@ -20025,7 +23735,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://wsb.sh.gov.cn/ztzl/shzxzb/20261209/5f7669e6dadb481f9dd3f2fa5599c35e.html>",
    "wordCount": 858
@@ -20038,7 +23749,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://news.qq.com/rain/a/20261209A054L300>)；扫描：2026-12-09 / 其他渠道 / B1209-03。",
    "wordCount": 232
@@ -20051,7 +23763,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://wztv.66wz.com/system/2026/12/09/105886716.shtml>)；温州网/E 路动态，2026-12-09 15",
    "wordCount": 1019
@@ -20064,7 +23777,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://www.thepaper.cn/newsDetailforward34652719>)；扫描：2026-12-09 / 其他渠道 / B1209-",
    "wordCount": 241
@@ -20077,7 +23791,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://www.thepaper.cn/newsDetailforward34648282>)；扫描：2026-12-09 / 其他渠道 / B1209-",
    "wordCount": 245
@@ -20091,6 +23806,7 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/AI趋势判断框架：从能力出现到真正被采用.md"
    ],
    "desc": "- [主来源](<https://www.163.com/dy/article/LDNA24QL0535VY4R.html>)；扫描：2026-12-09 / 其他渠道 / C14",
@@ -20104,7 +23820,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://www.guangzhou.gov.cn/content/f6364aa1-c088-472e-973e-40e15b262de6>)；广州市政府",
    "wordCount": 1023
@@ -20118,6 +23835,7 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/2026-12-18｜经营工作台先统一计算口径，再让 Agent 解读.md",
     "60_问题与洞察/我的洞察/AI趋势判断框架：从能力出现到真正被采用.md"
    ],
@@ -20132,7 +23850,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://www.163.com/dy/article/LDLIU60F05568W0Apdya11y.html>)；扫描：2026-12-09 / 其他渠",
    "wordCount": 257
@@ -20145,7 +23864,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://juejin.cn/post/7717185984970113075>)；扫描：2026-12-10 / 其他渠道 / B1210-03。",
    "wordCount": 234
@@ -20159,6 +23879,7 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/2026-12-18｜AI 降低生成成本后，游戏资产要按可过审交付算账.md",
     "60_问题与洞察/我的洞察/AI趋势判断框架：从能力出现到真正被采用.md"
    ],
@@ -20174,6 +23895,7 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/2026-12-18｜脚手架可以简化，写入护栏不能一起减.md"
    ],
    "desc": "- [主来源](<https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcpauu2410875.shtml>)；扫描：2",
@@ -20187,7 +23909,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://news.qq.com/rain/a/20261210A06AZ700>)；腾讯新闻/DoNews，2026-12-10 09:47。",
    "wordCount": 1742
@@ -20200,7 +23923,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://www.thenextgentechinsider.com/pulse/instinct-and-doordash-agent-led-deliv",
    "wordCount": 310
@@ -20214,7 +23938,8 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "来源：[ElevenLabs；Allison Milton](https://elevenlabs.io/zh/blog/spring-financial)。2026-12-18 ",
    "wordCount": 379
@@ -20227,7 +23952,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://www.51cto.com/article/863435.html>)；51CTO，作者玄姐聊AGI，2026-12-09 10:15，转微信公众",
    "wordCount": 1803
@@ -20242,6 +23968,7 @@ window.OBSIDIAN_DATA = {
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
     "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/2026-12-18｜个人助理不只准时提醒，还要把下一件事接上.md"
    ],
    "desc": "- [主来源](<https://agent.minimax.io/docs/techblog/byob-agent-table>)；MiniMax 技术博客，BYOB Table",
@@ -20255,7 +23982,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://cloud.tencent.com/developer/article/2806761>)；腾讯云开发者社区，OODER Studio，2026-",
    "wordCount": 1436
@@ -20268,7 +23996,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://www.163.com/dy/article/LDQG3OAI0550ANUU.html>)；网易转《中国企业家》杂志，记者孙欣，2026-12-",
    "wordCount": 1286
@@ -20282,6 +24011,7 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/AI趋势判断框架：从能力出现到真正被采用.md"
    ],
    "desc": "- [主来源](<https://www.163.com/dy/article/LDQ31II605118149.html>)；扫描：2026-12-10 / 其他渠道 / C15",
@@ -20295,7 +24025,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://emwap.eastmoney.com/a/202612103951541352.html>)；扫描：2026-12-10 / 其他渠道 / B1",
    "wordCount": 348
@@ -20310,6 +24041,7 @@ window.OBSIDIAN_DATA = {
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
     "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/2026-12-18｜FDE 的第二次验收：客户能自己改一条业务口径.md"
    ],
    "desc": "- [主来源](<https://news.bjd.com.cn/2026/12/10/12061775.shtml>)；北京日报网，2026-12-10 10:25，来源标注「网",
@@ -20323,7 +24055,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://www.chinaz.com/ainews/32825.shtml>)；扫描：2026-12-10 / 其他渠道 / B1210-03。",
    "wordCount": 435
@@ -20336,7 +24069,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [原发白皮书](<https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/doc",
    "wordCount": 1694
@@ -20349,7 +24083,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://ciomonitor.com/articles/rocket-schwab-and-citi-move-ai-agents-into-core-b",
    "wordCount": 1010
@@ -20363,7 +24098,8 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://www.huxiu.com/article/4912149.html>)；虎嗅网，2026-12-09 16:59；转自微信公众号「智宇起源」，作",
    "wordCount": 1259
@@ -20377,6 +24113,7 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/2026-12-18｜AI 导购先当新渠道试，不先做整套系统.md"
    ],
    "desc": "- [主来源](<https://caifuhao.eastmoney.com/news/20261209162747039862340>)；扫描：2026-12-10 / 其他渠",
@@ -20391,6 +24128,7 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/AI趋势判断框架：从能力出现到真正被采用.md"
    ],
    "desc": "- [主来源](<https://www.tmtpost.com/8233991.html>)；扫描：2026-12-10 / 其他渠道 / B1210-01。",
@@ -20404,7 +24142,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://news.qq.com/rain/a/20261210A02SO700>)；扫描：2026-12-10 / 其他渠道 / C1517。",
    "wordCount": 217
@@ -20420,7 +24159,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/Personal Agents个人智能体/技术分析：个人智能体偏好认知——行为任务数据与表达数据的价值分层及数据源面"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 扫描编号：C1516；公众号星标扫描留底见 30资料库/每日扫描留底/公众号星标/2026-12-10.md。",
    "wordCount": 1484
@@ -20433,7 +24173,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://news.hamidun.com/en/news/19383/acorn-built-a-night-shift-ai-agent-in-8-we",
    "wordCount": 286
@@ -20446,7 +24187,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://stepto.net/blog/coding-agent-authorization-drift-compaction-permission-re",
    "wordCount": 1846
@@ -20459,7 +24201,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://www.morningstar.com/news/business-wire/20261210290602/cross-river-and-sky",
    "wordCount": 356
@@ -20473,6 +24216,7 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/2026-12-18｜P1 提炼：企业 Agent 的四个验收单位.md",
     "60_问题与洞察/我的洞察/2026-12-18｜按结果报价，先挑自己能控制的结果.md"
    ],
@@ -20488,6 +24232,7 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/2026-12-18｜P1 提炼：企业 Agent 的四个验收单位.md",
     "60_问题与洞察/我的洞察/AI趋势判断框架：从能力出现到真正被采用.md"
    ],
@@ -20502,7 +24247,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://theaireceipts.com/case-studies/plugkit/>)；扫描：2026-12-11 / 其他渠道 / C1594。",
    "wordCount": 306
@@ -20515,7 +24261,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://opcreport.cn/opc-report-2026-12-10-1200/>)；扫描：2026-12-11 / 其他渠道 / C1593。",
    "wordCount": 311
@@ -20528,7 +24275,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://news.qq.com/rain/a/20261211A073DZ00>)；扫描：2026-12-11 / 其他渠道 / B1211-03。",
    "wordCount": 325
@@ -20542,6 +24290,7 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/2026-12-18｜经营工作台先统一计算口径，再让 Agent 解读.md"
    ],
    "desc": "- [主来源](<https://news.qq.com/rain/a/20261210A0F00O00>)；扫描：2026-12-11 / 其他渠道 / B1211-03。",
@@ -20555,7 +24304,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://mp.weixin.qq.com/s?biz=MjM5MTQxNzcyMQ==&mid=2650567104&idx=1&sn=d73771ed1",
    "wordCount": 1145
@@ -20568,7 +24318,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://www.tfcaijing.com/article/page/6772784b336b6634777a2f4d465a30742b776b736b",
    "wordCount": 1168
@@ -20581,7 +24332,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://eu.36kr.com/zh/p/4106209409664515>)；扫描：2026-12-11 / 公众号星标 / C1607。",
    "wordCount": 232
@@ -20599,7 +24351,8 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/附件｜2026-12-11｜抖音分享｜EP04我给自己做了一个AI工作台（小张冲刺FDE）/02-抖音信息流截图.jpg"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 来源：抖音收藏视频；视频 ID 7714782912952563173；作者昵称「小张冲刺FDE」；作者主页简介：「研二｜学了4年计算机，却不会写代码 / 用AI从0做出一个产",
    "wordCount": 16983
@@ -20613,6 +24366,7 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/AI趋势判断框架：从能力出现到真正被采用.md"
    ],
    "desc": "- [主来源](<https://finance.sina.com.cn/tech/digi/2026-12-11/doc-inkcunfe5920411.shtml>)；扫描：2",
@@ -20626,7 +24380,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://www.thenextgentechinsider.com/pulse/bolttech-bolttech-deploys-6-000-ai-ag",
    "wordCount": 304
@@ -20639,7 +24394,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://www.163.com/dy/article/LDTL52JP051482MP.html>)；扫描：2026-12-12 / 其他渠道 / B12",
    "wordCount": 246
@@ -20652,7 +24408,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://hrbriefing.com/articles/google-ships-gemini-agent-for-work-with-agent-ids",
    "wordCount": 1474
@@ -20665,7 +24422,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://arxiv.org/abs/2612.16892>)；扫描：2026-12-12 / 其他渠道 / C1673。",
    "wordCount": 341
@@ -20678,7 +24436,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://www.cet.com.cn/cms/show-10683874.html>)；扫描：2026-12-12 / 其他渠道 / B1212-05。",
    "wordCount": 233
@@ -20691,7 +24450,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://www.casad.cas.cn/kxwh/kycx/gzzd/202612/t202612115126375.html>)；扫描：2026-12",
    "wordCount": 268
@@ -20704,7 +24464,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://news.qq.com/rain/a/20261211A0FNPA00>)；扫描：2026-12-12 / 其他渠道 / B1212-07。",
    "wordCount": 234
@@ -20717,7 +24478,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://developer.cloud.tencent.com/article/2800253>)；扫描：2026-12-12 / 其他渠道 / C165",
    "wordCount": 236
@@ -20731,6 +24493,7 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/2026-12-18｜P1 提炼：企业 Agent 的四个验收单位.md"
    ],
    "desc": "- [主来源](<https://clawdbytes.com/article/2026-12-11-best-ai-tools-for-customer-support-team",
@@ -20744,7 +24507,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://software.it168.com/a2026/1211/6962/000006962887.shtml>)；扫描：2026-12-12 / 其",
    "wordCount": 256
@@ -20757,7 +24521,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://www.163.com/dy/article/LDV9F8K50511805E.html>)；扫描：2026-12-12 / 其他渠道 / C17",
    "wordCount": 261
@@ -20771,6 +24536,7 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/2026-12-18｜局部提速后，经营收益取决于下一个瓶颈.md"
    ],
    "desc": "- [主来源](<https://m.nbd.com.cn/articles/2026-12-12/4676911.html>)；扫描：2026-12-12 / 其他渠道 / C1",
@@ -20784,7 +24550,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://wjw.beijing.gov.cn/xwzx20031/jcdt/202612/t202612114983489.html>)；扫描：2026-",
    "wordCount": 248
@@ -20797,7 +24564,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://www.163.com/dy/article/LDTIPPQ805118UGF.html>)；扫描：2026-12-12 / 其他渠道 / C16",
    "wordCount": 246
@@ -20811,7 +24579,8 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://www.36kr.com/p/4107734538258177>)；36氪，作者吴怼怼，2026-12-11 20:29。",
    "wordCount": 1022
@@ -20824,7 +24593,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://wpnews.pro/news/it-took-us-1600-hours-to-build-our-ai-vp-of-revenue-who-o",
    "wordCount": 439
@@ -20838,6 +24608,7 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/2026-12-18｜脚手架可以简化，写入护栏不能一起减.md"
    ],
    "desc": "- [主来源](<https://www.xmsumi.com/detail/4836>)；扫描：2026-12-13 / 其他渠道 / C1768。",
@@ -20853,6 +24624,7 @@ window.OBSIDIAN_DATA = {
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
     "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/2026-12-18｜个人助理不只准时提醒，还要把下一件事接上.md"
    ],
    "desc": "- [主来源](<https://www.qbitai.com/2026/12/516677.html>)；量子位，作者一水，2026-12-12 10:40。",
@@ -20866,7 +24638,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://workingsurface.ai/issues/2026-12-13/>)；扫描：2026-12-13 / 其他渠道 / C1798。",
    "wordCount": 296
@@ -20879,7 +24652,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://aiintelreport.com/enterprise-ai/walmart-multi-agent-llm-inventory-repleni",
    "wordCount": 278
@@ -20895,6 +24669,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/2026-12-18｜按结果报价，先挑自己能控制的结果.md"
    ],
    "desc": "- [主来源](<https://hbr.org/podcast/2026/12/inside-bairongs-bet-on-a-performance-based-ai-wor",
@@ -20908,7 +24683,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://aitest123.com/news/kj3ygd>)；扫描：2026-12-13 / 其他渠道 / B1213-02。",
    "wordCount": 223
@@ -20921,7 +24697,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://www.163.com/dy/article/LE4DKCEF05568W0A.html>)；网易转上银基金《一周早知道》，作者徐能煊（权益投研部",
    "wordCount": 1220
@@ -20934,7 +24711,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://www.vlsi.kr/zh/ai-agent-call-screening-zh/>)；扫描：2026-12-14 / 其他渠道 / B1214",
    "wordCount": 303
@@ -20948,6 +24726,7 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/AI趋势判断框架：从能力出现到真正被采用.md"
    ],
    "desc": "- [主来源](<https://www.bbtnews.com.cn/2026/1214/613894.shtml>)；北京商报，作者魏蔚、鲁芹，2026-12-14。",
@@ -20962,6 +24741,7 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/2026-12-18｜从失败样本提取隐性业务规则.md"
    ],
    "desc": "- [主来源](<https://www.woshipm.com/ai/6504321.html>)；扫描：2026-12-14 / 公众号星标 / A1214-01。",
@@ -20976,6 +24756,7 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/2026-12-18｜P1 提炼：企业 Agent 的四个验收单位.md",
     "60_问题与洞察/我的洞察/2026-12-18｜局部提速后，经营收益取决于下一个瓶颈.md",
     "60_问题与洞察/我的洞察/AI趋势判断框架：从能力出现到真正被采用.md"
@@ -20991,7 +24772,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 来源：平板微信「我 → 收藏 → 链接」收藏夹，公众号文章。",
    "wordCount": 7487
@@ -21009,6 +24791,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/未整理｜2026-12-14｜抖音分享｜AI审美提升的5个网页质感宝藏网站.md",
     "30_资料库/原始资料/未整理｜2026-12-14｜抖音分享｜Vibecoding界面美观的6个组件库.md"
    ],
@@ -21028,6 +24811,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/未整理｜2026-12-14｜抖音分享｜4个UI Skill实测网页是否更好看.md",
     "30_资料库/原始资料/未整理｜2026-12-14｜抖音分享｜Vibecoding界面美观的6个组件库.md"
    ],
@@ -21047,6 +24831,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/未整理｜2026-12-14｜抖音分享｜4个UI Skill实测网页是否更好看.md",
     "30_资料库/原始资料/未整理｜2026-12-14｜抖音分享｜AI审美提升的5个网页质感宝藏网站.md"
    ],
@@ -21061,7 +24846,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://www.163.com/dy/article/LE6GMVEP0556MU7A.html>)；扫描：2026-12-15 / 其他渠道 / B12",
    "wordCount": 310
@@ -21074,7 +24860,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://www.163.com/dy/article/LE7INFVJ0511805E.html>)；扫描：2026-12-15 / 其他渠道 / B12",
    "wordCount": 254
@@ -21087,7 +24874,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://en.yna.co.kr/view/AEN20261215001300320>)；扫描：2026-12-15 / 其他渠道 / B1215-01。",
    "wordCount": 231
@@ -21103,7 +24891,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/电商与跨境电商与AI/电商与跨境电商与AI专题"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 来源：X（Twitter）账号 Jason091 发布的独立站案例分享文章；录入方式为对话直录（通道 B，不发 WorkBuddy 牌号）。",
    "wordCount": 7148
@@ -21116,7 +24905,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://www.cnr.cn/mspd/jrhm/20261216/t20261216527906177.shtml>)；扫描：2026-12-16 / ",
    "wordCount": 467
@@ -21131,6 +24921,7 @@ window.OBSIDIAN_DATA = {
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
     "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/2026-12-18｜FDE 的第二次验收：客户能自己改一条业务口径.md"
    ],
    "desc": "- [主来源](<https://dy.163.com/article/LE77GS4705568W0A.html>)；网易订阅，2026-12-15 18:14，来源新浪财经；受",
@@ -21144,7 +24935,8 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md"
+    "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://www.helpnetsecurity.com/2026/12/16/bloom-unauthorized-ai-commands-report/",
    "wordCount": 281
@@ -21158,6 +24950,7 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/2026-12-18｜按结果报价，先挑自己能控制的结果.md",
     "60_问题与洞察/我的洞察/AI趋势判断框架：从能力出现到真正被采用.md"
    ],
@@ -21173,6 +24966,7 @@ window.OBSIDIAN_DATA = {
    "links": [],
    "backlinks": [
     "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "60_问题与洞察/我的洞察/2026-12-18｜P1 提炼：企业 Agent 的四个验收单位.md"
    ],
    "desc": "- [主来源](<https://arxiv.org/html/2612.19981v1>)；扫描：2026-12-18 / 其他渠道 / B1218-01。",
@@ -21186,10 +24980,37 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- [主来源](<https://www.cnstock.com/commonDetail/844543>)；中国证券网·上海证券报，2026-12-18 14:18；记者/署名稿",
    "wordCount": 1334
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-20｜微信公众号｜MiniMax开源AI智能体运行平台：企业可自主搭建AI Agent系统.md",
+   "title": "MiniMax开源AI智能体运行平台：企业可自主搭建AI Agent系统",
+   "updated": "2026-12-20",
+   "updatedTime": "2026-12-20 14:25",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
+   "desc": "- 来源：微信公众号收藏（平板微信收藏夹，通道 B 对话直录，不发 WorkBuddy 牌号）",
+   "wordCount": 6488
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-20｜微信公众号｜天府新区的行政主体可能要迎来变数？.md",
+   "title": "天府新区的行政主体可能要迎来变数？",
+   "updated": "2026-12-20",
+   "updatedTime": "2026-12-20 14:32",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
+   "desc": "- 来源：微信公众号收藏（平板微信收藏夹，通道 B 对话直录，不发 WorkBuddy 牌号）",
+   "wordCount": 2913
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-20｜抖音分享｜Orca零基础全套教程：我如何管住8个AI干活.md",
@@ -21198,7 +25019,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-20 10:46",
    "topic": "raw",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 来源：抖音收藏（授权账号本人收藏；通道 B 对话直录，不发 WorkBuddy 牌号）",
    "wordCount": 11448
   },
@@ -21212,7 +25035,9 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/已整理｜2026-12-20｜抖音分享｜Antigravity反重力三篇上手教程合集：登录排障模型分工编排权限规则与迁移",
     "30_资料库/原始资料/未整理｜2026-12-20｜抖音分享｜谷歌反重力Antigravity保姆级教程：零基础一次讲透"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 来源：抖音收藏（授权账号本人收藏；通道 B 对话直录，不发 WorkBuddy 牌号）",
    "wordCount": 5015
   },
@@ -21226,6 +25051,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/已整理｜2026-12-20｜抖音分享｜Antigravity反重力三篇上手教程合集：登录排障模型分工编排权限规则与迁移"
    ],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/未整理｜2026-12-20｜抖音分享｜谷歌反重力AI会员：5个隐藏福利与档位选择.md"
    ],
    "desc": "- 来源：抖音收藏（授权账号本人收藏；通道 B 对话直录，不发 WorkBuddy 牌号）",
@@ -21243,7 +25069,9 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未AI系统×腾讯ADP目标架构基线",
     "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/企业级办公Agent：从个人提效到对经营结果负责（2026年11月行业观察）"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 来源：用户贴入的 ChatGPT 对话总结稿，非厂商官方文档原文、非独立检索结果。",
    "wordCount": 4691
   },
@@ -21259,7 +25087,9 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/企业AI与智能体商业化/05_行业案例与外部证据/零一万物落地流程与MaaS架构深度拆解：从四阶段十二步到万智万策双平台与己未文化对照",
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点运行契约与验收口径"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 来源：用户与 ChatGPT 的讨论整理稿，2026-11-17 贴入知识库。",
    "wordCount": 5953
   },
@@ -21276,7 +25106,8 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-11-20｜极客公园｜腾讯AI投入叙事演进两篇合并（3月19日+11月19日）"
    ],
    "backlinks": [
-    "70_知识流水线/A_原始资料.md"
+    "70_知识流水线/A_原始资料.md",
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "- 来源：用户 2026-11-25 口述的个人研究复盘，由豆包整理成结构化记录；非公开文章逐字稿，属对话总结（summaryonly）。",
    "wordCount": 5521
@@ -21293,7 +25124,9 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI Agent工程知识/03_生产级工程与架构/企业生产级AI体系框架：从基础设施到智能体与业务应用",
     "60_问题与洞察/徐总问题专题库/01_AI产业链与基础设施/2026-09-08_算力紧张与AI泡沫：同一个硬币的两面——供给约束与需求真实性的交叉判断"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
+   ],
    "desc": "- 文章标题：AI泡沫为何体感犹在，这场圆桌对话给出最新产业判断（虎嗅转载；原始出处为微信公众号「和讯」，作者康嘉林）。",
    "wordCount": 7540
   },
@@ -21305,6 +25138,7 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/已整理｜2026-12-13｜微信公众号｜FDE走进央国企！一个三年AI项目的落地复盘.md"
    ],
    "desc": "text",
@@ -21318,6 +25152,7 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "links": [],
    "backlinks": [
+    "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "30_资料库/原始资料/已整理｜2026-12-13｜微信公众号｜重磅！Anthropic公开企业Agent落地手册.md"
    ],
    "desc": "text",
@@ -21398,7 +25233,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "数据与知识资产",
-   "matched": 135,
+   "matched": 137,
    "status": "已形成"
   },
   {
@@ -22889,7 +26724,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 180,
-  "fetchedAt": "2026年12月20日 12:50"
+  "fetchedAt": "2026年12月20日 14:50"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -22966,6 +26801,56 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "70_知识流水线/自动体检与索引快照/知识库自动体检报告.md",
+   "title": "知识库自动体检报告",
+   "updated": "2026-12-20",
+   "updatedTime": "2026-12-20 14:48",
+   "topic": "pipeline",
+   "topicName": "知识流水线",
+   "wordCount": 6893,
+   "desc": "- 生成时间：2026-12-20 14:48:12（北京时间，Asia/Shanghai，UTC+8）"
+  },
+  {
+   "path": "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
+   "title": "知识库自动索引快照",
+   "updated": "2026-12-20",
+   "updatedTime": "2026-12-20 14:48",
+   "topic": "pipeline",
+   "topicName": "知识流水线",
+   "wordCount": 164639,
+   "desc": "- 生成时间：2026-12-20 14:48:12（北京时间，Asia/Shanghai，UTC+8）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-20｜微信公众号｜天府新区的行政主体可能要迎来变数？.md",
+   "title": "天府新区的行政主体可能要迎来变数？",
+   "updated": "2026-12-20",
+   "updatedTime": "2026-12-20 14:32",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 2913,
+   "desc": "- 来源：微信公众号收藏（平板微信收藏夹，通道 B 对话直录，不发 WorkBuddy 牌号）"
+  },
+  {
+   "path": "70_知识流水线/A_原始资料.md",
+   "title": "A_原始资料",
+   "updated": "2026-12-20",
+   "updatedTime": "2026-12-20 14:26",
+   "topic": "pipeline",
+   "topicName": "知识流水线",
+   "wordCount": 160018,
+   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-20｜微信公众号｜MiniMax开源AI智能体运行平台：企业可自主搭建AI Agent系统.md",
+   "title": "MiniMax开源AI智能体运行平台：企业可自主搭建AI Agent系统",
+   "updated": "2026-12-20",
+   "updatedTime": "2026-12-20 14:25",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 6488,
+   "desc": "- 来源：微信公众号收藏（平板微信收藏夹，通道 B 对话直录，不发 WorkBuddy 牌号）"
+  },
+  {
    "path": "30_资料库/原始资料/未整理 - 2026-12-20 - MX狗哥 - 山东与腾讯培养FDE.md",
    "title": "未整理 - 2026-12-20 - MX狗哥 - 山东与腾讯培养FDE",
    "updated": "2026-12-20",
@@ -22974,16 +26859,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "原始资料 / 养料",
    "wordCount": 2892,
    "desc": "来源：MX狗哥（@RachidSettas）"
-  },
-  {
-   "path": "70_知识流水线/A_原始资料.md",
-   "title": "A_原始资料",
-   "updated": "2026-12-20",
-   "updatedTime": "2026-12-20 11:03",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 159101,
-   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-20｜抖音分享｜谷歌反重力AI会员：5个隐藏福利与档位选择.md",
