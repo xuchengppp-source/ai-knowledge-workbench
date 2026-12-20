@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-21",
- "generatedTime": "2026-12-21 00:51",
+ "generatedTime": "2026-12-21 02:52",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 17,
- "weeklyChanges": 2893,
+ "weeklyPages": 22,
+ "weeklyChanges": 2898,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-20｜AI知识增量整理.md",
  "topics": [
@@ -96,7 +96,7 @@ window.OBSIDIAN_DATA = {
    "key": "notes",
    "icon": "📝",
    "v3group": "personal",
-   "count": 64
+   "count": 69
   },
   {
    "name": "豆包工作区",
@@ -14836,6 +14836,71 @@ window.OBSIDIAN_DATA = {
    "wordCount": 6018
   },
   {
+   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-16.md",
+   "title": "2026-12-16",
+   "updated": "2026-12-21",
+   "updatedTime": "2026-12-21 01:32",
+   "topic": "notes",
+   "links": [
+    "任务面板与知识库/每日工作记录/2026-12-16"
+   ],
+   "backlinks": [],
+   "desc": "- 类型：生活事件 / 地点打卡",
+   "wordCount": 1325
+  },
+  {
+   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-17.md",
+   "title": "2026-12-17",
+   "updated": "2026-12-21",
+   "updatedTime": "2026-12-21 01:32",
+   "topic": "notes",
+   "links": [
+    "任务面板与知识库/每日工作记录/2026-12-17"
+   ],
+   "backlinks": [],
+   "desc": "- 类型：人际关系 / 社交饭局",
+   "wordCount": 1615
+  },
+  {
+   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-18.md",
+   "title": "2026-12-18",
+   "updated": "2026-12-21",
+   "updatedTime": "2026-12-21 01:32",
+   "topic": "notes",
+   "links": [
+    "任务面板与知识库/每日工作记录/2026-12-18"
+   ],
+   "backlinks": [],
+   "desc": "- 类型：工作事项（日历事件登记在随记，工作日志见当日工作记录）",
+   "wordCount": 1974
+  },
+  {
+   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-19.md",
+   "title": "2026-12-19",
+   "updated": "2026-12-21",
+   "updatedTime": "2026-12-21 01:32",
+   "topic": "notes",
+   "links": [
+    "任务面板与知识库/每日工作记录/2026-12-19"
+   ],
+   "backlinks": [],
+   "desc": "- 类型：生活事件 / 人际关系 / 个人状态",
+   "wordCount": 980
+  },
+  {
+   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-20.md",
+   "title": "2026-12-20",
+   "updated": "2026-12-21",
+   "updatedTime": "2026-12-21 01:25",
+   "topic": "notes",
+   "links": [
+    "任务面板与知识库/每日工作记录/2026-12-20"
+   ],
+   "backlinks": [],
+   "desc": "- 类型：个人使用记录 / AI 工具实践",
+   "wordCount": 2057
+  },
+  {
    "path": "10_个人生活与个人管理/徐总每日随记/当日记录/当日记录说明.md",
    "title": "当日记录说明",
    "updated": "2026-09-09",
@@ -25337,7 +25402,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "评测与可观测性",
-   "matched": 8,
+   "matched": 9,
    "status": "已形成"
   },
   {
@@ -26802,8 +26867,8 @@ window.OBSIDIAN_DATA = {
     "assignee": "豆包助手"
    }
   ],
-  "total": 183,
-  "fetchedAt": "2026年12月21日 00:51"
+  "total": 184,
+  "fetchedAt": "2026年12月21日 02:52"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -26879,6 +26944,56 @@ window.OBSIDIAN_DATA = {
   }
  ],
  "recentUpdates": [
+  {
+   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-16.md",
+   "title": "2026-12-16",
+   "updated": "2026-12-21",
+   "updatedTime": "2026-12-21 01:32",
+   "topic": "notes",
+   "topicName": "徐总每日随记",
+   "wordCount": 1325,
+   "desc": "- 类型：生活事件 / 地点打卡"
+  },
+  {
+   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-17.md",
+   "title": "2026-12-17",
+   "updated": "2026-12-21",
+   "updatedTime": "2026-12-21 01:32",
+   "topic": "notes",
+   "topicName": "徐总每日随记",
+   "wordCount": 1615,
+   "desc": "- 类型：人际关系 / 社交饭局"
+  },
+  {
+   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-18.md",
+   "title": "2026-12-18",
+   "updated": "2026-12-21",
+   "updatedTime": "2026-12-21 01:32",
+   "topic": "notes",
+   "topicName": "徐总每日随记",
+   "wordCount": 1974,
+   "desc": "- 类型：工作事项（日历事件登记在随记，工作日志见当日工作记录）"
+  },
+  {
+   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-19.md",
+   "title": "2026-12-19",
+   "updated": "2026-12-21",
+   "updatedTime": "2026-12-21 01:32",
+   "topic": "notes",
+   "topicName": "徐总每日随记",
+   "wordCount": 980,
+   "desc": "- 类型：生活事件 / 人际关系 / 个人状态"
+  },
+  {
+   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-20.md",
+   "title": "2026-12-20",
+   "updated": "2026-12-21",
+   "updatedTime": "2026-12-21 01:25",
+   "topic": "notes",
+   "topicName": "徐总每日随记",
+   "wordCount": 2057,
+   "desc": "- 类型：个人使用记录 / AI 工具实践"
+  },
   {
    "path": "70_知识流水线/每日学习整理/2026-12-20｜AI知识增量整理.md",
    "title": "2026-12-20｜AI知识增量整理",
