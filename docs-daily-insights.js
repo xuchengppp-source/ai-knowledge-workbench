@@ -1,7 +1,28 @@
 window.AI_DAILY_INSIGHTS = {
   "updated": "2026-12-20",
-  "edition": "首期编辑版",
+  "edition": "08:50 每日更新",
   "cards": [
+    {
+      "id": "agent-outcome-verifiability",
+      "topic": "企业 Agent 上线验收",
+      "title": "Agent 会交结果，不代表结果可核验",
+      "why": "两项新研究分别看到：工具没明确报错时，问答 Agent 仍可能带着错误证据作答；研究人员审查 Agent 时，也经常说不清它做了什么。验收应把「做成」和「能否从记录核对做成了什么」分开测。",
+      "watch": "抽查一批报成功的真实任务：用结果回读、来源和操作记录，能否不靠模型复述就确认关键步骤？",
+      "sources": [
+        {
+          "title": "Silent Failures in Tool-Using LLM Agents",
+          "url": "https://arxiv.org/abs/2612.26750v1",
+          "priority": "P2",
+          "note": "问答检索预印本：明确错误或空结果往往能让模型停下，未显式暴露的错误更容易被当成有效输入。不能外推企业故障比例。"
+        },
+        {
+          "title": "OpenAI：测量人类对研究智能体的监督",
+          "url": "https://openai.com/index/human-oversight-of-ai-research/",
+          "priority": "P2",
+          "note": "94 位内部研究人员回答 540 道理解问题，43% 的回答自报不确定。衡量的是对 Agent 工作的理解，不是企业审批的准确率。"
+        }
+      ]
+    },
     {
       "id": "agent-reuse",
       "topic": "企业落地",
