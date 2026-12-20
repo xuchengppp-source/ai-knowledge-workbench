@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-20",
- "generatedTime": "2026-12-20 10:50",
+ "generatedTime": "2026-12-20 12:50",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 7,
- "weeklyChanges": 684,
+ "weeklyPages": 10,
+ "weeklyChanges": 690,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-18｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 559
+   "count": 562
   }
  ],
  "nodes": [
@@ -344,7 +344,7 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-20",
-   "updatedTime": "2026-12-20 10:37",
+   "updatedTime": "2026-12-20 11:03",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -504,6 +504,8 @@ window.OBSIDIAN_DATA = {
     "已整理｜2026-12-20｜抖音分享｜Antigravity反重力三篇上手教程合集：登录排障模型分工编排权限规则与迁移\\",
     "40_专题知识库/AI/Codex/技术分析：Google Antigravity 编码Agent——模型分工编排、权限规则与跨工具迁移（对照 Codex 与 Claude Code）",
     "30_资料库/原始资料/未整理｜2026-12-20｜抖音分享｜Orca零基础全套教程：我如何管住8个AI干活\\",
+    "30_资料库/原始资料/未整理｜2026-12-20｜抖音分享｜谷歌反重力Antigravity保姆级教程：零基础一次讲透\\",
+    "30_资料库/原始资料/未整理｜2026-12-20｜抖音分享｜谷歌反重力AI会员：5个隐藏福利与档位选择\\",
     "30_资料库/原始资料/部分回流｜2026-11-15｜用户提供｜企业级Agent与通用Agent分界线：身份授权执行审计恢复控制链与WorkBuddy×ADP权限对照（ChatGPT总结）\\",
     "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/企业AI平台架构：业务工作台、统一控制面与运行服务\\",
     "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/生产级AI Agent成熟度评估框架：八维五阶评估模型与行业适配\\",
@@ -1221,7 +1223,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜读懂Token经济学：AI产业底层账本.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 158152
+   "wordCount": 159101
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -17451,9 +17453,25 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI Agent工程知识/05_多Agent与运行治理/多智能体协作闭环方法：主控-规划-执行-验收",
     "40_专题知识库/AI/AI Agent工程知识/03_生产级工程与架构/企业生产级AI体系框架：从基础设施到智能体与业务应用"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "30_资料库/原始资料/未整理｜2026-12-20｜抖音分享｜谷歌反重力AI会员：5个隐藏福利与档位选择.md",
+    "30_资料库/原始资料/未整理｜2026-12-20｜抖音分享｜谷歌反重力Antigravity保姆级教程：零基础一次讲透.md"
+   ],
    "desc": "- 合集说明：三篇抖音收藏教程同属谷歌 Antigravity（反重力）上手主题，按用户 2026-12-20 指令合并为一条原始记录；分节保留各视频原文，观点与口径归属到具体视频",
    "wordCount": 11791
+  },
+  {
+   "path": "30_资料库/原始资料/未整理 - 2026-12-20 - MX狗哥 - 山东与腾讯培养FDE.md",
+   "title": "未整理 - 2026-12-20 - MX狗哥 - 山东与腾讯培养FDE",
+   "updated": "2026-12-20",
+   "updatedTime": "2026-12-20 12:48",
+   "topic": "raw",
+   "links": [
+    "企业AI与智能体商业化专题"
+   ],
+   "backlinks": [],
+   "desc": "来源：MX狗哥（@RachidSettas）",
+   "wordCount": 2892
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-10-15｜P1证据摘记｜影刀1500个Agent踩坑：从Agent数量转向真实岗位.md",
@@ -21185,6 +21203,35 @@ window.OBSIDIAN_DATA = {
    "wordCount": 11448
   },
   {
+   "path": "30_资料库/原始资料/未整理｜2026-12-20｜抖音分享｜谷歌反重力AI会员：5个隐藏福利与档位选择.md",
+   "title": "谷歌反重力 AI 会员：5 个隐藏福利与档位选择",
+   "updated": "2026-12-20",
+   "updatedTime": "2026-12-20 11:03",
+   "topic": "raw",
+   "links": [
+    "30_资料库/原始资料/已整理｜2026-12-20｜抖音分享｜Antigravity反重力三篇上手教程合集：登录排障模型分工编排权限规则与迁移",
+    "30_资料库/原始资料/未整理｜2026-12-20｜抖音分享｜谷歌反重力Antigravity保姆级教程：零基础一次讲透"
+   ],
+   "backlinks": [],
+   "desc": "- 来源：抖音收藏（授权账号本人收藏；通道 B 对话直录，不发 WorkBuddy 牌号）",
+   "wordCount": 5015
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-20｜抖音分享｜谷歌反重力Antigravity保姆级教程：零基础一次讲透.md",
+   "title": "谷歌反重力 Antigravity 保姆级教程：零基础一次讲透",
+   "updated": "2026-12-20",
+   "updatedTime": "2026-12-20 11:03",
+   "topic": "raw",
+   "links": [
+    "30_资料库/原始资料/已整理｜2026-12-20｜抖音分享｜Antigravity反重力三篇上手教程合集：登录排障模型分工编排权限规则与迁移"
+   ],
+   "backlinks": [
+    "30_资料库/原始资料/未整理｜2026-12-20｜抖音分享｜谷歌反重力AI会员：5个隐藏福利与档位选择.md"
+   ],
+   "desc": "- 来源：抖音收藏（授权账号本人收藏；通道 B 对话直录，不发 WorkBuddy 牌号）",
+   "wordCount": 6693
+  },
+  {
    "path": "30_资料库/原始资料/部分回流｜2026-11-15｜用户提供｜企业级Agent与通用Agent分界线：身份授权执行审计恢复控制链与WorkBuddy×ADP权限对照（ChatGPT总结）.md",
    "title": "企业级 Agent 与个人通用 Agent 分界线：身份—授权—执行—审计—恢复控制链与 WorkBuddy×ADP 权限对照（ChatGPT 总结）",
    "updated": "2026-12-13",
@@ -21381,7 +21428,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "业务交付与 FDE",
-   "matched": 111,
+   "matched": 112,
    "status": "已形成"
   },
   {
@@ -22255,7 +22302,7 @@ window.OBSIDIAN_DATA = {
      "path": "40_专题知识库/AI/企业AI与智能体商业化/企业AI与智能体商业化专题.md",
      "title": "企业AI与智能体商业化专题",
      "kind": "note",
-     "wordCount": 23466,
+     "wordCount": 23502,
      "excerpt": "企业 AI 与智能体商业化专题上级：40_专题知识库/AI/00_AI专题总览认知总入口：40_专题知识库/AI/01_企业AI与生产级Agent总框架。本专题是总框架在商业交付、FDE 方法和案例上的展开，不另定义第二",
      "hasBody": true
     }
@@ -22842,7 +22889,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 180,
-  "fetchedAt": "2026年12月20日 10:50"
+  "fetchedAt": "2026年12月20日 12:50"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -22919,6 +22966,46 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "30_资料库/原始资料/未整理 - 2026-12-20 - MX狗哥 - 山东与腾讯培养FDE.md",
+   "title": "未整理 - 2026-12-20 - MX狗哥 - 山东与腾讯培养FDE",
+   "updated": "2026-12-20",
+   "updatedTime": "2026-12-20 12:48",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 2892,
+   "desc": "来源：MX狗哥（@RachidSettas）"
+  },
+  {
+   "path": "70_知识流水线/A_原始资料.md",
+   "title": "A_原始资料",
+   "updated": "2026-12-20",
+   "updatedTime": "2026-12-20 11:03",
+   "topic": "pipeline",
+   "topicName": "知识流水线",
+   "wordCount": 159101,
+   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-20｜抖音分享｜谷歌反重力AI会员：5个隐藏福利与档位选择.md",
+   "title": "谷歌反重力 AI 会员：5 个隐藏福利与档位选择",
+   "updated": "2026-12-20",
+   "updatedTime": "2026-12-20 11:03",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 5015,
+   "desc": "- 来源：抖音收藏（授权账号本人收藏；通道 B 对话直录，不发 WorkBuddy 牌号）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-20｜抖音分享｜谷歌反重力Antigravity保姆级教程：零基础一次讲透.md",
+   "title": "谷歌反重力 Antigravity 保姆级教程：零基础一次讲透",
+   "updated": "2026-12-20",
+   "updatedTime": "2026-12-20 11:03",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 6693,
+   "desc": "- 来源：抖音收藏（授权账号本人收藏；通道 B 对话直录，不发 WorkBuddy 牌号）"
+  },
+  {
    "path": "30_资料库/原始资料/未整理｜2026-12-20｜抖音分享｜Orca零基础全套教程：我如何管住8个AI干活.md",
    "title": "Orca零基础全套教程：我如何管住8个AI干活",
    "updated": "2026-12-20",
@@ -22927,16 +23014,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "原始资料 / 养料",
    "wordCount": 11448,
    "desc": "- 来源：抖音收藏（授权账号本人收藏；通道 B 对话直录，不发 WorkBuddy 牌号）"
-  },
-  {
-   "path": "70_知识流水线/A_原始资料.md",
-   "title": "A_原始资料",
-   "updated": "2026-12-20",
-   "updatedTime": "2026-12-20 10:37",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 158152,
-   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
   },
   {
    "path": "90_系统与协作/任务面板与知识库/智能体协作-任务面板操作手册.md",
