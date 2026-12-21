@@ -1,7 +1,26 @@
 window.AI_DAILY_INSIGHTS = {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "edition": "08:50 每日更新",
   "cards": [
+    {
+      "id": "agent-memory-recoverable-context",
+      "topic": "Agent 记忆与长任务",
+      "title": "Agent 记忆的验收，要看它能否找回正确依据并接着做",
+      "why": "长任务不必一直把旧聊天塞给模型。两组研究分别测试了从旧对话找出隐含线索来办事，以及压缩上下文后按需取回原文。选记忆方案时，应测线索能不能支撑下一步，而不是只比窗口大小或存了多少对话。",
+      "watch": "用同一模型和任务做对照：把关键决定放到早期、再在后续更正，看压缩或换会话之后，能否按最新决定继续、引用原始依据，以及每个成功任务实际花多少。",
+      "sources": [
+        {
+          "title": "Memanto：以 600 个模拟工作任务评测记忆",
+          "url": "https://arxiv.org/abs/2611.28231",
+          "note": "要求 Agent 自己判定要查什么并用来执行，完成 503 项。与其他方案比较时模型和迭代预算不同，只能比较整套系统，不能把提升都归给检索。"
+        },
+        {
+          "title": "NVIDIA NOOA：让模型按需压缩和取回上下文",
+          "url": "https://nvidia-nemo.github.io/Applied-Research/dev-notes/posts/2026-11-23-model-driven-context-management/",
+          "note": "在文档评测的 32K 条件下，GPT 的准确率从 21% 到 56%；不同模型表现不同。这是有限条件下的测试，不能直接外推生产效果。"
+        }
+      ]
+    },
     {
       "id": "agent-outcome-verifiability",
       "topic": "企业 Agent 上线验收",
