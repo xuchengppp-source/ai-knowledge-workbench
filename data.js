@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-21",
- "generatedTime": "2026-12-21 12:03",
+ "generatedTime": "2026-12-21 12:52",
  "rootTitle": "徐总的知识库",
  "weeklyPages": 24,
- "weeklyChanges": 2900,
+ "weeklyChanges": 2901,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-20｜AI知识增量整理.md",
  "topics": [
@@ -8660,15 +8660,17 @@ window.OBSIDIAN_DATA = {
    "path": "90_系统与协作/Codex工作区/Orca 6.3 中转搭建记录.md",
    "title": "Orca × Right Code｜Codex 6.3 中转搭建记录",
    "updated": "2026-12-21",
-   "updatedTime": "2026-12-21 12:02",
+   "updatedTime": "2026-12-21 12:11",
    "topic": "codex",
    "links": [
     "Orca当前配置与日常使用方式",
     "20_工作与项目/徐总全局思维导图｜立项与推进"
    ],
-   "backlinks": [],
+   "backlinks": [
+    "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-21.md"
+   ],
    "desc": "搭建任务卡：KNOWLEDGEPIP-219",
-   "wordCount": 4551
+   "wordCount": 5435
   },
   {
    "path": "90_系统与协作/Codex工作区/任务级会话隔离工作法.md",
@@ -14918,12 +14920,14 @@ window.OBSIDIAN_DATA = {
    "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-21.md",
    "title": "2026-12-21",
    "updated": "2026-12-21",
-   "updatedTime": "2026-12-21 09:58",
+   "updatedTime": "2026-12-21 12:35",
    "topic": "notes",
-   "links": [],
+   "links": [
+    "90_系统与协作/Codex工作区/Orca 6.3 中转搭建记录"
+   ],
    "backlinks": [],
    "desc": "- 类型：工具试用 / Agent 配置",
-   "wordCount": 645
+   "wordCount": 1280
   },
   {
    "path": "10_个人生活与个人管理/徐总每日随记/当日记录/当日记录说明.md",
@@ -26893,7 +26897,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 185,
-  "fetchedAt": "2026年12月21日 12:03"
+  "fetchedAt": "2026年12月21日 12:53"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -26970,24 +26974,24 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
-   "path": "90_系统与协作/Codex工作区/Orca 6.3 中转搭建记录.md",
-   "title": "Orca × Right Code｜Codex 6.3 中转搭建记录",
-   "updated": "2026-12-21",
-   "updatedTime": "2026-12-21 12:02",
-   "topic": "codex",
-   "topicName": "Codex 工作区",
-   "wordCount": 4551,
-   "desc": "搭建任务卡：KNOWLEDGEPIP-219"
-  },
-  {
    "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-21.md",
    "title": "2026-12-21",
    "updated": "2026-12-21",
-   "updatedTime": "2026-12-21 09:58",
+   "updatedTime": "2026-12-21 12:35",
    "topic": "notes",
    "topicName": "徐总每日随记",
-   "wordCount": 645,
+   "wordCount": 1280,
    "desc": "- 类型：工具试用 / Agent 配置"
+  },
+  {
+   "path": "90_系统与协作/Codex工作区/Orca 6.3 中转搭建记录.md",
+   "title": "Orca × Right Code｜Codex 6.3 中转搭建记录",
+   "updated": "2026-12-21",
+   "updatedTime": "2026-12-21 12:11",
+   "topic": "codex",
+   "topicName": "Codex 工作区",
+   "wordCount": 5435,
+   "desc": "搭建任务卡：KNOWLEDGEPIP-219"
   },
   {
    "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-16.md",
