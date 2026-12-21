@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
- "generatedAt": "2026-12-21",
- "generatedTime": "2026-12-21 23:32",
+ "generatedAt": "2026-12-22",
+ "generatedTime": "2026-12-22 01:33",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 25,
- "weeklyChanges": 2904,
+ "weeklyPages": 8,
+ "weeklyChanges": 11,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-21｜AI知识增量整理.md",
  "topics": [
@@ -14936,15 +14936,15 @@ window.OBSIDIAN_DATA = {
   {
    "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-21.md",
    "title": "2026-12-21",
-   "updated": "2026-12-21",
-   "updatedTime": "2026-12-21 12:35",
+   "updated": "2026-12-22",
+   "updatedTime": "2026-12-22 01:15",
    "topic": "notes",
    "links": [
     "90_系统与协作/Codex工作区/Orca 6.3 中转搭建记录"
    ],
    "backlinks": [],
    "desc": "- 类型：工具试用 / Agent 配置",
-   "wordCount": 1280
+   "wordCount": 1849
   },
   {
    "path": "10_个人生活与个人管理/徐总每日随记/当日记录/当日记录说明.md",
@@ -26914,7 +26914,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 186,
-  "fetchedAt": "2026年12月21日 23:32"
+  "fetchedAt": "2026年12月22日 01:33"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -26991,6 +26991,16 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-21.md",
+   "title": "2026-12-21",
+   "updated": "2026-12-22",
+   "updatedTime": "2026-12-22 01:15",
+   "topic": "notes",
+   "topicName": "徐总每日随记",
+   "wordCount": 1849,
+   "desc": "- 类型：工具试用 / Agent 配置"
+  },
+  {
    "path": "70_知识流水线/每日学习整理/2026-12-21｜AI知识增量整理.md",
    "title": "2026-12-21｜AI知识增量整理",
    "updated": "2026-12-21",
@@ -27009,16 +27019,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "Codex 工作区",
    "wordCount": 5892,
    "desc": "搭建任务卡：KNOWLEDGEPIP-219"
-  },
-  {
-   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-21.md",
-   "title": "2026-12-21",
-   "updated": "2026-12-21",
-   "updatedTime": "2026-12-21 12:35",
-   "topic": "notes",
-   "topicName": "徐总每日随记",
-   "wordCount": 1280,
-   "desc": "- 类型：工具试用 / Agent 配置"
   },
   {
    "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-16.md",
@@ -27069,185 +27069,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "徐总每日随记",
    "wordCount": 2057,
    "desc": "- 类型：个人使用记录 / AI 工具实践"
-  },
-  {
-   "path": "70_知识流水线/每日学习整理/2026-12-20｜AI知识增量整理.md",
-   "title": "2026-12-20｜AI知识增量整理",
-   "updated": "2026-12-20",
-   "updatedTime": "2026-12-20 23:02",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 4456,
-   "desc": "- 日期：2026-12-20（周日）"
-  },
-  {
-   "path": "20_工作与项目/多智能体协作任务/徐总个人 Bot 协作架构｜现行版.md",
-   "title": "徐总个人 Bot 协作架构｜现行版",
-   "updated": "2026-12-20",
-   "updatedTime": "2026-12-20 22:29",
-   "topic": "multiagent",
-   "topicName": "多智能体协作",
-   "wordCount": 1796,
-   "desc": "目标是中心，Bot 是手段。 徐总定方向、优先级和结果要求。不设固定的总控对话框，也不把旧总控从 Codex 换成 Dots 或 Orca。能由一个 Bot 做完就不拆；需要多入口"
-  },
-  {
-   "path": "70_知识流水线/A_原始资料.md",
-   "title": "A_原始资料",
-   "updated": "2026-12-20",
-   "updatedTime": "2026-12-20 17:34",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 160334,
-   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-20｜抖音分享｜Orca零基础全套教程：我如何管住8个AI干活.md",
-   "title": "Orca零基础全套教程：我如何管住8个AI干活",
-   "updated": "2026-12-20",
-   "updatedTime": "2026-12-20 17:34",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 11815,
-   "desc": "- 来源：抖音收藏（授权账号本人收藏；通道 B 对话直录，不发 WorkBuddy 牌号）"
-  },
-  {
-   "path": "20_工作与项目/多智能体协作任务/多智能体协作体系总览.md",
-   "title": "多智能体协作体系总览",
-   "updated": "2026-12-20",
-   "updatedTime": "2026-12-20 17:19",
-   "topic": "multiagent",
-   "topicName": "多智能体协作",
-   "wordCount": 16448,
-   "desc": "上级：徐总的知识库 | 20工作与项目/多智能体协作任务/多智能体协作任务专题"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-20｜微信公众号｜MiniMax开源AI智能体运行平台：企业可自主搭建AI Agent系统.md",
-   "title": "MiniMax开源AI智能体运行平台：企业可自主搭建AI Agent系统",
-   "updated": "2026-12-20",
-   "updatedTime": "2026-12-20 16:08",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 6965,
-   "desc": "- 来源：微信公众号收藏（平板微信收藏夹，通道 B 对话直录，不发 WorkBuddy 牌号）"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-20｜微信公众号｜天府新区的行政主体可能要迎来变数？.md",
-   "title": "天府新区的行政主体可能要迎来变数？",
-   "updated": "2026-12-20",
-   "updatedTime": "2026-12-20 15:41",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 3149,
-   "desc": "- 来源：微信公众号收藏（平板微信收藏夹，通道 B 对话直录，不发 WorkBuddy 牌号）"
-  },
-  {
-   "path": "40_专题知识库/政府资源配置与政策落地机制/政府资源配置与政策落地机制专题.md",
-   "title": "政府资源配置与政策落地机制专题",
-   "updated": "2026-12-20",
-   "updatedTime": "2026-12-20 15:41",
-   "topic": "gov",
-   "topicName": "政府资源配置与政策落地",
-   "wordCount": 5318,
-   "desc": "上级：徐总的知识库"
-  },
-  {
-   "path": "40_专题知识库/政府资源配置与政策落地机制/政策对照：国家级新区管委会功能区与一级行政区——两江新区转正案例与天府新区体制参照.md",
-   "title": "政策对照：国家级新区管委会功能区与一级行政区——两江新区转正案例与天府新区体制参照",
-   "updated": "2026-12-20",
-   "updatedTime": "2026-12-20 15:40",
-   "topic": "gov",
-   "topicName": "政府资源配置与政策落地",
-   "wordCount": 3320,
-   "desc": "上级：政府资源配置与政策落地机制专题"
-  },
-  {
-   "path": "70_知识流水线/自动体检与索引快照/知识库自动体检报告.md",
-   "title": "知识库自动体检报告",
-   "updated": "2026-12-20",
-   "updatedTime": "2026-12-20 14:48",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 6893,
-   "desc": "- 生成时间：2026-12-20 14:48:12（北京时间，Asia/Shanghai，UTC+8）"
-  },
-  {
-   "path": "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
-   "title": "知识库自动索引快照",
-   "updated": "2026-12-20",
-   "updatedTime": "2026-12-20 14:48",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 164639,
-   "desc": "- 生成时间：2026-12-20 14:48:12（北京时间，Asia/Shanghai，UTC+8）"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理 - 2026-12-20 - MX狗哥 - 山东与腾讯培养FDE.md",
-   "title": "未整理 - 2026-12-20 - MX狗哥 - 山东与腾讯培养FDE",
-   "updated": "2026-12-20",
-   "updatedTime": "2026-12-20 12:48",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 2892,
-   "desc": "来源：MX狗哥（@RachidSettas）"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-20｜抖音分享｜谷歌反重力AI会员：5个隐藏福利与档位选择.md",
-   "title": "谷歌反重力 AI 会员：5 个隐藏福利与档位选择",
-   "updated": "2026-12-20",
-   "updatedTime": "2026-12-20 11:03",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 5015,
-   "desc": "- 来源：抖音收藏（授权账号本人收藏；通道 B 对话直录，不发 WorkBuddy 牌号）"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-20｜抖音分享｜谷歌反重力Antigravity保姆级教程：零基础一次讲透.md",
-   "title": "谷歌反重力 Antigravity 保姆级教程：零基础一次讲透",
-   "updated": "2026-12-20",
-   "updatedTime": "2026-12-20 11:03",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 6693,
-   "desc": "- 来源：抖音收藏（授权账号本人收藏；通道 B 对话直录，不发 WorkBuddy 牌号）"
-  },
-  {
-   "path": "90_系统与协作/任务面板与知识库/智能体协作-任务面板操作手册.md",
-   "title": "给智能体：任务面板（Taskboard）操作手册",
-   "updated": "2026-12-20",
-   "updatedTime": "2026-12-20 01:27",
-   "topic": "taskboard",
-   "topicName": "任务面板与知识库",
-   "wordCount": 17170,
-   "desc": "先记住这条，所有动作都不跑偏："
-  },
-  {
-   "path": "30_资料库/原始资料/已整理｜2026-12-20｜抖音分享｜Antigravity反重力三篇上手教程合集：登录排障模型分工编排权限规则与迁移.md",
-   "title": "Antigravity反重力三篇上手教程合集：登录排障、模型分工编排、权限规则与工具迁移",
-   "updated": "2026-12-20",
-   "updatedTime": "2026-12-20 01:03",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 11791,
-   "desc": "- 合集说明：三篇抖音收藏教程同属谷歌 Antigravity（反重力）上手主题，按用户 2026-12-20 指令合并为一条原始记录；分节保留各视频原文，观点与口径归属到具体视频"
-  },
-  {
-   "path": "30_资料库/原始资料/部分回流｜2026-12-20｜网页文章｜Agent落地安全与可审计边界：混合云架构、切入条件与基本面估值区分.md",
-   "title": "Agent落地安全与可审计边界：混合云架构、切入条件与基本面估值区分",
-   "updated": "2026-12-20",
-   "updatedTime": "2026-12-20 00:44",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 7540,
-   "desc": "- 文章标题：AI泡沫为何体感犹在，这场圆桌对话给出最新产业判断（虎嗅转载；原始出处为微信公众号「和讯」，作者康嘉林）。"
-  },
-  {
-   "path": "60_问题与洞察/徐总问题专题库/01_AI产业链与基础设施/2026-09-08_算力紧张与AI泡沫：同一个硬币的两面——供给约束与需求真实性的交叉判断.md",
-   "title": "算力紧张与AI泡沫：同一个硬币的两面——供给约束与需求真实性的交叉判断",
-   "updated": "2026-12-20",
-   "topic": "question",
-   "topicName": "问题专题库",
-   "wordCount": 11938,
-   "desc": ""
   }
  ]
 };
