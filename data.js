@@ -1,8 +1,8 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-21",
- "generatedTime": "2026-12-21 08:52",
+ "generatedTime": "2026-12-21 10:52",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 22,
+ "weeklyPages": 23,
  "weeklyChanges": 2898,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-20｜AI知识增量整理.md",
@@ -96,7 +96,7 @@ window.OBSIDIAN_DATA = {
    "key": "notes",
    "icon": "📝",
    "v3group": "personal",
-   "count": 69
+   "count": 70
   },
   {
    "name": "豆包工作区",
@@ -14901,6 +14901,17 @@ window.OBSIDIAN_DATA = {
    "wordCount": 2057
   },
   {
+   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-21.md",
+   "title": "2026-12-21",
+   "updated": "2026-12-21",
+   "updatedTime": "2026-12-21 09:58",
+   "topic": "notes",
+   "links": [],
+   "backlinks": [],
+   "desc": "- 类型：工具试用 / Agent 配置",
+   "wordCount": 645
+  },
+  {
    "path": "10_个人生活与个人管理/徐总每日随记/当日记录/当日记录说明.md",
    "title": "当日记录说明",
    "updated": "2026-09-09",
@@ -26868,7 +26879,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 184,
-  "fetchedAt": "2026年12月21日 08:52"
+  "fetchedAt": "2026年12月21日 10:52"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -26944,6 +26955,16 @@ window.OBSIDIAN_DATA = {
   }
  ],
  "recentUpdates": [
+  {
+   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-21.md",
+   "title": "2026-12-21",
+   "updated": "2026-12-21",
+   "updatedTime": "2026-12-21 09:58",
+   "topic": "notes",
+   "topicName": "徐总每日随记",
+   "wordCount": 645,
+   "desc": "- 类型：工具试用 / Agent 配置"
+  },
   {
    "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-16.md",
    "title": "2026-12-16",
