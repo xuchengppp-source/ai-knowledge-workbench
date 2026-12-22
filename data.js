@@ -1,6 +1,6 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-22",
- "generatedTime": "2026-12-22 11:33",
+ "generatedTime": "2026-12-22 12:04",
  "rootTitle": "徐总的知识库",
  "weeklyPages": 10,
  "weeklyChanges": 690,
@@ -14938,14 +14938,14 @@ window.OBSIDIAN_DATA = {
    "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-21.md",
    "title": "2026-12-21",
    "updated": "2026-12-22",
-   "updatedTime": "2026-12-22 01:15",
+   "updatedTime": "2026-12-22 11:55",
    "topic": "notes",
    "links": [
     "90_系统与协作/Codex工作区/Orca 6.3 中转搭建记录"
    ],
    "backlinks": [],
    "desc": "- 类型：工具试用 / Agent 配置",
-   "wordCount": 1849
+   "wordCount": 1905
   },
   {
    "path": "10_个人生活与个人管理/徐总每日随记/当日记录/当日记录说明.md",
@@ -26928,7 +26928,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 186,
-  "fetchedAt": "2026年12月22日 11:34"
+  "fetchedAt": "2026年12月22日 12:04"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -27005,6 +27005,16 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-21.md",
+   "title": "2026-12-21",
+   "updated": "2026-12-22",
+   "updatedTime": "2026-12-22 11:55",
+   "topic": "notes",
+   "topicName": "徐总每日随记",
+   "wordCount": 1905,
+   "desc": "- 类型：工具试用 / Agent 配置"
+  },
+  {
    "path": "30_资料库/原始资料/未整理｜2026-12-22｜P1证据摘记｜JFrog披露skills.sh供应链投毒：9100恶意skills与1.014亿次安装.md",
    "title": "JFrog披露skills.sh供应链投毒：约9100个恶意agent skills与1.014亿次安装",
    "updated": "2026-12-22",
@@ -27023,16 +27033,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "知识流水线",
    "wordCount": 160604,
    "desc": "前序：70知识流水线/00采集与发现（采集台账）"
-  },
-  {
-   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-21.md",
-   "title": "2026-12-21",
-   "updated": "2026-12-22",
-   "updatedTime": "2026-12-22 01:15",
-   "topic": "notes",
-   "topicName": "徐总每日随记",
-   "wordCount": 1849,
-   "desc": "- 类型：工具试用 / Agent 配置"
   },
   {
    "path": "70_知识流水线/每日学习整理/2026-12-21｜AI知识增量整理.md",
