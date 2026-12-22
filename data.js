@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-22",
- "generatedTime": "2026-12-22 19:34",
+ "generatedTime": "2026-12-22 21:34",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 10,
- "weeklyChanges": 690,
+ "weeklyPages": 11,
+ "weeklyChanges": 691,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-21｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 565
+   "count": 566
   }
  ],
  "nodes": [
@@ -352,7 +352,7 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-22",
-   "updatedTime": "2026-12-22 11:16",
+   "updatedTime": "2026-12-22 20:25",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -519,6 +519,7 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/政府资源配置与政策落地机制/政策对照：国家级新区管委会功能区与一级行政区——两江新区转正案例与天府新区体制参照",
     "30_资料库/原始资料/未整理｜2026-12-20｜微信公众号｜MiniMax开源AI智能体运行平台：企业可自主搭建AI Agent系统\\",
     "40_专题知识库/AI/企业AI与智能体商业化/08_智能体Harness搭建/技术分析：OpenAgentCore——开源自托管Agent运行时与托管Agent平台分层对照",
+    "30_资料库/原始资料/未整理｜2026-12-22｜抖音分享｜足球AI模型四代迭代：泊松概率、Lambda修正与进球路径推演\\",
     "30_资料库/原始资料/部分回流｜2026-11-15｜用户提供｜企业级Agent与通用Agent分界线：身份授权执行审计恢复控制链与WorkBuddy×ADP权限对照（ChatGPT总结）\\",
     "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/企业AI平台架构：业务工作台、统一控制面与运行服务\\",
     "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/生产级AI Agent成熟度评估框架：八维五阶评估模型与行业适配\\",
@@ -1238,7 +1239,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜读懂Token经济学：AI产业底层账本.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 160604
+   "wordCount": 160912
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -25254,6 +25255,17 @@ window.OBSIDIAN_DATA = {
    "wordCount": 2153
   },
   {
+   "path": "30_资料库/原始资料/未整理｜2026-12-22｜抖音分享｜足球AI模型四代迭代：泊松概率、Lambda修正与进球路径推演.md",
+   "title": "足球AI模型四代迭代：泊松概率、Lambda修正与进球路径推演",
+   "updated": "2026-12-22",
+   "updatedTime": "2026-12-22 20:24",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [],
+   "desc": "- 来源：抖音收藏（授权账号本人收藏；通道 B 对话直录，不发 WorkBuddy 牌号）",
+   "wordCount": 3379
+  },
+  {
    "path": "30_资料库/原始资料/部分回流｜2026-11-15｜用户提供｜企业级Agent与通用Agent分界线：身份授权执行审计恢复控制链与WorkBuddy×ADP权限对照（ChatGPT总结）.md",
    "title": "企业级 Agent 与个人通用 Agent 分界线：身份—授权—执行—审计—恢复控制链与 WorkBuddy×ADP 权限对照（ChatGPT 总结）",
    "updated": "2026-12-13",
@@ -25432,7 +25444,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "模型与推理",
-   "matched": 99,
+   "matched": 100,
    "status": "已形成"
   },
   {
@@ -26928,7 +26940,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 186,
-  "fetchedAt": "2026年12月22日 19:34"
+  "fetchedAt": "2026年12月22日 21:34"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -27005,6 +27017,26 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "70_知识流水线/A_原始资料.md",
+   "title": "A_原始资料",
+   "updated": "2026-12-22",
+   "updatedTime": "2026-12-22 20:25",
+   "topic": "pipeline",
+   "topicName": "知识流水线",
+   "wordCount": 160912,
+   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-22｜抖音分享｜足球AI模型四代迭代：泊松概率、Lambda修正与进球路径推演.md",
+   "title": "足球AI模型四代迭代：泊松概率、Lambda修正与进球路径推演",
+   "updated": "2026-12-22",
+   "updatedTime": "2026-12-22 20:24",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 3379,
+   "desc": "- 来源：抖音收藏（授权账号本人收藏；通道 B 对话直录，不发 WorkBuddy 牌号）"
+  },
+  {
    "path": "90_系统与协作/Codex工作区/Orca 6.3 中转搭建记录.md",
    "title": "Orca × Right Code｜Codex 6.3 中转搭建记录",
    "updated": "2026-12-22",
@@ -27033,16 +27065,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "原始资料 / 养料",
    "wordCount": 2153,
    "desc": "- 原始发布方：JFrog Security Research（安全厂商研究团队）"
-  },
-  {
-   "path": "70_知识流水线/A_原始资料.md",
-   "title": "A_原始资料",
-   "updated": "2026-12-22",
-   "updatedTime": "2026-12-22 11:16",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 160604,
-   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
   },
   {
    "path": "70_知识流水线/每日学习整理/2026-12-21｜AI知识增量整理.md",
