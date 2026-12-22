@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-22",
- "generatedTime": "2026-12-22 23:02",
+ "generatedTime": "2026-12-22 23:35",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 12,
- "weeklyChanges": 691,
+ "weeklyPages": 13,
+ "weeklyChanges": 692,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-22｜AI知识增量整理.md",
  "topics": [
@@ -96,7 +96,7 @@ window.OBSIDIAN_DATA = {
    "key": "notes",
    "icon": "📝",
    "v3group": "personal",
-   "count": 70
+   "count": 71
   },
   {
    "name": "豆包工作区",
@@ -14960,6 +14960,19 @@ window.OBSIDIAN_DATA = {
    "wordCount": 1905
   },
   {
+   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-22.md",
+   "title": "2026-12-22",
+   "updated": "2026-12-22",
+   "updatedTime": "2026-12-22 23:30",
+   "topic": "notes",
+   "links": [
+    "40_专题知识库/房地产与城市财政/案例复盘：成都麓湖房屋租售——托管、合赢抵扣与包租模式合同风险对照"
+   ],
+   "backlinks": [],
+   "desc": "- 类型：个人社交 / 房屋租售沟通",
+   "wordCount": 955
+  },
+  {
    "path": "10_个人生活与个人管理/徐总每日随记/当日记录/当日记录说明.md",
    "title": "当日记录说明",
    "updated": "2026-09-09",
@@ -26951,7 +26964,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 186,
-  "fetchedAt": "2026年12月22日 23:02"
+  "fetchedAt": "2026年12月22日 23:35"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -27027,6 +27040,16 @@ window.OBSIDIAN_DATA = {
   }
  ],
  "recentUpdates": [
+  {
+   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-22.md",
+   "title": "2026-12-22",
+   "updated": "2026-12-22",
+   "updatedTime": "2026-12-22 23:30",
+   "topic": "notes",
+   "topicName": "徐总每日随记",
+   "wordCount": 955,
+   "desc": "- 类型：个人社交 / 房屋租售沟通"
+  },
   {
    "path": "70_知识流水线/每日学习整理/2026-12-22｜AI知识增量整理.md",
    "title": "2026-12-22｜AI知识增量整理",
