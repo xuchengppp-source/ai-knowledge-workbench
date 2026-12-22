@@ -1,6 +1,6 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-22",
- "generatedTime": "2026-12-22 01:33",
+ "generatedTime": "2026-12-22 09:33",
  "rootTitle": "徐总的知识库",
  "weeklyPages": 8,
  "weeklyChanges": 11,
@@ -25706,8 +25706,8 @@ window.OBSIDIAN_DATA = {
      "path": "知识库索引.md",
      "title": "知识库索引",
      "kind": "note",
-     "wordCount": 124715,
-     "excerpt": "2026-12-18｜新建 AI 与装修设计专题：floorplan-3d 户型 3D 工具使用40_专题知识库/AI/AI与装修设计/AI与装修设计专题：AI 应用新分支，与 UI与AI结合、电商与AI 并列；分\"手动",
+     "wordCount": 124829,
+     "excerpt": "2026-12-22｜体育＋AI 独立专题40_专题知识库/AI/体育＋AI/体育＋AI专题：产品与全场数据、产业和付费验证、通用流程、足球案例、可复用资产；项目总卡 KNOWLEDGEPIP-220。比赛原件和可执行工",
      "hasBody": true
     },
     {
@@ -26864,8 +26864,8 @@ window.OBSIDIAN_DATA = {
  ],
  "tasks": {
   "summary": {
-   "in_progress": 28,
-   "todo": 36,
+   "in_progress": 29,
+   "todo": 35,
    "in_review": 25,
    "blocked": 1
   },
@@ -26914,7 +26914,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 186,
-  "fetchedAt": "2026年12月22日 01:33"
+  "fetchedAt": "2026年12月22日 09:33"
  },
  "knowledgeCardCenter": {
   "cards": [

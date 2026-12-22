@@ -1,7 +1,26 @@
 window.AI_DAILY_INSIGHTS = {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "edition": "08:50 每日更新",
   "cards": [
+    {
+      "id": "agent-commerce-checkout-control",
+      "topic": "AI × 电商",
+      "title": "AI 购物开始分两条路：推荐可以开放，收银台未必交出去",
+      "why": "12 月 21 日，Amazon 让美国用户在 Instinct 里看推荐，但购买仍回 Amazon；Razorpay 则让支持的助手接入多品牌购物车和 UPI 结账。同样是接入 AI，有的卖家只把它当获客入口，有的把交易能力一并接出去。选方案时先问谁掌握结账、订单和售后，不能把可推荐商品数当成交规模。",
+      "watch": "用同一批商品分别跟踪推荐点击、结账完成率和退款；核清订单数据能否回商家。两家都没有披露足以比较转化或利润的数据。",
+      "sources": [
+        {
+          "title": "Amazon：Instinct 推荐，回 Amazon 结账",
+          "url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
+          "note": "Amazon 的上线公告：美国 iMessage／RCS 用户可从 Instinct 发现商品，付款仍在 Amazon 网站或 App；未披露合作成交量。"
+        },
+        {
+          "title": "Razorpay：ACE 和多商家结账",
+          "url": "https://razorpay.com/blog/razorpay-ace-agentic-commerce/",
+          "note": "Razorpay 公布可在支持的入口接多品牌目录、结账与 UPI；5,000+ 是其公布的覆盖口径，不是实际成交规模。"
+        }
+      ]
+    },
     {
       "id": "agent-memory-recoverable-context",
       "topic": "Agent 记忆与长任务",
