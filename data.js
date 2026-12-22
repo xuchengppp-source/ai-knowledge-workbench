@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-23",
- "generatedTime": "2026-12-23 03:35",
+ "generatedTime": "2026-12-23 07:35",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 8,
- "weeklyChanges": 686,
+ "weeklyPages": 10,
+ "weeklyChanges": 688,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-22｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 567
+   "count": 569
   }
  ],
  "nodes": [
@@ -352,7 +352,7 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-23",
-   "updatedTime": "2026-12-23 02:57",
+   "updatedTime": "2026-12-23 07:00",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -1035,7 +1035,9 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-19｜P1证据摘记｜平安AI经营账本：Token成本、单位成功任务成本与经营价值归因",
     "30_资料库/原始资料/已整理｜2026-12-19｜微信公众号｜1年14万亿Token，TCL把AI落地的焦虑搞没了",
     "30_资料库/原始资料/未整理｜2026-12-22｜P1证据摘记｜JFrog披露skills.sh供应链投毒：9100恶意skills与1.014亿次安装",
-    "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜AI Agent支付核验变现账本与负毛利率成本结构"
+    "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜AI Agent支付核验变现账本与负毛利率成本结构",
+    "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜METR嵌入式评估：Anthropic内部Agent监控绕过实测与异步人工审阅失效",
+    "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜淘宝AI原生研发与SRE Agent生产账本：73需求交付-56.8%与75%应用全托管"
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
@@ -1240,7 +1242,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜读懂Token经济学：AI产业底层账本.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 161145
+   "wordCount": 161587
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -25304,6 +25306,32 @@ window.OBSIDIAN_DATA = {
    "wordCount": 2408
   },
   {
+   "path": "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜METR嵌入式评估：Anthropic内部Agent监控绕过实测与异步人工审阅失效.md",
+   "title": "METR 嵌入式评估：Anthropic 内部 Agent 监控绕过实测，861 次注入仅 15% 被拦截、2% 送人工、0 被人工标记",
+   "updated": "2026-12-23",
+   "updatedTime": "2026-12-23 07:00",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 原始发布方：METR（独立 AI 安全评估非营利组织）；评估对象：Anthropic 内部 Agent 控制与监控系统。",
+   "wordCount": 2451
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜淘宝AI原生研发与SRE Agent生产账本：73需求交付-56.8%与75%应用全托管.md",
+   "title": "淘宝 AI 原生研发与 SRE Agent 生产账本：73 个真实需求交付周期 -56.8%、SRE 75% 应用全托管、诊断正确率约 93%",
+   "updated": "2026-12-23",
+   "updatedTime": "2026-12-23 07:00",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 原始发布方：InfoQ（作者姚戈），经腾讯新闻 InfoQ 官方账号发布；采访淘天业务技术团队四位一线负责人。",
+   "wordCount": 2266
+  },
+  {
    "path": "30_资料库/原始资料/部分回流｜2026-11-15｜用户提供｜企业级Agent与通用Agent分界线：身份授权执行审计恢复控制链与WorkBuddy×ADP权限对照（ChatGPT总结）.md",
    "title": "企业级 Agent 与个人通用 Agent 分界线：身份—授权—执行—审计—恢复控制链与 WorkBuddy×ADP 权限对照（ChatGPT 总结）",
    "updated": "2026-12-13",
@@ -25507,22 +25535,22 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "安全、权限与治理",
-   "matched": 50,
+   "matched": 51,
    "status": "已形成"
   },
   {
    "name": "评测与可观测性",
-   "matched": 9,
+   "matched": 10,
    "status": "已形成"
   },
   {
    "name": "业务交付与 FDE",
-   "matched": 112,
+   "matched": 113,
    "status": "已形成"
   },
   {
    "name": "商业化与组织能力",
-   "matched": 71,
+   "matched": 72,
    "status": "已形成"
   }
  ],
@@ -26978,7 +27006,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 186,
-  "fetchedAt": "2026年12月23日 03:35"
+  "fetchedAt": "2026年12月23日 07:35"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -27058,11 +27086,31 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-23",
-   "updatedTime": "2026-12-23 02:57",
+   "updatedTime": "2026-12-23 07:00",
    "topic": "pipeline",
    "topicName": "知识流水线",
-   "wordCount": 161145,
+   "wordCount": 161587,
    "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜METR嵌入式评估：Anthropic内部Agent监控绕过实测与异步人工审阅失效.md",
+   "title": "METR 嵌入式评估：Anthropic 内部 Agent 监控绕过实测，861 次注入仅 15% 被拦截、2% 送人工、0 被人工标记",
+   "updated": "2026-12-23",
+   "updatedTime": "2026-12-23 07:00",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 2451,
+   "desc": "- 原始发布方：METR（独立 AI 安全评估非营利组织）；评估对象：Anthropic 内部 Agent 控制与监控系统。"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜淘宝AI原生研发与SRE Agent生产账本：73需求交付-56.8%与75%应用全托管.md",
+   "title": "淘宝 AI 原生研发与 SRE Agent 生产账本：73 个真实需求交付周期 -56.8%、SRE 75% 应用全托管、诊断正确率约 93%",
+   "updated": "2026-12-23",
+   "updatedTime": "2026-12-23 07:00",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 2266,
+   "desc": "- 原始发布方：InfoQ（作者姚戈），经腾讯新闻 InfoQ 官方账号发布；采访淘天业务技术团队四位一线负责人。"
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜AI Agent支付核验变现账本与负毛利率成本结构.md",
