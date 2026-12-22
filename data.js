@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-23",
- "generatedTime": "2026-12-23 01:35",
+ "generatedTime": "2026-12-23 03:35",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 7,
- "weeklyChanges": 685,
+ "weeklyPages": 8,
+ "weeklyChanges": 686,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-22｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 566
+   "count": 567
   }
  ],
  "nodes": [
@@ -351,8 +351,8 @@ window.OBSIDIAN_DATA = {
   {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
-   "updated": "2026-12-22",
-   "updatedTime": "2026-12-22 20:25",
+   "updated": "2026-12-23",
+   "updatedTime": "2026-12-23 02:57",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -1034,7 +1034,8 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-17｜P1证据摘记｜Helport 300自主AI催收单元：按实际回款计费的托管结果服务",
     "30_资料库/原始资料/未整理｜2026-12-19｜P1证据摘记｜平安AI经营账本：Token成本、单位成功任务成本与经营价值归因",
     "30_资料库/原始资料/已整理｜2026-12-19｜微信公众号｜1年14万亿Token，TCL把AI落地的焦虑搞没了",
-    "30_资料库/原始资料/未整理｜2026-12-22｜P1证据摘记｜JFrog披露skills.sh供应链投毒：9100恶意skills与1.014亿次安装"
+    "30_资料库/原始资料/未整理｜2026-12-22｜P1证据摘记｜JFrog披露skills.sh供应链投毒：9100恶意skills与1.014亿次安装",
+    "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜AI Agent支付核验变现账本与负毛利率成本结构"
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
@@ -1239,7 +1240,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜读懂Token经济学：AI产业底层账本.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 160912
+   "wordCount": 161145
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -25290,6 +25291,19 @@ window.OBSIDIAN_DATA = {
    "wordCount": 3379
   },
   {
+   "path": "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜AI Agent支付核验变现账本与负毛利率成本结构.md",
+   "title": "AI Agent 支付核验变现账本：18 家月收 $1.07M、早期领跑者 -39%、高客单 B2B 订阅额 5.4 倍，叠加负毛利率成本结构",
+   "updated": "2026-12-23",
+   "updatedTime": "2026-12-23 02:57",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 原始发布方：The AI Receipts（TrustMRR 支付数据核验，读取日 2026-12-21/22）；补充来源：华尔街见闻 2026-12-22 22:57《AI ",
+   "wordCount": 2408
+  },
+  {
    "path": "30_资料库/原始资料/部分回流｜2026-11-15｜用户提供｜企业级Agent与通用Agent分界线：身份授权执行审计恢复控制链与WorkBuddy×ADP权限对照（ChatGPT总结）.md",
    "title": "企业级 Agent 与个人通用 Agent 分界线：身份—授权—执行—审计—恢复控制链与 WorkBuddy×ADP 权限对照（ChatGPT 总结）",
    "updated": "2026-12-13",
@@ -25473,7 +25487,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "数据与知识资产",
-   "matched": 137,
+   "matched": 138,
    "status": "已形成"
   },
   {
@@ -26964,7 +26978,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 186,
-  "fetchedAt": "2026年12月23日 01:35"
+  "fetchedAt": "2026年12月23日 03:35"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -27041,6 +27055,26 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "70_知识流水线/A_原始资料.md",
+   "title": "A_原始资料",
+   "updated": "2026-12-23",
+   "updatedTime": "2026-12-23 02:57",
+   "topic": "pipeline",
+   "topicName": "知识流水线",
+   "wordCount": 161145,
+   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜AI Agent支付核验变现账本与负毛利率成本结构.md",
+   "title": "AI Agent 支付核验变现账本：18 家月收 $1.07M、早期领跑者 -39%、高客单 B2B 订阅额 5.4 倍，叠加负毛利率成本结构",
+   "updated": "2026-12-23",
+   "updatedTime": "2026-12-23 02:57",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 2408,
+   "desc": "- 原始发布方：The AI Receipts（TrustMRR 支付数据核验，读取日 2026-12-21/22）；补充来源：华尔街见闻 2026-12-22 22:57《AI "
+  },
+  {
    "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-22.md",
    "title": "2026-12-22",
    "updated": "2026-12-22",
@@ -27059,16 +27093,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "知识流水线",
    "wordCount": 4516,
    "desc": "- 日期：2026-12-22（周二）"
-  },
-  {
-   "path": "70_知识流水线/A_原始资料.md",
-   "title": "A_原始资料",
-   "updated": "2026-12-22",
-   "updatedTime": "2026-12-22 20:25",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 160912,
-   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-22｜抖音分享｜足球AI模型四代迭代：泊松概率、Lambda修正与进球路径推演.md",
