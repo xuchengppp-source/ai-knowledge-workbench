@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
- "generatedAt": "2026-12-22",
- "generatedTime": "2026-12-22 23:35",
+ "generatedAt": "2026-12-23",
+ "generatedTime": "2026-12-23 01:35",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 13,
- "weeklyChanges": 692,
+ "weeklyPages": 7,
+ "weeklyChanges": 685,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-22｜AI知识增量整理.md",
  "topics": [
@@ -26964,7 +26964,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 186,
-  "fetchedAt": "2026年12月22日 23:35"
+  "fetchedAt": "2026年12月23日 01:35"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -27109,66 +27109,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "原始资料 / 养料",
    "wordCount": 2153,
    "desc": "- 原始发布方：JFrog Security Research（安全厂商研究团队）"
-  },
-  {
-   "path": "70_知识流水线/每日学习整理/2026-12-21｜AI知识增量整理.md",
-   "title": "2026-12-21｜AI知识增量整理",
-   "updated": "2026-12-21",
-   "updatedTime": "2026-12-21 23:01",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 3761,
-   "desc": "- 日期：2026-12-21（周一）"
-  },
-  {
-   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-16.md",
-   "title": "2026-12-16",
-   "updated": "2026-12-21",
-   "updatedTime": "2026-12-21 01:32",
-   "topic": "notes",
-   "topicName": "徐总每日随记",
-   "wordCount": 1325,
-   "desc": "- 类型：生活事件 / 地点打卡"
-  },
-  {
-   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-17.md",
-   "title": "2026-12-17",
-   "updated": "2026-12-21",
-   "updatedTime": "2026-12-21 01:32",
-   "topic": "notes",
-   "topicName": "徐总每日随记",
-   "wordCount": 1615,
-   "desc": "- 类型：人际关系 / 社交饭局"
-  },
-  {
-   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-18.md",
-   "title": "2026-12-18",
-   "updated": "2026-12-21",
-   "updatedTime": "2026-12-21 01:32",
-   "topic": "notes",
-   "topicName": "徐总每日随记",
-   "wordCount": 1974,
-   "desc": "- 类型：工作事项（日历事件登记在随记，工作日志见当日工作记录）"
-  },
-  {
-   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-19.md",
-   "title": "2026-12-19",
-   "updated": "2026-12-21",
-   "updatedTime": "2026-12-21 01:32",
-   "topic": "notes",
-   "topicName": "徐总每日随记",
-   "wordCount": 980,
-   "desc": "- 类型：生活事件 / 人际关系 / 个人状态"
-  },
-  {
-   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-20.md",
-   "title": "2026-12-20",
-   "updated": "2026-12-21",
-   "updatedTime": "2026-12-21 01:25",
-   "topic": "notes",
-   "topicName": "徐总每日随记",
-   "wordCount": 2057,
-   "desc": "- 类型：个人使用记录 / AI 工具实践"
   }
  ]
 };
