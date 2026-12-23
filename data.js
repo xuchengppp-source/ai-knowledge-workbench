@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-23",
- "generatedTime": "2026-12-23 16:00",
+ "generatedTime": "2026-12-23 17:37",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 15,
- "weeklyChanges": 696,
+ "weeklyPages": 16,
+ "weeklyChanges": 701,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-22｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 573
+   "count": 574
   }
  ],
  "nodes": [
@@ -352,7 +352,7 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-23",
-   "updatedTime": "2026-12-23 15:57",
+   "updatedTime": "2026-12-23 16:47",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -520,6 +520,8 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-20｜微信公众号｜MiniMax开源AI智能体运行平台：企业可自主搭建AI Agent系统\\",
     "40_专题知识库/AI/企业AI与智能体商业化/08_智能体Harness搭建/技术分析：OpenAgentCore——开源自托管Agent运行时与托管Agent平台分层对照",
     "30_资料库/原始资料/未整理｜2026-12-22｜抖音分享｜足球AI模型四代迭代：泊松概率、Lambda修正与进球路径推演\\",
+    "30_资料库/原始资料/未整理｜2026-12-23｜抖音分享｜探访深圳AI跨境电商老板：选品素材投流独立站与海外仓自动化流程\\",
+    "30_资料库/原始资料/未整理｜2026-12-23｜抖音分享｜探访深圳AI跨境电商老板：选品素材投流独立站与海外仓自动化流程",
     "30_资料库/原始资料/部分回流｜2026-11-15｜用户提供｜企业级Agent与通用Agent分界线：身份授权执行审计恢复控制链与WorkBuddy×ADP权限对照（ChatGPT总结）\\",
     "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/企业AI平台架构：业务工作台、统一控制面与运行服务\\",
     "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/生产级AI Agent成熟度评估框架：八维五阶评估模型与行业适配\\",
@@ -1246,7 +1248,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜读懂Token经济学：AI产业底层账本.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 162623
+   "wordCount": 162962
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -11129,7 +11131,7 @@ window.OBSIDIAN_DATA = {
    "path": "90_系统与协作/任务面板与知识库/任务卡/KNOWLEDGEPIP-220-体育＋AI共享任务卡.md",
    "title": "体育＋AI｜赛事分析产品与验证",
    "updated": "2026-12-23",
-   "updatedTime": "2026-12-23 15:50",
+   "updatedTime": "2026-12-23 16:38",
    "topic": "taskboard",
    "links": [
     "官方高清参考素材与视频索引",
@@ -11139,7 +11141,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [],
    "desc": "- 面板状态：inprogress（负责人：贾维斯；标签保留 体育AI 与 obsidian:40专题知识库/AI/体育＋AI/体育＋AI专题.md）",
-   "wordCount": 13491
+   "wordCount": 13683
   },
   {
    "path": "90_系统与协作/任务面板与知识库/任务卡/RC16-worker14回填正式套件-20261110.md",
@@ -25404,6 +25406,23 @@ window.OBSIDIAN_DATA = {
    "wordCount": 2266
   },
   {
+   "path": "30_资料库/原始资料/未整理｜2026-12-23｜抖音分享｜探访深圳AI跨境电商老板：选品素材投流独立站与海外仓自动化流程.md",
+   "title": "探访深圳AI跨境电商老板：选品素材投流独立站与海外仓自动化流程",
+   "updated": "2026-12-23",
+   "updatedTime": "2026-12-23 16:47",
+   "topic": "raw",
+   "links": [
+    "40_专题知识库/AI/电商与跨境电商与AI/电商与跨境电商与AI专题",
+    "40_专题知识库/AI/电商与跨境电商与AI/跨境电商业务流程与AI经营管控｜美国零售",
+    "40_专题知识库/AI/电商与跨境电商与AI/电商内容生产流程：脚本分镜参考图到Seedance出镜与剪映成片"
+   ],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 来源：抖音收藏（授权账号本人收藏；通道 B 对话直录，不发 WorkBuddy 牌号）",
+   "wordCount": 4356
+  },
+  {
    "path": "30_资料库/原始资料/部分回流｜2026-11-15｜用户提供｜企业级Agent与通用Agent分界线：身份授权执行审计恢复控制链与WorkBuddy×ADP权限对照（ChatGPT总结）.md",
    "title": "企业级 Agent 与个人通用 Agent 分界线：身份—授权—执行—审计—恢复控制链与 WorkBuddy×ADP 权限对照（ChatGPT 总结）",
    "updated": "2026-12-13",
@@ -27078,7 +27097,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 186,
-  "fetchedAt": "2026年12月23日 16:00"
+  "fetchedAt": "2026年12月23日 17:37"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -27158,11 +27177,31 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-23",
-   "updatedTime": "2026-12-23 15:57",
+   "updatedTime": "2026-12-23 16:47",
    "topic": "pipeline",
    "topicName": "知识流水线",
-   "wordCount": 162623,
+   "wordCount": 162962,
    "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-23｜抖音分享｜探访深圳AI跨境电商老板：选品素材投流独立站与海外仓自动化流程.md",
+   "title": "探访深圳AI跨境电商老板：选品素材投流独立站与海外仓自动化流程",
+   "updated": "2026-12-23",
+   "updatedTime": "2026-12-23 16:47",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 4356,
+   "desc": "- 来源：抖音收藏（授权账号本人收藏；通道 B 对话直录，不发 WorkBuddy 牌号）"
+  },
+  {
+   "path": "90_系统与协作/任务面板与知识库/任务卡/KNOWLEDGEPIP-220-体育＋AI共享任务卡.md",
+   "title": "体育＋AI｜赛事分析产品与验证",
+   "updated": "2026-12-23",
+   "updatedTime": "2026-12-23 16:38",
+   "topic": "taskboard",
+   "topicName": "任务面板与知识库",
+   "wordCount": 13683,
+   "desc": "- 面板状态：inprogress（负责人：贾维斯；标签保留 体育AI 与 obsidian:40专题知识库/AI/体育＋AI/体育＋AI专题.md）"
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜Zuora生产轨迹闭环把开源27B运维Agent的P2召回率从45.3%提到93.3%.md",
@@ -27183,16 +27222,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "原始资料 / 养料",
    "wordCount": 1675,
    "desc": "- 原始发布方：上观新闻（解放日报），2026-12-23 10:57；配套口径见澎湃新闻/上证报 12-23 通气会报道（上海市经信委副主任蒲亚鹏）与科创板日报 12-23 稿。"
-  },
-  {
-   "path": "90_系统与协作/任务面板与知识库/任务卡/KNOWLEDGEPIP-220-体育＋AI共享任务卡.md",
-   "title": "体育＋AI｜赛事分析产品与验证",
-   "updated": "2026-12-23",
-   "updatedTime": "2026-12-23 15:50",
-   "topic": "taskboard",
-   "topicName": "任务面板与知识库",
-   "wordCount": 13491,
-   "desc": "- 面板状态：inprogress（负责人：贾维斯；标签保留 体育AI 与 obsidian:40专题知识库/AI/体育＋AI/体育＋AI专题.md）"
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜AI IDE零点击RCE：CVE-2026-70094与VS Code分支补丁滞后.md",
