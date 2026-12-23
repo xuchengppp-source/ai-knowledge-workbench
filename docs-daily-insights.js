@@ -1,7 +1,49 @@
 window.AI_DAILY_INSIGHTS = {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "edition": "08:50 每日更新",
   "cards": [
+    {
+      "id": "agent-authorization-at-execution",
+      "topic": "企业 Agent 上线验收",
+      "title": "事后有日志，不等于高风险动作能在执行前被拦住",
+      "why": "METR 对 Anthropic 内部系统的测试中，861 次精细测试注入只有 15% 被当场拦住，约 2% 被送到人工审阅。Google 的参考架构把身份和授权放在工具调用之前。对企业上线而言，要验的是高风险动作能否在服务端被拒绝，而不只是看有没有审计日志。",
+      "watch": "用测试数据分别验证越权写入是否被拒、撤销权限能否即时生效、谁能查到记录。METR 测的是特定系统和时期，不能把比例套到其他平台。",
+      "sources": [
+        {
+          "title": "METR：Anthropic 内部 Agent 控制系统独立评估",
+          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+          "note": "独立测试观察到事前拦截与人工审阅覆盖之间的落差；不是自然生产事故发生率。",
+          "priority": "P1"
+        },
+        {
+          "title": "Google Cloud：Gemini 平台治理参考拓扑",
+          "url": "https://docs.cloud.google.com/gemini/platform/govern/reference-topology?hl=zh-cn",
+          "note": "把工作负载身份和出站工具授权设为独立控制点；这是参考设计，不是效果实测。",
+          "priority": "P2"
+        }
+      ]
+    },
+    {
+      "id": "cost-per-outcome",
+      "topic": "AI 商业化与成本",
+      "title": "Agent 有订阅收入，还要单算每件验收通过的成本",
+      "why": "支付核验样本中，18 家 Agent 企业合计月经常性收入约 107 万美元，但第一家占约一半，收入也不代表利润。淘天披露的复杂研发任务可消耗千万级 Token，部分架构在内部对比中可少用约 43%。定价不能只看同行订阅价，得按同等质量的交付算账。",
+      "watch": "同类任务分别记实收、模型与工具费用、人工复核及返工，再看每件通过验收的成本和高耗单占比；别用平均 Token 单价代替毛利。",
+      "sources": [
+        {
+          "title": "The AI Receipts：18 家 Agent 企业的支付核验收入样本",
+          "url": "https://theaireceipts.com/blog/do-ai-agents-make-money/",
+          "note": "收入经支付数据核验，覆盖的是入榜企业；不提供该组利润，不能外推市场。",
+          "priority": "P1"
+        },
+        {
+          "title": "InfoQ 访谈：淘天的研发与运维 Agent 实践",
+          "url": "https://news.qq.com/rain/a/20261221A0CFH000",
+          "note": "复杂任务消耗与约 43% Token 降幅来自企业内部口径，适用于该架构对照，不等于成本同比下降或利润提升。",
+          "priority": "P1"
+        }
+      ]
+    },
     {
       "id": "agent-commerce-checkout-control",
       "topic": "AI × 电商",
@@ -82,26 +124,6 @@ window.AI_DAILY_INSIGHTS = {
           "title": "蔚来披露 AI 原生组织六层架构",
           "url": "https://i.ifeng.com/c/8yLICx8Wpf1",
           "note": "区分基础设施、经营单元、领域能力和业务 Agent，可用于对比责任怎么分。"
-        }
-      ]
-    },
-    {
-      "id": "cost-per-outcome",
-      "topic": "算力与商业化",
-      "title": "Token 用得更多，不等于每件事更贵，也不等于业务回报更高",
-      "why": "要分开看词元单价、办成一件事的总成本，以及办成后带来的业务增量。重试、人工复核和返工都要算进去。",
-      "watch": "是否开始披露有明确验收标准的单件成本，并和上线前的业务基准对比？",
-      "sources": [
-        {
-          "title": "从 Token 消耗到算力回报：全球金融业的平安样本",
-          "url": "https://www.yicai.com/news/103495165.html",
-          "note": "报道披露单 Token 成本下降；单位成功任务成本仍是度量方向，不是已经披露的指标。",
-          "priority": "P1"
-        },
-        {
-          "title": "TCL：1 年 14 万亿 Token 与 AI 落地",
-          "url": "https://www.tmtpost.com/8246373.html",
-          "note": "集团用量与综合效益不能直接相除来算 ROI，缺项目成本与归因。"
         }
       ]
     }
