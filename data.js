@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-24",
- "generatedTime": "2026-12-24 01:37",
+ "generatedTime": "2026-12-24 03:38",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 27,
- "weeklyChanges": 738,
+ "weeklyPages": 28,
+ "weeklyChanges": 739,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-23｜AI知识增量整理.md",
  "topics": [
@@ -96,7 +96,7 @@ window.OBSIDIAN_DATA = {
    "key": "notes",
    "icon": "📝",
    "v3group": "personal",
-   "count": 71
+   "count": 72
   },
   {
    "name": "豆包工作区",
@@ -15024,6 +15024,19 @@ window.OBSIDIAN_DATA = {
    "wordCount": 955
   },
   {
+   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-23.md",
+   "title": "2026-12-23",
+   "updated": "2026-12-24",
+   "updatedTime": "2026-12-24 01:48",
+   "topic": "notes",
+   "links": [
+    "40_专题知识库/AI/电商与跨境电商与AI/电商与跨境电商与AI专题"
+   ],
+   "backlinks": [],
+   "desc": "- 类型：足球战术研究 / 视频框架搭建（居家）",
+   "wordCount": 1453
+  },
+  {
    "path": "10_个人生活与个人管理/徐总每日随记/当日记录/当日记录说明.md",
    "title": "当日记录说明",
    "updated": "2026-09-09",
@@ -27368,7 +27381,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 186,
-  "fetchedAt": "2026年12月24日 01:37"
+  "fetchedAt": "2026年12月24日 03:38"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -27444,6 +27457,16 @@ window.OBSIDIAN_DATA = {
   }
  ],
  "recentUpdates": [
+  {
+   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-23.md",
+   "title": "2026-12-23",
+   "updated": "2026-12-24",
+   "updatedTime": "2026-12-24 01:48",
+   "topic": "notes",
+   "topicName": "徐总每日随记",
+   "wordCount": 1453,
+   "desc": "- 类型：足球战术研究 / 视频框架搭建（居家）"
+  },
   {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
