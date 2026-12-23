@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-24",
- "generatedTime": "2026-12-24 03:38",
+ "generatedTime": "2026-12-24 05:38",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 28,
- "weeklyChanges": 739,
+ "weeklyPages": 30,
+ "weeklyChanges": 741,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-23｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 590
+   "count": 592
   }
  ],
  "nodes": [
@@ -351,8 +351,8 @@ window.OBSIDIAN_DATA = {
   {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
-   "updated": "2026-12-23",
-   "updatedTime": "2026-12-23 23:56",
+   "updated": "2026-12-24",
+   "updatedTime": "2026-12-24 03:54",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -1058,7 +1058,9 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜Daxko把25个Scrum团队纳入五阶段Agentic SDLC的基线化验收数据",
     "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜绝味鸭脖AI与人工营销三轮对决及五Agent经营链路",
     "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜上汽大众内网三串联Agent生成ADAS用例95%可用率与FDE驻场",
-    "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜OpenAI安全论证强制准入与Control Room三个月41次暂停"
+    "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜OpenAI安全论证强制准入与Control Room三个月41次暂停",
+    "30_资料库/原始资料/未整理｜2026-12-24｜P1证据摘记｜ServiceNow AI平台零日CVE-2026-138442沙箱逃逸与CISA圣诞前整改期限",
+    "30_资料库/原始资料/未整理｜2026-12-24｜P1证据摘记｜Censys披露PentestCode单人AI攻击框架30小时内污染五站下载链与数据库触发器持久化"
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
@@ -1263,7 +1265,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜读懂Token经济学：AI产业底层账本.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 168452
+   "wordCount": 169041
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -25707,6 +25709,32 @@ window.OBSIDIAN_DATA = {
    "wordCount": 1013
   },
   {
+   "path": "30_资料库/原始资料/未整理｜2026-12-24｜P1证据摘记｜Censys披露PentestCode单人AI攻击框架30小时内污染五站下载链与数据库触发器持久化.md",
+   "title": "Censys 一手溯源：单名俄语操作者用 PentestCode 开源 AI 攻击框架，30 小时内污染 5 个下载站、129,444 个游戏页注入与数据库触发器持久化",
+   "updated": "2026-12-24",
+   "updatedTime": "2026-12-24 03:54",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 原始发布方：Censys Research，2026-12-22 发布（作者 Andrew Northern、Mark Ellzey）；Aviatrix Threat Rese",
+   "wordCount": 2649
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-24｜P1证据摘记｜ServiceNow AI平台零日CVE-2026-138442沙箱逃逸与CISA圣诞前整改期限.md",
+   "title": "ServiceNow AI Platform 零日 CVE-2026-138442 沙箱逃逸在野利用：CISA KEV 12-25 三天整改期限、CVSS 10.0/9.3、全版本补丁矩阵",
+   "updated": "2026-12-24",
+   "updatedTime": "2026-12-24 03:54",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 原始发布方：Web-Observer，2026-12-23 发布；一手依据为 ServiceNow PSIRT 公告 KB3241765、NVD CVE-2026-138442",
+   "wordCount": 2221
+  },
+  {
    "path": "30_资料库/原始资料/部分回流｜2026-11-15｜用户提供｜企业级Agent与通用Agent分界线：身份授权执行审计恢复控制链与WorkBuddy×ADP权限对照（ChatGPT总结）.md",
    "title": "企业级 Agent 与个人通用 Agent 分界线：身份—授权—执行—审计—恢复控制链与 WorkBuddy×ADP 权限对照（ChatGPT 总结）",
    "updated": "2026-12-13",
@@ -25890,7 +25918,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "数据与知识资产",
-   "matched": 141,
+   "matched": 142,
    "status": "已形成"
   },
   {
@@ -27381,7 +27409,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 186,
-  "fetchedAt": "2026年12月24日 03:38"
+  "fetchedAt": "2026年12月24日 05:38"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -27458,6 +27486,36 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "70_知识流水线/A_原始资料.md",
+   "title": "A_原始资料",
+   "updated": "2026-12-24",
+   "updatedTime": "2026-12-24 03:54",
+   "topic": "pipeline",
+   "topicName": "知识流水线",
+   "wordCount": 169041,
+   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-24｜P1证据摘记｜Censys披露PentestCode单人AI攻击框架30小时内污染五站下载链与数据库触发器持久化.md",
+   "title": "Censys 一手溯源：单名俄语操作者用 PentestCode 开源 AI 攻击框架，30 小时内污染 5 个下载站、129,444 个游戏页注入与数据库触发器持久化",
+   "updated": "2026-12-24",
+   "updatedTime": "2026-12-24 03:54",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 2649,
+   "desc": "- 原始发布方：Censys Research，2026-12-22 发布（作者 Andrew Northern、Mark Ellzey）；Aviatrix Threat Rese"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-24｜P1证据摘记｜ServiceNow AI平台零日CVE-2026-138442沙箱逃逸与CISA圣诞前整改期限.md",
+   "title": "ServiceNow AI Platform 零日 CVE-2026-138442 沙箱逃逸在野利用：CISA KEV 12-25 三天整改期限、CVSS 10.0/9.3、全版本补丁矩阵",
+   "updated": "2026-12-24",
+   "updatedTime": "2026-12-24 03:54",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 2221,
+   "desc": "- 原始发布方：Web-Observer，2026-12-23 发布；一手依据为 ServiceNow PSIRT 公告 KB3241765、NVD CVE-2026-138442"
+  },
+  {
    "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-23.md",
    "title": "2026-12-23",
    "updated": "2026-12-24",
@@ -27466,16 +27524,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "徐总每日随记",
    "wordCount": 1453,
    "desc": "- 类型：足球战术研究 / 视频框架搭建（居家）"
-  },
-  {
-   "path": "70_知识流水线/A_原始资料.md",
-   "title": "A_原始资料",
-   "updated": "2026-12-23",
-   "updatedTime": "2026-12-23 23:56",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 168452,
-   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜OpenAI安全论证强制准入与Control Room三个月41次暂停.md",
