@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-23",
- "generatedTime": "2026-12-23 11:36",
+ "generatedTime": "2026-12-23 12:04",
  "rootTitle": "徐总的知识库",
  "weeklyPages": 13,
- "weeklyChanges": 690,
+ "weeklyChanges": 692,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-22｜AI知识增量整理.md",
  "topics": [
@@ -11127,12 +11127,15 @@ window.OBSIDIAN_DATA = {
    "path": "90_系统与协作/任务面板与知识库/任务卡/KNOWLEDGEPIP-220-体育＋AI共享任务卡.md",
    "title": "体育＋AI｜赛事分析产品与验证",
    "updated": "2026-12-23",
-   "updatedTime": "2026-12-23 11:04",
+   "updatedTime": "2026-12-23 12:03",
    "topic": "taskboard",
-   "links": [],
+   "links": [
+    "官方高清参考素材与视频索引",
+    "Piero与VizLibero职业级动效现状总结-20261223"
+   ],
    "backlinks": [],
    "desc": "- 面板状态：inprogress（负责人：贾维斯；标签保留 体育AI 与 obsidian:40专题知识库/AI/体育＋AI/体育＋AI专题.md）",
-   "wordCount": 6386
+   "wordCount": 10905
   },
   {
    "path": "90_系统与协作/任务面板与知识库/任务卡/RC16-worker14回填正式套件-20261110.md",
@@ -27045,7 +27048,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 186,
-  "fetchedAt": "2026年12月23日 11:36"
+  "fetchedAt": "2026年12月23日 12:04"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -27125,10 +27128,10 @@ window.OBSIDIAN_DATA = {
    "path": "90_系统与协作/任务面板与知识库/任务卡/KNOWLEDGEPIP-220-体育＋AI共享任务卡.md",
    "title": "体育＋AI｜赛事分析产品与验证",
    "updated": "2026-12-23",
-   "updatedTime": "2026-12-23 11:04",
+   "updatedTime": "2026-12-23 12:03",
    "topic": "taskboard",
    "topicName": "任务面板与知识库",
-   "wordCount": 6386,
+   "wordCount": 10905,
    "desc": "- 面板状态：inprogress（负责人：贾维斯；标签保留 体育AI 与 obsidian:40专题知识库/AI/体育＋AI/体育＋AI专题.md）"
   },
   {
