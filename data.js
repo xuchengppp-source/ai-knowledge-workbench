@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-23",
- "generatedTime": "2026-12-23 17:37",
+ "generatedTime": "2026-12-23 20:01",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 16,
- "weeklyChanges": 701,
+ "weeklyPages": 18,
+ "weeklyChanges": 703,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-22｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 574
+   "count": 576
   }
  ],
  "nodes": [
@@ -352,7 +352,7 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-23",
-   "updatedTime": "2026-12-23 16:47",
+   "updatedTime": "2026-12-23 19:55",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -1043,7 +1043,9 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜AI IDE零点击RCE：CVE-2026-70094与VS Code分支补丁滞后",
     "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜Grok Build两个月工程师一月合并6806个PR的多Agent生产线",
     "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜上海首发OPC市级文件与沪十条词元补贴",
-    "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜Zuora生产轨迹闭环把开源27B运维Agent的P2召回率从45.3%提到93.3%"
+    "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜Zuora生产轨迹闭环把开源27B运维Agent的P2召回率从45.3%提到93.3%",
+    "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜证券基金期货业办公智能体监管明确敏感数据不出域与自动熔断",
+    "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜Daxko把25个Scrum团队纳入五阶段Agentic SDLC的基线化验收数据"
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
@@ -1248,7 +1250,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜读懂Token经济学：AI产业底层账本.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 162962
+   "wordCount": 163392
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -25341,6 +25343,19 @@ window.OBSIDIAN_DATA = {
    "wordCount": 1908
   },
   {
+   "path": "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜Daxko把25个Scrum团队纳入五阶段Agentic SDLC的基线化验收数据.md",
+   "title": "Daxko 用五阶段 Agentic SDLC 把 25 个 Scrum 团队纳入统一治理：PR 吞吐 +57%、每百 PR 缺陷 -28%",
+   "updated": "2026-12-23",
+   "updatedTime": "2026-12-23 19:55",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 原始发布方：SoftServe Insights（Daxko 联合案例），页面未标明确发布日期，本轮检索获取日 2026-12-23。",
+   "wordCount": 2081
+  },
+  {
    "path": "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜Grok Build两个月工程师一月合并6806个PR的多Agent生产线.md",
    "title": "Grok Build 复盘：2 名工程师、7 个协同 Project、一个月合并 6,806 个 PR 构建 Android 应用",
    "updated": "2026-12-23",
@@ -25404,6 +25419,19 @@ window.OBSIDIAN_DATA = {
    ],
    "desc": "- 原始发布方：InfoQ（作者姚戈），经腾讯新闻 InfoQ 官方账号发布；采访淘天业务技术团队四位一线负责人。",
    "wordCount": 2266
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜证券基金期货业办公智能体监管明确敏感数据不出域与自动熔断.md",
+   "title": "监管明确证券基金期货业办公智能体运用规则：敏感数据不出域、最小必要权限、越权自动熔断",
+   "updated": "2026-12-23",
+   "updatedTime": "2026-12-23 19:54",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 原始发布方：财联社（记者林坚），2026-12-23 19:13:15。",
+   "wordCount": 1276
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-23｜抖音分享｜探访深圳AI跨境电商老板：选品素材投流独立站与海外仓自动化流程.md",
@@ -25606,7 +25634,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "数据与知识资产",
-   "matched": 139,
+   "matched": 140,
    "status": "已形成"
   },
   {
@@ -25626,7 +25654,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "安全、权限与治理",
-   "matched": 52,
+   "matched": 54,
    "status": "已形成"
   },
   {
@@ -27097,7 +27125,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 186,
-  "fetchedAt": "2026年12月23日 17:37"
+  "fetchedAt": "2026年12月23日 20:01"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -27177,11 +27205,31 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-23",
-   "updatedTime": "2026-12-23 16:47",
+   "updatedTime": "2026-12-23 19:55",
    "topic": "pipeline",
    "topicName": "知识流水线",
-   "wordCount": 162962,
+   "wordCount": 163392,
    "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜Daxko把25个Scrum团队纳入五阶段Agentic SDLC的基线化验收数据.md",
+   "title": "Daxko 用五阶段 Agentic SDLC 把 25 个 Scrum 团队纳入统一治理：PR 吞吐 +57%、每百 PR 缺陷 -28%",
+   "updated": "2026-12-23",
+   "updatedTime": "2026-12-23 19:55",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 2081,
+   "desc": "- 原始发布方：SoftServe Insights（Daxko 联合案例），页面未标明确发布日期，本轮检索获取日 2026-12-23。"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜证券基金期货业办公智能体监管明确敏感数据不出域与自动熔断.md",
+   "title": "监管明确证券基金期货业办公智能体运用规则：敏感数据不出域、最小必要权限、越权自动熔断",
+   "updated": "2026-12-23",
+   "updatedTime": "2026-12-23 19:54",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 1276,
+   "desc": "- 原始发布方：财联社（记者林坚），2026-12-23 19:13:15。"
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-23｜抖音分享｜探访深圳AI跨境电商老板：选品素材投流独立站与海外仓自动化流程.md",
