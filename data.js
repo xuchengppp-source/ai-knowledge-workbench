@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-23",
- "generatedTime": "2026-12-23 15:36",
+ "generatedTime": "2026-12-23 16:00",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 13,
- "weeklyChanges": 694,
+ "weeklyPages": 15,
+ "weeklyChanges": 696,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-22｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 571
+   "count": 573
   }
  ],
  "nodes": [
@@ -352,7 +352,7 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-23",
-   "updatedTime": "2026-12-23 10:58",
+   "updatedTime": "2026-12-23 15:57",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -1039,7 +1039,9 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜METR嵌入式评估：Anthropic内部Agent监控绕过实测与异步人工审阅失效",
     "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜淘宝AI原生研发与SRE Agent生产账本：73需求交付-56.8%与75%应用全托管",
     "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜AI IDE零点击RCE：CVE-2026-70094与VS Code分支补丁滞后",
-    "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜Grok Build两个月工程师一月合并6806个PR的多Agent生产线"
+    "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜Grok Build两个月工程师一月合并6806个PR的多Agent生产线",
+    "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜上海首发OPC市级文件与沪十条词元补贴",
+    "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜Zuora生产轨迹闭环把开源27B运维Agent的P2召回率从45.3%提到93.3%"
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
@@ -1244,7 +1246,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜读懂Token经济学：AI产业底层账本.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 162044
+   "wordCount": 162623
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -11127,7 +11129,7 @@ window.OBSIDIAN_DATA = {
    "path": "90_系统与协作/任务面板与知识库/任务卡/KNOWLEDGEPIP-220-体育＋AI共享任务卡.md",
    "title": "体育＋AI｜赛事分析产品与验证",
    "updated": "2026-12-23",
-   "updatedTime": "2026-12-23 15:31",
+   "updatedTime": "2026-12-23 15:50",
    "topic": "taskboard",
    "links": [
     "官方高清参考素材与视频索引",
@@ -11137,7 +11139,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [],
    "desc": "- 面板状态：inprogress（负责人：贾维斯；标签保留 体育AI 与 obsidian:40专题知识库/AI/体育＋AI/体育＋AI专题.md）",
-   "wordCount": 12516
+   "wordCount": 13491
   },
   {
    "path": "90_系统与协作/任务面板与知识库/任务卡/RC16-worker14回填正式套件-20261110.md",
@@ -25363,6 +25365,32 @@ window.OBSIDIAN_DATA = {
    "wordCount": 2451
   },
   {
+   "path": "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜Zuora生产轨迹闭环把开源27B运维Agent的P2召回率从45.3%提到93.3%.md",
+   "title": "Zuora 用生产轨迹闭环优化值班分诊 Agent：Qwen3.6-27B 在线影子流量 P2 召回率 45.3%→93.3%",
+   "updated": "2026-12-23",
+   "updatedTime": "2026-12-23 15:57",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 原始发布方：AWS Machine Learning Blog（AWS AgentCore 团队与 Zuora 联合署名），2026-12-22。",
+   "wordCount": 2038
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜上海首发OPC市级文件与沪十条词元补贴.md",
+   "title": "上海首发 OPC 市级文件与『沪十条』：每月最高 5000 元词元补贴、社区最高 500 万元奖励",
+   "updated": "2026-12-23",
+   "updatedTime": "2026-12-23 15:57",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 原始发布方：上观新闻（解放日报），2026-12-23 10:57；配套口径见澎湃新闻/上证报 12-23 通气会报道（上海市经信委副主任蒲亚鹏）与科创板日报 12-23 稿。",
+   "wordCount": 1675
+  },
+  {
    "path": "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜淘宝AI原生研发与SRE Agent生产账本：73需求交付-56.8%与75%应用全托管.md",
    "title": "淘宝 AI 原生研发与 SRE Agent 生产账本：73 个真实需求交付周期 -56.8%、SRE 75% 应用全托管、诊断正确率约 93%",
    "updated": "2026-12-23",
@@ -27050,7 +27078,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 186,
-  "fetchedAt": "2026年12月23日 15:36"
+  "fetchedAt": "2026年12月23日 16:00"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -27127,24 +27155,44 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
-   "path": "90_系统与协作/任务面板与知识库/任务卡/KNOWLEDGEPIP-220-体育＋AI共享任务卡.md",
-   "title": "体育＋AI｜赛事分析产品与验证",
-   "updated": "2026-12-23",
-   "updatedTime": "2026-12-23 15:31",
-   "topic": "taskboard",
-   "topicName": "任务面板与知识库",
-   "wordCount": 12516,
-   "desc": "- 面板状态：inprogress（负责人：贾维斯；标签保留 体育AI 与 obsidian:40专题知识库/AI/体育＋AI/体育＋AI专题.md）"
-  },
-  {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-23",
-   "updatedTime": "2026-12-23 10:58",
+   "updatedTime": "2026-12-23 15:57",
    "topic": "pipeline",
    "topicName": "知识流水线",
-   "wordCount": 162044,
+   "wordCount": 162623,
    "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜Zuora生产轨迹闭环把开源27B运维Agent的P2召回率从45.3%提到93.3%.md",
+   "title": "Zuora 用生产轨迹闭环优化值班分诊 Agent：Qwen3.6-27B 在线影子流量 P2 召回率 45.3%→93.3%",
+   "updated": "2026-12-23",
+   "updatedTime": "2026-12-23 15:57",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 2038,
+   "desc": "- 原始发布方：AWS Machine Learning Blog（AWS AgentCore 团队与 Zuora 联合署名），2026-12-22。"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜上海首发OPC市级文件与沪十条词元补贴.md",
+   "title": "上海首发 OPC 市级文件与『沪十条』：每月最高 5000 元词元补贴、社区最高 500 万元奖励",
+   "updated": "2026-12-23",
+   "updatedTime": "2026-12-23 15:57",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 1675,
+   "desc": "- 原始发布方：上观新闻（解放日报），2026-12-23 10:57；配套口径见澎湃新闻/上证报 12-23 通气会报道（上海市经信委副主任蒲亚鹏）与科创板日报 12-23 稿。"
+  },
+  {
+   "path": "90_系统与协作/任务面板与知识库/任务卡/KNOWLEDGEPIP-220-体育＋AI共享任务卡.md",
+   "title": "体育＋AI｜赛事分析产品与验证",
+   "updated": "2026-12-23",
+   "updatedTime": "2026-12-23 15:50",
+   "topic": "taskboard",
+   "topicName": "任务面板与知识库",
+   "wordCount": 13491,
+   "desc": "- 面板状态：inprogress（负责人：贾维斯；标签保留 体育AI 与 obsidian:40专题知识库/AI/体育＋AI/体育＋AI专题.md）"
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜AI IDE零点击RCE：CVE-2026-70094与VS Code分支补丁滞后.md",
