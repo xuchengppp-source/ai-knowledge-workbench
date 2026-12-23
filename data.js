@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
- "generatedAt": "2026-12-23",
- "generatedTime": "2026-12-23 23:37",
+ "generatedAt": "2026-12-24",
+ "generatedTime": "2026-12-24 01:37",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 30,
- "weeklyChanges": 740,
+ "weeklyPages": 27,
+ "weeklyChanges": 738,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-23｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 587
+   "count": 590
   }
  ],
  "nodes": [
@@ -352,7 +352,7 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-23",
-   "updatedTime": "2026-12-23 23:09",
+   "updatedTime": "2026-12-23 23:56",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -1055,7 +1055,10 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜上海首发OPC市级文件与沪十条词元补贴",
     "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜Zuora生产轨迹闭环把开源27B运维Agent的P2召回率从45.3%提到93.3%",
     "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜证券基金期货业办公智能体监管明确敏感数据不出域与自动熔断",
-    "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜Daxko把25个Scrum团队纳入五阶段Agentic SDLC的基线化验收数据"
+    "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜Daxko把25个Scrum团队纳入五阶段Agentic SDLC的基线化验收数据",
+    "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜绝味鸭脖AI与人工营销三轮对决及五Agent经营链路",
+    "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜上汽大众内网三串联Agent生成ADAS用例95%可用率与FDE驻场",
+    "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜OpenAI安全论证强制准入与Control Room三个月41次暂停"
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
@@ -1260,7 +1263,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜读懂Token经济学：AI产业底层账本.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 167838
+   "wordCount": 168452
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -25586,6 +25589,19 @@ window.OBSIDIAN_DATA = {
    "wordCount": 2451
   },
   {
+   "path": "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜OpenAI安全论证强制准入与Control Room三个月41次暂停.md",
+   "title": "OpenAI 安全论证强制准入与 Control Room 熔断：三个月 41 次暂停（33 次监控/控制失效）、万级 Agent 集群停 40 天",
+   "updated": "2026-12-23",
+   "updatedTime": "2026-12-23 23:56",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 原始发布方：OpenAI 官方博客，2026-12-22 发布；中文转述见通信世界/腾讯新闻 12-23 15:35、凤凰网科技/网易 12-23、IT之家 12-23。",
+   "wordCount": 1867
+  },
+  {
    "path": "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜Zuora生产轨迹闭环把开源27B运维Agent的P2召回率从45.3%提到93.3%.md",
    "title": "Zuora 用生产轨迹闭环优化值班分诊 Agent：Qwen3.6-27B 在线影子流量 P2 召回率 45.3%→93.3%",
    "updated": "2026-12-23",
@@ -25597,6 +25613,19 @@ window.OBSIDIAN_DATA = {
    ],
    "desc": "- 原始发布方：AWS Machine Learning Blog（AWS AgentCore 团队与 Zuora 联合署名），2026-12-22。",
    "wordCount": 2038
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜上汽大众内网三串联Agent生成ADAS用例95%可用率与FDE驻场.md",
+   "title": "上汽大众×浪潮信息内网 ADAS 测试用例 Agent：三串联 Agent＋10 分制验收 95% 可用率，4–6 周压到 1 天生成＋数天人审",
+   "updated": "2026-12-23",
+   "updatedTime": "2026-12-23 23:56",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 原始发布方：量子位（2026-12-23 15:00 北京，作者克雷西），同花顺转载全文；另有中国汽车报 2026-12-23 同事件报道。",
+   "wordCount": 1841
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜上海首发OPC市级文件与沪十条词元补贴.md",
@@ -25623,6 +25652,19 @@ window.OBSIDIAN_DATA = {
    ],
    "desc": "- 原始发布方：InfoQ（作者姚戈），经腾讯新闻 InfoQ 官方账号发布；采访淘天业务技术团队四位一线负责人。",
    "wordCount": 2266
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜绝味鸭脖AI与人工营销三轮对决及五Agent经营链路.md",
+   "title": "绝味鸭脖用 Agent 重做万店零售：AI 与人工营销三轮对照销售 3.1 倍、支付转化 2.4 倍，门店/会员/研发三线落地",
+   "updated": "2026-12-23",
+   "updatedTime": "2026-12-23 23:56",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 原始发布方：产业家（作者嘉靖、编辑皮爷），网易订阅 2026-12-23 15:03 转载全文。",
+   "wordCount": 1503
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜证券基金期货业办公智能体监管明确敏感数据不出域与自动熔断.md",
@@ -25855,12 +25897,12 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "安全、权限与治理",
-   "matched": 54,
+   "matched": 56,
    "status": "已形成"
   },
   {
    "name": "评测与可观测性",
-   "matched": 11,
+   "matched": 12,
    "status": "已形成"
   },
   {
@@ -27326,7 +27368,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 186,
-  "fetchedAt": "2026年12月23日 23:37"
+  "fetchedAt": "2026年12月24日 01:37"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -27402,6 +27444,46 @@ window.OBSIDIAN_DATA = {
   }
  ],
  "recentUpdates": [
+  {
+   "path": "70_知识流水线/A_原始资料.md",
+   "title": "A_原始资料",
+   "updated": "2026-12-23",
+   "updatedTime": "2026-12-23 23:56",
+   "topic": "pipeline",
+   "topicName": "知识流水线",
+   "wordCount": 168452,
+   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜OpenAI安全论证强制准入与Control Room三个月41次暂停.md",
+   "title": "OpenAI 安全论证强制准入与 Control Room 熔断：三个月 41 次暂停（33 次监控/控制失效）、万级 Agent 集群停 40 天",
+   "updated": "2026-12-23",
+   "updatedTime": "2026-12-23 23:56",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 1867,
+   "desc": "- 原始发布方：OpenAI 官方博客，2026-12-22 发布；中文转述见通信世界/腾讯新闻 12-23 15:35、凤凰网科技/网易 12-23、IT之家 12-23。"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜上汽大众内网三串联Agent生成ADAS用例95%可用率与FDE驻场.md",
+   "title": "上汽大众×浪潮信息内网 ADAS 测试用例 Agent：三串联 Agent＋10 分制验收 95% 可用率，4–6 周压到 1 天生成＋数天人审",
+   "updated": "2026-12-23",
+   "updatedTime": "2026-12-23 23:56",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 1841,
+   "desc": "- 原始发布方：量子位（2026-12-23 15:00 北京，作者克雷西），同花顺转载全文；另有中国汽车报 2026-12-23 同事件报道。"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜绝味鸭脖AI与人工营销三轮对决及五Agent经营链路.md",
+   "title": "绝味鸭脖用 Agent 重做万店零售：AI 与人工营销三轮对照销售 3.1 倍、支付转化 2.4 倍，门店/会员/研发三线落地",
+   "updated": "2026-12-23",
+   "updatedTime": "2026-12-23 23:56",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 1503,
+   "desc": "- 原始发布方：产业家（作者嘉靖、编辑皮爷），网易订阅 2026-12-23 15:03 转载全文。"
+  },
   {
    "path": "30_资料库/原始资料/已整理｜2026-12-23｜抖音分享｜跨境电商Codex六个Skill清单（千雪版）与卖家精灵素材运营评论工具.md",
    "title": "跨境电商Codex六个Skill清单（千雪版）：卖家精灵素材运营评论与Skill平台",
@@ -27511,16 +27593,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "原始资料 / 养料",
    "wordCount": 1513,
    "desc": "- 来源：抖音收藏（通道 B 对话直录，不发 WorkBuddy 牌号）"
-  },
-  {
-   "path": "70_知识流水线/A_原始资料.md",
-   "title": "A_原始资料",
-   "updated": "2026-12-23",
-   "updatedTime": "2026-12-23 23:09",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 167838,
-   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-23｜抖音分享｜藏族文化产品外贸独立站案例：Ins免费流量与AI动图素材（口播待补）.md",
@@ -27641,66 +27713,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "原始资料 / 养料",
    "wordCount": 2408,
    "desc": "- 原始发布方：The AI Receipts（TrustMRR 支付数据核验，读取日 2026-12-21/22）；补充来源：华尔街见闻 2026-12-22 22:57《AI "
-  },
-  {
-   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-22.md",
-   "title": "2026-12-22",
-   "updated": "2026-12-22",
-   "updatedTime": "2026-12-22 23:30",
-   "topic": "notes",
-   "topicName": "徐总每日随记",
-   "wordCount": 955,
-   "desc": "- 类型：个人社交 / 房屋租售沟通"
-  },
-  {
-   "path": "70_知识流水线/每日学习整理/2026-12-22｜AI知识增量整理.md",
-   "title": "2026-12-22｜AI知识增量整理",
-   "updated": "2026-12-22",
-   "updatedTime": "2026-12-22 23:02",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 4516,
-   "desc": "- 日期：2026-12-22（周二）"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-22｜抖音分享｜足球AI模型四代迭代：泊松概率、Lambda修正与进球路径推演.md",
-   "title": "足球AI模型四代迭代：泊松概率、Lambda修正与进球路径推演",
-   "updated": "2026-12-22",
-   "updatedTime": "2026-12-22 20:24",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 3379,
-   "desc": "- 来源：抖音收藏（授权账号本人收藏；通道 B 对话直录，不发 WorkBuddy 牌号）"
-  },
-  {
-   "path": "90_系统与协作/Codex工作区/Orca 6.3 中转搭建记录.md",
-   "title": "Orca × Right Code｜Codex 6.3 中转搭建记录",
-   "updated": "2026-12-22",
-   "updatedTime": "2026-12-22 12:23",
-   "topic": "codex",
-   "topicName": "Codex 工作区",
-   "wordCount": 6555,
-   "desc": "搭建任务卡：KNOWLEDGEPIP-219"
-  },
-  {
-   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-21.md",
-   "title": "2026-12-21",
-   "updated": "2026-12-22",
-   "updatedTime": "2026-12-22 11:55",
-   "topic": "notes",
-   "topicName": "徐总每日随记",
-   "wordCount": 1905,
-   "desc": "- 类型：工具试用 / Agent 配置"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-22｜P1证据摘记｜JFrog披露skills.sh供应链投毒：9100恶意skills与1.014亿次安装.md",
-   "title": "JFrog披露skills.sh供应链投毒：约9100个恶意agent skills与1.014亿次安装",
-   "updated": "2026-12-22",
-   "updatedTime": "2026-12-22 11:17",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 2153,
-   "desc": "- 原始发布方：JFrog Security Research（安全厂商研究团队）"
   }
  ]
 };
