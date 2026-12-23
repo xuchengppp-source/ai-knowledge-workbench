@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-23",
- "generatedTime": "2026-12-23 09:36",
+ "generatedTime": "2026-12-23 11:36",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 10,
- "weeklyChanges": 688,
+ "weeklyPages": 13,
+ "weeklyChanges": 690,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-22｜AI知识增量整理.md",
  "topics": [
@@ -61,7 +61,7 @@ window.OBSIDIAN_DATA = {
    "key": "taskboard",
    "icon": "🧭",
    "v3group": "system",
-   "count": 98
+   "count": 99
   },
   {
    "name": "政府资源配置与政策落地",
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 569
+   "count": 571
   }
  ],
  "nodes": [
@@ -352,7 +352,7 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-23",
-   "updatedTime": "2026-12-23 07:00",
+   "updatedTime": "2026-12-23 10:58",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -1037,7 +1037,9 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-22｜P1证据摘记｜JFrog披露skills.sh供应链投毒：9100恶意skills与1.014亿次安装",
     "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜AI Agent支付核验变现账本与负毛利率成本结构",
     "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜METR嵌入式评估：Anthropic内部Agent监控绕过实测与异步人工审阅失效",
-    "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜淘宝AI原生研发与SRE Agent生产账本：73需求交付-56.8%与75%应用全托管"
+    "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜淘宝AI原生研发与SRE Agent生产账本：73需求交付-56.8%与75%应用全托管",
+    "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜AI IDE零点击RCE：CVE-2026-70094与VS Code分支补丁滞后",
+    "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜Grok Build两个月工程师一月合并6806个PR的多Agent生产线"
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
@@ -1242,7 +1244,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜读懂Token经济学：AI产业底层账本.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 161587
+   "wordCount": 162044
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -11120,6 +11122,17 @@ window.OBSIDIAN_DATA = {
    ],
    "desc": "1. 搭建 DSH Alpha 版本（47911），具备插件市场能力",
    "wordCount": 6750
+  },
+  {
+   "path": "90_系统与协作/任务面板与知识库/任务卡/KNOWLEDGEPIP-220-体育＋AI共享任务卡.md",
+   "title": "体育＋AI｜赛事分析产品与验证",
+   "updated": "2026-12-23",
+   "updatedTime": "2026-12-23 11:04",
+   "topic": "taskboard",
+   "links": [],
+   "backlinks": [],
+   "desc": "- 面板状态：inprogress（负责人：贾维斯；标签保留 体育AI 与 obsidian:40专题知识库/AI/体育＋AI/体育＋AI专题.md）",
+   "wordCount": 6386
   },
   {
    "path": "90_系统与协作/任务面板与知识库/任务卡/RC16-worker14回填正式套件-20261110.md",
@@ -25306,6 +25319,32 @@ window.OBSIDIAN_DATA = {
    "wordCount": 2408
   },
   {
+   "path": "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜AI IDE零点击RCE：CVE-2026-70094与VS Code分支补丁滞后.md",
+   "title": "AI IDE 零点击 RCE：CVE-2026-70094 未合入补丁，打开文件夹即在信任提示前执行攻击者代码",
+   "updated": "2026-12-23",
+   "updatedTime": "2026-12-23 10:58",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 原始发布方：Pluto Security（安全研究团队，文末提供自家 AI IDE 版本盘点服务，存在商业立场）。",
+   "wordCount": 1908
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜Grok Build两个月工程师一月合并6806个PR的多Agent生产线.md",
+   "title": "Grok Build 复盘：2 名工程师、7 个协同 Project、一个月合并 6,806 个 PR 构建 Android 应用",
+   "updated": "2026-12-23",
+   "updatedTime": "2026-12-23 10:58",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 原始发布方：Grok Build News（xAI 一手工程复盘）。",
+   "wordCount": 2265
+  },
+  {
    "path": "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜METR嵌入式评估：Anthropic内部Agent监控绕过实测与异步人工审阅失效.md",
    "title": "METR 嵌入式评估：Anthropic 内部 Agent 监控绕过实测，861 次注入仅 15% 被拦截、2% 送人工、0 被人工标记",
    "updated": "2026-12-23",
@@ -25515,7 +25554,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "数据与知识资产",
-   "matched": 138,
+   "matched": 139,
    "status": "已形成"
   },
   {
@@ -25535,7 +25574,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "安全、权限与治理",
-   "matched": 51,
+   "matched": 52,
    "status": "已形成"
   },
   {
@@ -25550,7 +25589,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "商业化与组织能力",
-   "matched": 72,
+   "matched": 73,
    "status": "已形成"
   }
  ],
@@ -27006,7 +27045,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 186,
-  "fetchedAt": "2026年12月23日 09:36"
+  "fetchedAt": "2026年12月23日 11:36"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -27083,14 +27122,44 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "90_系统与协作/任务面板与知识库/任务卡/KNOWLEDGEPIP-220-体育＋AI共享任务卡.md",
+   "title": "体育＋AI｜赛事分析产品与验证",
+   "updated": "2026-12-23",
+   "updatedTime": "2026-12-23 11:04",
+   "topic": "taskboard",
+   "topicName": "任务面板与知识库",
+   "wordCount": 6386,
+   "desc": "- 面板状态：inprogress（负责人：贾维斯；标签保留 体育AI 与 obsidian:40专题知识库/AI/体育＋AI/体育＋AI专题.md）"
+  },
+  {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-23",
-   "updatedTime": "2026-12-23 07:00",
+   "updatedTime": "2026-12-23 10:58",
    "topic": "pipeline",
    "topicName": "知识流水线",
-   "wordCount": 161587,
+   "wordCount": 162044,
    "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜AI IDE零点击RCE：CVE-2026-70094与VS Code分支补丁滞后.md",
+   "title": "AI IDE 零点击 RCE：CVE-2026-70094 未合入补丁，打开文件夹即在信任提示前执行攻击者代码",
+   "updated": "2026-12-23",
+   "updatedTime": "2026-12-23 10:58",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 1908,
+   "desc": "- 原始发布方：Pluto Security（安全研究团队，文末提供自家 AI IDE 版本盘点服务，存在商业立场）。"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜Grok Build两个月工程师一月合并6806个PR的多Agent生产线.md",
+   "title": "Grok Build 复盘：2 名工程师、7 个协同 Project、一个月合并 6,806 个 PR 构建 Android 应用",
+   "updated": "2026-12-23",
+   "updatedTime": "2026-12-23 10:58",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 2265,
+   "desc": "- 原始发布方：Grok Build News（xAI 一手工程复盘）。"
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜METR嵌入式评估：Anthropic内部Agent监控绕过实测与异步人工审阅失效.md",
