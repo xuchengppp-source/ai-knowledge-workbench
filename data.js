@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-24",
- "generatedTime": "2026-12-24 05:38",
+ "generatedTime": "2026-12-24 08:06",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 30,
- "weeklyChanges": 741,
+ "weeklyPages": 31,
+ "weeklyChanges": 742,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-23｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 592
+   "count": 593
   }
  ],
  "nodes": [
@@ -352,7 +352,7 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-24",
-   "updatedTime": "2026-12-24 03:54",
+   "updatedTime": "2026-12-24 07:55",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -1060,7 +1060,8 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜上汽大众内网三串联Agent生成ADAS用例95%可用率与FDE驻场",
     "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜OpenAI安全论证强制准入与Control Room三个月41次暂停",
     "30_资料库/原始资料/未整理｜2026-12-24｜P1证据摘记｜ServiceNow AI平台零日CVE-2026-138442沙箱逃逸与CISA圣诞前整改期限",
-    "30_资料库/原始资料/未整理｜2026-12-24｜P1证据摘记｜Censys披露PentestCode单人AI攻击框架30小时内污染五站下载链与数据库触发器持久化"
+    "30_资料库/原始资料/未整理｜2026-12-24｜P1证据摘记｜Censys披露PentestCode单人AI攻击框架30小时内污染五站下载链与数据库触发器持久化",
+    "30_资料库/原始资料/未整理｜2026-12-24｜P1证据摘记｜Ceres团队用Claude Code写清人工决策边界与hook硬拦截实现月工单2.5倍"
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
@@ -1265,7 +1266,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜读懂Token经济学：AI产业底层账本.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 169041
+   "wordCount": 169279
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -25722,6 +25723,19 @@ window.OBSIDIAN_DATA = {
    "wordCount": 2649
   },
   {
+   "path": "30_资料库/原始资料/未整理｜2026-12-24｜P1证据摘记｜Ceres团队用Claude Code写清人工决策边界与hook硬拦截实现月工单2.5倍.md",
+   "title": "Ceres 积分网站团队停止手写代码：先写清人工决策边界＋hook 硬拦截，月完成工单升至约 2.5 倍、发布跳步与结果误读归零",
+   "updated": "2026-12-24",
+   "updatedTime": "2026-12-24 07:55",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 原始发布方：Zenn / Ceres Tech Blog，2026-12-23 发布；作者 Osashimi（おさしみ），株式会社セレス（运营积分返利站 Moppy、Point",
+   "wordCount": 2289
+  },
+  {
    "path": "30_资料库/原始资料/未整理｜2026-12-24｜P1证据摘记｜ServiceNow AI平台零日CVE-2026-138442沙箱逃逸与CISA圣诞前整改期限.md",
    "title": "ServiceNow AI Platform 零日 CVE-2026-138442 沙箱逃逸在野利用：CISA KEV 12-25 三天整改期限、CVSS 10.0/9.3、全版本补丁矩阵",
    "updated": "2026-12-24",
@@ -27409,7 +27423,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 186,
-  "fetchedAt": "2026年12月24日 05:38"
+  "fetchedAt": "2026年12月24日 08:06"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -27489,11 +27503,21 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-24",
-   "updatedTime": "2026-12-24 03:54",
+   "updatedTime": "2026-12-24 07:55",
    "topic": "pipeline",
    "topicName": "知识流水线",
-   "wordCount": 169041,
+   "wordCount": 169279,
    "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-24｜P1证据摘记｜Ceres团队用Claude Code写清人工决策边界与hook硬拦截实现月工单2.5倍.md",
+   "title": "Ceres 积分网站团队停止手写代码：先写清人工决策边界＋hook 硬拦截，月完成工单升至约 2.5 倍、发布跳步与结果误读归零",
+   "updated": "2026-12-24",
+   "updatedTime": "2026-12-24 07:55",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 2289,
+   "desc": "- 原始发布方：Zenn / Ceres Tech Blog，2026-12-23 发布；作者 Osashimi（おさしみ），株式会社セレス（运营积分返利站 Moppy、Point"
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-24｜P1证据摘记｜Censys披露PentestCode单人AI攻击框架30小时内污染五站下载链与数据库触发器持久化.md",
