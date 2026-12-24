@@ -1,7 +1,26 @@
 window.AI_DAILY_INSIGHTS = {
   "updated": "2026-12-24",
-  "edition": "08:50 每日更新",
+  "edition": "获客案例增补",
   "cards": [
+    {
+      "id": "ai-acquisition-diagnosis-before-volume",
+      "topic": "AI 商业化 · 获客",
+      "title": "AI 获客先找准客户为什么会回，不要先批量发",
+      "why": "线下餐饮案先找到「门店口碑好，区域搜索却找不到」的缺口，再做可展示的内容；外贸案例先查批发商在卖什么、缺什么，再写开场和试单方案。两种场景的共同点是：AI 最有用的不是多发消息，而是把一个生意缺口变成客户听得懂的提案。",
+      "watch": "迁移到微信或线下时，选同一类 10 家商户，每家只做一张有依据的问题诊断，由人沟通。看有效回复、约谈和付费试单；曝光、推荐位次或发信量不算获客。两例均为作者自述，无对照组，不能拿文中的业绩作承诺。",
+      "sources": [
+        {
+          "title": "aix阿乐｜餐饮门店的区域搜索案例",
+          "url": "https://x.com/Leepriest1990/status/2130556048268537940",
+          "note": "原始资料已存（raw-20261224-011）。文章写了区域搜索词、素材准备和推荐表现，未披露真实到店转化或完整交付手册。"
+        },
+        {
+          "title": "Tom｜马来西亚小批发商获客案例",
+          "url": "https://x.com/Tomlunv/status/2131753340610699656",
+          "note": "原始资料已存（raw-20261224-008）。文章披露公开信息筛选、当地语言触达、人工审稿和试单方案；业绩未经独立核验。"
+        }
+      ]
+    },
     {
       "id": "agent-delivery-review-capacity",
       "topic": "企业 Agent 交付与验收",
@@ -102,26 +121,48 @@ window.AI_DAILY_INSIGHTS = {
           "note": "在文档评测的 32K 条件下，GPT 的准确率从 21% 到 56%；不同模型表现不同。这是有限条件下的测试，不能直接外推生产效果。"
         }
       ]
+    }
+  ],
+  "feishuIds": [
+    "ai-acquisition-diagnosis-before-volume"
+  ],
+  "trendGroups": [
+    {
+      "id": "delivery",
+      "label": "研发与交付",
+      "heading": "AI 提速后，验收能力开始左右回报",
+      "summary": "生成更快，不等于交得更多。把评审、返工和每件通过验收的成本放进同一笔账。",
+      "cardIds": [
+        "agent-delivery-review-capacity",
+        "cost-per-outcome"
+      ]
     },
     {
-      "id": "agent-outcome-verifiability",
-      "topic": "企业 Agent 上线验收",
-      "title": "Agent 会交结果，不代表结果可核验",
-      "why": "两项新研究分别看到：工具没明确报错时，问答 Agent 仍可能带着错误证据作答；研究人员审查 Agent 时，也经常说不清它做了什么。验收应把「做成」和「能否从记录核对做成了什么」分开测。",
-      "watch": "抽查一批报成功的真实任务：用结果回读、来源和操作记录，能否不靠模型复述就确认关键步骤？",
-      "sources": [
-        {
-          "title": "Silent Failures in Tool-Using LLM Agents",
-          "url": "https://arxiv.org/abs/2612.26750v1",
-          "priority": "P2",
-          "note": "问答检索预印本：明确错误或空结果往往能让模型停下，未显式暴露的错误更容易被当成有效输入。不能外推企业故障比例。"
-        },
-        {
-          "title": "OpenAI：测量人类对研究智能体的监督",
-          "url": "https://openai.com/index/human-oversight-of-ai-research/",
-          "priority": "P2",
-          "note": "94 位内部研究人员回答 540 道理解问题，43% 的回答自报不确定。衡量的是对 Agent 工作的理解，不是企业审批的准确率。"
-        }
+      "id": "governance",
+      "label": "Agent 可靠性",
+      "heading": "Agent 要能安全执行，也要断了能接上",
+      "summary": "两条线都从演示转向可持续运行：关键操作先授权，换段后要能找回依据。",
+      "cardIds": [
+        "agent-authorization-at-execution",
+        "agent-memory-recoverable-context"
+      ]
+    },
+    {
+      "id": "acquisition",
+      "label": "获客与销售",
+      "heading": "AI 从批量触达转向识别具体需求",
+      "summary": "餐饮和外贸举例都在先找客户的缺口，再准备对方愿意回应的提案；转化尚缺独立数据。",
+      "cardIds": [
+        "ai-acquisition-diagnosis-before-volume"
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "AI 电商",
+      "heading": "推荐入口在开放，交易控制权在分化",
+      "summary": "有的平台让助手只做商品发现，有的把购物车和付款一起接出去。",
+      "cardIds": [
+        "agent-commerce-checkout-control"
       ]
     }
   ]
