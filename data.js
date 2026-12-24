@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
- "generatedAt": "2026-12-24",
- "generatedTime": "2026-12-24 23:40",
+ "generatedAt": "2026-12-25",
+ "generatedTime": "2026-12-25 01:40",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 54,
- "weeklyChanges": 3070,
+ "weeklyPages": 29,
+ "weeklyChanges": 3037,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-24｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 608
+   "count": 609
   }
  ],
  "nodes": [
@@ -352,7 +352,7 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-24",
-   "updatedTime": "2026-12-24 14:44",
+   "updatedTime": "2026-12-24 23:56",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -1070,7 +1070,8 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-24｜P1证据摘记｜ServiceNow AI平台零日CVE-2026-138442沙箱逃逸与CISA圣诞前整改期限",
     "30_资料库/原始资料/未整理｜2026-12-24｜P1证据摘记｜Censys披露PentestCode单人AI攻击框架30小时内污染五站下载链与数据库触发器持久化",
     "30_资料库/原始资料/未整理｜2026-12-24｜P1证据摘记｜Ceres团队用Claude Code写清人工决策边界与hook硬拦截实现月工单2.5倍",
-    "30_资料库/原始资料/未整理｜2026-12-24｜P1证据摘记｜Crosby按结果计费AI律所40%工作日自动化与客户侧paralegal Agent 500万保险兜底"
+    "30_资料库/原始资料/未整理｜2026-12-24｜P1证据摘记｜Crosby按结果计费AI律所40%工作日自动化与客户侧paralegal Agent 500万保险兜底",
+    "30_资料库/原始资料/未整理｜2026-12-24｜P1证据摘记｜QCon AI三家公司生产Agent护栏证据约定与评测闭环"
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
@@ -1275,7 +1276,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜读懂Token经济学：AI产业底层账本.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 172554
+   "wordCount": 172800
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -25906,6 +25907,19 @@ window.OBSIDIAN_DATA = {
    "wordCount": 3055
   },
   {
+   "path": "30_资料库/原始资料/未整理｜2026-12-24｜P1证据摘记｜QCon AI三家公司生产Agent护栏证据约定与评测闭环.md",
+   "title": "QCon AI 三家生产 Agent 护栏：LinkedIn 只读不改＋证据约定、DoorDash 10 轮评测 50%→70%、Honeycomb PR 30→90 提前定架构",
+   "updated": "2026-12-24",
+   "updatedTime": "2026-12-24 23:56",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 原始发布方：IT之家（2026-12-24 12:16，据 The Register 2026-12-23 23:18 报道「Developers share 3 ways t",
+   "wordCount": 1834
+  },
+  {
    "path": "30_资料库/原始资料/未整理｜2026-12-24｜P1证据摘记｜ServiceNow AI平台零日CVE-2026-138442沙箱逃逸与CISA圣诞前整改期限.md",
    "title": "ServiceNow AI Platform 零日 CVE-2026-138442 沙箱逃逸在野利用：CISA KEV 12-25 三天整改期限、CVSS 10.0/9.3、全版本补丁矩阵",
    "updated": "2026-12-24",
@@ -26288,7 +26302,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "评测与可观测性",
-   "matched": 12,
+   "matched": 13,
    "status": "已形成"
   },
   {
@@ -27754,7 +27768,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 186,
-  "fetchedAt": "2026年12月24日 23:40"
+  "fetchedAt": "2026年12月25日 01:40"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -27831,6 +27845,26 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "70_知识流水线/A_原始资料.md",
+   "title": "A_原始资料",
+   "updated": "2026-12-24",
+   "updatedTime": "2026-12-24 23:56",
+   "topic": "pipeline",
+   "topicName": "知识流水线",
+   "wordCount": 172800,
+   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-24｜P1证据摘记｜QCon AI三家公司生产Agent护栏证据约定与评测闭环.md",
+   "title": "QCon AI 三家生产 Agent 护栏：LinkedIn 只读不改＋证据约定、DoorDash 10 轮评测 50%→70%、Honeycomb PR 30→90 提前定架构",
+   "updated": "2026-12-24",
+   "updatedTime": "2026-12-24 23:56",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 1834,
+   "desc": "- 原始发布方：IT之家（2026-12-24 12:16，据 The Register 2026-12-23 23:18 报道「Developers share 3 ways t"
+  },
+  {
    "path": "70_知识流水线/每日学习整理/2026-12-24｜AI知识增量整理.md",
    "title": "2026-12-24｜AI知识增量整理",
    "updated": "2026-12-24",
@@ -27849,16 +27883,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "原始资料 / 养料",
    "wordCount": 28070,
    "desc": "- 案例复盘（蒸馏落点）：40专题知识库/房地产与城市财政/案例复盘：成都麓湖房屋租售——托管、合赢抵扣与包租模式合同风险对照"
-  },
-  {
-   "path": "70_知识流水线/A_原始资料.md",
-   "title": "A_原始资料",
-   "updated": "2026-12-24",
-   "updatedTime": "2026-12-24 14:44",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 172554,
-   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-08｜P1证据摘记｜AI短剧出海：产能翻7倍但爆款率与ROI崩塌.md",
@@ -28109,266 +28133,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "徐总每日随记",
    "wordCount": 1453,
    "desc": "- 类型：足球战术研究 / 视频框架搭建（居家）"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜OpenAI安全论证强制准入与Control Room三个月41次暂停.md",
-   "title": "OpenAI 安全论证强制准入与 Control Room 熔断：三个月 41 次暂停（33 次监控/控制失效）、万级 Agent 集群停 40 天",
-   "updated": "2026-12-23",
-   "updatedTime": "2026-12-23 23:56",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1867,
-   "desc": "- 原始发布方：OpenAI 官方博客，2026-12-22 发布；中文转述见通信世界/腾讯新闻 12-23 15:35、凤凰网科技/网易 12-23、IT之家 12-23。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜上汽大众内网三串联Agent生成ADAS用例95%可用率与FDE驻场.md",
-   "title": "上汽大众×浪潮信息内网 ADAS 测试用例 Agent：三串联 Agent＋10 分制验收 95% 可用率，4–6 周压到 1 天生成＋数天人审",
-   "updated": "2026-12-23",
-   "updatedTime": "2026-12-23 23:56",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1841,
-   "desc": "- 原始发布方：量子位（2026-12-23 15:00 北京，作者克雷西），同花顺转载全文；另有中国汽车报 2026-12-23 同事件报道。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜绝味鸭脖AI与人工营销三轮对决及五Agent经营链路.md",
-   "title": "绝味鸭脖用 Agent 重做万店零售：AI 与人工营销三轮对照销售 3.1 倍、支付转化 2.4 倍，门店/会员/研发三线落地",
-   "updated": "2026-12-23",
-   "updatedTime": "2026-12-23 23:56",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1503,
-   "desc": "- 原始发布方：产业家（作者嘉靖、编辑皮爷），网易订阅 2026-12-23 15:03 转载全文。"
-  },
-  {
-   "path": "30_资料库/原始资料/已整理｜2026-12-23｜抖音分享｜跨境电商Codex六个Skill清单（千雪版）与卖家精灵素材运营评论工具.md",
-   "title": "跨境电商Codex六个Skill清单（千雪版）：卖家精灵素材运营评论与Skill平台",
-   "updated": "2026-12-23",
-   "updatedTime": "2026-12-23 23:13",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1585,
-   "desc": "- 来源：抖音收藏（通道 B 对话直录，不发 WorkBuddy 牌号）"
-  },
-  {
-   "path": "30_资料库/原始资料/已整理｜2026-12-23｜抖音分享｜AI智能体跨境电商案例：选品Listing素材广告装箱监控全链路自动化访谈.md",
-   "title": "AI智能体跨境电商案例：选品Listing素材广告装箱监控全链路自动化访谈",
-   "updated": "2026-12-23",
-   "updatedTime": "2026-12-23 23:11",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 3881,
-   "desc": "- 来源：抖音收藏（授权账号本人收藏；通道 B 对话直录，不发 WorkBuddy 牌号）"
-  },
-  {
-   "path": "30_资料库/原始资料/已整理｜2026-12-23｜抖音分享｜Codex跨境电商六个Skill清单：选品竞品素材评论工具入口.md",
-   "title": "Codex跨境电商六个Skill清单：选品竞品素材评论工具入口",
-   "updated": "2026-12-23",
-   "updatedTime": "2026-12-23 23:11",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1836,
-   "desc": "- 来源：抖音收藏（授权账号本人收藏；通道 B 对话直录，不发 WorkBuddy 牌号）"
-  },
-  {
-   "path": "30_资料库/原始资料/已整理｜2026-12-23｜抖音分享｜DeepseekHarness自驱动AI员工：事件驱动多Agent与电商场景架构设想.md",
-   "title": "DeepseekHarness自驱动AI员工：事件驱动多Agent与电商场景架构设想",
-   "updated": "2026-12-23",
-   "updatedTime": "2026-12-23 23:11",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1853,
-   "desc": "- 来源：抖音收藏（通道 B 对话直录，不发 WorkBuddy 牌号）"
-  },
-  {
-   "path": "30_资料库/原始资料/已整理｜2026-12-23｜抖音分享｜DeepseekHarness跨境电商智能体演示：类目市场调研竞品分析与商品库引用.md",
-   "title": "DeepseekHarness跨境电商智能体演示：类目市场调研竞品分析与商品库引用",
-   "updated": "2026-12-23",
-   "updatedTime": "2026-12-23 23:11",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1702,
-   "desc": "- 来源：抖音收藏（通道 B 对话直录，不发 WorkBuddy 牌号）"
-  },
-  {
-   "path": "30_资料库/原始资料/已整理｜2026-12-23｜抖音分享｜TikTok跨境电商零到一流程：入驻执照保证金选品上架运营物流回款.md",
-   "title": "TikTok跨境电商零到一流程：入驻执照保证金选品上架运营物流回款",
-   "updated": "2026-12-23",
-   "updatedTime": "2026-12-23 23:11",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 4152,
-   "desc": "- 来源：抖音收藏（授权账号本人收藏；通道 B 对话直录，不发 WorkBuddy 牌号）"
-  },
-  {
-   "path": "30_资料库/原始资料/已整理｜2026-12-23｜抖音分享｜六大跨境电商平台模式与回款周期对比：TikTok Shopee Ozon Temu MercadoLibre Amazon.md",
-   "title": "六大跨境电商平台模式与回款周期对比：TikTok Shopee Ozon Temu MercadoLibre Amazon",
-   "updated": "2026-12-23",
-   "updatedTime": "2026-12-23 23:11",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 5927,
-   "desc": "- 来源：抖音收藏（授权账号本人收藏；通道 B 对话直录，不发 WorkBuddy 牌号）"
-  },
-  {
-   "path": "30_资料库/原始资料/已整理｜2026-12-23｜抖音分享｜探访深圳AI跨境电商老板：选品素材投流独立站与海外仓自动化流程.md",
-   "title": "探访深圳AI跨境电商老板：选品素材投流独立站与海外仓自动化流程",
-   "updated": "2026-12-23",
-   "updatedTime": "2026-12-23 23:11",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 4467,
-   "desc": "- 来源：抖音收藏（授权账号本人收藏；通道 B 对话直录，不发 WorkBuddy 牌号）"
-  },
-  {
-   "path": "30_资料库/原始资料/已整理｜2026-12-23｜抖音分享｜电商企业AI落地访谈：选品RPA多Agent选品系统流程组织与知识库先行.md",
-   "title": "电商企业AI落地访谈：选品RPA多Agent选品系统、流程组织与知识库先行",
-   "updated": "2026-12-23",
-   "updatedTime": "2026-12-23 23:11",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 2594,
-   "desc": "- 来源：抖音收藏（通道 B 对话直录，不发 WorkBuddy 牌号）"
-  },
-  {
-   "path": "30_资料库/原始资料/已整理｜2026-12-23｜抖音分享｜跨境电商全流程入门：选品素材投流发货收款与直发海外仓平台打法.md",
-   "title": "跨境电商全流程入门：选品素材投流发货收款与直发海外仓平台打法",
-   "updated": "2026-12-23",
-   "updatedTime": "2026-12-23 23:11",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 9185,
-   "desc": "- 来源：抖音收藏（授权账号本人收藏；通道 B 对话直录，不发 WorkBuddy 牌号）"
-  },
-  {
-   "path": "30_资料库/原始资料/已整理｜2026-12-23｜抖音分享｜阿里悟空多Agent搭建外贸独立站实测：官网后台与营销活动全流程.md",
-   "title": "阿里悟空多Agent搭建外贸独立站实测：官网后台与营销活动全流程",
-   "updated": "2026-12-23",
-   "updatedTime": "2026-12-23 23:11",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1513,
-   "desc": "- 来源：抖音收藏（通道 B 对话直录，不发 WorkBuddy 牌号）"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-23｜抖音分享｜藏族文化产品外贸独立站案例：Ins免费流量与AI动图素材（口播待补）.md",
-   "title": "藏族文化产品外贸独立站案例：Ins免费流量与AI动图素材（口播待补）",
-   "updated": "2026-12-23",
-   "updatedTime": "2026-12-23 23:09",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1013,
-   "desc": "- 来源：抖音收藏（通道 B 对话直录，不发 WorkBuddy 牌号）"
-  },
-  {
-   "path": "70_知识流水线/每日学习整理/2026-12-23｜AI知识增量整理.md",
-   "title": "2026-12-23｜AI知识增量整理",
-   "updated": "2026-12-23",
-   "updatedTime": "2026-12-23 23:02",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 4834,
-   "desc": "- 日期：2026-12-23（周三）"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜Daxko把25个Scrum团队纳入五阶段Agentic SDLC的基线化验收数据.md",
-   "title": "Daxko 用五阶段 Agentic SDLC 把 25 个 Scrum 团队纳入统一治理：PR 吞吐 +57%、每百 PR 缺陷 -28%",
-   "updated": "2026-12-23",
-   "updatedTime": "2026-12-23 19:55",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 2081,
-   "desc": "- 原始发布方：SoftServe Insights（Daxko 联合案例），页面未标明确发布日期，本轮检索获取日 2026-12-23。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜证券基金期货业办公智能体监管明确敏感数据不出域与自动熔断.md",
-   "title": "监管明确证券基金期货业办公智能体运用规则：敏感数据不出域、最小必要权限、越权自动熔断",
-   "updated": "2026-12-23",
-   "updatedTime": "2026-12-23 19:54",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1276,
-   "desc": "- 原始发布方：财联社（记者林坚），2026-12-23 19:13:15。"
-  },
-  {
-   "path": "90_系统与协作/任务面板与知识库/任务卡/KNOWLEDGEPIP-220-体育＋AI共享任务卡.md",
-   "title": "体育＋AI｜赛事分析产品与验证",
-   "updated": "2026-12-23",
-   "updatedTime": "2026-12-23 16:38",
-   "topic": "taskboard",
-   "topicName": "任务面板与知识库",
-   "wordCount": 13683,
-   "desc": "- 面板状态：inprogress（负责人：贾维斯；标签保留 体育AI 与 obsidian:40专题知识库/AI/体育＋AI/体育＋AI专题.md）"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜Zuora生产轨迹闭环把开源27B运维Agent的P2召回率从45.3%提到93.3%.md",
-   "title": "Zuora 用生产轨迹闭环优化值班分诊 Agent：Qwen3.6-27B 在线影子流量 P2 召回率 45.3%→93.3%",
-   "updated": "2026-12-23",
-   "updatedTime": "2026-12-23 15:57",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 2038,
-   "desc": "- 原始发布方：AWS Machine Learning Blog（AWS AgentCore 团队与 Zuora 联合署名），2026-12-22。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜上海首发OPC市级文件与沪十条词元补贴.md",
-   "title": "上海首发 OPC 市级文件与『沪十条』：每月最高 5000 元词元补贴、社区最高 500 万元奖励",
-   "updated": "2026-12-23",
-   "updatedTime": "2026-12-23 15:57",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1675,
-   "desc": "- 原始发布方：上观新闻（解放日报），2026-12-23 10:57；配套口径见澎湃新闻/上证报 12-23 通气会报道（上海市经信委副主任蒲亚鹏）与科创板日报 12-23 稿。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜AI IDE零点击RCE：CVE-2026-70094与VS Code分支补丁滞后.md",
-   "title": "AI IDE 零点击 RCE：CVE-2026-70094 未合入补丁，打开文件夹即在信任提示前执行攻击者代码",
-   "updated": "2026-12-23",
-   "updatedTime": "2026-12-23 10:58",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1908,
-   "desc": "- 原始发布方：Pluto Security（安全研究团队，文末提供自家 AI IDE 版本盘点服务，存在商业立场）。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜Grok Build两个月工程师一月合并6806个PR的多Agent生产线.md",
-   "title": "Grok Build 复盘：2 名工程师、7 个协同 Project、一个月合并 6,806 个 PR 构建 Android 应用",
-   "updated": "2026-12-23",
-   "updatedTime": "2026-12-23 10:58",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 2265,
-   "desc": "- 原始发布方：Grok Build News（xAI 一手工程复盘）。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜METR嵌入式评估：Anthropic内部Agent监控绕过实测与异步人工审阅失效.md",
-   "title": "METR 嵌入式评估：Anthropic 内部 Agent 监控绕过实测，861 次注入仅 15% 被拦截、2% 送人工、0 被人工标记",
-   "updated": "2026-12-23",
-   "updatedTime": "2026-12-23 07:00",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 2451,
-   "desc": "- 原始发布方：METR（独立 AI 安全评估非营利组织）；评估对象：Anthropic 内部 Agent 控制与监控系统。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜淘宝AI原生研发与SRE Agent生产账本：73需求交付-56.8%与75%应用全托管.md",
-   "title": "淘宝 AI 原生研发与 SRE Agent 生产账本：73 个真实需求交付周期 -56.8%、SRE 75% 应用全托管、诊断正确率约 93%",
-   "updated": "2026-12-23",
-   "updatedTime": "2026-12-23 07:00",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 2266,
-   "desc": "- 原始发布方：InfoQ（作者姚戈），经腾讯新闻 InfoQ 官方账号发布；采访淘天业务技术团队四位一线负责人。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-23｜P1证据摘记｜AI Agent支付核验变现账本与负毛利率成本结构.md",
-   "title": "AI Agent 支付核验变现账本：18 家月收 $1.07M、早期领跑者 -39%、高客单 B2B 订阅额 5.4 倍，叠加负毛利率成本结构",
-   "updated": "2026-12-23",
-   "updatedTime": "2026-12-23 02:57",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 2408,
-   "desc": "- 原始发布方：The AI Receipts（TrustMRR 支付数据核验，读取日 2026-12-21/22）；补充来源：华尔街见闻 2026-12-22 22:57《AI "
   }
  ]
 };
