@@ -1,7 +1,28 @@
 window.AI_DAILY_INSIGHTS = {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "edition": "08:50 每日更新",
   "cards": [
+    {
+      "id": "agent-delivery-review-capacity",
+      "topic": "企业 Agent 交付与验收",
+      "title": "AI 把开发做快了，下一道瓶颈可能是评审和测试",
+      "why": "Ceres 团队称月完成工单是半年前的约 2.5 倍，但人工评审时间与测试并发变成瓶颈。Daxko 披露在编制不变时，月合并 PR 增 57%，每百件 PR 对应的缺陷从 41 降至 30，但评审和测试耗时也上升。增派 Agent 前，先看工作排在哪一道关。",
+      "watch": "按同类任务分别记生成时间、等评审时间、返工率和通过验收的交付量。低风险项先自动核对验收证据，高风险仍由人签字；两家都是团队前后对比，不是随机试验。",
+      "sources": [
+        {
+          "title": "Ceres 技术博客：Claude Code 半年团队实践",
+          "url": "https://zenn.dev/ceres_tech_blog/articles/a4c67e02688d9d",
+          "note": "工程师自述，工单吞吐提高后仍受评审人手与测试并发限制；未披露工单难度变化。",
+          "priority": "P1"
+        },
+        {
+          "title": "SoftServe 与 Daxko：分阶段推广 Agent 研发",
+          "url": "https://www.softserveinc.com/en-us/insights/agentic-lifecycle-at-portfolio-scale",
+          "note": "联合案例披露月合并量与每百 PR 缺陷，并指出评审和 QA 时间走高；为实施方披露，非独立审计。",
+          "priority": "P1"
+        }
+      ]
+    },
     {
       "id": "agent-authorization-at-execution",
       "topic": "企业 Agent 上线验收",
@@ -100,30 +121,6 @@ window.AI_DAILY_INSIGHTS = {
           "url": "https://openai.com/index/human-oversight-of-ai-research/",
           "priority": "P2",
           "note": "94 位内部研究人员回答 540 道理解问题，43% 的回答自报不确定。衡量的是对 Agent 工作的理解，不是企业审批的准确率。"
-        }
-      ]
-    },
-    {
-      "id": "agent-reuse",
-      "topic": "企业落地",
-      "title": "智能体能否规模化，要看第二个场景还需不需要重做",
-      "why": "工厂案例看设备、工艺和工具能否复用；经营案例看责任人和流程能否复制。上线数量本身不回答这两个问题。",
-      "watch": "同一套能力换产线或换部门后，接入时间、人工复核和返工有没有下降？",
-      "sources": [
-        {
-          "title": "TCL 大会现场：星智模型、章鱼智脑与跨系统异常处理",
-          "url": "https://zhidx.com/p/621562.html",
-          "note": "面板异常处理有具体例子；跨厂复制成效仍未披露。"
-        },
-        {
-          "title": "TCL 科技 2026 半年报：一湖一模三平台",
-          "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-08-29/2dd5f346-b739-433e-a822-0e047b371e73.PDF#page=11",
-          "note": "公司报告确认多环节共用架构，不等于证明每个场景已经复制。"
-        },
-        {
-          "title": "蔚来披露 AI 原生组织六层架构",
-          "url": "https://i.ifeng.com/c/8yLICx8Wpf1",
-          "note": "区分基础设施、经营单元、领域能力和业务 Agent，可用于对比责任怎么分。"
         }
       ]
     }
