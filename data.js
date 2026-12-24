@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-25",
- "generatedTime": "2026-12-25 03:40",
+ "generatedTime": "2026-12-25 05:40",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 29,
- "weeklyChanges": 3037,
+ "weeklyPages": 32,
+ "weeklyChanges": 3040,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-24｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 609
+   "count": 612
   }
  ],
  "nodes": [
@@ -351,8 +351,8 @@ window.OBSIDIAN_DATA = {
   {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
-   "updated": "2026-12-24",
-   "updatedTime": "2026-12-24 23:56",
+   "updated": "2026-12-25",
+   "updatedTime": "2026-12-25 03:55",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -1071,7 +1071,10 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-24｜P1证据摘记｜Censys披露PentestCode单人AI攻击框架30小时内污染五站下载链与数据库触发器持久化",
     "30_资料库/原始资料/未整理｜2026-12-24｜P1证据摘记｜Ceres团队用Claude Code写清人工决策边界与hook硬拦截实现月工单2.5倍",
     "30_资料库/原始资料/未整理｜2026-12-24｜P1证据摘记｜Crosby按结果计费AI律所40%工作日自动化与客户侧paralegal Agent 500万保险兜底",
-    "30_资料库/原始资料/未整理｜2026-12-24｜P1证据摘记｜QCon AI三家公司生产Agent护栏证据约定与评测闭环"
+    "30_资料库/原始资料/未整理｜2026-12-24｜P1证据摘记｜QCon AI三家公司生产Agent护栏证据约定与评测闭环",
+    "30_资料库/原始资料/未整理｜2026-12-25｜P1证据摘记｜Hyland与AWS双网关签名护照11项检查与暂停撤销机制",
+    "30_资料库/原始资料/未整理｜2026-12-25｜P1证据摘记｜平安产险四案例与总分融合组织底座经营指标",
+    "30_资料库/原始资料/未整理｜2026-12-25｜P1证据摘记｜OffDeal单一通用Agent Archie把12流程合一并核验成本账"
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
@@ -1276,7 +1279,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜读懂Token经济学：AI产业底层账本.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 172800
+   "wordCount": 173515
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -26012,6 +26015,45 @@ window.OBSIDIAN_DATA = {
    "wordCount": 863
   },
   {
+   "path": "30_资料库/原始资料/未整理｜2026-12-25｜P1证据摘记｜Hyland与AWS双网关签名护照11项检查与暂停撤销机制.md",
+   "title": "Hyland × AWS 双网关「智能体护照」：11 项检查全通过、职责分离 403、暂停/撤销双检查点生效",
+   "updated": "2026-12-25",
+   "updatedTime": "2026-12-25 03:54",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 原始发布方：AWS Machine Learning Blog，2026-12-10；中文全文对照：沙丘社区 2026-12-11（https://www.shaqiu.cn/",
+   "wordCount": 1547
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-25｜P1证据摘记｜OffDeal单一通用Agent Archie把12流程合一并核验成本账.md",
+   "title": "OffDeal 把 12+ 流程合并为单一通用 Agent Archie：内部评测 25%→85%、买家名单 $12,000→$200、首年 2 人做成 8 笔 $91M",
+   "updated": "2026-12-25",
+   "updatedTime": "2026-12-25 03:55",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 原始发布方：Anthropic Claude 官方客户案例（https://claude.com/customers/offdeal），一手受访者 OffDeal CEO Or",
+   "wordCount": 1408
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-25｜P1证据摘记｜平安产险四案例与总分融合组织底座经营指标.md",
+   "title": "平安产险四个 AI 案例＋总分融合组织底座：Harness Agent 46/82 环节 AI 化、商机转化 +30.2%、反欺诈减损 100.4 亿",
+   "updated": "2026-12-25",
+   "updatedTime": "2026-12-25 03:55",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 原始发布方：金融界，2026-12-23 18:34（网易订阅转载）；另经腾讯自选股同稿（SN2026122318100797703bb3）交叉核对一致；案例来源为中国金融传媒",
+   "wordCount": 1329
+  },
+  {
    "path": "30_资料库/原始资料/部分回流｜2026-11-15｜用户提供｜企业级Agent与通用Agent分界线：身份授权执行审计恢复控制链与WorkBuddy×ADP权限对照（ChatGPT总结）.md",
    "title": "企业级 Agent 与个人通用 Agent 分界线：身份—授权—执行—审计—恢复控制链与 WorkBuddy×ADP 权限对照（ChatGPT 总结）",
    "updated": "2026-12-13",
@@ -26302,17 +26344,17 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "评测与可观测性",
-   "matched": 13,
+   "matched": 14,
    "status": "已形成"
   },
   {
    "name": "业务交付与 FDE",
-   "matched": 115,
+   "matched": 116,
    "status": "已形成"
   },
   {
    "name": "商业化与组织能力",
-   "matched": 74,
+   "matched": 75,
    "status": "已形成"
   }
  ],
@@ -27768,7 +27810,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 186,
-  "fetchedAt": "2026年12月25日 03:40"
+  "fetchedAt": "2026年12月25日 05:40"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -27847,12 +27889,42 @@ window.OBSIDIAN_DATA = {
   {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
-   "updated": "2026-12-24",
-   "updatedTime": "2026-12-24 23:56",
+   "updated": "2026-12-25",
+   "updatedTime": "2026-12-25 03:55",
    "topic": "pipeline",
    "topicName": "知识流水线",
-   "wordCount": 172800,
+   "wordCount": 173515,
    "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-25｜P1证据摘记｜OffDeal单一通用Agent Archie把12流程合一并核验成本账.md",
+   "title": "OffDeal 把 12+ 流程合并为单一通用 Agent Archie：内部评测 25%→85%、买家名单 $12,000→$200、首年 2 人做成 8 笔 $91M",
+   "updated": "2026-12-25",
+   "updatedTime": "2026-12-25 03:55",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 1408,
+   "desc": "- 原始发布方：Anthropic Claude 官方客户案例（https://claude.com/customers/offdeal），一手受访者 OffDeal CEO Or"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-25｜P1证据摘记｜平安产险四案例与总分融合组织底座经营指标.md",
+   "title": "平安产险四个 AI 案例＋总分融合组织底座：Harness Agent 46/82 环节 AI 化、商机转化 +30.2%、反欺诈减损 100.4 亿",
+   "updated": "2026-12-25",
+   "updatedTime": "2026-12-25 03:55",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 1329,
+   "desc": "- 原始发布方：金融界，2026-12-23 18:34（网易订阅转载）；另经腾讯自选股同稿（SN2026122318100797703bb3）交叉核对一致；案例来源为中国金融传媒"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-25｜P1证据摘记｜Hyland与AWS双网关签名护照11项检查与暂停撤销机制.md",
+   "title": "Hyland × AWS 双网关「智能体护照」：11 项检查全通过、职责分离 403、暂停/撤销双检查点生效",
+   "updated": "2026-12-25",
+   "updatedTime": "2026-12-25 03:54",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 1547,
+   "desc": "- 原始发布方：AWS Machine Learning Blog，2026-12-10；中文全文对照：沙丘社区 2026-12-11（https://www.shaqiu.cn/"
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-24｜P1证据摘记｜QCon AI三家公司生产Agent护栏证据约定与评测闭环.md",
