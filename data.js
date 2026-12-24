@@ -1,8 +1,8 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-24",
- "generatedTime": "2026-12-24 11:38",
+ "generatedTime": "2026-12-24 12:01",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 31,
+ "weeklyPages": 43,
  "weeklyChanges": 742,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-23｜AI知识增量整理.md",
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 593
+   "count": 605
   }
  ],
  "nodes": [
@@ -25749,6 +25749,138 @@ window.OBSIDIAN_DATA = {
    "wordCount": 2221
   },
   {
+   "path": "30_资料库/原始资料/未整理｜2026-12-24｜X｜AI 在婚礼 MV 也开始乱杀了（硅基废话）.md",
+   "title": "AI 在婚礼 MV 也开始乱杀了",
+   "updated": "2026-12-24",
+   "updatedTime": "2026-12-24 11:43",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [],
+   "desc": "- 来源：X",
+   "wordCount": 494
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-24｜X｜AI赚钱的10条实战路子：14天见钱，月入1万美元【译】（蛋黄堡）.md",
+   "title": "AI赚钱的10条实战路子：14天见钱，月入1万美元【译】",
+   "updated": "2026-12-24",
+   "updatedTime": "2026-12-24 11:43",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [],
+   "desc": "- 来源：X",
+   "wordCount": 12800
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-24｜X｜一人自媒体工作室保姆级教程：Antigravity 一条龙搞定选题到发布「开源！开源！」（Lonely）.md",
+   "title": "一人自媒体工作室保姆级教程：Antigravity 一条龙搞定选题到发布「开源！开源！」",
+   "updated": "2026-12-24",
+   "updatedTime": "2026-12-24 11:43",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [],
+   "desc": "- 来源：X",
+   "wordCount": 5749
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-24｜X｜利用AI 开发马来西亚户外便携充气泵批发商干货分享（Tom）.md",
+   "title": "利用AI 开发马来西亚户外便携充气泵批发商干货分享",
+   "updated": "2026-12-24",
+   "updatedTime": "2026-12-24 11:43",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [],
+   "desc": "- 来源：X",
+   "wordCount": 1745
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-24｜X｜同样在 X 和小红书发内容，为什么有人商单接到手软，有人写了半年一单没有？（bbshare）.md",
+   "title": "同样在 X 和小红书发内容，为什么有人商单接到手软，有人写了半年一单没有？",
+   "updated": "2026-12-24",
+   "updatedTime": "2026-12-24 11:43",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [],
+   "desc": "- 来源：X",
+   "wordCount": 5043
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-24｜X｜对传统外卖平台降维打击的公司诞生了：谷歌领投的 Bites（小龙先生）.md",
+   "title": "对传统外卖平台降维打击的公司诞生了：谷歌领投的 Bites",
+   "updated": "2026-12-24",
+   "updatedTime": "2026-12-24 11:43",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [],
+   "desc": "- 来源：X",
+   "wordCount": 726
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-24｜X｜想用 AI 工具接单，先从餐饮店下手（aix阿乐）.md",
+   "title": "想用 AI 工具接单，先从餐饮店下手",
+   "updated": "2026-12-24",
+   "updatedTime": "2026-12-24 11:43",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [],
+   "desc": "- 来源：X",
+   "wordCount": 622
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-24｜X｜梅西对埃及那个进球的防守分析与带箭头配音讲解视频（AI Will）.md",
+   "title": "梅西对埃及那个进球的防守分析与带箭头配音讲解视频",
+   "updated": "2026-12-24",
+   "updatedTime": "2026-12-24 11:43",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [],
+   "desc": "- 来源：X",
+   "wordCount": 518
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-24｜X｜用codex+seedance2.5在闲鱼接单，一单二百，给商家做一分钟短剧，上个月三百多单盈利六万多，全程开源拆解（东东）.md",
+   "title": "用codex+seedance2.5在闲鱼接单，一单二百，给商家做一分钟短剧，上个月三百多单盈利六万多，全程开源拆解",
+   "updated": "2026-12-24",
+   "updatedTime": "2026-12-24 11:43",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [],
+   "desc": "- 来源：X",
+   "wordCount": 969
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-24｜X｜答应我，2027年，学会FDE，给企业做AI转型，给自己做AI转型（更夫・AI出海）.md",
+   "title": "答应我，2027年，学会FDE，给企业做AI转型，给自己做AI转型",
+   "updated": "2026-12-24",
+   "updatedTime": "2026-12-24 11:43",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [],
+   "desc": "- 来源：X",
+   "wordCount": 445
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-24｜X｜装上它，你就等于拥有了一个视频工作室（杰哥的AI踩坑日记）.md",
+   "title": "装上它，你就等于拥有了一个视频工作室",
+   "updated": "2026-12-24",
+   "updatedTime": "2026-12-24 11:43",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [],
+   "desc": "- 来源：X",
+   "wordCount": 388
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-24｜X｜让 Codex 当导演，做了一支 AI 泉州文旅宣传片《一城簪花，半城海风》（Moblacksoil | 墨无归）.md",
+   "title": "让 Codex 当导演，做了一支 AI 泉州文旅宣传片《一城簪花，半城海风》",
+   "updated": "2026-12-24",
+   "updatedTime": "2026-12-24 11:43",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [],
+   "desc": "- 来源：X",
+   "wordCount": 863
+  },
+  {
    "path": "30_资料库/原始资料/部分回流｜2026-11-15｜用户提供｜企业级Agent与通用Agent分界线：身份授权执行审计恢复控制链与WorkBuddy×ADP权限对照（ChatGPT总结）.md",
    "title": "企业级 Agent 与个人通用 Agent 分界线：身份—授权—执行—审计—恢复控制链与 WorkBuddy×ADP 权限对照（ChatGPT 总结）",
    "updated": "2026-12-13",
@@ -25962,7 +26094,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "业务交付与 FDE",
-   "matched": 114,
+   "matched": 115,
    "status": "已形成"
   },
   {
@@ -27423,7 +27555,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 186,
-  "fetchedAt": "2026年12月24日 11:38"
+  "fetchedAt": "2026年12月24日 12:01"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -27499,6 +27631,126 @@ window.OBSIDIAN_DATA = {
   }
  ],
  "recentUpdates": [
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-24｜X｜AI 在婚礼 MV 也开始乱杀了（硅基废话）.md",
+   "title": "AI 在婚礼 MV 也开始乱杀了",
+   "updated": "2026-12-24",
+   "updatedTime": "2026-12-24 11:43",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 494,
+   "desc": "- 来源：X"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-24｜X｜AI赚钱的10条实战路子：14天见钱，月入1万美元【译】（蛋黄堡）.md",
+   "title": "AI赚钱的10条实战路子：14天见钱，月入1万美元【译】",
+   "updated": "2026-12-24",
+   "updatedTime": "2026-12-24 11:43",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 12800,
+   "desc": "- 来源：X"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-24｜X｜一人自媒体工作室保姆级教程：Antigravity 一条龙搞定选题到发布「开源！开源！」（Lonely）.md",
+   "title": "一人自媒体工作室保姆级教程：Antigravity 一条龙搞定选题到发布「开源！开源！」",
+   "updated": "2026-12-24",
+   "updatedTime": "2026-12-24 11:43",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 5749,
+   "desc": "- 来源：X"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-24｜X｜利用AI 开发马来西亚户外便携充气泵批发商干货分享（Tom）.md",
+   "title": "利用AI 开发马来西亚户外便携充气泵批发商干货分享",
+   "updated": "2026-12-24",
+   "updatedTime": "2026-12-24 11:43",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 1745,
+   "desc": "- 来源：X"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-24｜X｜同样在 X 和小红书发内容，为什么有人商单接到手软，有人写了半年一单没有？（bbshare）.md",
+   "title": "同样在 X 和小红书发内容，为什么有人商单接到手软，有人写了半年一单没有？",
+   "updated": "2026-12-24",
+   "updatedTime": "2026-12-24 11:43",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 5043,
+   "desc": "- 来源：X"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-24｜X｜对传统外卖平台降维打击的公司诞生了：谷歌领投的 Bites（小龙先生）.md",
+   "title": "对传统外卖平台降维打击的公司诞生了：谷歌领投的 Bites",
+   "updated": "2026-12-24",
+   "updatedTime": "2026-12-24 11:43",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 726,
+   "desc": "- 来源：X"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-24｜X｜想用 AI 工具接单，先从餐饮店下手（aix阿乐）.md",
+   "title": "想用 AI 工具接单，先从餐饮店下手",
+   "updated": "2026-12-24",
+   "updatedTime": "2026-12-24 11:43",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 622,
+   "desc": "- 来源：X"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-24｜X｜梅西对埃及那个进球的防守分析与带箭头配音讲解视频（AI Will）.md",
+   "title": "梅西对埃及那个进球的防守分析与带箭头配音讲解视频",
+   "updated": "2026-12-24",
+   "updatedTime": "2026-12-24 11:43",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 518,
+   "desc": "- 来源：X"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-24｜X｜用codex+seedance2.5在闲鱼接单，一单二百，给商家做一分钟短剧，上个月三百多单盈利六万多，全程开源拆解（东东）.md",
+   "title": "用codex+seedance2.5在闲鱼接单，一单二百，给商家做一分钟短剧，上个月三百多单盈利六万多，全程开源拆解",
+   "updated": "2026-12-24",
+   "updatedTime": "2026-12-24 11:43",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 969,
+   "desc": "- 来源：X"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-24｜X｜答应我，2027年，学会FDE，给企业做AI转型，给自己做AI转型（更夫・AI出海）.md",
+   "title": "答应我，2027年，学会FDE，给企业做AI转型，给自己做AI转型",
+   "updated": "2026-12-24",
+   "updatedTime": "2026-12-24 11:43",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 445,
+   "desc": "- 来源：X"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-24｜X｜装上它，你就等于拥有了一个视频工作室（杰哥的AI踩坑日记）.md",
+   "title": "装上它，你就等于拥有了一个视频工作室",
+   "updated": "2026-12-24",
+   "updatedTime": "2026-12-24 11:43",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 388,
+   "desc": "- 来源：X"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-24｜X｜让 Codex 当导演，做了一支 AI 泉州文旅宣传片《一城簪花，半城海风》（Moblacksoil | 墨无归）.md",
+   "title": "让 Codex 当导演，做了一支 AI 泉州文旅宣传片《一城簪花，半城海风》",
+   "updated": "2026-12-24",
+   "updatedTime": "2026-12-24 11:43",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 863,
+   "desc": "- 来源：X"
+  },
   {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
