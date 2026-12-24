@@ -16,6 +16,10 @@
 用法：
   python3 notify-candidates.py            # 正常推送
   python3 notify-candidates.py --dry-run  # 只打印，不发送、不写记录
+
+
+Note (2026-12-24): the executable entry point sends curated synthesis only;
+the former article digest below is retained for rollback.
 """
 
 import json
@@ -205,4 +209,8 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    import runpy
+    from pathlib import Path
+
+    synthesis = runpy.run_path(str(Path(__file__).resolve().parents[2] / "AI 电视工作台" / "scripts" / "send-synthesis.py"))
+    sys.exit(synthesis["deliver"](send, dry="--dry-run" in sys.argv))
