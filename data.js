@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-25",
- "generatedTime": "2026-12-25 12:02",
+ "generatedTime": "2026-12-25 13:41",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 37,
- "weeklyChanges": 3067,
+ "weeklyPages": 39,
+ "weeklyChanges": 3069,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-24｜AI知识增量整理.md",
  "topics": [
@@ -96,7 +96,7 @@ window.OBSIDIAN_DATA = {
    "key": "notes",
    "icon": "📝",
    "v3group": "personal",
-   "count": 73
+   "count": 74
   },
   {
    "name": "豆包工作区",
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 614
+   "count": 615
   }
  ],
  "nodes": [
@@ -15105,13 +15105,28 @@ window.OBSIDIAN_DATA = {
   {
    "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-24.md",
    "title": "2026-12-24",
-   "updated": "2026-12-24",
-   "updatedTime": "2026-12-24 12:14",
+   "updated": "2026-12-25",
+   "updatedTime": "2026-12-25 12:25",
    "topic": "notes",
-   "links": [],
+   "links": [
+    "40_专题知识库/房地产与城市财政/案例复盘：成都麓湖房屋租售——托管、合赢抵扣与包租模式合同风险对照"
+   ],
    "backlinks": [],
    "desc": "- 类型：AI 视频生产路线 / 概念梳理（居家讨论）",
-   "wordCount": 1610
+   "wordCount": 2629
+  },
+  {
+   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-25.md",
+   "title": "2026-12-25",
+   "updated": "2026-12-25",
+   "updatedTime": "2026-12-25 13:31",
+   "topic": "notes",
+   "links": [
+    "40_专题知识库/房地产与城市财政/案例复盘：成都麓湖房屋租售——托管、合赢抵扣与包租模式合同风险对照"
+   ],
+   "backlinks": [],
+   "desc": "- 类型：实地看房 / 写字楼租赁考察（朋友委托）",
+   "wordCount": 1183
   },
   {
    "path": "10_个人生活与个人管理/徐总每日随记/当日记录/当日记录说明.md",
@@ -26119,6 +26134,17 @@ window.OBSIDIAN_DATA = {
    "wordCount": 1329
   },
   {
+   "path": "30_资料库/原始资料/未整理｜2026-12-25｜X｜本地商家 AI 获客完整打法：一套从内容到到店口碑的组合（绝版杏鲍菇）.md",
+   "title": "本地商家 AI 获客完整打法：一套从内容到到店口碑的组合",
+   "updated": "2026-12-25",
+   "updatedTime": "2026-12-25 13:28",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [],
+   "desc": "- 来源：X",
+   "wordCount": 2571
+  },
+  {
    "path": "30_资料库/原始资料/部分回流｜2026-11-15｜用户提供｜企业级Agent与通用Agent分界线：身份授权执行审计恢复控制链与WorkBuddy×ADP权限对照（ChatGPT总结）.md",
    "title": "企业级 Agent 与个人通用 Agent 分界线：身份—授权—执行—审计—恢复控制链与 WorkBuddy×ADP 权限对照（ChatGPT 总结）",
    "updated": "2026-12-13",
@@ -27875,7 +27901,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 186,
-  "fetchedAt": "2026年12月25日 12:02"
+  "fetchedAt": "2026年12月25日 13:41"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -27951,6 +27977,36 @@ window.OBSIDIAN_DATA = {
   }
  ],
  "recentUpdates": [
+  {
+   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-25.md",
+   "title": "2026-12-25",
+   "updated": "2026-12-25",
+   "updatedTime": "2026-12-25 13:31",
+   "topic": "notes",
+   "topicName": "徐总每日随记",
+   "wordCount": 1183,
+   "desc": "- 类型：实地看房 / 写字楼租赁考察（朋友委托）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-25｜X｜本地商家 AI 获客完整打法：一套从内容到到店口碑的组合（绝版杏鲍菇）.md",
+   "title": "本地商家 AI 获客完整打法：一套从内容到到店口碑的组合",
+   "updated": "2026-12-25",
+   "updatedTime": "2026-12-25 13:28",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 2571,
+   "desc": "- 来源：X"
+  },
+  {
+   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-24.md",
+   "title": "2026-12-24",
+   "updated": "2026-12-25",
+   "updatedTime": "2026-12-25 12:25",
+   "topic": "notes",
+   "topicName": "徐总每日随记",
+   "wordCount": 2629,
+   "desc": "- 类型：AI 视频生产路线 / 概念梳理（居家讨论）"
+  },
   {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
@@ -28210,16 +28266,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "原始资料 / 养料",
    "wordCount": 3055,
    "desc": "- 原始发布方：Upstarts Media，作者 Alex Konrad，2026-12-23 发布（页面标注 20 hours ago）；访谈对象 Crosby 联合创始人兼 "
-  },
-  {
-   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-24.md",
-   "title": "2026-12-24",
-   "updated": "2026-12-24",
-   "updatedTime": "2026-12-24 12:14",
-   "topic": "notes",
-   "topicName": "徐总每日随记",
-   "wordCount": 1610,
-   "desc": "- 类型：AI 视频生产路线 / 概念梳理（居家讨论）"
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-24｜X｜AI 在婚礼 MV 也开始乱杀了（硅基废话）.md",
