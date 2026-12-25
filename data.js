@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
- "generatedAt": "2026-12-25",
- "generatedTime": "2026-12-25 23:42",
+ "generatedAt": "2026-12-26",
+ "generatedTime": "2026-12-26 01:43",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 45,
- "weeklyChanges": 3087,
+ "weeklyPages": 20,
+ "weeklyChanges": 770,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-25｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 618
+   "count": 620
   }
  ],
  "nodes": [
@@ -352,8 +352,8 @@ window.OBSIDIAN_DATA = {
   {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
-   "updated": "2026-12-25",
-   "updatedTime": "2026-12-25 23:41",
+   "updated": "2026-12-26",
+   "updatedTime": "2026-12-26 00:14",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -916,6 +916,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/生物医疗与生物医药/IMA原始资料/08_生物科技转化服务链条",
     "40_专题知识库/生物医疗与生物医药/IMA原始资料/09_创新药和科研医药消费品",
     "40_专题知识库/生物医疗与生物医药/IMA原始资料/10_生物医疗产业布局",
+    "30_资料库/原始资料/已整理｜2026-12-25｜IMA笔记｜限高与净空审核：成都航空限高专项规划、审批流程与规划部门21条答复",
+    "40_专题知识库/房地产与城市财政/成都航空限高与净空审核：市级重算、双轨审批与实操边界",
     "正式页",
     "30_资料库/原始资料/未整理｜2026-11-25｜腾讯科技｜沈向洋Agent安全架构与商业模式预判",
     "30_资料库/原始资料/未整理｜2026-11-25｜虎嗅APP｜C0269｜AgenticInfra把Agent闯祸归因基础设施预判",
@@ -1287,7 +1289,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜读懂Token经济学：AI产业底层账本.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 174753
+   "wordCount": 175354
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -15157,15 +15159,15 @@ window.OBSIDIAN_DATA = {
   {
    "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-25.md",
    "title": "2026-12-25",
-   "updated": "2026-12-25",
-   "updatedTime": "2026-12-25 13:31",
+   "updated": "2026-12-26",
+   "updatedTime": "2026-12-26 00:35",
    "topic": "notes",
    "links": [
     "40_专题知识库/房地产与城市财政/案例复盘：成都麓湖房屋租售——托管、合赢抵扣与包租模式合同风险对照"
    ],
    "backlinks": [],
    "desc": "- 类型：实地看房 / 写字楼租赁考察（朋友委托）",
-   "wordCount": 1183
+   "wordCount": 2413
   },
   {
    "path": "10_个人生活与个人管理/徐总每日随记/当日记录/当日记录说明.md",
@@ -21721,6 +21723,21 @@ window.OBSIDIAN_DATA = {
    "wordCount": 28070
   },
   {
+   "path": "30_资料库/原始资料/已整理｜2026-12-25｜IMA笔记｜限高与净空审核：成都航空限高专项规划、审批流程与规划部门21条答复.md",
+   "title": "限高/净空审核",
+   "updated": "2026-12-26",
+   "updatedTime": "2026-12-26 00:15",
+   "topic": "raw",
+   "links": [
+    "40_专题知识库/房地产与城市财政/成都航空限高与净空审核：市级重算、双轨审批与实操边界"
+   ],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "整理结果：40专题知识库/房地产与城市财政/成都航空限高与净空审核：市级重算、双轨审批与实操边界",
+   "wordCount": 83061
+  },
+  {
    "path": "30_资料库/原始资料/已整理｜2026-12-25｜网页文章｜成都金融城8号——烂尾重整、航空限高分段预留与半栋取证检索底稿.md",
    "title": "成都金融城8号——烂尾重整、航空限高分段预留与半栋取证检索底稿",
    "updated": "2026-12-25",
@@ -26226,6 +26243,17 @@ window.OBSIDIAN_DATA = {
    "wordCount": 2571
   },
   {
+   "path": "30_资料库/原始资料/未整理｜2026-12-26｜X｜用 AI 搭海外独立站，最容易白干的不是开发而是三件事（CryptoSnail 蜗牛）.md",
+   "title": "用 AI 搭海外独立站，最容易白干的不是开发而是三件事",
+   "updated": "2026-12-26",
+   "updatedTime": "2026-12-26 00:47",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [],
+   "desc": "- 来源：X（通道C:X采集）",
+   "wordCount": 834
+  },
+  {
    "path": "30_资料库/原始资料/部分回流｜2026-11-15｜用户提供｜企业级Agent与通用Agent分界线：身份授权执行审计恢复控制链与WorkBuddy×ADP权限对照（ChatGPT总结）.md",
    "title": "企业级 Agent 与个人通用 Agent 分界线：身份—授权—执行—审计—恢复控制链与 WorkBuddy×ADP 权限对照（ChatGPT 总结）",
    "updated": "2026-12-13",
@@ -26487,7 +26515,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "数据与知识资产",
-   "matched": 143,
+   "matched": 144,
    "status": "已形成"
   },
   {
@@ -26770,7 +26798,7 @@ window.OBSIDIAN_DATA = {
      "path": "知识库索引.md",
      "title": "知识库索引",
      "kind": "note",
-     "wordCount": 125109,
+     "wordCount": 125380,
      "excerpt": "2026-12-22｜体育＋AI 独立专题40_专题知识库/AI/体育＋AI/体育＋AI专题：产品与全场数据、产业和付费验证、通用流程、足球案例、可复用资产；项目总卡 KNOWLEDGEPIP-220。比赛原件和可执行工",
      "hasBody": true
     },
@@ -27928,7 +27956,7 @@ window.OBSIDIAN_DATA = {
  ],
  "tasks": {
   "summary": {
-   "in_progress": 29,
+   "in_progress": 30,
    "todo": 35,
    "in_review": 25,
    "blocked": 1
@@ -27977,8 +28005,8 @@ window.OBSIDIAN_DATA = {
     "assignee": "豆包助手"
    }
   ],
-  "total": 186,
-  "fetchedAt": "2026年12月25日 23:42"
+  "total": 187,
+  "fetchedAt": "2026年12月26日 01:43"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -28055,13 +28083,43 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "30_资料库/原始资料/未整理｜2026-12-26｜X｜用 AI 搭海外独立站，最容易白干的不是开发而是三件事（CryptoSnail 蜗牛）.md",
+   "title": "用 AI 搭海外独立站，最容易白干的不是开发而是三件事",
+   "updated": "2026-12-26",
+   "updatedTime": "2026-12-26 00:47",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 834,
+   "desc": "- 来源：X（通道C:X采集）"
+  },
+  {
+   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-25.md",
+   "title": "2026-12-25",
+   "updated": "2026-12-26",
+   "updatedTime": "2026-12-26 00:35",
+   "topic": "notes",
+   "topicName": "徐总每日随记",
+   "wordCount": 2413,
+   "desc": "- 类型：实地看房 / 写字楼租赁考察（朋友委托）"
+  },
+  {
+   "path": "30_资料库/原始资料/已整理｜2026-12-25｜IMA笔记｜限高与净空审核：成都航空限高专项规划、审批流程与规划部门21条答复.md",
+   "title": "限高/净空审核",
+   "updated": "2026-12-26",
+   "updatedTime": "2026-12-26 00:15",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 83061,
+   "desc": "整理结果：40专题知识库/房地产与城市财政/成都航空限高与净空审核：市级重算、双轨审批与实操边界"
+  },
+  {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
-   "updated": "2026-12-25",
-   "updatedTime": "2026-12-25 23:41",
+   "updated": "2026-12-26",
+   "updatedTime": "2026-12-26 00:14",
    "topic": "pipeline",
    "topicName": "知识流水线",
-   "wordCount": 174753,
+   "wordCount": 175354,
    "desc": "前序：70知识流水线/00采集与发现（采集台账）"
   },
   {
@@ -28123,16 +28181,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "原始资料 / 养料",
    "wordCount": 1711,
    "desc": "- 原始发布方：阿里云开发者社区（OPC 案例库拆解，第 100 篇），2026-12-25；获取日期：2026-12-25；完整度：excerpt（bodyaccess=full"
-  },
-  {
-   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-25.md",
-   "title": "2026-12-25",
-   "updated": "2026-12-25",
-   "updatedTime": "2026-12-25 13:31",
-   "topic": "notes",
-   "topicName": "徐总每日随记",
-   "wordCount": 1183,
-   "desc": "- 类型：实地看房 / 写字楼租赁考察（朋友委托）"
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-25｜X｜本地商家 AI 获客完整打法：一套从内容到到店口碑的组合（绝版杏鲍菇）.md",
@@ -28233,276 +28281,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "原始资料 / 养料",
    "wordCount": 1547,
    "desc": "- 原始发布方：AWS Machine Learning Blog，2026-12-10；中文全文对照：沙丘社区 2026-12-11（https://www.shaqiu.cn/"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-24｜P1证据摘记｜QCon AI三家公司生产Agent护栏证据约定与评测闭环.md",
-   "title": "QCon AI 三家生产 Agent 护栏：LinkedIn 只读不改＋证据约定、DoorDash 10 轮评测 50%→70%、Honeycomb PR 30→90 提前定架构",
-   "updated": "2026-12-24",
-   "updatedTime": "2026-12-24 23:56",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1834,
-   "desc": "- 原始发布方：IT之家（2026-12-24 12:16，据 The Register 2026-12-23 23:18 报道「Developers share 3 ways t"
-  },
-  {
-   "path": "70_知识流水线/每日学习整理/2026-12-24｜AI知识增量整理.md",
-   "title": "2026-12-24｜AI知识增量整理",
-   "updated": "2026-12-24",
-   "updatedTime": "2026-12-24 23:02",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 5669,
-   "desc": "- 日期：2026-12-24（周四）"
-  },
-  {
-   "path": "30_资料库/原始资料/已整理｜2026-12-24｜飞书妙记｜麓湖房源包租与增益托管网谈录音56分15秒.md",
-   "title": "麓湖房源包租与增益托管网谈录音（56 分 15 秒）",
-   "updated": "2026-12-24",
-   "updatedTime": "2026-12-24 17:17",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 28070,
-   "desc": "- 案例复盘（蒸馏落点）：40专题知识库/房地产与城市财政/案例复盘：成都麓湖房屋租售——托管、合赢抵扣与包租模式合同风险对照"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-08｜P1证据摘记｜AI短剧出海：产能翻7倍但爆款率与ROI崩塌.md",
-   "title": "AI短剧出海：产能翻7倍但爆款率与ROI崩塌",
-   "updated": "2026-12-24",
-   "updatedTime": "2026-12-24 13:31",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1257,
-   "desc": "- [主来源](<https://www.36kr.com/p/4103481047074305>)；36氪·深氪，作者王毓婵、兰杰，编辑乔芊、杨轩，来源 36氪未来消费。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-11｜P1证据摘记｜一人公司：付费获客、行业知识与工具分发是三种打法.md",
-   "title": "一人公司：付费获客、行业知识与工具分发是三种打法",
-   "updated": "2026-12-24",
-   "updatedTime": "2026-12-24 13:31",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 440,
-   "desc": "- [主来源](<https://opcreport.cn/opc-report-2026-12-10-1200/>)；扫描：2026-12-11 / 其他渠道 / C1593。"
-  },
-  {
-   "path": "60_问题与洞察/我的洞察/会话洞察/2026-12-08-线下实体商家获客：AI渗透差与到店转化三件套.md",
-   "title": "线下实体商家获客：AI渗透差与到店转化三件套",
-   "updated": "2026-12-24",
-   "updatedTime": "2026-12-24 13:31",
-   "topic": "myinsights",
-   "topicName": "我的洞察",
-   "wordCount": 4578,
-   "desc": "上级：60问题与洞察/我的洞察/README。"
-  },
-  {
-   "path": "30_资料库/原始资料/已整理｜2026-12-05｜P1证据摘记｜抖音AIGC新规：禁虚构排队抢购与AI虚拟人探店.md",
-   "title": "抖音AIGC新规：禁虚构排队抢购与AI虚拟人探店",
-   "updated": "2026-12-24",
-   "updatedTime": "2026-12-24 13:30",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1005,
-   "desc": "- [主来源](<https://news.qq.com/rain/a/20261204A0EFS500>)；腾讯新闻，2026-12-04 22:24，成都商报红星新闻官方账号；"
-  },
-  {
-   "path": "30_资料库/原始资料/部分回流｜2026-12-24｜X｜AI赚钱的10条实战路子：14天见钱，月入1万美元【译】（蛋黄堡）.md",
-   "title": "AI赚钱的10条实战路子：14天见钱，月入1万美元【译】",
-   "updated": "2026-12-24",
-   "updatedTime": "2026-12-24 13:29",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 13986,
-   "desc": "- 来源：X"
-  },
-  {
-   "path": "70_知识流水线/增量整理/2026-12-18｜P1扫描与原始资料对账.md",
-   "title": "P1扫描与原始资料对账",
-   "updated": "2026-12-24",
-   "updatedTime": "2026-12-24 13:29",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 45899,
-   "desc": "对账范围：2026-11-26 至 2026-12-18，公众号星标与其他渠道共 207 条 P1 标记录，不是独立文章数。对照原始资料目录共 427 个 Markdown 文件。"
-  },
-  {
-   "path": "30_资料库/原始资料/部分回流｜2026-12-24｜X｜同样在 X 和小红书发内容，为什么有人商单接到手软，有人写了半年一单没有？（bbshare）.md",
-   "title": "同样在 X 和小红书发内容，为什么有人商单接到手软，有人写了半年一单没有？",
-   "updated": "2026-12-24",
-   "updatedTime": "2026-12-24 13:29",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 6229,
-   "desc": "- 来源：X"
-  },
-  {
-   "path": "30_资料库/原始资料/已整理｜2026-12-24｜抖音分享｜实体店咖啡店AI短视频实操：图片素材导入智能编导自动脚本与图生视频成片.md",
-   "title": "实体店咖啡店 AI 短视频实操：图片素材导入智能编导自动脚本与图生视频成片",
-   "updated": "2026-12-24",
-   "updatedTime": "2026-12-24 13:29",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 5004,
-   "desc": "- 来源：抖音收藏（通道 B 对话直录，不发 WorkBuddy 牌号）；收录日期 2026-12-24。"
-  },
-  {
-   "path": "30_资料库/原始资料/部分回流｜2026-12-24｜X｜对传统外卖平台降维打击的公司诞生了：谷歌领投的 Bites（小龙先生）.md",
-   "title": "对传统外卖平台降维打击的公司诞生了：谷歌领投的 Bites",
-   "updated": "2026-12-24",
-   "updatedTime": "2026-12-24 13:29",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1912,
-   "desc": "- 来源：X"
-  },
-  {
-   "path": "30_资料库/原始资料/已整理｜2026-12-24｜X｜想用 AI 工具接单，先从餐饮店下手（aix阿乐）.md",
-   "title": "想用 AI 工具接单，先从餐饮店下手",
-   "updated": "2026-12-24",
-   "updatedTime": "2026-12-24 13:29",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1809,
-   "desc": "- 来源：X"
-  },
-  {
-   "path": "30_资料库/原始资料/已整理｜2026-12-24｜X｜用codex+seedance2.5在闲鱼接单，一单二百，给商家做一分钟短剧，上个月三百多单盈利六万多，全程开源拆解（东东）.md",
-   "title": "用codex+seedance2.5在闲鱼接单，一单二百，给商家做一分钟短剧，上个月三百多单盈利六万多，全程开源拆解",
-   "updated": "2026-12-24",
-   "updatedTime": "2026-12-24 13:29",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 2156,
-   "desc": "- 来源：X"
-  },
-  {
-   "path": "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
-   "title": "知识库自动索引快照",
-   "updated": "2026-12-24",
-   "updatedTime": "2026-12-24 13:29",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 164639,
-   "desc": "- 生成时间：2026-12-20 14:48:12（北京时间，Asia/Shanghai，UTC+8）"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-24｜X｜利用AI 开发马来西亚户外便携充气泵批发商干货分享（Tom）.md",
-   "title": "利用AI 开发马来西亚户外便携充气泵批发商干货分享",
-   "updated": "2026-12-24",
-   "updatedTime": "2026-12-24 13:18",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1898,
-   "desc": "- 来源：X"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-24｜P1证据摘记｜Crosby按结果计费AI律所40%工作日自动化与客户侧paralegal Agent 500万保险兜底.md",
-   "title": "Crosby 按结果计费的 AI 原生律所：paralegal Agent 接管至多 40% 律师工作日，500 万美元保险兜底客户侧自主服务，按任务/合同收费替代计时",
-   "updated": "2026-12-24",
-   "updatedTime": "2026-12-24 12:22",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 3055,
-   "desc": "- 原始发布方：Upstarts Media，作者 Alex Konrad，2026-12-23 发布（页面标注 20 hours ago）；访谈对象 Crosby 联合创始人兼 "
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-24｜X｜AI 在婚礼 MV 也开始乱杀了（硅基废话）.md",
-   "title": "AI 在婚礼 MV 也开始乱杀了",
-   "updated": "2026-12-24",
-   "updatedTime": "2026-12-24 11:43",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 494,
-   "desc": "- 来源：X"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-24｜X｜一人自媒体工作室保姆级教程：Antigravity 一条龙搞定选题到发布「开源！开源！」（Lonely）.md",
-   "title": "一人自媒体工作室保姆级教程：Antigravity 一条龙搞定选题到发布「开源！开源！」",
-   "updated": "2026-12-24",
-   "updatedTime": "2026-12-24 11:43",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 5749,
-   "desc": "- 来源：X"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-24｜X｜梅西对埃及那个进球的防守分析与带箭头配音讲解视频（AI Will）.md",
-   "title": "梅西对埃及那个进球的防守分析与带箭头配音讲解视频",
-   "updated": "2026-12-24",
-   "updatedTime": "2026-12-24 11:43",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 518,
-   "desc": "- 来源：X"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-24｜X｜答应我，2027年，学会FDE，给企业做AI转型，给自己做AI转型（更夫・AI出海）.md",
-   "title": "答应我，2027年，学会FDE，给企业做AI转型，给自己做AI转型",
-   "updated": "2026-12-24",
-   "updatedTime": "2026-12-24 11:43",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 445,
-   "desc": "- 来源：X"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-24｜X｜装上它，你就等于拥有了一个视频工作室（杰哥的AI踩坑日记）.md",
-   "title": "装上它，你就等于拥有了一个视频工作室",
-   "updated": "2026-12-24",
-   "updatedTime": "2026-12-24 11:43",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 388,
-   "desc": "- 来源：X"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-24｜X｜让 Codex 当导演，做了一支 AI 泉州文旅宣传片《一城簪花，半城海风》（Moblacksoil | 墨无归）.md",
-   "title": "让 Codex 当导演，做了一支 AI 泉州文旅宣传片《一城簪花，半城海风》",
-   "updated": "2026-12-24",
-   "updatedTime": "2026-12-24 11:43",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 863,
-   "desc": "- 来源：X"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-24｜P1证据摘记｜Ceres团队用Claude Code写清人工决策边界与hook硬拦截实现月工单2.5倍.md",
-   "title": "Ceres 积分网站团队停止手写代码：先写清人工决策边界＋hook 硬拦截，月完成工单升至约 2.5 倍、发布跳步与结果误读归零",
-   "updated": "2026-12-24",
-   "updatedTime": "2026-12-24 07:55",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 2289,
-   "desc": "- 原始发布方：Zenn / Ceres Tech Blog，2026-12-23 发布；作者 Osashimi（おさしみ），株式会社セレス（运营积分返利站 Moppy、Point"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-24｜P1证据摘记｜Censys披露PentestCode单人AI攻击框架30小时内污染五站下载链与数据库触发器持久化.md",
-   "title": "Censys 一手溯源：单名俄语操作者用 PentestCode 开源 AI 攻击框架，30 小时内污染 5 个下载站、129,444 个游戏页注入与数据库触发器持久化",
-   "updated": "2026-12-24",
-   "updatedTime": "2026-12-24 03:54",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 2649,
-   "desc": "- 原始发布方：Censys Research，2026-12-22 发布（作者 Andrew Northern、Mark Ellzey）；Aviatrix Threat Rese"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-24｜P1证据摘记｜ServiceNow AI平台零日CVE-2026-138442沙箱逃逸与CISA圣诞前整改期限.md",
-   "title": "ServiceNow AI Platform 零日 CVE-2026-138442 沙箱逃逸在野利用：CISA KEV 12-25 三天整改期限、CVSS 10.0/9.3、全版本补丁矩阵",
-   "updated": "2026-12-24",
-   "updatedTime": "2026-12-24 03:54",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 2221,
-   "desc": "- 原始发布方：Web-Observer，2026-12-23 发布；一手依据为 ServiceNow PSIRT 公告 KB3241765、NVD CVE-2026-138442"
-  },
-  {
-   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-23.md",
-   "title": "2026-12-23",
-   "updated": "2026-12-24",
-   "updatedTime": "2026-12-24 01:48",
-   "topic": "notes",
-   "topicName": "徐总每日随记",
-   "wordCount": 1453,
-   "desc": "- 类型：足球战术研究 / 视频框架搭建（居家）"
   }
  ]
 };
