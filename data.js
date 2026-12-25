@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-25",
- "generatedTime": "2026-12-25 23:01",
+ "generatedTime": "2026-12-25 23:42",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 44,
- "weeklyChanges": 3086,
+ "weeklyPages": 45,
+ "weeklyChanges": 3087,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-25｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 617
+   "count": 618
   }
  ],
  "nodes": [
@@ -353,7 +353,7 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-25",
-   "updatedTime": "2026-12-25 19:33",
+   "updatedTime": "2026-12-25 23:41",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -1081,7 +1081,8 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-25｜P1证据摘记｜Underpriced AI一人公司11个月真实账本与单位成本硬边界",
     "30_资料库/原始资料/已整理｜2026-12-25｜网页文章｜成都金融城8号——烂尾重整、航空限高分段预留与半栋取证检索底稿\\",
     "40_专题知识库/房地产与城市财政/专题索引｜城市建筑限高与机场净空管控——规划条件、分期预留与变更审批",
-    "40_专题知识库/房地产与城市财政/案例复盘：成都金融城8号——烂尾重整、航空限高分段预留与半栋取证"
+    "40_专题知识库/房地产与城市财政/案例复盘：成都金融城8号——烂尾重整、航空限高分段预留与半栋取证",
+    "30_资料库/原始资料/未整理｜2026-12-25｜P1证据摘记｜虎嗅外贸AI赚到钱的人A2A与FDE定制交付实测"
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
@@ -1286,7 +1287,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜读懂Token经济学：AI产业底层账本.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 174547
+   "wordCount": 174753
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -26201,6 +26202,19 @@ window.OBSIDIAN_DATA = {
    "wordCount": 1329
   },
   {
+   "path": "30_资料库/原始资料/未整理｜2026-12-25｜P1证据摘记｜虎嗅外贸AI赚到钱的人A2A与FDE定制交付实测.md",
+   "title": "虎嗅「靠AI赚到钱的外贸人」：A2A 采购入口、Accio 自动接待转化实测与 FDE 定制交付计划",
+   "updated": "2026-12-25",
+   "updatedTime": "2026-12-25 23:41",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 原始发布方：虎嗅网（虎嗅官方团队「特别策划」，作者钱德虎），2026-12-25 22:01；获取日期：2026-12-25；完整度：excerpt（bodyaccess=fu",
+   "wordCount": 1871
+  },
+  {
    "path": "30_资料库/原始资料/未整理｜2026-12-25｜X｜本地商家 AI 获客完整打法：一套从内容到到店口碑的组合（绝版杏鲍菇）.md",
    "title": "本地商家 AI 获客完整打法：一套从内容到到店口碑的组合",
    "updated": "2026-12-25",
@@ -26503,7 +26517,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "业务交付与 FDE",
-   "matched": 116,
+   "matched": 117,
    "status": "已形成"
   },
   {
@@ -27964,7 +27978,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 186,
-  "fetchedAt": "2026年12月25日 23:01"
+  "fetchedAt": "2026年12月25日 23:42"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -28041,6 +28055,26 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "70_知识流水线/A_原始资料.md",
+   "title": "A_原始资料",
+   "updated": "2026-12-25",
+   "updatedTime": "2026-12-25 23:41",
+   "topic": "pipeline",
+   "topicName": "知识流水线",
+   "wordCount": 174753,
+   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-25｜P1证据摘记｜虎嗅外贸AI赚到钱的人A2A与FDE定制交付实测.md",
+   "title": "虎嗅「靠AI赚到钱的外贸人」：A2A 采购入口、Accio 自动接待转化实测与 FDE 定制交付计划",
+   "updated": "2026-12-25",
+   "updatedTime": "2026-12-25 23:41",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 1871,
+   "desc": "- 原始发布方：虎嗅网（虎嗅官方团队「特别策划」，作者钱德虎），2026-12-25 22:01；获取日期：2026-12-25；完整度：excerpt（bodyaccess=fu"
+  },
+  {
    "path": "70_知识流水线/每日学习整理/2026-12-25｜AI知识增量整理.md",
    "title": "2026-12-25｜AI知识增量整理",
    "updated": "2026-12-25",
@@ -28049,16 +28083,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "知识流水线",
    "wordCount": 4488,
    "desc": "- 日期：2026-12-25（周五）"
-  },
-  {
-   "path": "70_知识流水线/A_原始资料.md",
-   "title": "A_原始资料",
-   "updated": "2026-12-25",
-   "updatedTime": "2026-12-25 19:33",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 174547,
-   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
   },
   {
    "path": "40_专题知识库/政府资源配置与政策落地机制/政府项目建设流程和不同阶段.md",
