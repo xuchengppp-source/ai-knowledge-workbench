@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-25",
- "generatedTime": "2026-12-25 15:41",
+ "generatedTime": "2026-12-25 16:00",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 40,
- "weeklyChanges": 3069,
+ "weeklyPages": 41,
+ "weeklyChanges": 3070,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-24｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 615
+   "count": 616
   }
  ],
  "nodes": [
@@ -352,7 +352,7 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-25",
-   "updatedTime": "2026-12-25 11:58",
+   "updatedTime": "2026-12-25 15:54",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -1076,7 +1076,8 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-25｜P1证据摘记｜平安产险四案例与总分融合组织底座经营指标",
     "30_资料库/原始资料/未整理｜2026-12-25｜P1证据摘记｜OffDeal单一通用Agent Archie把12流程合一并核验成本账",
     "30_资料库/原始资料/未整理｜2026-12-25｜P1证据摘记｜SaaStr自建CRM Agent 10K一年500至1000小时成本账与放权路径",
-    "30_资料库/原始资料/未整理｜2026-12-25｜P1证据摘记｜Meta1097实验0.23%与智能体增长实验护栏"
+    "30_资料库/原始资料/未整理｜2026-12-25｜P1证据摘记｜Meta1097实验0.23%与智能体增长实验护栏",
+    "30_资料库/原始资料/未整理｜2026-12-25｜P1证据摘记｜Underpriced AI一人公司11个月真实账本与单位成本硬边界"
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
@@ -1281,7 +1282,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜读懂Token经济学：AI产业底层账本.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 173950
+   "wordCount": 174192
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -11186,12 +11187,12 @@ window.OBSIDIAN_DATA = {
    "path": "90_系统与协作/任务面板与知识库/任务卡/KNOWLEDGEPIP-183-电视AI洞察工作台与三渠道趋势平台共享任务卡.md",
    "title": "电视 AI 洞察工作台设计与每日趋势研判",
    "updated": "2026-12-25",
-   "updatedTime": "2026-12-25 13:45",
+   "updatedTime": "2026-12-25 15:55",
    "topic": "taskboard",
    "links": [],
    "backlinks": [],
    "desc": "- 面板卡片：KNOWLEDGEPIP-183（ID：bd600259-ab87-4232-84a2-23d37f7e9cf4，状态：inprogress）",
-   "wordCount": 2172
+   "wordCount": 2426
   },
   {
    "path": "90_系统与协作/任务面板与知识库/任务卡/KNOWLEDGEPIP-220-体育＋AI共享任务卡.md",
@@ -26132,6 +26133,19 @@ window.OBSIDIAN_DATA = {
    "wordCount": 1656
   },
   {
+   "path": "30_资料库/原始资料/未整理｜2026-12-25｜P1证据摘记｜Underpriced AI一人公司11个月真实账本与单位成本硬边界.md",
+   "title": "Underpriced AI 一人公司 11 个月账本：个人 AI 产品变现的单位成本、免费试用与留存边界",
+   "updated": "2026-12-25",
+   "updatedTime": "2026-12-25 15:54",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 原始发布方：阿里云开发者社区（OPC 案例库拆解，第 100 篇），2026-12-25；获取日期：2026-12-25；完整度：excerpt（bodyaccess=full",
+   "wordCount": 1711
+  },
+  {
    "path": "30_资料库/原始资料/未整理｜2026-12-25｜P1证据摘记｜平安产险四案例与总分融合组织底座经营指标.md",
    "title": "平安产险四个 AI 案例＋总分融合组织底座：Harness Agent 46/82 环节 AI 化、商机转化 +30.2%、反欺诈减损 100.4 亿",
    "updated": "2026-12-25",
@@ -27912,7 +27926,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 186,
-  "fetchedAt": "2026年12月25日 15:41"
+  "fetchedAt": "2026年12月25日 16:00"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -27992,11 +28006,31 @@ window.OBSIDIAN_DATA = {
    "path": "90_系统与协作/任务面板与知识库/任务卡/KNOWLEDGEPIP-183-电视AI洞察工作台与三渠道趋势平台共享任务卡.md",
    "title": "电视 AI 洞察工作台设计与每日趋势研判",
    "updated": "2026-12-25",
-   "updatedTime": "2026-12-25 13:45",
+   "updatedTime": "2026-12-25 15:55",
    "topic": "taskboard",
    "topicName": "任务面板与知识库",
-   "wordCount": 2172,
+   "wordCount": 2426,
    "desc": "- 面板卡片：KNOWLEDGEPIP-183（ID：bd600259-ab87-4232-84a2-23d37f7e9cf4，状态：inprogress）"
+  },
+  {
+   "path": "70_知识流水线/A_原始资料.md",
+   "title": "A_原始资料",
+   "updated": "2026-12-25",
+   "updatedTime": "2026-12-25 15:54",
+   "topic": "pipeline",
+   "topicName": "知识流水线",
+   "wordCount": 174192,
+   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-25｜P1证据摘记｜Underpriced AI一人公司11个月真实账本与单位成本硬边界.md",
+   "title": "Underpriced AI 一人公司 11 个月账本：个人 AI 产品变现的单位成本、免费试用与留存边界",
+   "updated": "2026-12-25",
+   "updatedTime": "2026-12-25 15:54",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 1711,
+   "desc": "- 原始发布方：阿里云开发者社区（OPC 案例库拆解，第 100 篇），2026-12-25；获取日期：2026-12-25；完整度：excerpt（bodyaccess=full"
   },
   {
    "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-25.md",
@@ -28027,16 +28061,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "徐总每日随记",
    "wordCount": 2629,
    "desc": "- 类型：AI 视频生产路线 / 概念梳理（居家讨论）"
-  },
-  {
-   "path": "70_知识流水线/A_原始资料.md",
-   "title": "A_原始资料",
-   "updated": "2026-12-25",
-   "updatedTime": "2026-12-25 11:58",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 173950,
-   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-25｜P1证据摘记｜Meta1097实验0.23%与智能体增长实验护栏.md",
