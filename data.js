@@ -1,8 +1,8 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-25",
- "generatedTime": "2026-12-25 13:41",
+ "generatedTime": "2026-12-25 15:41",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 39,
+ "weeklyPages": 40,
  "weeklyChanges": 3069,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-24｜AI知识增量整理.md",
@@ -61,7 +61,7 @@ window.OBSIDIAN_DATA = {
    "key": "taskboard",
    "icon": "🧭",
    "v3group": "system",
-   "count": 99
+   "count": 100
   },
   {
    "name": "政府资源配置与政策落地",
@@ -11181,6 +11181,17 @@ window.OBSIDIAN_DATA = {
    ],
    "desc": "1. 搭建 DSH Alpha 版本（47911），具备插件市场能力",
    "wordCount": 6750
+  },
+  {
+   "path": "90_系统与协作/任务面板与知识库/任务卡/KNOWLEDGEPIP-183-电视AI洞察工作台与三渠道趋势平台共享任务卡.md",
+   "title": "电视 AI 洞察工作台设计与每日趋势研判",
+   "updated": "2026-12-25",
+   "updatedTime": "2026-12-25 13:45",
+   "topic": "taskboard",
+   "links": [],
+   "backlinks": [],
+   "desc": "- 面板卡片：KNOWLEDGEPIP-183（ID：bd600259-ab87-4232-84a2-23d37f7e9cf4，状态：inprogress）",
+   "wordCount": 2172
   },
   {
    "path": "90_系统与协作/任务面板与知识库/任务卡/KNOWLEDGEPIP-220-体育＋AI共享任务卡.md",
@@ -27901,7 +27912,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 186,
-  "fetchedAt": "2026年12月25日 13:41"
+  "fetchedAt": "2026年12月25日 15:41"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -27977,6 +27988,16 @@ window.OBSIDIAN_DATA = {
   }
  ],
  "recentUpdates": [
+  {
+   "path": "90_系统与协作/任务面板与知识库/任务卡/KNOWLEDGEPIP-183-电视AI洞察工作台与三渠道趋势平台共享任务卡.md",
+   "title": "电视 AI 洞察工作台设计与每日趋势研判",
+   "updated": "2026-12-25",
+   "updatedTime": "2026-12-25 13:45",
+   "topic": "taskboard",
+   "topicName": "任务面板与知识库",
+   "wordCount": 2172,
+   "desc": "- 面板卡片：KNOWLEDGEPIP-183（ID：bd600259-ab87-4232-84a2-23d37f7e9cf4，状态：inprogress）"
+  },
   {
    "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-25.md",
    "title": "2026-12-25",
