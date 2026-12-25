@@ -1,7 +1,49 @@
 window.AI_DAILY_INSIGHTS = {
-  "updated": "2026-12-24",
-  "edition": "获客案例增补",
+  "updated": "2026-12-25",
+  "edition": "企业 Agent：自建成本与运行中撤权",
   "cards": [
+    {
+      "id": "agent-self-build-trust-cost",
+      "topic": "企业 Agent · 自建与采购",
+      "title": "Agent 一天能跑，能放心交给它做，要另算一笔账",
+      "why": "SaaStr 自建 CRM 的只读原型一天做出，逐步放权花了一年、500–1,000 小时，大部分在检查而不是写代码。OffDeal 用现成 SDK 替换 12 条以上易断的流程，把自建集中在买家寻源等行业方法上。做采购或报价时，把通用底座和独有业务能力分开；算力费不能代替验收、维护和业务人员的复核工时。",
+      "watch": "报价把只读试跑、写入试点和正式放权分成不同验收节点。选一个常规流程和一个差异化流程，以相同质量比较复核时间、失败返工和维护成本后，再决定采购还是自建。",
+      "sources": [
+        {
+          "title": "SaaStr｜自建 CRM 与营收 Agent 复盘",
+          "url": "https://www.saastr.com/we-vibe-coded-our-own-crm/",
+          "note": "创始人自报约 500 美元/月硬成本；500–1,000 小时主要花在检查与建立信任，时间成本不是现金支出，也不是行业均值。",
+          "priority": "P1"
+        },
+        {
+          "title": "Anthropic｜OffDeal 的并购顾问 Agent",
+          "url": "https://claude.com/customers/offdeal",
+          "note": "客户案例披露 12+ 流程合并、内部评测 25% 到 85%。买家名单约 200 美元是算力费用，不含研发维护，不能直接当全成本。",
+          "priority": "P1"
+        }
+      ]
+    },
+    {
+      "id": "agent-authorization-at-execution",
+      "topic": "生产级 Agent · 授权与撤权",
+      "title": "Agent 的暂停按钮，必须能挡住下一次工具调用",
+      "why": "仅在启动时检查权限，管不住已经在运行的任务。Hyland 和 AWS 在启动前、工具调用前都核验已审批的版本及权限，暂停后旧任务的下一次工具调用也被拒。CNCF 的独立演示把赔付限额和权限变更挡在平台层。交付验收因此要加一项：运行到一半撤权，下一笔写入或外发是否可靠失败。",
+      "watch": "用一个正在跑的测试任务撤销工具权限，验下一次请求是否被拦、恢复授权后是否有记录。已发出去的动作要另配取消或补偿流程，不能指望按暂停就回滚。",
+      "sources": [
+        {
+          "title": "AWS × Hyland｜启动与工具调用双检查原型",
+          "url": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/",
+          "note": "原型通过 11 项自定义检查，验证暂停和撤销可挡后续调用；已发出的调用不会被取消。尚非生产部署。",
+          "priority": "P1"
+        },
+        {
+          "title": "CNCF｜由平台约束 Agent 的高风险操作",
+          "url": "https://www.cncf.io/blog/2026/12/15/the-platform-must-account-for-what-its-agents-do/",
+          "note": "独立演示把赔付上限及禁止 Agent 改权限放在平台侧；未给出生产故障率或撤权时延。",
+          "priority": "P2"
+        }
+      ]
+    },
     {
       "id": "ai-acquisition-diagnosis-before-volume",
       "topic": "AI 商业化 · 获客",
@@ -39,27 +81,6 @@ window.AI_DAILY_INSIGHTS = {
           "url": "https://www.softserveinc.com/en-us/insights/agentic-lifecycle-at-portfolio-scale",
           "note": "联合案例披露月合并量与每百 PR 缺陷，并指出评审和 QA 时间走高；为实施方披露，非独立审计。",
           "priority": "P1"
-        }
-      ]
-    },
-    {
-      "id": "agent-authorization-at-execution",
-      "topic": "企业 Agent 上线验收",
-      "title": "事后有日志，不等于高风险动作能在执行前被拦住",
-      "why": "METR 对 Anthropic 内部系统的测试中，861 次精细测试注入只有 15% 被当场拦住，约 2% 被送到人工审阅。Google 的参考架构把身份和授权放在工具调用之前。对企业上线而言，要验的是高风险动作能否在服务端被拒绝，而不只是看有没有审计日志。",
-      "watch": "用测试数据分别验证越权写入是否被拒、撤销权限能否即时生效、谁能查到记录。METR 测的是特定系统和时期，不能把比例套到其他平台。",
-      "sources": [
-        {
-          "title": "METR：Anthropic 内部 Agent 控制系统独立评估",
-          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-          "note": "独立测试观察到事前拦截与人工审阅覆盖之间的落差；不是自然生产事故发生率。",
-          "priority": "P1"
-        },
-        {
-          "title": "Google Cloud：Gemini 平台治理参考拓扑",
-          "url": "https://docs.cloud.google.com/gemini/platform/govern/reference-topology?hl=zh-cn",
-          "note": "把工作负载身份和出站工具授权设为独立控制点；这是参考设计，不是效果实测。",
-          "priority": "P2"
         }
       ]
     },
@@ -102,37 +123,20 @@ window.AI_DAILY_INSIGHTS = {
           "note": "Razorpay 公布可在支持的入口接多品牌目录、结账与 UPI；5,000+ 是其公布的覆盖口径，不是实际成交规模。"
         }
       ]
-    },
-    {
-      "id": "agent-memory-recoverable-context",
-      "topic": "Agent 记忆与长任务",
-      "title": "Agent 记忆的验收，要看它能否找回正确依据并接着做",
-      "why": "长任务不必一直把旧聊天塞给模型。两组研究分别测试了从旧对话找出隐含线索来办事，以及压缩上下文后按需取回原文。选记忆方案时，应测线索能不能支撑下一步，而不是只比窗口大小或存了多少对话。",
-      "watch": "用同一模型和任务做对照：把关键决定放到早期、再在后续更正，看压缩或换会话之后，能否按最新决定继续、引用原始依据，以及每个成功任务实际花多少。",
-      "sources": [
-        {
-          "title": "Memanto：以 600 个模拟工作任务评测记忆",
-          "url": "https://arxiv.org/abs/2611.28231",
-          "note": "要求 Agent 自己判定要查什么并用来执行，完成 503 项。与其他方案比较时模型和迭代预算不同，只能比较整套系统，不能把提升都归给检索。"
-        },
-        {
-          "title": "NVIDIA NOOA：让模型按需压缩和取回上下文",
-          "url": "https://nvidia-nemo.github.io/Applied-Research/dev-notes/posts/2026-11-23-model-driven-context-management/",
-          "note": "在文档评测的 32K 条件下，GPT 的准确率从 21% 到 56%；不同模型表现不同。这是有限条件下的测试，不能直接外推生产效果。"
-        }
-      ]
     }
   ],
   "feishuIds": [
-    "ai-acquisition-diagnosis-before-volume"
+    "agent-self-build-trust-cost",
+    "agent-authorization-at-execution"
   ],
   "trendGroups": [
     {
       "id": "delivery",
       "label": "研发与交付",
-      "heading": "AI 提速后，验收能力开始左右回报",
-      "summary": "生成更快，不等于交得更多。把评审、返工和每件通过验收的成本放进同一笔账。",
+      "heading": "AI 能做出原型后，验收和维护决定回报",
+      "summary": "采购通用底座与自建独有能力可以分开；复核、返工和维护要一起进入每件验收通过的成本。",
       "cardIds": [
+        "agent-self-build-trust-cost",
         "agent-delivery-review-capacity",
         "cost-per-outcome"
       ]
@@ -140,11 +144,10 @@ window.AI_DAILY_INSIGHTS = {
     {
       "id": "governance",
       "label": "Agent 可靠性",
-      "heading": "Agent 要能安全执行，也要断了能接上",
-      "summary": "两条线都从演示转向可持续运行：关键操作先授权，换段后要能找回依据。",
+      "heading": "高风险动作不能只在启动前审一次",
+      "summary": "任务运行中也要能撤权，平台须能拦住下一次工具调用。",
       "cardIds": [
-        "agent-authorization-at-execution",
-        "agent-memory-recoverable-context"
+        "agent-authorization-at-execution"
       ]
     },
     {
