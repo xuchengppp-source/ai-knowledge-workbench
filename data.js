@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-25",
- "generatedTime": "2026-12-25 05:40",
+ "generatedTime": "2026-12-25 08:16",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 32,
- "weeklyChanges": 3040,
+ "weeklyPages": 33,
+ "weeklyChanges": 3041,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-24｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 612
+   "count": 613
   }
  ],
  "nodes": [
@@ -352,7 +352,7 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-25",
-   "updatedTime": "2026-12-25 03:55",
+   "updatedTime": "2026-12-25 07:55",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -1074,7 +1074,8 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-24｜P1证据摘记｜QCon AI三家公司生产Agent护栏证据约定与评测闭环",
     "30_资料库/原始资料/未整理｜2026-12-25｜P1证据摘记｜Hyland与AWS双网关签名护照11项检查与暂停撤销机制",
     "30_资料库/原始资料/未整理｜2026-12-25｜P1证据摘记｜平安产险四案例与总分融合组织底座经营指标",
-    "30_资料库/原始资料/未整理｜2026-12-25｜P1证据摘记｜OffDeal单一通用Agent Archie把12流程合一并核验成本账"
+    "30_资料库/原始资料/未整理｜2026-12-25｜P1证据摘记｜OffDeal单一通用Agent Archie把12流程合一并核验成本账",
+    "30_资料库/原始资料/未整理｜2026-12-25｜P1证据摘记｜SaaStr自建CRM Agent 10K一年500至1000小时成本账与放权路径"
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
@@ -1279,7 +1280,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜读懂Token经济学：AI产业底层账本.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 173515
+   "wordCount": 173749
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -26041,6 +26042,19 @@ window.OBSIDIAN_DATA = {
    "wordCount": 1408
   },
   {
+   "path": "30_资料库/原始资料/未整理｜2026-12-25｜P1证据摘记｜SaaStr自建CRM Agent 10K一年500至1000小时成本账与放权路径.md",
+   "title": "SaaStr 自建 CRM/Revenue Agent 10K：v1 一天、成熟一年与 500–1000 小时、$500/月硬成本 vs $500K–$1M 时间成本、最高 $50K 自主成交",
+   "updated": "2026-12-25",
+   "updatedTime": "2026-12-25 07:55",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 原始发布方：SaaStr（https://www.saastr.com/we-vibe-coded-our-own-crm/），作者 Jason Lemkin；AT Pulse",
+   "wordCount": 1656
+  },
+  {
    "path": "30_资料库/原始资料/未整理｜2026-12-25｜P1证据摘记｜平安产险四案例与总分融合组织底座经营指标.md",
    "title": "平安产险四个 AI 案例＋总分融合组织底座：Harness Agent 46/82 环节 AI 化、商机转化 +30.2%、反欺诈减损 100.4 亿",
    "updated": "2026-12-25",
@@ -27810,7 +27824,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 186,
-  "fetchedAt": "2026年12月25日 05:40"
+  "fetchedAt": "2026年12月25日 08:16"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -27890,11 +27904,21 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-25",
-   "updatedTime": "2026-12-25 03:55",
+   "updatedTime": "2026-12-25 07:55",
    "topic": "pipeline",
    "topicName": "知识流水线",
-   "wordCount": 173515,
+   "wordCount": 173749,
    "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-25｜P1证据摘记｜SaaStr自建CRM Agent 10K一年500至1000小时成本账与放权路径.md",
+   "title": "SaaStr 自建 CRM/Revenue Agent 10K：v1 一天、成熟一年与 500–1000 小时、$500/月硬成本 vs $500K–$1M 时间成本、最高 $50K 自主成交",
+   "updated": "2026-12-25",
+   "updatedTime": "2026-12-25 07:55",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 1656,
+   "desc": "- 原始发布方：SaaStr（https://www.saastr.com/we-vibe-coded-our-own-crm/），作者 Jason Lemkin；AT Pulse"
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-25｜P1证据摘记｜OffDeal单一通用Agent Archie把12流程合一并核验成本账.md",
