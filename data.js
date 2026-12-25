@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-26",
- "generatedTime": "2026-12-26 01:43",
+ "generatedTime": "2026-12-26 03:43",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 20,
- "weeklyChanges": 770,
+ "weeklyPages": 26,
+ "weeklyChanges": 778,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-25｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 620
+   "count": 626
   }
  ],
  "nodes": [
@@ -353,7 +353,7 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-26",
-   "updatedTime": "2026-12-26 00:14",
+   "updatedTime": "2026-12-26 02:21",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -542,6 +542,12 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/部分回流｜2026-12-24｜X｜对传统外卖平台降维打击的公司诞生了：谷歌领投的 Bites（小龙先生）\\",
     "30_资料库/原始资料/已整理｜2026-12-24｜飞书妙记｜麓湖房源包租与增益托管网谈录音56分15秒",
     "40_专题知识库/房地产与城市财政/案例复盘：成都麓湖房屋租售——托管、合赢抵扣与包租模式合同风险对照",
+    "30_资料库/原始资料/未整理｜2026-12-26｜抖音分享｜7个UI与审美Skills清单：交互动画分层展示品牌视觉去AI味（AI懵子）.md",
+    "30_资料库/原始资料/未整理｜2026-12-26｜抖音分享｜OpenCode实测：从零开发AI应用的需求原型前端后端迭代全流程（废才俱乐部Club）.md",
+    "30_资料库/原始资料/未整理｜2026-12-26｜抖音分享｜前端浏览器自动化四层地图：CDP Playwright WebMCP Browser-use（大力AI）.md",
+    "30_资料库/原始资料/未整理｜2026-12-26｜抖音分享｜The Agency开源Skill：61个AI专家分工的数字创意公司（极客川）.md",
+    "30_资料库/原始资料/未整理｜2026-12-26｜抖音分享｜turix让OpenClaw操控原生UI界面：桌面操作子智能体（token杰）.md",
+    "30_资料库/原始资料/未整理｜2026-12-26｜抖音分享｜DeepSeek Harness插件经理DSH：工作流插件开发与Web UI改造全流程（废才俱乐部Club）.md",
     "30_资料库/原始资料/部分回流｜2026-11-15｜用户提供｜企业级Agent与通用Agent分界线：身份授权执行审计恢复控制链与WorkBuddy×ADP权限对照（ChatGPT总结）\\",
     "40_专题知识库/AI/企业AI与智能体商业化/02_企业AI架构与知识资产/企业AI平台架构：业务工作台、统一控制面与运行服务\\",
     "40_专题知识库/AI/企业AI与智能体商业化/01_FDE与企业AI交付方法/生产级AI Agent成熟度评估框架：八维五阶评估模型与行业适配\\",
@@ -1289,7 +1295,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜读懂Token经济学：AI产业底层账本.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 175354
+   "wordCount": 177783
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -26254,6 +26260,88 @@ window.OBSIDIAN_DATA = {
    "wordCount": 834
   },
   {
+   "path": "30_资料库/原始资料/未整理｜2026-12-26｜抖音分享｜7个UI与审美Skills清单：交互动画分层展示品牌视觉去AI味（AI懵子）.md",
+   "title": "7个UI与审美Skills清单：交互动画、分层展示、品牌视觉与去AI味",
+   "updated": "2026-12-26",
+   "updatedTime": "2026-12-26 02:21",
+   "topic": "raw",
+   "links": [
+    "40_专题知识库/AI/UI与AI结合/UI与AI结合专题"
+   ],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 来源：抖音收藏（通道 B 对话直录，不发 WorkBuddy 牌号）",
+   "wordCount": 2440
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-26｜抖音分享｜DeepSeek Harness插件经理DSH：工作流插件开发与Web UI改造全流程（废才俱乐部Club）.md",
+   "title": "DeepSeek Harness 插件经理 DSH：工作流插件开发与 Web UI 改造全流程",
+   "updated": "2026-12-26",
+   "updatedTime": "2026-12-26 02:21",
+   "topic": "raw",
+   "links": [
+    "40_专题知识库/AI/企业AI与智能体商业化/08_智能体Harness搭建/智能体Harness搭建"
+   ],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 来源：抖音收藏（通道 B 对话直录，不发 WorkBuddy 牌号）",
+   "wordCount": 18437
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-26｜抖音分享｜OpenCode实测：从零开发AI应用的需求原型前端后端迭代全流程（废才俱乐部Club）.md",
+   "title": "OpenCode 实测：从零开发 AI 应用的需求、原型、前端、后端改造与迭代全流程",
+   "updated": "2026-12-26",
+   "updatedTime": "2026-12-26 02:21",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 来源：抖音收藏（通道 B 对话直录，不发 WorkBuddy 牌号）",
+   "wordCount": 7525
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-26｜抖音分享｜The Agency开源Skill：61个AI专家分工的数字创意公司（极客川）.md",
+   "title": "The Agency 开源 Skill：61 个 AI 专家分工的数字创意公司",
+   "updated": "2026-12-26",
+   "updatedTime": "2026-12-26 02:21",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 来源：抖音收藏（通道 B 对话直录，不发 WorkBuddy 牌号）",
+   "wordCount": 1973
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-26｜抖音分享｜turix让OpenClaw操控原生UI界面：桌面操作子智能体（token杰）.md",
+   "title": "turix 让 OpenClaw 操控原生 UI 界面：桌面操作子智能体",
+   "updated": "2026-12-26",
+   "updatedTime": "2026-12-26 02:21",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 来源：抖音收藏（通道 B 对话直录，不发 WorkBuddy 牌号）",
+   "wordCount": 1925
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-26｜抖音分享｜前端浏览器自动化四层地图：CDP Playwright WebMCP Browser-use（大力AI）.md",
+   "title": "前端浏览器自动化四层地图：CDP、Playwright、WebMCP、Browser-use 分工与选型",
+   "updated": "2026-12-26",
+   "updatedTime": "2026-12-26 02:21",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 来源：抖音收藏（通道 B 对话直录，不发 WorkBuddy 牌号）",
+   "wordCount": 2488
+  },
+  {
    "path": "30_资料库/原始资料/部分回流｜2026-11-15｜用户提供｜企业级Agent与通用Agent分界线：身份授权执行审计恢复控制链与WorkBuddy×ADP权限对照（ChatGPT总结）.md",
    "title": "企业级 Agent 与个人通用 Agent 分界线：身份—授权—执行—审计—恢复控制链与 WorkBuddy×ADP 权限对照（ChatGPT 总结）",
    "updated": "2026-12-13",
@@ -26525,7 +26613,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "工具与协议",
-   "matched": 16,
+   "matched": 17,
    "status": "已形成"
   },
   {
@@ -28006,7 +28094,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 187,
-  "fetchedAt": "2026年12月26日 01:43"
+  "fetchedAt": "2026年12月26日 03:43"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -28083,6 +28171,76 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "30_资料库/原始资料/未整理｜2026-12-26｜抖音分享｜7个UI与审美Skills清单：交互动画分层展示品牌视觉去AI味（AI懵子）.md",
+   "title": "7个UI与审美Skills清单：交互动画、分层展示、品牌视觉与去AI味",
+   "updated": "2026-12-26",
+   "updatedTime": "2026-12-26 02:21",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 2440,
+   "desc": "- 来源：抖音收藏（通道 B 对话直录，不发 WorkBuddy 牌号）"
+  },
+  {
+   "path": "70_知识流水线/A_原始资料.md",
+   "title": "A_原始资料",
+   "updated": "2026-12-26",
+   "updatedTime": "2026-12-26 02:21",
+   "topic": "pipeline",
+   "topicName": "知识流水线",
+   "wordCount": 177783,
+   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-26｜抖音分享｜DeepSeek Harness插件经理DSH：工作流插件开发与Web UI改造全流程（废才俱乐部Club）.md",
+   "title": "DeepSeek Harness 插件经理 DSH：工作流插件开发与 Web UI 改造全流程",
+   "updated": "2026-12-26",
+   "updatedTime": "2026-12-26 02:21",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 18437,
+   "desc": "- 来源：抖音收藏（通道 B 对话直录，不发 WorkBuddy 牌号）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-26｜抖音分享｜OpenCode实测：从零开发AI应用的需求原型前端后端迭代全流程（废才俱乐部Club）.md",
+   "title": "OpenCode 实测：从零开发 AI 应用的需求、原型、前端、后端改造与迭代全流程",
+   "updated": "2026-12-26",
+   "updatedTime": "2026-12-26 02:21",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 7525,
+   "desc": "- 来源：抖音收藏（通道 B 对话直录，不发 WorkBuddy 牌号）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-26｜抖音分享｜The Agency开源Skill：61个AI专家分工的数字创意公司（极客川）.md",
+   "title": "The Agency 开源 Skill：61 个 AI 专家分工的数字创意公司",
+   "updated": "2026-12-26",
+   "updatedTime": "2026-12-26 02:21",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 1973,
+   "desc": "- 来源：抖音收藏（通道 B 对话直录，不发 WorkBuddy 牌号）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-26｜抖音分享｜turix让OpenClaw操控原生UI界面：桌面操作子智能体（token杰）.md",
+   "title": "turix 让 OpenClaw 操控原生 UI 界面：桌面操作子智能体",
+   "updated": "2026-12-26",
+   "updatedTime": "2026-12-26 02:21",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 1925,
+   "desc": "- 来源：抖音收藏（通道 B 对话直录，不发 WorkBuddy 牌号）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-26｜抖音分享｜前端浏览器自动化四层地图：CDP Playwright WebMCP Browser-use（大力AI）.md",
+   "title": "前端浏览器自动化四层地图：CDP、Playwright、WebMCP、Browser-use 分工与选型",
+   "updated": "2026-12-26",
+   "updatedTime": "2026-12-26 02:21",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 2488,
+   "desc": "- 来源：抖音收藏（通道 B 对话直录，不发 WorkBuddy 牌号）"
+  },
+  {
    "path": "30_资料库/原始资料/未整理｜2026-12-26｜X｜用 AI 搭海外独立站，最容易白干的不是开发而是三件事（CryptoSnail 蜗牛）.md",
    "title": "用 AI 搭海外独立站，最容易白干的不是开发而是三件事",
    "updated": "2026-12-26",
@@ -28111,16 +28269,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "原始资料 / 养料",
    "wordCount": 83061,
    "desc": "整理结果：40专题知识库/房地产与城市财政/成都航空限高与净空审核：市级重算、双轨审批与实操边界"
-  },
-  {
-   "path": "70_知识流水线/A_原始资料.md",
-   "title": "A_原始资料",
-   "updated": "2026-12-26",
-   "updatedTime": "2026-12-26 00:14",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 175354,
-   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-25｜P1证据摘记｜虎嗅外贸AI赚到钱的人A2A与FDE定制交付实测.md",
