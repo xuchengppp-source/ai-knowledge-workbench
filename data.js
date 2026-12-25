@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-26",
- "generatedTime": "2026-12-26 03:43",
+ "generatedTime": "2026-12-26 07:43",
  "rootTitle": "徐总的知识库",
  "weeklyPages": 26,
- "weeklyChanges": 778,
+ "weeklyChanges": 779,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-25｜AI知识增量整理.md",
  "topics": [
@@ -353,7 +353,7 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-26",
-   "updatedTime": "2026-12-26 02:21",
+   "updatedTime": "2026-12-26 07:18",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -542,6 +542,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/部分回流｜2026-12-24｜X｜对传统外卖平台降维打击的公司诞生了：谷歌领投的 Bites（小龙先生）\\",
     "30_资料库/原始资料/已整理｜2026-12-24｜飞书妙记｜麓湖房源包租与增益托管网谈录音56分15秒",
     "40_专题知识库/房地产与城市财政/案例复盘：成都麓湖房屋租售——托管、合赢抵扣与包租模式合同风险对照",
+    "30_资料库/原始资料/未整理｜2026-12-26｜X｜用 AI 搭海外独立站，最容易白干的不是开发而是三件事（CryptoSnail 蜗牛）.md",
     "30_资料库/原始资料/未整理｜2026-12-26｜抖音分享｜7个UI与审美Skills清单：交互动画分层展示品牌视觉去AI味（AI懵子）.md",
     "30_资料库/原始资料/未整理｜2026-12-26｜抖音分享｜OpenCode实测：从零开发AI应用的需求原型前端后端迭代全流程（废才俱乐部Club）.md",
     "30_资料库/原始资料/未整理｜2026-12-26｜抖音分享｜前端浏览器自动化四层地图：CDP Playwright WebMCP Browser-use（大力AI）.md",
@@ -1295,7 +1296,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜读懂Token经济学：AI产业底层账本.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 177783
+   "wordCount": 178146
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -26255,7 +26256,9 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2026-12-26 00:47",
    "topic": "raw",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
    "desc": "- 来源：X（通道C:X采集）",
    "wordCount": 834
   },
@@ -26317,16 +26320,16 @@ window.OBSIDIAN_DATA = {
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-26｜抖音分享｜turix让OpenClaw操控原生UI界面：桌面操作子智能体（token杰）.md",
-   "title": "turix 让 OpenClaw 操控原生 UI 界面：桌面操作子智能体",
+   "title": "turix 让 OpenClaw 操控原生 UI 界面：桌面操作子智能体（两条合集）",
    "updated": "2026-12-26",
-   "updatedTime": "2026-12-26 02:21",
+   "updatedTime": "2026-12-26 07:17",
    "topic": "raw",
    "links": [],
    "backlinks": [
     "70_知识流水线/A_原始资料.md"
    ],
-   "desc": "- 来源：抖音收藏（通道 B 对话直录，不发 WorkBuddy 牌号）",
-   "wordCount": 1925
+   "desc": "- 来源：抖音收藏（通道 B 对话直录，不发 WorkBuddy 牌号）；同作者两条近主题视频合并为一篇原始资料（徐总 2026-12-26 拍板合并）",
+   "wordCount": 4683
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-26｜抖音分享｜前端浏览器自动化四层地图：CDP Playwright WebMCP Browser-use（大力AI）.md",
@@ -28094,7 +28097,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 187,
-  "fetchedAt": "2026年12月26日 03:43"
+  "fetchedAt": "2026年12月26日 07:43"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -28171,6 +28174,26 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "70_知识流水线/A_原始资料.md",
+   "title": "A_原始资料",
+   "updated": "2026-12-26",
+   "updatedTime": "2026-12-26 07:18",
+   "topic": "pipeline",
+   "topicName": "知识流水线",
+   "wordCount": 178146,
+   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-26｜抖音分享｜turix让OpenClaw操控原生UI界面：桌面操作子智能体（token杰）.md",
+   "title": "turix 让 OpenClaw 操控原生 UI 界面：桌面操作子智能体（两条合集）",
+   "updated": "2026-12-26",
+   "updatedTime": "2026-12-26 07:17",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 4683,
+   "desc": "- 来源：抖音收藏（通道 B 对话直录，不发 WorkBuddy 牌号）；同作者两条近主题视频合并为一篇原始资料（徐总 2026-12-26 拍板合并）"
+  },
+  {
    "path": "30_资料库/原始资料/未整理｜2026-12-26｜抖音分享｜7个UI与审美Skills清单：交互动画分层展示品牌视觉去AI味（AI懵子）.md",
    "title": "7个UI与审美Skills清单：交互动画、分层展示、品牌视觉与去AI味",
    "updated": "2026-12-26",
@@ -28179,16 +28202,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "原始资料 / 养料",
    "wordCount": 2440,
    "desc": "- 来源：抖音收藏（通道 B 对话直录，不发 WorkBuddy 牌号）"
-  },
-  {
-   "path": "70_知识流水线/A_原始资料.md",
-   "title": "A_原始资料",
-   "updated": "2026-12-26",
-   "updatedTime": "2026-12-26 02:21",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 177783,
-   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-26｜抖音分享｜DeepSeek Harness插件经理DSH：工作流插件开发与Web UI改造全流程（废才俱乐部Club）.md",
@@ -28218,16 +28231,6 @@ window.OBSIDIAN_DATA = {
    "topic": "raw",
    "topicName": "原始资料 / 养料",
    "wordCount": 1973,
-   "desc": "- 来源：抖音收藏（通道 B 对话直录，不发 WorkBuddy 牌号）"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-26｜抖音分享｜turix让OpenClaw操控原生UI界面：桌面操作子智能体（token杰）.md",
-   "title": "turix 让 OpenClaw 操控原生 UI 界面：桌面操作子智能体",
-   "updated": "2026-12-26",
-   "updatedTime": "2026-12-26 02:21",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1925,
    "desc": "- 来源：抖音收藏（通道 B 对话直录，不发 WorkBuddy 牌号）"
   },
   {
