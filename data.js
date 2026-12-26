@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
- "generatedAt": "2026-12-26",
- "generatedTime": "2026-12-26 23:45",
+ "generatedAt": "2026-12-27",
+ "generatedTime": "2026-12-27 01:45",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 36,
- "weeklyChanges": 2956,
+ "weeklyPages": 23,
+ "weeklyChanges": 2927,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-26｜AI知识增量整理.md",
  "topics": [
@@ -96,7 +96,7 @@ window.OBSIDIAN_DATA = {
    "key": "notes",
    "icon": "📝",
    "v3group": "personal",
-   "count": 74
+   "count": 75
   },
   {
    "name": "豆包工作区",
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 630
+   "count": 632
   }
  ],
  "nodes": [
@@ -353,8 +353,8 @@ window.OBSIDIAN_DATA = {
   {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
-   "updated": "2026-12-26",
-   "updatedTime": "2026-12-26 19:54",
+   "updated": "2026-12-27",
+   "updatedTime": "2026-12-27 01:35",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -1098,7 +1098,9 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-26｜P1证据摘记｜智讯智库2026企业软件AI趋势报告预算计费与ROI断层",
     "30_资料库/原始资料/未整理｜2026-12-26｜P1证据摘记｜美的智能体工厂三层架构与出海复制量化成效",
     "30_资料库/原始资料/未整理｜2026-12-26｜P1证据摘记｜TCL制造AI向实6000台设备工艺优化与组织复制",
-    "30_资料库/原始资料/未整理｜2026-12-26｜P1证据摘记｜联想FDE驻场交付制造业智能体库存下降70%与排产准确率99%"
+    "30_资料库/原始资料/未整理｜2026-12-26｜P1证据摘记｜联想FDE驻场交付制造业智能体库存下降70%与排产准确率99%",
+    "30_资料库/原始资料/未整理｜2026-12-27｜用户提供｜AI+UI设计能力观察与体育足球AI矩阵内容方向（口述）",
+    "30_资料库/原始资料/未整理｜2026-12-27｜P1证据摘记｜德赛西威Data Agent 60余场景4.3万小时396%与人工确认边界"
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
@@ -1303,7 +1305,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜读懂Token经济学：AI产业底层账本.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 179484
+   "wordCount": 179991
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -15216,6 +15218,20 @@ window.OBSIDIAN_DATA = {
    "wordCount": 2413
   },
   {
+   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-26.md",
+   "title": "2026-12-26",
+   "updated": "2026-12-27",
+   "updatedTime": "2026-12-27 01:32",
+   "topic": "notes",
+   "links": [
+    "40_专题知识库/AI/UI与AI结合/UI与AI结合专题",
+    "40_专题知识库/AI/体育＋AI/体育＋AI专题"
+   ],
+   "backlinks": [],
+   "desc": "- 类型：业余足球交流赛；个人行程。",
+   "wordCount": 2857
+  },
+  {
    "path": "10_个人生活与个人管理/徐总每日随记/当日记录/当日记录说明.md",
    "title": "当日记录说明",
    "updated": "2026-09-09",
@@ -26443,6 +26459,39 @@ window.OBSIDIAN_DATA = {
    "wordCount": 2488
   },
   {
+   "path": "30_资料库/原始资料/未整理｜2026-12-27｜P1证据摘记｜德赛西威Data Agent 60余场景4.3万小时396%与人工确认边界.md",
+   "title": "实在智能×德赛西威 Data Agent：60余场景4.3万小时396%与人工确认边界",
+   "updated": "2026-12-27",
+   "updatedTime": "2026-12-27 01:35",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 原标题：《实在智能 × 德赛西威 Data Agent 实践：60+ 场景规模化，从“看数据”到“执行任务”》",
+   "wordCount": 1104
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-27｜用户提供｜AI+UI设计能力观察与体育足球AI矩阵内容方向（口述）.md",
+   "title": "AI+UI 设计能力观察与体育足球 AI 矩阵内容方向（口述）",
+   "updated": "2026-12-27",
+   "updatedTime": "2026-12-27 01:30",
+   "topic": "raw",
+   "links": [
+    "UI与AI结合｜落地与改稿方法",
+    "40_专题知识库/AI/UI与AI结合/UI与AI结合专题",
+    "40_专题知识库/AI/UI与AI结合/UI与AI结合｜落地与改稿方法",
+    "40_专题知识库/AI/体育＋AI/体育＋AI专题",
+    "40_专题知识库/AI/体育＋AI/体育＋AI｜331战术板质感与动效参考拆解",
+    "40_专题知识库/AI/体育＋AI/体育＋AI｜产品框架与全场数据"
+   ],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 来源：2026-12-27 上午对话口述，回溯 2026-12-26 当天居家任务与观察。",
+   "wordCount": 2193
+  },
+  {
    "path": "30_资料库/原始资料/部分回流｜2026-11-15｜用户提供｜企业级Agent与通用Agent分界线：身份授权执行审计恢复控制链与WorkBuddy×ADP权限对照（ChatGPT总结）.md",
    "title": "企业级 Agent 与个人通用 Agent 分界线：身份—授权—执行—审计—恢复控制链与 WorkBuddy×ADP 权限对照（ChatGPT 总结）",
    "updated": "2026-12-13",
@@ -26704,7 +26753,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "数据与知识资产",
-   "matched": 145,
+   "matched": 146,
    "status": "已形成"
   },
   {
@@ -28145,7 +28194,7 @@ window.OBSIDIAN_DATA = {
  ],
  "tasks": {
   "summary": {
-   "in_progress": 31,
+   "in_progress": 32,
    "todo": 35,
    "in_review": 25,
    "blocked": 1
@@ -28194,8 +28243,8 @@ window.OBSIDIAN_DATA = {
     "assignee": "豆包助手"
    }
   ],
-  "total": 188,
-  "fetchedAt": "2026年12月26日 23:45"
+  "total": 189,
+  "fetchedAt": "2026年12月27日 01:45"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -28272,6 +28321,46 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "70_知识流水线/A_原始资料.md",
+   "title": "A_原始资料",
+   "updated": "2026-12-27",
+   "updatedTime": "2026-12-27 01:35",
+   "topic": "pipeline",
+   "topicName": "知识流水线",
+   "wordCount": 179991,
+   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-27｜P1证据摘记｜德赛西威Data Agent 60余场景4.3万小时396%与人工确认边界.md",
+   "title": "实在智能×德赛西威 Data Agent：60余场景4.3万小时396%与人工确认边界",
+   "updated": "2026-12-27",
+   "updatedTime": "2026-12-27 01:35",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 1104,
+   "desc": "- 原标题：《实在智能 × 德赛西威 Data Agent 实践：60+ 场景规模化，从“看数据”到“执行任务”》"
+  },
+  {
+   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-26.md",
+   "title": "2026-12-26",
+   "updated": "2026-12-27",
+   "updatedTime": "2026-12-27 01:32",
+   "topic": "notes",
+   "topicName": "徐总每日随记",
+   "wordCount": 2857,
+   "desc": "- 类型：业余足球交流赛；个人行程。"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-27｜用户提供｜AI+UI设计能力观察与体育足球AI矩阵内容方向（口述）.md",
+   "title": "AI+UI 设计能力观察与体育足球 AI 矩阵内容方向（口述）",
+   "updated": "2026-12-27",
+   "updatedTime": "2026-12-27 01:30",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 2193,
+   "desc": "- 来源：2026-12-27 上午对话口述，回溯 2026-12-26 当天居家任务与观察。"
+  },
+  {
    "path": "70_知识流水线/每日学习整理/2026-12-26｜AI知识增量整理.md",
    "title": "2026-12-26｜AI知识增量整理",
    "updated": "2026-12-26",
@@ -28280,16 +28369,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "知识流水线",
    "wordCount": 5572,
    "desc": "- 日期：2026-12-26（周六）"
-  },
-  {
-   "path": "70_知识流水线/A_原始资料.md",
-   "title": "A_原始资料",
-   "updated": "2026-12-26",
-   "updatedTime": "2026-12-26 19:54",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 179484,
-   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-26｜P1证据摘记｜联想FDE驻场交付制造业智能体库存下降70%与排产准确率99%.md",
@@ -28470,166 +28549,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "原始资料 / 养料",
    "wordCount": 83061,
    "desc": "整理结果：40专题知识库/房地产与城市财政/成都航空限高与净空审核：市级重算、双轨审批与实操边界"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-25｜P1证据摘记｜虎嗅外贸AI赚到钱的人A2A与FDE定制交付实测.md",
-   "title": "虎嗅「靠AI赚到钱的外贸人」：A2A 采购入口、Accio 自动接待转化实测与 FDE 定制交付计划",
-   "updated": "2026-12-25",
-   "updatedTime": "2026-12-25 23:41",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1871,
-   "desc": "- 原始发布方：虎嗅网（虎嗅官方团队「特别策划」，作者钱德虎），2026-12-25 22:01；获取日期：2026-12-25；完整度：excerpt（bodyaccess=fu"
-  },
-  {
-   "path": "70_知识流水线/每日学习整理/2026-12-25｜AI知识增量整理.md",
-   "title": "2026-12-25｜AI知识增量整理",
-   "updated": "2026-12-25",
-   "updatedTime": "2026-12-25 23:01",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 4488,
-   "desc": "- 日期：2026-12-25（周五）"
-  },
-  {
-   "path": "40_专题知识库/政府资源配置与政策落地机制/政府项目建设流程和不同阶段.md",
-   "title": "政府项目建设流程和不同阶段",
-   "updated": "2026-12-25",
-   "updatedTime": "2026-12-25 19:33",
-   "topic": "gov",
-   "topicName": "政府资源配置与政策落地",
-   "wordCount": 25524,
-   "desc": "上级：40专题知识库/政府资源配置与政策落地机制/政府资源配置与政策落地机制专题"
-  },
-  {
-   "path": "30_资料库/原始资料/已整理｜2026-12-25｜网页文章｜成都金融城8号——烂尾重整、航空限高分段预留与半栋取证检索底稿.md",
-   "title": "成都金融城8号——烂尾重整、航空限高分段预留与半栋取证检索底稿",
-   "updated": "2026-12-25",
-   "updatedTime": "2026-12-25 19:30",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 3249,
-   "desc": "- 录入日期：2026-12-25；通道 B 对话直录（无 WorkBuddy 牌号）。"
-  },
-  {
-   "path": "90_系统与协作/任务面板与知识库/任务卡/KNOWLEDGEPIP-183-电视AI洞察工作台与三渠道趋势平台共享任务卡.md",
-   "title": "电视 AI 洞察工作台设计与每日趋势研判",
-   "updated": "2026-12-25",
-   "updatedTime": "2026-12-25 15:55",
-   "topic": "taskboard",
-   "topicName": "任务面板与知识库",
-   "wordCount": 2426,
-   "desc": "- 面板卡片：KNOWLEDGEPIP-183（ID：bd600259-ab87-4232-84a2-23d37f7e9cf4，状态：inprogress）"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-25｜P1证据摘记｜Underpriced AI一人公司11个月真实账本与单位成本硬边界.md",
-   "title": "Underpriced AI 一人公司 11 个月账本：个人 AI 产品变现的单位成本、免费试用与留存边界",
-   "updated": "2026-12-25",
-   "updatedTime": "2026-12-25 15:54",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1711,
-   "desc": "- 原始发布方：阿里云开发者社区（OPC 案例库拆解，第 100 篇），2026-12-25；获取日期：2026-12-25；完整度：excerpt（bodyaccess=full"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-25｜X｜本地商家 AI 获客完整打法：一套从内容到到店口碑的组合（绝版杏鲍菇）.md",
-   "title": "本地商家 AI 获客完整打法：一套从内容到到店口碑的组合",
-   "updated": "2026-12-25",
-   "updatedTime": "2026-12-25 13:28",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 2571,
-   "desc": "- 来源：X"
-  },
-  {
-   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-24.md",
-   "title": "2026-12-24",
-   "updated": "2026-12-25",
-   "updatedTime": "2026-12-25 12:25",
-   "topic": "notes",
-   "topicName": "徐总每日随记",
-   "wordCount": 2629,
-   "desc": "- 类型：AI 视频生产路线 / 概念梳理（居家讨论）"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-25｜P1证据摘记｜Meta1097实验0.23%与智能体增长实验护栏.md",
-   "title": "Meta 1097 个实验换来 0.23%：智能体做增长卡在评估口径与系统护栏，而非实验产量",
-   "updated": "2026-12-25",
-   "updatedTime": "2026-12-25 11:57",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1421,
-   "desc": "- 原始发布方：钛媒体，作者李超（Chao Li），2026-12-24 17:54；获取日期：2026-12-25；完整度：excerpt（bodyaccess=full，已核对"
-  },
-  {
-   "path": "40_专题知识库/法律/法律专题.md",
-   "title": "法律专题",
-   "updated": "2026-12-25",
-   "updatedTime": "2026-12-25 10:13",
-   "topic": "law",
-   "topicName": "法律",
-   "wordCount": 1961,
-   "desc": "上级：徐总的知识库"
-  },
-  {
-   "path": "40_专题知识库/法律/现实问题的通用法律判断框架.md",
-   "title": "现实问题的通用法律判断框架",
-   "updated": "2026-12-25",
-   "updatedTime": "2026-12-25 10:13",
-   "topic": "law",
-   "topicName": "法律",
-   "wordCount": 2128,
-   "desc": "上级：法律专题"
-  },
-  {
-   "path": "40_专题知识库/法律/长期运营合同复盘：权责不对等与运营方退出机制.md",
-   "title": "长期运营合同复盘：权责不对等与运营方退出机制",
-   "updated": "2026-12-25",
-   "updatedTime": "2026-12-25 10:13",
-   "topic": "law",
-   "topicName": "法律",
-   "wordCount": 1437,
-   "desc": "方法入口：现实问题的通用法律判断框架。本篇仅为运营合同例证。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-25｜P1证据摘记｜SaaStr自建CRM Agent 10K一年500至1000小时成本账与放权路径.md",
-   "title": "SaaStr 自建 CRM/Revenue Agent 10K：v1 一天、成熟一年与 500–1000 小时、$500/月硬成本 vs $500K–$1M 时间成本、最高 $50K 自主成交",
-   "updated": "2026-12-25",
-   "updatedTime": "2026-12-25 07:55",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1656,
-   "desc": "- 原始发布方：SaaStr（https://www.saastr.com/we-vibe-coded-our-own-crm/），作者 Jason Lemkin；AT Pulse"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-25｜P1证据摘记｜OffDeal单一通用Agent Archie把12流程合一并核验成本账.md",
-   "title": "OffDeal 把 12+ 流程合并为单一通用 Agent Archie：内部评测 25%→85%、买家名单 $12,000→$200、首年 2 人做成 8 笔 $91M",
-   "updated": "2026-12-25",
-   "updatedTime": "2026-12-25 03:55",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1408,
-   "desc": "- 原始发布方：Anthropic Claude 官方客户案例（https://claude.com/customers/offdeal），一手受访者 OffDeal CEO Or"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-25｜P1证据摘记｜平安产险四案例与总分融合组织底座经营指标.md",
-   "title": "平安产险四个 AI 案例＋总分融合组织底座：Harness Agent 46/82 环节 AI 化、商机转化 +30.2%、反欺诈减损 100.4 亿",
-   "updated": "2026-12-25",
-   "updatedTime": "2026-12-25 03:55",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1329,
-   "desc": "- 原始发布方：金融界，2026-12-23 18:34（网易订阅转载）；另经腾讯自选股同稿（SN2026122318100797703bb3）交叉核对一致；案例来源为中国金融传媒"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-25｜P1证据摘记｜Hyland与AWS双网关签名护照11项检查与暂停撤销机制.md",
-   "title": "Hyland × AWS 双网关「智能体护照」：11 项检查全通过、职责分离 403、暂停/撤销双检查点生效",
-   "updated": "2026-12-25",
-   "updatedTime": "2026-12-25 03:54",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1547,
-   "desc": "- 原始发布方：AWS Machine Learning Blog，2026-12-10；中文全文对照：沙丘社区 2026-12-11（https://www.shaqiu.cn/"
   }
  ]
 };
