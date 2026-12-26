@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-26",
- "generatedTime": "2026-12-26 15:44",
+ "generatedTime": "2026-12-26 17:44",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 33,
- "weeklyChanges": 2950,
+ "weeklyPages": 34,
+ "weeklyChanges": 2951,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-25｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 628
+   "count": 629
   }
  ],
  "nodes": [
@@ -353,7 +353,7 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-26",
-   "updatedTime": "2026-12-26 11:15",
+   "updatedTime": "2026-12-26 16:04",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -1095,7 +1095,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/房地产与城市财政/案例复盘：成都金融城8号——烂尾重整、航空限高分段预留与半栋取证",
     "30_资料库/原始资料/未整理｜2026-12-25｜P1证据摘记｜虎嗅外贸AI赚到钱的人A2A与FDE定制交付实测",
     "30_资料库/原始资料/未整理｜2026-12-26｜P1证据摘记｜智讯智库2026企业软件AI趋势报告预算计费与ROI断层",
-    "30_资料库/原始资料/未整理｜2026-12-26｜P1证据摘记｜美的智能体工厂三层架构与出海复制量化成效"
+    "30_资料库/原始资料/未整理｜2026-12-26｜P1证据摘记｜美的智能体工厂三层架构与出海复制量化成效",
+    "30_资料库/原始资料/未整理｜2026-12-26｜P1证据摘记｜TCL制造AI向实6000台设备工艺优化与组织复制"
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
@@ -1300,7 +1301,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜读懂Token经济学：AI产业底层账本.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 178975
+   "wordCount": 179209
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -26289,6 +26290,19 @@ window.OBSIDIAN_DATA = {
    "wordCount": 2571
   },
   {
+   "path": "30_资料库/原始资料/未整理｜2026-12-26｜P1证据摘记｜TCL制造AI向实6000台设备工艺优化与组织复制.md",
+   "title": "TCL制造AI向实：6000台设备工艺优化与组织复制",
+   "updated": "2026-12-26",
+   "updatedTime": "2026-12-26 16:05",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 原标题：《“AI向实”放大应用效益——TCL持续提升产品力、运营效率、组织力》",
+   "wordCount": 725
+  },
+  {
    "path": "30_资料库/原始资料/未整理｜2026-12-26｜P1证据摘记｜智讯智库2026企业软件AI趋势报告预算计费与ROI断层.md",
    "title": "智讯智库《2026企业软件AI发展趋势报告》：55%新增预算、SAP 65%非席位计费与 ROI 量化断层",
    "updated": "2026-12-26",
@@ -26691,7 +26705,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "商业化与组织能力",
-   "matched": 76,
+   "matched": 77,
    "status": "已形成"
   }
  ],
@@ -28147,7 +28161,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 188,
-  "fetchedAt": "2026年12月26日 15:44"
+  "fetchedAt": "2026年12月26日 17:44"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -28224,6 +28238,26 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "30_资料库/原始资料/未整理｜2026-12-26｜P1证据摘记｜TCL制造AI向实6000台设备工艺优化与组织复制.md",
+   "title": "TCL制造AI向实：6000台设备工艺优化与组织复制",
+   "updated": "2026-12-26",
+   "updatedTime": "2026-12-26 16:05",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 725,
+   "desc": "- 原标题：《“AI向实”放大应用效益——TCL持续提升产品力、运营效率、组织力》"
+  },
+  {
+   "path": "70_知识流水线/A_原始资料.md",
+   "title": "A_原始资料",
+   "updated": "2026-12-26",
+   "updatedTime": "2026-12-26 16:04",
+   "topic": "pipeline",
+   "topicName": "知识流水线",
+   "wordCount": 179209,
+   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
    "path": "90_系统与协作/任务面板与知识库/任务卡/KNOWLEDGEPIP-222-AI＋UI共享任务卡.md",
    "title": "AI＋UI｜UI与AI结合专题资料规整与实测",
    "updated": "2026-12-26",
@@ -28252,16 +28286,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "原始资料 / 养料",
    "wordCount": 3071,
    "desc": "- 来源：抖音收藏（通道 B 对话直录，不发 WorkBuddy 牌号）"
-  },
-  {
-   "path": "70_知识流水线/A_原始资料.md",
-   "title": "A_原始资料",
-   "updated": "2026-12-26",
-   "updatedTime": "2026-12-26 11:15",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 178975,
-   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
   },
   {
    "path": "30_资料库/原始资料/已整理｜2026-12-14｜抖音分享｜AI审美提升的5个网页质感宝藏网站.md",
