@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-26",
- "generatedTime": "2026-12-26 17:44",
+ "generatedTime": "2026-12-26 20:01",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 34,
- "weeklyChanges": 2951,
+ "weeklyPages": 35,
+ "weeklyChanges": 2952,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-25｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 629
+   "count": 630
   }
  ],
  "nodes": [
@@ -353,7 +353,7 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-26",
-   "updatedTime": "2026-12-26 16:04",
+   "updatedTime": "2026-12-26 19:54",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -1096,7 +1096,8 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-25｜P1证据摘记｜虎嗅外贸AI赚到钱的人A2A与FDE定制交付实测",
     "30_资料库/原始资料/未整理｜2026-12-26｜P1证据摘记｜智讯智库2026企业软件AI趋势报告预算计费与ROI断层",
     "30_资料库/原始资料/未整理｜2026-12-26｜P1证据摘记｜美的智能体工厂三层架构与出海复制量化成效",
-    "30_资料库/原始资料/未整理｜2026-12-26｜P1证据摘记｜TCL制造AI向实6000台设备工艺优化与组织复制"
+    "30_资料库/原始资料/未整理｜2026-12-26｜P1证据摘记｜TCL制造AI向实6000台设备工艺优化与组织复制",
+    "30_资料库/原始资料/未整理｜2026-12-26｜P1证据摘记｜联想FDE驻场交付制造业智能体库存下降70%与排产准确率99%"
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
@@ -1301,7 +1302,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜读懂Token经济学：AI产业底层账本.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 179209
+   "wordCount": 179484
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -26329,6 +26330,19 @@ window.OBSIDIAN_DATA = {
    "wordCount": 1665
   },
   {
+   "path": "30_资料库/原始资料/未整理｜2026-12-26｜P1证据摘记｜联想FDE驻场交付制造业智能体库存下降70%与排产准确率99%.md",
+   "title": "联想FDE驻场交付制造业智能体：家电客户库存下降70%与排产准确率99%",
+   "updated": "2026-12-26",
+   "updatedTime": "2026-12-26 19:54",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 原标题：《联想用企业级智能体赋能制造业：产线、供应链和库存》",
+   "wordCount": 1051
+  },
+  {
    "path": "30_资料库/原始资料/未整理｜2026-12-26｜X｜用 AI 搭海外独立站，最容易白干的不是开发而是三件事（CryptoSnail 蜗牛）.md",
    "title": "用 AI 搭海外独立站，最容易白干的不是开发而是三件事",
    "updated": "2026-12-26",
@@ -26700,7 +26714,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "业务交付与 FDE",
-   "matched": 117,
+   "matched": 118,
    "status": "已形成"
   },
   {
@@ -28161,7 +28175,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 188,
-  "fetchedAt": "2026年12月26日 17:44"
+  "fetchedAt": "2026年12月26日 20:01"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -28238,6 +28252,26 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "70_知识流水线/A_原始资料.md",
+   "title": "A_原始资料",
+   "updated": "2026-12-26",
+   "updatedTime": "2026-12-26 19:54",
+   "topic": "pipeline",
+   "topicName": "知识流水线",
+   "wordCount": 179484,
+   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-26｜P1证据摘记｜联想FDE驻场交付制造业智能体库存下降70%与排产准确率99%.md",
+   "title": "联想FDE驻场交付制造业智能体：家电客户库存下降70%与排产准确率99%",
+   "updated": "2026-12-26",
+   "updatedTime": "2026-12-26 19:54",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 1051,
+   "desc": "- 原标题：《联想用企业级智能体赋能制造业：产线、供应链和库存》"
+  },
+  {
    "path": "30_资料库/原始资料/未整理｜2026-12-26｜P1证据摘记｜TCL制造AI向实6000台设备工艺优化与组织复制.md",
    "title": "TCL制造AI向实：6000台设备工艺优化与组织复制",
    "updated": "2026-12-26",
@@ -28246,16 +28280,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "原始资料 / 养料",
    "wordCount": 725,
    "desc": "- 原标题：《“AI向实”放大应用效益——TCL持续提升产品力、运营效率、组织力》"
-  },
-  {
-   "path": "70_知识流水线/A_原始资料.md",
-   "title": "A_原始资料",
-   "updated": "2026-12-26",
-   "updatedTime": "2026-12-26 16:04",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 179209,
-   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
   },
   {
    "path": "90_系统与协作/任务面板与知识库/任务卡/KNOWLEDGEPIP-222-AI＋UI共享任务卡.md",
