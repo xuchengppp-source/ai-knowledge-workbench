@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-26",
- "generatedTime": "2026-12-26 11:44",
+ "generatedTime": "2026-12-26 13:44",
  "rootTitle": "徐总的知识库",
  "weeklyPages": 33,
- "weeklyChanges": 2949,
+ "weeklyChanges": 2950,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-25｜AI知识增量整理.md",
  "topics": [
@@ -11251,12 +11251,14 @@ window.OBSIDIAN_DATA = {
    "path": "90_系统与协作/任务面板与知识库/任务卡/KNOWLEDGEPIP-222-AI＋UI共享任务卡.md",
    "title": "AI＋UI｜UI与AI结合专题资料规整与实测",
    "updated": "2026-12-26",
-   "updatedTime": "2026-12-26 11:16",
+   "updatedTime": "2026-12-26 12:35",
    "topic": "taskboard",
-   "links": [],
+   "links": [
+    "UI与AI结合｜落地与改稿方法"
+   ],
    "backlinks": [],
    "desc": "- 面板状态：inprogress（创建人与负责人：调研员；标签 AI＋UI、UI设计、obsidian:40专题知识库/AI/UI与AI结合/UI与AI结合专题.md）",
-   "wordCount": 2914
+   "wordCount": 3792
   },
   {
    "path": "90_系统与协作/任务面板与知识库/任务卡/RC16-worker14回填正式套件-20261110.md",
@@ -28145,7 +28147,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 188,
-  "fetchedAt": "2026年12月26日 11:44"
+  "fetchedAt": "2026年12月26日 13:44"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -28225,10 +28227,10 @@ window.OBSIDIAN_DATA = {
    "path": "90_系统与协作/任务面板与知识库/任务卡/KNOWLEDGEPIP-222-AI＋UI共享任务卡.md",
    "title": "AI＋UI｜UI与AI结合专题资料规整与实测",
    "updated": "2026-12-26",
-   "updatedTime": "2026-12-26 11:16",
+   "updatedTime": "2026-12-26 12:35",
    "topic": "taskboard",
    "topicName": "任务面板与知识库",
-   "wordCount": 2914,
+   "wordCount": 3792,
    "desc": "- 面板状态：inprogress（创建人与负责人：调研员；标签 AI＋UI、UI设计、obsidian:40专题知识库/AI/UI与AI结合/UI与AI结合专题.md）"
   },
   {
