@@ -1,7 +1,50 @@
 window.AI_DAILY_INSIGHTS = {
-  "updated": "2026-12-25",
-  "edition": "企业 Agent：自建成本与运行中撤权",
+  "updated": "2026-12-26",
+  "edition": "增长验收与 AI 电商的两道关",
   "cards": [
+    {
+      "id": "agent-growth-online-guardrails",
+      "topic": "Agent 可靠性 · 增长实验",
+      "title": "AI 能把实验跑快，但加量前先看真实业务指标",
+      "why": "Meta 的 Agent 跑了 1,097 个候选实验，最终线上搜索量相对提升 0.23%，页面渲染却变慢。快手用每轮线上 A/B 反馈迭代，在一个短视频电商场景报告购物车成交额提升约 4.83%，并同时看其他护栏指标。两组不能横比收益，但说明试点不该按实验数或离线分数验收：先定业务指标、不能变差的底线和实验成本，再决定放多少流量。",
+      "watch": "先验一个场景：开测前锁定转化与成本口径，留出对照组；若主指标改善但退款、投诉或响应速度越线，不自动放量。",
+      "sources": [
+        {
+          "title": "Meta 研究团队：搜索排序 Agent 的线上 A/B 实验",
+          "url": "https://arxiv.org/html/2611.23910v2",
+          "note": "31 天完成 1,097 个候选实验，整轮用约 36 万 GPU 小时。最终一周 A/B 测得搜索量相对提升 0.23%，同时渲染延迟恶化；这是特定搜索场景，不是通用增长回报。"
+        },
+        {
+          "title": "快手研究团队：A/B Agent 在短视频电商的试验",
+          "url": "https://arxiv.org/html/2608.04625v2",
+          "note": "用真实流量反馈迭代；该电商推荐场景最终策略购物车成交额提升 4.829%，护栏指标方向为正。作者披露的单场景结果，不代表长期收益。"
+        }
+      ]
+    },
+    {
+      "id": "agent-commerce-checkout-control",
+      "topic": "AI × 电商",
+      "title": "AI 电商要分两关：能否进入买家候选，谁来完成交易",
+      "why": "以前主要看收银台归谁，现在外贸还要多看一关：买家 Agent 在询价前就能按规格、起订量和交期筛供应商。消费端则继续分化：Amazon 的助手推荐把付款留在 Amazon，Razorpay 的方案可以接到助手内结账。做跨境时，先把商品和履约条件整理成可核对的数据，再单独决定报价、收款和售后哪些交给平台。",
+      "watch": "用少量商品检查买家能否按规格、数量和交期找到，并分开记录有效询盘、报价、下单和售后；不要拿工具覆盖范围当销量。",
+      "sources": [
+        {
+          "title": "Alibaba.com：Accio 采购工具说明",
+          "url": "https://www.accio.com/work/documents/en/help-accio-sourcing-toolkit.html",
+          "note": "官方说明支持按规格、价格和交期匹配、比对供应商并发起沟通。这验证了采购入口可用，不代表商家能因此获得更多成交。"
+        },
+        {
+          "title": "Amazon：Instinct 推荐，回 Amazon 结账",
+          "url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
+          "note": "Amazon 的上线公告：美国 iMessage／RCS 用户可从 Instinct 发现商品，付款仍在 Amazon 网站或 App；未披露合作成交量。"
+        },
+        {
+          "title": "Razorpay：ACE 和多商家结账",
+          "url": "https://razorpay.com/blog/razorpay-ace-agentic-commerce/",
+          "note": "Razorpay 公布可在支持的入口接多品牌目录、结账与 UPI；5,000+ 是其公布的覆盖口径，不是实际成交规模。"
+        }
+      ]
+    },
     {
       "id": "agent-self-build-trust-cost",
       "topic": "企业 Agent · 自建与采购",
@@ -83,51 +126,11 @@ window.AI_DAILY_INSIGHTS = {
           "priority": "P1"
         }
       ]
-    },
-    {
-      "id": "cost-per-outcome",
-      "topic": "AI 商业化与成本",
-      "title": "Agent 有订阅收入，还要单算每件验收通过的成本",
-      "why": "支付核验样本中，18 家 Agent 企业合计月经常性收入约 107 万美元，但第一家占约一半，收入也不代表利润。淘天披露的复杂研发任务可消耗千万级 Token，部分架构在内部对比中可少用约 43%。定价不能只看同行订阅价，得按同等质量的交付算账。",
-      "watch": "同类任务分别记实收、模型与工具费用、人工复核及返工，再看每件通过验收的成本和高耗单占比；别用平均 Token 单价代替毛利。",
-      "sources": [
-        {
-          "title": "The AI Receipts：18 家 Agent 企业的支付核验收入样本",
-          "url": "https://theaireceipts.com/blog/do-ai-agents-make-money/",
-          "note": "收入经支付数据核验，覆盖的是入榜企业；不提供该组利润，不能外推市场。",
-          "priority": "P1"
-        },
-        {
-          "title": "InfoQ 访谈：淘天的研发与运维 Agent 实践",
-          "url": "https://news.qq.com/rain/a/20261221A0CFH000",
-          "note": "复杂任务消耗与约 43% Token 降幅来自企业内部口径，适用于该架构对照，不等于成本同比下降或利润提升。",
-          "priority": "P1"
-        }
-      ]
-    },
-    {
-      "id": "agent-commerce-checkout-control",
-      "topic": "AI × 电商",
-      "title": "AI 购物开始分两条路：推荐可以开放，收银台未必交出去",
-      "why": "12 月 21 日，Amazon 让美国用户在 Instinct 里看推荐，但购买仍回 Amazon；Razorpay 则让支持的助手接入多品牌购物车和 UPI 结账。同样是接入 AI，有的卖家只把它当获客入口，有的把交易能力一并接出去。选方案时先问谁掌握结账、订单和售后，不能把可推荐商品数当成交规模。",
-      "watch": "用同一批商品分别跟踪推荐点击、结账完成率和退款；核清订单数据能否回商家。两家都没有披露足以比较转化或利润的数据。",
-      "sources": [
-        {
-          "title": "Amazon：Instinct 推荐，回 Amazon 结账",
-          "url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
-          "note": "Amazon 的上线公告：美国 iMessage／RCS 用户可从 Instinct 发现商品，付款仍在 Amazon 网站或 App；未披露合作成交量。"
-        },
-        {
-          "title": "Razorpay：ACE 和多商家结账",
-          "url": "https://razorpay.com/blog/razorpay-ace-agentic-commerce/",
-          "note": "Razorpay 公布可在支持的入口接多品牌目录、结账与 UPI；5,000+ 是其公布的覆盖口径，不是实际成交规模。"
-        }
-      ]
     }
   ],
   "feishuIds": [
-    "agent-self-build-trust-cost",
-    "agent-authorization-at-execution"
+    "agent-growth-online-guardrails",
+    "agent-commerce-checkout-control"
   ],
   "trendGroups": [
     {
@@ -137,16 +140,16 @@ window.AI_DAILY_INSIGHTS = {
       "summary": "采购通用底座与自建独有能力可以分开；复核、返工和维护要一起进入每件验收通过的成本。",
       "cardIds": [
         "agent-self-build-trust-cost",
-        "agent-delivery-review-capacity",
-        "cost-per-outcome"
+        "agent-delivery-review-capacity"
       ]
     },
     {
       "id": "governance",
       "label": "Agent 可靠性",
-      "heading": "高风险动作不能只在启动前审一次",
-      "summary": "任务运行中也要能撤权，平台须能拦住下一次工具调用。",
+      "heading": "Agent 的放权要能撤，实验能不能放量要看结果",
+      "summary": "运行中撤权要拦住下一次调用；增长实验不能只看产量，须同时核对真实业务指标和风险底线。",
       "cardIds": [
+        "agent-growth-online-guardrails",
         "agent-authorization-at-execution"
       ]
     },
@@ -162,8 +165,8 @@ window.AI_DAILY_INSIGHTS = {
     {
       "id": "commerce",
       "label": "AI 电商",
-      "heading": "推荐入口在开放，交易控制权在分化",
-      "summary": "有的平台让助手只做商品发现，有的把购物车和付款一起接出去。",
+      "heading": "先进入买家的候选，再决定交易由谁完成",
+      "summary": "外贸的规格、起订量和交期影响 AI 能否选到你；消费端则要分清推荐入口和收银台。",
       "cardIds": [
         "agent-commerce-checkout-control"
       ]
