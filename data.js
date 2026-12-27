@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-27",
- "generatedTime": "2026-12-27 09:46",
+ "generatedTime": "2026-12-27 11:46",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 24,
- "weeklyChanges": 2928,
+ "weeklyPages": 25,
+ "weeklyChanges": 2933,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-26｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 633
+   "count": 634
   }
  ],
  "nodes": [
@@ -354,7 +354,7 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-27",
-   "updatedTime": "2026-12-27 05:32",
+   "updatedTime": "2026-12-27 10:42",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -1101,7 +1101,8 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-26｜P1证据摘记｜联想FDE驻场交付制造业智能体库存下降70%与排产准确率99%",
     "30_资料库/原始资料/未整理｜2026-12-27｜用户提供｜AI+UI设计能力观察与体育足球AI矩阵内容方向（口述）",
     "30_资料库/原始资料/未整理｜2026-12-27｜P1证据摘记｜德赛西威Data Agent 60余场景4.3万小时396%与人工确认边界",
-    "30_资料库/原始资料/未整理｜2026-12-27｜P1证据摘记｜五位创业者AI账本7.7万净省却躲不过价格战与1.5万报价系统失败"
+    "30_资料库/原始资料/未整理｜2026-12-27｜P1证据摘记｜五位创业者AI账本7.7万净省却躲不过价格战与1.5万报价系统失败",
+    "30_资料库/原始资料/未整理｜2026-12-27｜抖音分享｜AI审美传递与审美类Skills工作流（UI与AI结合）"
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
@@ -1306,7 +1307,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜读懂Token经济学：AI产业底层账本.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 180251
+   "wordCount": 180937
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -26486,6 +26487,24 @@ window.OBSIDIAN_DATA = {
    "wordCount": 1104
   },
   {
+   "path": "30_资料库/原始资料/未整理｜2026-12-27｜抖音分享｜AI审美传递与审美类Skills工作流（UI与AI结合）.md",
+   "title": "AI审美传递与审美类Skills工作流（UI与AI结合）",
+   "updated": "2026-12-27",
+   "updatedTime": "2026-12-27 10:42",
+   "topic": "raw",
+   "links": [
+    "UI与AI结合专题",
+    "UI与AI结合｜UI与审美Skills",
+    "UI与AI结合｜落地与改稿方法",
+    "UI与AI结合｜动效与界面组件库"
+   ],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 来源：抖音收藏（授权账号本人收藏），2026-12-27 录入；通道 B 对话直录，无 WorkBuddy 牌号。",
+   "wordCount": 3157
+  },
+  {
    "path": "30_资料库/原始资料/未整理｜2026-12-27｜用户提供｜AI+UI设计能力观察与体育足球AI矩阵内容方向（口述）.md",
    "title": "AI+UI 设计能力观察与体育足球 AI 矩阵内容方向（口述）",
    "updated": "2026-12-27",
@@ -28258,7 +28277,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 189,
-  "fetchedAt": "2026年12月27日 09:46"
+  "fetchedAt": "2026年12月27日 11:46"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -28338,11 +28357,21 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-27",
-   "updatedTime": "2026-12-27 05:32",
+   "updatedTime": "2026-12-27 10:42",
    "topic": "pipeline",
    "topicName": "知识流水线",
-   "wordCount": 180251,
+   "wordCount": 180937,
    "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-27｜抖音分享｜AI审美传递与审美类Skills工作流（UI与AI结合）.md",
+   "title": "AI审美传递与审美类Skills工作流（UI与AI结合）",
+   "updated": "2026-12-27",
+   "updatedTime": "2026-12-27 10:42",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 3157,
+   "desc": "- 来源：抖音收藏（授权账号本人收藏），2026-12-27 录入；通道 B 对话直录，无 WorkBuddy 牌号。"
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-27｜P1证据摘记｜五位创业者AI账本7.7万净省却躲不过价格战与1.5万报价系统失败.md",
