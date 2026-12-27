@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-27",
- "generatedTime": "2026-12-27 15:47",
+ "generatedTime": "2026-12-27 21:47",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 27,
- "weeklyChanges": 2937,
+ "weeklyPages": 28,
+ "weeklyChanges": 2938,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-26｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 634
+   "count": 635
   }
  ],
  "nodes": [
@@ -354,7 +354,7 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-27",
-   "updatedTime": "2026-12-27 12:49",
+   "updatedTime": "2026-12-27 21:31",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -1102,7 +1102,8 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-27｜用户提供｜AI+UI设计能力观察与体育足球AI矩阵内容方向（口述）",
     "30_资料库/原始资料/未整理｜2026-12-27｜P1证据摘记｜德赛西威Data Agent 60余场景4.3万小时396%与人工确认边界",
     "30_资料库/原始资料/未整理｜2026-12-27｜P1证据摘记｜五位创业者AI账本7.7万净省却躲不过价格战与1.5万报价系统失败",
-    "30_资料库/原始资料/已整理｜2026-12-27｜抖音分享｜AI审美传递与审美类Skills工作流（UI与AI结合）"
+    "30_资料库/原始资料/已整理｜2026-12-27｜抖音分享｜AI审美传递与审美类Skills工作流（UI与AI结合）",
+    "30_资料库/原始资料/未整理｜2026-12-27｜P1证据摘记｜SaaStr全年30减到21个Agent与10K报价收款56到8%、外部强制硬限制"
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
@@ -1307,7 +1308,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜读懂Token经济学：AI产业底层账本.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 181051
+   "wordCount": 181438
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -26493,6 +26494,19 @@ window.OBSIDIAN_DATA = {
    "wordCount": 2488
   },
   {
+   "path": "30_资料库/原始资料/未整理｜2026-12-27｜P1证据摘记｜SaaStr全年30减到21个Agent与10K报价收款56到8%、外部强制硬限制.md",
+   "title": "SaaStr 全年把 Agent 从 30 个砍到 21 个、6 个承担核心工作：10K 报价到收款使逾期发票 56%→8%，Marketo 迁移 $14/1 周，外部 Agent 数分钟删光 Salesforce",
+   "updated": "2026-12-27",
+   "updatedTime": "2026-12-27 21:31",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 原始发布方：SaaStr（https://www.saastr.com/we-went-from-30-ai-agents-to-21-and-6-do-most-of-the",
+   "wordCount": 1918
+  },
+  {
    "path": "30_资料库/原始资料/未整理｜2026-12-27｜P1证据摘记｜五位创业者AI账本7.7万净省却躲不过价格战与1.5万报价系统失败.md",
    "title": "五位创业者一年AI账本：净省7.7万仍陷价格战、1.5万报价系统失败、2万字体侵权",
    "updated": "2026-12-27",
@@ -28291,7 +28305,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 189,
-  "fetchedAt": "2026年12月27日 15:47"
+  "fetchedAt": "2026年12月27日 21:47"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -28368,6 +28382,26 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "70_知识流水线/A_原始资料.md",
+   "title": "A_原始资料",
+   "updated": "2026-12-27",
+   "updatedTime": "2026-12-27 21:31",
+   "topic": "pipeline",
+   "topicName": "知识流水线",
+   "wordCount": 181438,
+   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-27｜P1证据摘记｜SaaStr全年30减到21个Agent与10K报价收款56到8%、外部强制硬限制.md",
+   "title": "SaaStr 全年把 Agent 从 30 个砍到 21 个、6 个承担核心工作：10K 报价到收款使逾期发票 56%→8%，Marketo 迁移 $14/1 周，外部 Agent 数分钟删光 Salesforce",
+   "updated": "2026-12-27",
+   "updatedTime": "2026-12-27 21:31",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 1918,
+   "desc": "- 原始发布方：SaaStr（https://www.saastr.com/we-went-from-30-ai-agents-to-21-and-6-do-most-of-the"
+  },
+  {
    "path": "90_系统与协作/任务面板与知识库/00_总入口.md",
    "title": "任务面板与知识库（专题总入口）",
    "updated": "2026-12-27",
@@ -28396,16 +28430,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "原始资料 / 养料",
    "wordCount": 4666,
    "desc": "- 来源：抖音收藏（授权账号本人收藏），2026-12-27 录入；通道 B 对话直录，无 WorkBuddy 牌号。"
-  },
-  {
-   "path": "70_知识流水线/A_原始资料.md",
-   "title": "A_原始资料",
-   "updated": "2026-12-27",
-   "updatedTime": "2026-12-27 12:49",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 181051,
-   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
   },
   {
    "path": "90_系统与协作/任务面板与知识库/任务卡/KNOWLEDGEPIP-222-AI＋UI共享任务卡.md",
