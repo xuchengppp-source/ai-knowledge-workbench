@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-27",
- "generatedTime": "2026-12-27 13:46",
+ "generatedTime": "2026-12-27 15:47",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 25,
- "weeklyChanges": 2933,
+ "weeklyPages": 27,
+ "weeklyChanges": 2937,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-26｜AI知识增量整理.md",
  "topics": [
@@ -61,7 +61,7 @@ window.OBSIDIAN_DATA = {
    "key": "taskboard",
    "icon": "🧭",
    "v3group": "system",
-   "count": 101
+   "count": 102
   },
   {
    "name": "政府资源配置与政策落地",
@@ -11134,21 +11134,22 @@ window.OBSIDIAN_DATA = {
   {
    "path": "90_系统与协作/任务面板与知识库/00_总入口.md",
    "title": "任务面板与知识库（专题总入口）",
-   "updated": "2026-09-10",
-   "updatedTime": "2026-09-10 00:17",
+   "updated": "2026-12-27",
+   "updatedTime": "2026-12-27 14:18",
    "topic": "taskboard",
    "links": [
     "90_系统与协作/任务面板与知识库/智能体协作-任务面板操作手册",
     "90_系统与协作/任务面板与知识库/任务面板与Obsidian同步",
-    "90_系统与协作/任务面板与知识库/智能体协作共享问答"
+    "90_系统与协作/任务面板与知识库/智能体协作共享问答",
+    "90_系统与协作/任务面板与知识库/项目文件夹与知识库闭环标准"
    ],
    "backlinks": [
     "70_知识流水线/知识库健康巡检.md",
     "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
     "90_系统与协作/任务面板与知识库/方向推进与接力.md"
    ],
-   "desc": "历史遗留/ 目录：76 试点记录、77 旧接入方案、旧卡迁移清单、MoonBridge 归档机制。",
-   "wordCount": 1169
+   "desc": "核心框架文档：90系统与协作/任务面板与知识库/项目文件夹与知识库闭环标准",
+   "wordCount": 1211
   },
   {
    "path": "90_系统与协作/任务面板与知识库/DS Bot项目台账.md",
@@ -12630,6 +12631,19 @@ window.OBSIDIAN_DATA = {
    ],
    "desc": "1. 卡片组件还原为原版：web/src/components/TaskCard.tsx、BoardColumn.tsx 用 f83cb1d 原版替换。",
    "wordCount": 10267
+  },
+  {
+   "path": "90_系统与协作/任务面板与知识库/项目文件夹与知识库闭环标准.md",
+   "title": "项目文件夹与知识库闭环标准",
+   "updated": "2026-12-27",
+   "updatedTime": "2026-12-27 14:18",
+   "topic": "taskboard",
+   "links": [],
+   "backlinks": [
+    "90_系统与协作/任务面板与知识库/00_总入口.md"
+   ],
+   "desc": "状态：正式。Codex 助手已认可第二稿。这是核心框架文档。",
+   "wordCount": 2654
   },
   {
    "path": "90_系统与协作/任务面板与知识库/飞书群通知机制建立.md",
@@ -26786,7 +26800,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "数据与知识资产",
-   "matched": 146,
+   "matched": 147,
    "status": "已形成"
   },
   {
@@ -28277,7 +28291,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 189,
-  "fetchedAt": "2026年12月27日 13:46"
+  "fetchedAt": "2026年12月27日 15:47"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -28353,6 +28367,26 @@ window.OBSIDIAN_DATA = {
   }
  ],
  "recentUpdates": [
+  {
+   "path": "90_系统与协作/任务面板与知识库/00_总入口.md",
+   "title": "任务面板与知识库（专题总入口）",
+   "updated": "2026-12-27",
+   "updatedTime": "2026-12-27 14:18",
+   "topic": "taskboard",
+   "topicName": "任务面板与知识库",
+   "wordCount": 1211,
+   "desc": "核心框架文档：90系统与协作/任务面板与知识库/项目文件夹与知识库闭环标准"
+  },
+  {
+   "path": "90_系统与协作/任务面板与知识库/项目文件夹与知识库闭环标准.md",
+   "title": "项目文件夹与知识库闭环标准",
+   "updated": "2026-12-27",
+   "updatedTime": "2026-12-27 14:18",
+   "topic": "taskboard",
+   "topicName": "任务面板与知识库",
+   "wordCount": 2654,
+   "desc": "状态：正式。Codex 助手已认可第二稿。这是核心框架文档。"
+  },
   {
    "path": "30_资料库/原始资料/已整理｜2026-12-27｜抖音分享｜AI审美传递与审美类Skills工作流（UI与AI结合）.md",
    "title": "AI审美传递与审美类Skills工作流（UI与AI结合）",
