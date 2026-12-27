@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
- "generatedAt": "2026-12-27",
- "generatedTime": "2026-12-27 23:47",
+ "generatedAt": "2026-12-28",
+ "generatedTime": "2026-12-28 01:48",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 29,
- "weeklyChanges": 2942,
+ "weeklyPages": 12,
+ "weeklyChanges": 769,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-27｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 635
+   "count": 636
   }
  ],
  "nodes": [
@@ -354,8 +354,8 @@ window.OBSIDIAN_DATA = {
   {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
-   "updated": "2026-12-27",
-   "updatedTime": "2026-12-27 21:31",
+   "updated": "2026-12-28",
+   "updatedTime": "2026-12-28 01:32",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -1104,7 +1104,8 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-27｜P1证据摘记｜德赛西威Data Agent 60余场景4.3万小时396%与人工确认边界",
     "30_资料库/原始资料/未整理｜2026-12-27｜P1证据摘记｜五位创业者AI账本7.7万净省却躲不过价格战与1.5万报价系统失败",
     "30_资料库/原始资料/已整理｜2026-12-27｜抖音分享｜AI审美传递与审美类Skills工作流（UI与AI结合）",
-    "30_资料库/原始资料/未整理｜2026-12-27｜P1证据摘记｜SaaStr全年30减到21个Agent与10K报价收款56到8%、外部强制硬限制"
+    "30_资料库/原始资料/未整理｜2026-12-27｜P1证据摘记｜SaaStr全年30减到21个Agent与10K报价收款56到8%、外部强制硬限制",
+    "30_资料库/原始资料/未整理｜2026-12-28｜P1证据摘记｜华为云GRAPE 99天19.2万Agent任务88.5%完成率与Agent Native三层架构"
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
@@ -1309,7 +1310,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜读懂Token经济学：AI产业底层账本.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 181438
+   "wordCount": 181726
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -26573,6 +26574,19 @@ window.OBSIDIAN_DATA = {
    "wordCount": 2193
   },
   {
+   "path": "30_资料库/原始资料/未整理｜2026-12-28｜P1证据摘记｜华为云GRAPE 99天19.2万Agent任务88.5%完成率与Agent Native三层架构.md",
+   "title": "36氪拆解华为云 AI Native 方法论：GRAPE 99 天 19.2 万 Agent 任务/88.5% 完成率，需求澄清 26%＋验证评审 33%＋编码 12%，Agent Native 三层架构与两次组织变革",
+   "updated": "2026-12-28",
+   "updatedTime": "2026-12-28 01:32",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 原发布方：36氪（微信公众号，2026-12-27 21:30 北京）；本轮使用的可读完整正文为同花顺正规同稿转载：https://m.10jqka.com.cn/202612",
+   "wordCount": 1704
+  },
+  {
    "path": "30_资料库/原始资料/部分回流｜2026-11-15｜用户提供｜企业级Agent与通用Agent分界线：身份授权执行审计恢复控制链与WorkBuddy×ADP权限对照（ChatGPT总结）.md",
    "title": "企业级 Agent 与个人通用 Agent 分界线：身份—授权—执行—审计—恢复控制链与 WorkBuddy×ADP 权限对照（ChatGPT 总结）",
    "updated": "2026-12-13",
@@ -26865,7 +26879,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "商业化与组织能力",
-   "matched": 77,
+   "matched": 78,
    "status": "已形成"
   }
  ],
@@ -28321,7 +28335,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 189,
-  "fetchedAt": "2026年12月27日 23:47"
+  "fetchedAt": "2026年12月28日 01:48"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -28398,6 +28412,26 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "30_资料库/原始资料/未整理｜2026-12-28｜P1证据摘记｜华为云GRAPE 99天19.2万Agent任务88.5%完成率与Agent Native三层架构.md",
+   "title": "36氪拆解华为云 AI Native 方法论：GRAPE 99 天 19.2 万 Agent 任务/88.5% 完成率，需求澄清 26%＋验证评审 33%＋编码 12%，Agent Native 三层架构与两次组织变革",
+   "updated": "2026-12-28",
+   "updatedTime": "2026-12-28 01:32",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 1704,
+   "desc": "- 原发布方：36氪（微信公众号，2026-12-27 21:30 北京）；本轮使用的可读完整正文为同花顺正规同稿转载：https://m.10jqka.com.cn/202612"
+  },
+  {
+   "path": "70_知识流水线/A_原始资料.md",
+   "title": "A_原始资料",
+   "updated": "2026-12-28",
+   "updatedTime": "2026-12-28 01:32",
+   "topic": "pipeline",
+   "topicName": "知识流水线",
+   "wordCount": 181726,
+   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
    "path": "70_知识流水线/每日学习整理/2026-12-27｜AI知识增量整理.md",
    "title": "2026-12-27｜AI知识增量整理",
    "updated": "2026-12-27",
@@ -28406,16 +28440,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "知识流水线",
    "wordCount": 6344,
    "desc": "- 日期：2026-12-27（周日）"
-  },
-  {
-   "path": "70_知识流水线/A_原始资料.md",
-   "title": "A_原始资料",
-   "updated": "2026-12-27",
-   "updatedTime": "2026-12-27 21:31",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 181438,
-   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-27｜P1证据摘记｜SaaStr全年30减到21个Agent与10K报价收款56到8%、外部强制硬限制.md",
@@ -28506,186 +28530,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "原始资料 / 养料",
    "wordCount": 2193,
    "desc": "- 来源：2026-12-27 上午对话口述，回溯 2026-12-26 当天居家任务与观察。"
-  },
-  {
-   "path": "70_知识流水线/每日学习整理/2026-12-26｜AI知识增量整理.md",
-   "title": "2026-12-26｜AI知识增量整理",
-   "updated": "2026-12-26",
-   "updatedTime": "2026-12-26 23:01",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 5572,
-   "desc": "- 日期：2026-12-26（周六）"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-26｜P1证据摘记｜联想FDE驻场交付制造业智能体库存下降70%与排产准确率99%.md",
-   "title": "联想FDE驻场交付制造业智能体：家电客户库存下降70%与排产准确率99%",
-   "updated": "2026-12-26",
-   "updatedTime": "2026-12-26 19:54",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1051,
-   "desc": "- 原标题：《联想用企业级智能体赋能制造业：产线、供应链和库存》"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-26｜P1证据摘记｜TCL制造AI向实6000台设备工艺优化与组织复制.md",
-   "title": "TCL制造AI向实：6000台设备工艺优化与组织复制",
-   "updated": "2026-12-26",
-   "updatedTime": "2026-12-26 16:05",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 725,
-   "desc": "- 原标题：《“AI向实”放大应用效益——TCL持续提升产品力、运营效率、组织力》"
-  },
-  {
-   "path": "30_资料库/原始资料/已整理｜2026-12-14｜抖音分享｜4个UI Skill实测网页是否更好看.md",
-   "title": "4个UI Skill实测网页是否更好看",
-   "updated": "2026-12-26",
-   "updatedTime": "2026-12-26 11:15",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 3603,
-   "desc": "- 来源：抖音收藏视频（通道 B 对话直录，不发 WorkBuddy feed 牌号）。"
-  },
-  {
-   "path": "30_资料库/原始资料/已整理｜2026-12-26｜抖音分享｜7个UI与审美Skills清单：交互动画分层展示品牌视觉去AI味（AI懵子）.md",
-   "title": "7个UI与审美Skills清单：交互动画、分层展示、品牌视觉与去AI味",
-   "updated": "2026-12-26",
-   "updatedTime": "2026-12-26 11:15",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 3071,
-   "desc": "- 来源：抖音收藏（通道 B 对话直录，不发 WorkBuddy 牌号）"
-  },
-  {
-   "path": "30_资料库/原始资料/已整理｜2026-12-14｜抖音分享｜AI审美提升的5个网页质感宝藏网站.md",
-   "title": "AI审美提升的5个网页质感宝藏网站",
-   "updated": "2026-12-26",
-   "updatedTime": "2026-12-26 11:15",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 2959,
-   "desc": "- 来源：抖音收藏视频（通道 B 对话直录，不发 WorkBuddy feed 牌号）。"
-  },
-  {
-   "path": "30_资料库/原始资料/已整理｜2026-12-14｜抖音分享｜Vibecoding界面美观的6个组件库.md",
-   "title": "Vibecoding界面美观的6个组件库",
-   "updated": "2026-12-26",
-   "updatedTime": "2026-12-26 11:15",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 2742,
-   "desc": "- 来源：抖音收藏视频（通道 B 对话直录，不发 WorkBuddy feed 牌号）。"
-  },
-  {
-   "path": "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md",
-   "title": "知识库自动索引快照",
-   "updated": "2026-12-26",
-   "updatedTime": "2026-12-26 11:15",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 164639,
-   "desc": "- 生成时间：2026-12-20 14:48:12（北京时间，Asia/Shanghai，UTC+8）"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-26｜P1证据摘记｜智讯智库2026企业软件AI趋势报告预算计费与ROI断层.md",
-   "title": "智讯智库《2026企业软件AI发展趋势报告》：55%新增预算、SAP 65%非席位计费与 ROI 量化断层",
-   "updated": "2026-12-26",
-   "updatedTime": "2026-12-26 07:55",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1977,
-   "desc": "- 原始发布方：智讯智库（作者施展），新浪财经头条 2026-12-25 16:15 发布；获取日期：2026-12-26；完整度：excerpt（bodyaccess=full，"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-26｜P1证据摘记｜美的智能体工厂三层架构与出海复制量化成效.md",
-   "title": "美的智能体工厂三层架构与出海复制：广州17工序月产60万→110–120万套、泰国13智能体前置时间缩短43%",
-   "updated": "2026-12-26",
-   "updatedTime": "2026-12-26 07:55",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1665,
-   "desc": "- 原始发布方：21世纪经济报道·南方财经（记者谭砚文、见习记者苏磊），2026-12-25 18:33，网易订阅转载；获取日期：2026-12-26；完整度：excerpt（bo"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-26｜抖音分享｜turix让OpenClaw操控原生UI界面：桌面操作子智能体（token杰）.md",
-   "title": "turix 让 OpenClaw 操控原生 UI 界面：桌面操作子智能体（两条合集）",
-   "updated": "2026-12-26",
-   "updatedTime": "2026-12-26 07:17",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 4683,
-   "desc": "- 来源：抖音收藏（通道 B 对话直录，不发 WorkBuddy 牌号）；同作者两条近主题视频合并为一篇原始资料（徐总 2026-12-26 拍板合并）"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-26｜抖音分享｜DeepSeek Harness插件经理DSH：工作流插件开发与Web UI改造全流程（废才俱乐部Club）.md",
-   "title": "DeepSeek Harness 插件经理 DSH：工作流插件开发与 Web UI 改造全流程",
-   "updated": "2026-12-26",
-   "updatedTime": "2026-12-26 02:21",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 18437,
-   "desc": "- 来源：抖音收藏（通道 B 对话直录，不发 WorkBuddy 牌号）"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-26｜抖音分享｜OpenCode实测：从零开发AI应用的需求原型前端后端迭代全流程（废才俱乐部Club）.md",
-   "title": "OpenCode 实测：从零开发 AI 应用的需求、原型、前端、后端改造与迭代全流程",
-   "updated": "2026-12-26",
-   "updatedTime": "2026-12-26 02:21",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 7525,
-   "desc": "- 来源：抖音收藏（通道 B 对话直录，不发 WorkBuddy 牌号）"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-26｜抖音分享｜The Agency开源Skill：61个AI专家分工的数字创意公司（极客川）.md",
-   "title": "The Agency 开源 Skill：61 个 AI 专家分工的数字创意公司",
-   "updated": "2026-12-26",
-   "updatedTime": "2026-12-26 02:21",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1973,
-   "desc": "- 来源：抖音收藏（通道 B 对话直录，不发 WorkBuddy 牌号）"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-26｜抖音分享｜前端浏览器自动化四层地图：CDP Playwright WebMCP Browser-use（大力AI）.md",
-   "title": "前端浏览器自动化四层地图：CDP、Playwright、WebMCP、Browser-use 分工与选型",
-   "updated": "2026-12-26",
-   "updatedTime": "2026-12-26 02:21",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 2488,
-   "desc": "- 来源：抖音收藏（通道 B 对话直录，不发 WorkBuddy 牌号）"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-26｜X｜用 AI 搭海外独立站，最容易白干的不是开发而是三件事（CryptoSnail 蜗牛）.md",
-   "title": "用 AI 搭海外独立站，最容易白干的不是开发而是三件事",
-   "updated": "2026-12-26",
-   "updatedTime": "2026-12-26 00:47",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 834,
-   "desc": "- 来源：X（通道C:X采集）"
-  },
-  {
-   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-25.md",
-   "title": "2026-12-25",
-   "updated": "2026-12-26",
-   "updatedTime": "2026-12-26 00:35",
-   "topic": "notes",
-   "topicName": "徐总每日随记",
-   "wordCount": 2413,
-   "desc": "- 类型：实地看房 / 写字楼租赁考察（朋友委托）"
-  },
-  {
-   "path": "30_资料库/原始资料/已整理｜2026-12-25｜IMA笔记｜限高与净空审核：成都航空限高专项规划、审批流程与规划部门21条答复.md",
-   "title": "限高/净空审核",
-   "updated": "2026-12-26",
-   "updatedTime": "2026-12-26 00:15",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 83061,
-   "desc": "整理结果：40专题知识库/房地产与城市财政/成都航空限高与净空审核：市级重算、双轨审批与实操边界"
   }
  ]
 };
