@@ -1,6 +1,6 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-27",
- "generatedTime": "2026-12-27 13:28",
+ "generatedTime": "2026-12-27 13:46",
  "rootTitle": "徐总的知识库",
  "weeklyPages": 25,
  "weeklyChanges": 2933,
@@ -21903,7 +21903,7 @@ window.OBSIDIAN_DATA = {
    "path": "30_资料库/原始资料/已整理｜2026-12-27｜抖音分享｜AI审美传递与审美类Skills工作流（UI与AI结合）.md",
    "title": "AI审美传递与审美类Skills工作流（UI与AI结合）",
    "updated": "2026-12-27",
-   "updatedTime": "2026-12-27 12:49",
+   "updatedTime": "2026-12-27 13:33",
    "topic": "raw",
    "links": [
     "UI与AI结合专题",
@@ -21915,7 +21915,7 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料.md"
    ],
    "desc": "- 来源：抖音收藏（授权账号本人收藏），2026-12-27 录入；通道 B 对话直录，无 WorkBuddy 牌号。",
-   "wordCount": 4559
+   "wordCount": 4666
   },
   {
    "path": "30_资料库/原始资料/未整理 - 2026-12-20 - MX狗哥 - 山东与腾讯培养FDE.md",
@@ -28277,7 +28277,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 189,
-  "fetchedAt": "2026年12月27日 13:29"
+  "fetchedAt": "2026年12月27日 13:46"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -28354,6 +28354,16 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "30_资料库/原始资料/已整理｜2026-12-27｜抖音分享｜AI审美传递与审美类Skills工作流（UI与AI结合）.md",
+   "title": "AI审美传递与审美类Skills工作流（UI与AI结合）",
+   "updated": "2026-12-27",
+   "updatedTime": "2026-12-27 13:33",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 4666,
+   "desc": "- 来源：抖音收藏（授权账号本人收藏），2026-12-27 录入；通道 B 对话直录，无 WorkBuddy 牌号。"
+  },
+  {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-27",
@@ -28362,16 +28372,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "知识流水线",
    "wordCount": 181051,
    "desc": "前序：70知识流水线/00采集与发现（采集台账）"
-  },
-  {
-   "path": "30_资料库/原始资料/已整理｜2026-12-27｜抖音分享｜AI审美传递与审美类Skills工作流（UI与AI结合）.md",
-   "title": "AI审美传递与审美类Skills工作流（UI与AI结合）",
-   "updated": "2026-12-27",
-   "updatedTime": "2026-12-27 12:49",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 4559,
-   "desc": "- 来源：抖音收藏（授权账号本人收藏），2026-12-27 录入；通道 B 对话直录，无 WorkBuddy 牌号。"
   },
   {
    "path": "90_系统与协作/任务面板与知识库/任务卡/KNOWLEDGEPIP-222-AI＋UI共享任务卡.md",
