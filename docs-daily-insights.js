@@ -1,7 +1,28 @@
 window.AI_DAILY_INSIGHTS = {
-  "updated": "2026-12-26",
-  "edition": "增长验收与 AI 电商的两道关",
+  "updated": "2026-12-27",
+  "edition": "Agent 上线后，先把异常查清",
   "cards": [
+    {
+      "id": "agent-delivery-review-capacity",
+      "topic": "企业 Agent · 上线后查异常",
+      "title": "Agent 不只负责生产，也能先把异常查清",
+      "why": "评审和测试不必一上来就再堆人。Perplexity 把每天的线上巡检交给 Agent：发现变慢就对照近期改动，复现后附上前后数据，仍由工程师审核合入。摩根士丹利让 Agent 跨系统调查对账差异、给出处置建议，财务人员保留审核责任。可先交给 Agent 的是查原因、备证据，而不是放开改代码或改账。",
+      "watch": "先选一种经常发生的异常，分开记 Agent 提交了几件可复查的调查、人工复核用了多久、多少次需要推翻建议。不要只数处理量。",
+      "sources": [
+        {
+          "title": "Perplexity 工程博客｜从线上指标回查性能退化",
+          "url": "https://www.perplexity.ai/en-GB/hub/blog/how-perplexity-made-sessions-faster",
+          "note": "工作日比对生产指标与合并记录，复现后提交带基准的修复草案，工程师仍逐项审核。站内会话切换中位加载时间从 860 降到 545 毫秒，是多项改动的整体结果，不能全归功于 Agent。",
+          "priority": "P2"
+        },
+        {
+          "title": "Anthropic × 摩根士丹利｜财务对账差异调查",
+          "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
+          "note": "首月处理 18,000 条差异，跨系统调查并建议动作，由财务人员审核。供应商和客户共同披露，未给出误判率或节省工时；差异处理量不是自动结案量。",
+          "priority": "P2"
+        }
+      ]
+    },
     {
       "id": "agent-growth-online-guardrails",
       "topic": "Agent 可靠性 · 增长实验",
@@ -105,42 +126,20 @@ window.AI_DAILY_INSIGHTS = {
           "note": "原始资料已存（raw-20261224-008）。文章披露公开信息筛选、当地语言触达、人工审稿和试单方案；业绩未经独立核验。"
         }
       ]
-    },
-    {
-      "id": "agent-delivery-review-capacity",
-      "topic": "企业 Agent 交付与验收",
-      "title": "AI 把开发做快了，下一道瓶颈可能是评审和测试",
-      "why": "Ceres 团队称月完成工单是半年前的约 2.5 倍，但人工评审时间与测试并发变成瓶颈。Daxko 披露在编制不变时，月合并 PR 增 57%，每百件 PR 对应的缺陷从 41 降至 30，但评审和测试耗时也上升。增派 Agent 前，先看工作排在哪一道关。",
-      "watch": "按同类任务分别记生成时间、等评审时间、返工率和通过验收的交付量。低风险项先自动核对验收证据，高风险仍由人签字；两家都是团队前后对比，不是随机试验。",
-      "sources": [
-        {
-          "title": "Ceres 技术博客：Claude Code 半年团队实践",
-          "url": "https://zenn.dev/ceres_tech_blog/articles/a4c67e02688d9d",
-          "note": "工程师自述，工单吞吐提高后仍受评审人手与测试并发限制；未披露工单难度变化。",
-          "priority": "P1"
-        },
-        {
-          "title": "SoftServe 与 Daxko：分阶段推广 Agent 研发",
-          "url": "https://www.softserveinc.com/en-us/insights/agentic-lifecycle-at-portfolio-scale",
-          "note": "联合案例披露月合并量与每百 PR 缺陷，并指出评审和 QA 时间走高；为实施方披露，非独立审计。",
-          "priority": "P1"
-        }
-      ]
     }
   ],
   "feishuIds": [
-    "agent-growth-online-guardrails",
-    "agent-commerce-checkout-control"
+    "agent-delivery-review-capacity"
   ],
   "trendGroups": [
     {
       "id": "delivery",
       "label": "研发与交付",
-      "heading": "AI 能做出原型后，验收和维护决定回报",
-      "summary": "采购通用底座与自建独有能力可以分开；复核、返工和维护要一起进入每件验收通过的成本。",
+      "heading": "Agent 能做交付，也能查异常；高风险处置仍由人负责",
+      "summary": "保留基线和可回溯的证据，让 Agent 先定位回归或对账差异，再由人处理。采购与自建仍要把复核、返工和维护算进每件验收通过的成本。",
       "cardIds": [
-        "agent-self-build-trust-cost",
-        "agent-delivery-review-capacity"
+        "agent-delivery-review-capacity",
+        "agent-self-build-trust-cost"
       ]
     },
     {
