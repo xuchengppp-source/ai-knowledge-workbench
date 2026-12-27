@@ -1,8 +1,8 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-28",
- "generatedTime": "2026-12-28 01:48",
+ "generatedTime": "2026-12-28 03:48",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 12,
+ "weeklyPages": 13,
  "weeklyChanges": 769,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-27｜AI知识增量整理.md",
@@ -96,7 +96,7 @@ window.OBSIDIAN_DATA = {
    "key": "notes",
    "icon": "📝",
    "v3group": "personal",
-   "count": 75
+   "count": 76
   },
   {
    "name": "豆包工作区",
@@ -15270,6 +15270,17 @@ window.OBSIDIAN_DATA = {
    "wordCount": 2857
   },
   {
+   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-27.md",
+   "title": "2026-12-27",
+   "updated": "2026-12-28",
+   "updatedTime": "2026-12-28 03:38",
+   "topic": "notes",
+   "links": [],
+   "backlinks": [],
+   "desc": "- 时间地点：2026-12-27 中午先吃了一碗面，之后去见女孩；陪同到大悦城更换手机电池；随后一起吃西昌小火锅。",
+   "wordCount": 1219
+  },
+  {
    "path": "10_个人生活与个人管理/徐总每日随记/当日记录/当日记录说明.md",
    "title": "当日记录说明",
    "updated": "2026-09-09",
@@ -28335,7 +28346,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 189,
-  "fetchedAt": "2026年12月28日 01:48"
+  "fetchedAt": "2026年12月28日 03:48"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -28411,6 +28422,16 @@ window.OBSIDIAN_DATA = {
   }
  ],
  "recentUpdates": [
+  {
+   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-27.md",
+   "title": "2026-12-27",
+   "updated": "2026-12-28",
+   "updatedTime": "2026-12-28 03:38",
+   "topic": "notes",
+   "topicName": "徐总每日随记",
+   "wordCount": 1219,
+   "desc": "- 时间地点：2026-12-27 中午先吃了一碗面，之后去见女孩；陪同到大悦城更换手机电池；随后一起吃西昌小火锅。"
+  },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-28｜P1证据摘记｜华为云GRAPE 99天19.2万Agent任务88.5%完成率与Agent Native三层架构.md",
    "title": "36氪拆解华为云 AI Native 方法论：GRAPE 99 天 19.2 万 Agent 任务/88.5% 完成率，需求澄清 26%＋验证评审 33%＋编码 12%，Agent Native 三层架构与两次组织变革",
