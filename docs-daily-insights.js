@@ -1,7 +1,26 @@
 window.AI_DAILY_INSIGHTS = {
-  "updated": "2026-12-27",
-  "edition": "Agent 上线后，先把异常查清",
+  "updated": "2026-12-28",
+  "edition": "AI 按结果收费，先约定什么算办成",
   "cards": [
+    {
+      "id": "agent-outcome-billing-acceptance",
+      "topic": "企业 Agent · 商业化",
+      "title": "AI 按结果收费，先约定什么算办成",
+      "why": "同样叫按结果收费，Intercom 可把特定的流程移交计费；Zendesk 只从额度扣除通过复核、未转人工的自动解决。差异不只是单价：同一批工单，两家可能算出不同的计费量，也给业务团队留下不同的人工工作。企业采购或对客户报价，应先统一验收口径，再比较每件真正办成的全成本。",
+      "watch": "拿同一批真实工单，把独立办结、转人工和再次求助分开计数；对账时同时算服务费、补办时间和错误返工，别直接拿供应商的结果数横比。",
+      "sources": [
+        {
+          "title": "Intercom｜Fin 结果计费口径",
+          "url": "https://www.intercom.com/help/en/articles/8205718-fin-ai-agent-outcomes",
+          "note": "聊天和邮件按结果计费。首答后 48 小时内回到同一会话继续求助，可冲销原解决计数；按预设流程成功移交也可能计费。这是账单规则，不是实际办结率。"
+        },
+        {
+          "title": "Zendesk｜自动解决分级和扣费规则",
+          "url": "https://support.zendesk.com/hc/en-us/articles/9570369117338-About-automated-resolution-tiers",
+          "note": "该分级方案只对通过模型复核的自动解决扣额度，转人工不计；消息和邮件按首条消息起算 72 小时关窗。会话复核不等于业务系统已交付。"
+        }
+      ]
+    },
     {
       "id": "agent-delivery-review-capacity",
       "topic": "企业 Agent · 上线后查异常",
@@ -107,31 +126,21 @@ window.AI_DAILY_INSIGHTS = {
           "priority": "P2"
         }
       ]
-    },
-    {
-      "id": "ai-acquisition-diagnosis-before-volume",
-      "topic": "AI 商业化 · 获客",
-      "title": "AI 获客先找准客户为什么会回，不要先批量发",
-      "why": "线下餐饮案先找到「门店口碑好，区域搜索却找不到」的缺口，再做可展示的内容；外贸案例先查批发商在卖什么、缺什么，再写开场和试单方案。两种场景的共同点是：AI 最有用的不是多发消息，而是把一个生意缺口变成客户听得懂的提案。",
-      "watch": "迁移到微信或线下时，选同一类 10 家商户，每家只做一张有依据的问题诊断，由人沟通。看有效回复、约谈和付费试单；曝光、推荐位次或发信量不算获客。两例均为作者自述，无对照组，不能拿文中的业绩作承诺。",
-      "sources": [
-        {
-          "title": "aix阿乐｜餐饮门店的区域搜索案例",
-          "url": "https://x.com/Leepriest1990/status/2130556048268537940",
-          "note": "原始资料已存（raw-20261224-011）。文章写了区域搜索词、素材准备和推荐表现，未披露真实到店转化或完整交付手册。"
-        },
-        {
-          "title": "Tom｜马来西亚小批发商获客案例",
-          "url": "https://x.com/Tomlunv/status/2131753340610699656",
-          "note": "原始资料已存（raw-20261224-008）。文章披露公开信息筛选、当地语言触达、人工审稿和试单方案；业绩未经独立核验。"
-        }
-      ]
     }
   ],
   "feishuIds": [
-    "agent-delivery-review-capacity"
+    "agent-outcome-billing-acceptance"
   ],
   "trendGroups": [
+    {
+      "id": "agent-commercialization",
+      "label": "Agent 商业化",
+      "heading": "先定义办成，再谈按结果付费",
+      "summary": "账单里的结果不一定是业务办结。先区分自动办结、流程转人工与再次求助，再比较供应商的报价。",
+      "cardIds": [
+        "agent-outcome-billing-acceptance"
+      ]
+    },
     {
       "id": "delivery",
       "label": "研发与交付",
@@ -150,15 +159,6 @@ window.AI_DAILY_INSIGHTS = {
       "cardIds": [
         "agent-growth-online-guardrails",
         "agent-authorization-at-execution"
-      ]
-    },
-    {
-      "id": "acquisition",
-      "label": "获客与销售",
-      "heading": "AI 从批量触达转向识别具体需求",
-      "summary": "餐饮和外贸举例都在先找客户的缺口，再准备对方愿意回应的提案；转化尚缺独立数据。",
-      "cardIds": [
-        "ai-acquisition-diagnosis-before-volume"
       ]
     },
     {
