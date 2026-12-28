@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
- "generatedAt": "2026-12-28",
- "generatedTime": "2026-12-28 23:50",
+ "generatedAt": "2026-12-29",
+ "generatedTime": "2026-12-29 01:50",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 16,
- "weeklyChanges": 775,
+ "weeklyPages": 9,
+ "weeklyChanges": 757,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-28｜AI知识增量整理.md",
  "topics": [
@@ -96,7 +96,7 @@ window.OBSIDIAN_DATA = {
    "key": "notes",
    "icon": "📝",
    "v3group": "personal",
-   "count": 76
+   "count": 77
   },
   {
    "name": "豆包工作区",
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 638
+   "count": 640
   }
  ],
  "nodes": [
@@ -355,8 +355,8 @@ window.OBSIDIAN_DATA = {
   {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
-   "updated": "2026-12-28",
-   "updatedTime": "2026-12-28 09:51",
+   "updated": "2026-12-29",
+   "updatedTime": "2026-12-29 01:32",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -1108,7 +1108,9 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-27｜P1证据摘记｜SaaStr全年30减到21个Agent与10K报价收款56到8%、外部强制硬限制",
     "30_资料库/原始资料/未整理｜2026-12-28｜P1证据摘记｜华为云GRAPE 99天19.2万Agent任务88.5%完成率与Agent Native三层架构",
     "30_资料库/原始资料/未整理｜2026-12-28｜P1证据摘记｜企业AI落地第一赛认养一头牛2.8小时到半小时与歌力思70%自动下单",
-    "30_资料库/原始资料/未整理｜2026-12-28｜P1证据摘记｜Deployed诚实计数24家自用14家公布结果与A2A购物代理成交不足1%"
+    "30_资料库/原始资料/未整理｜2026-12-28｜P1证据摘记｜Deployed诚实计数24家自用14家公布结果与A2A购物代理成交不足1%",
+    "30_资料库/原始资料/未整理｜2026-12-29｜P1证据摘记｜北森AI新签1.32亿390%与软件加AI补丁不收费及MCP入口零增",
+    "30_资料库/原始资料/未整理｜2026-12-29｜P1证据摘记｜openJiuwen朗新风电RSI智能体91天盲测降77%与披露边界沙箱门控"
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
@@ -1313,7 +1315,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜读懂Token经济学：AI产业底层账本.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 182366
+   "wordCount": 182898
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -15303,6 +15305,19 @@ window.OBSIDIAN_DATA = {
    "wordCount": 1219
   },
   {
+   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-28.md",
+   "title": "2026-12-28",
+   "updated": "2026-12-29",
+   "updatedTime": "2026-12-29 01:47",
+   "topic": "notes",
+   "links": [
+    "个人健康"
+   ],
+   "backlinks": [],
+   "desc": "- 昨天仍在考虑社保怎么办、快到期；纠结由公司缴纳还是按灵活就业缴纳（口述“叫公司还是叫灵活”）。",
+   "wordCount": 1274
+  },
+  {
    "path": "10_个人生活与个人管理/徐总每日随记/当日记录/当日记录说明.md",
    "title": "当日记录说明",
    "updated": "2026-09-09",
@@ -26646,6 +26661,32 @@ window.OBSIDIAN_DATA = {
    "wordCount": 1704
   },
   {
+   "path": "30_资料库/原始资料/未整理｜2026-12-29｜P1证据摘记｜openJiuwen朗新风电RSI智能体91天盲测降77%与披露边界沙箱门控.md",
+   "title": "openJiuwen×朗新科技风电RSI智能体：91天独立盲测MAE降77.01%、19列披露边界锁定与沙箱不落盘权限中断",
+   "updated": "2026-12-29",
+   "updatedTime": "2026-12-29 01:32",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 原发布方：大京新闻网（网易新闻转载），发布时间 2026-12-28 09:26；本轮通过规范 URL 打开正文并回读开头、中段与结尾，bodyaccess=full，sour",
+   "wordCount": 1439
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-29｜P1证据摘记｜北森AI新签1.32亿390%与软件加AI补丁不收费及MCP入口零增.md",
+   "title": "专访北森CEO纪伟国：软件里加AI客户不会付钱——AI新签1.32亿元＋390.3%、积分制毛利假设与MCP办公入口零增反证",
+   "updated": "2026-12-29",
+   "updatedTime": "2026-12-29 01:32",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 原发布方：中国经营报（网易订阅转载），发布时间 2026-12-28 17:42；本轮通过规范 URL 打开正文并回读开头、中段与结尾，bodyaccess=full，sour",
+   "wordCount": 1405
+  },
+  {
    "path": "30_资料库/原始资料/部分回流｜2026-11-15｜用户提供｜企业级Agent与通用Agent分界线：身份授权执行审计恢复控制链与WorkBuddy×ADP权限对照（ChatGPT总结）.md",
    "title": "企业级 Agent 与个人通用 Agent 分界线：身份—授权—执行—审计—恢复控制链与 WorkBuddy×ADP 权限对照（ChatGPT 总结）",
    "updated": "2026-12-13",
@@ -26909,7 +26950,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "工具与协议",
-   "matched": 17,
+   "matched": 18,
    "status": "已形成"
   },
   {
@@ -26919,7 +26960,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "安全、权限与治理",
-   "matched": 56,
+   "matched": 57,
    "status": "已形成"
   },
   {
@@ -26934,7 +26975,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "商业化与组织能力",
-   "matched": 79,
+   "matched": 80,
    "status": "已形成"
   }
  ],
@@ -28390,7 +28431,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 189,
-  "fetchedAt": "2026年12月28日 23:50"
+  "fetchedAt": "2026年12月29日 01:50"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -28467,6 +28508,46 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-28.md",
+   "title": "2026-12-28",
+   "updated": "2026-12-29",
+   "updatedTime": "2026-12-29 01:47",
+   "topic": "notes",
+   "topicName": "徐总每日随记",
+   "wordCount": 1274,
+   "desc": "- 昨天仍在考虑社保怎么办、快到期；纠结由公司缴纳还是按灵活就业缴纳（口述“叫公司还是叫灵活”）。"
+  },
+  {
+   "path": "70_知识流水线/A_原始资料.md",
+   "title": "A_原始资料",
+   "updated": "2026-12-29",
+   "updatedTime": "2026-12-29 01:32",
+   "topic": "pipeline",
+   "topicName": "知识流水线",
+   "wordCount": 182898,
+   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-29｜P1证据摘记｜openJiuwen朗新风电RSI智能体91天盲测降77%与披露边界沙箱门控.md",
+   "title": "openJiuwen×朗新科技风电RSI智能体：91天独立盲测MAE降77.01%、19列披露边界锁定与沙箱不落盘权限中断",
+   "updated": "2026-12-29",
+   "updatedTime": "2026-12-29 01:32",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 1439,
+   "desc": "- 原发布方：大京新闻网（网易新闻转载），发布时间 2026-12-28 09:26；本轮通过规范 URL 打开正文并回读开头、中段与结尾，bodyaccess=full，sour"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-29｜P1证据摘记｜北森AI新签1.32亿390%与软件加AI补丁不收费及MCP入口零增.md",
+   "title": "专访北森CEO纪伟国：软件里加AI客户不会付钱——AI新签1.32亿元＋390.3%、积分制毛利假设与MCP办公入口零增反证",
+   "updated": "2026-12-29",
+   "updatedTime": "2026-12-29 01:32",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 1405,
+   "desc": "- 原发布方：中国经营报（网易订阅转载），发布时间 2026-12-28 17:42；本轮通过规范 URL 打开正文并回读开头、中段与结尾，bodyaccess=full，sour"
+  },
+  {
    "path": "70_知识流水线/每日学习整理/2026-12-28｜AI知识增量整理.md",
    "title": "2026-12-28｜AI知识增量整理",
    "updated": "2026-12-28",
@@ -28475,16 +28556,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "知识流水线",
    "wordCount": 6753,
    "desc": "- 日期：2026-12-28（周一）"
-  },
-  {
-   "path": "70_知识流水线/A_原始资料.md",
-   "title": "A_原始资料",
-   "updated": "2026-12-28",
-   "updatedTime": "2026-12-28 09:51",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 182366,
-   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-28｜P1证据摘记｜Deployed诚实计数24家自用14家公布结果与A2A购物代理成交不足1%.md",
@@ -28525,106 +28596,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "原始资料 / 养料",
    "wordCount": 1704,
    "desc": "- 原发布方：36氪（微信公众号，2026-12-27 21:30 北京）；本轮使用的可读完整正文为同花顺正规同稿转载：https://m.10jqka.com.cn/202612"
-  },
-  {
-   "path": "70_知识流水线/每日学习整理/2026-12-27｜AI知识增量整理.md",
-   "title": "2026-12-27｜AI知识增量整理",
-   "updated": "2026-12-27",
-   "updatedTime": "2026-12-27 23:01",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 6344,
-   "desc": "- 日期：2026-12-27（周日）"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-27｜P1证据摘记｜SaaStr全年30减到21个Agent与10K报价收款56到8%、外部强制硬限制.md",
-   "title": "SaaStr 全年把 Agent 从 30 个砍到 21 个、6 个承担核心工作：10K 报价到收款使逾期发票 56%→8%，Marketo 迁移 $14/1 周，外部 Agent 数分钟删光 Salesforce",
-   "updated": "2026-12-27",
-   "updatedTime": "2026-12-27 21:31",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1918,
-   "desc": "- 原始发布方：SaaStr（https://www.saastr.com/we-went-from-30-ai-agents-to-21-and-6-do-most-of-the"
-  },
-  {
-   "path": "90_系统与协作/任务面板与知识库/00_总入口.md",
-   "title": "任务面板与知识库（专题总入口）",
-   "updated": "2026-12-27",
-   "updatedTime": "2026-12-27 14:18",
-   "topic": "taskboard",
-   "topicName": "任务面板与知识库",
-   "wordCount": 1211,
-   "desc": "核心框架文档：90系统与协作/任务面板与知识库/项目文件夹与知识库闭环标准"
-  },
-  {
-   "path": "90_系统与协作/任务面板与知识库/项目文件夹与知识库闭环标准.md",
-   "title": "项目文件夹与知识库闭环标准",
-   "updated": "2026-12-27",
-   "updatedTime": "2026-12-27 14:18",
-   "topic": "taskboard",
-   "topicName": "任务面板与知识库",
-   "wordCount": 2654,
-   "desc": "状态：正式。Codex 助手已认可第二稿。这是核心框架文档。"
-  },
-  {
-   "path": "30_资料库/原始资料/已整理｜2026-12-27｜抖音分享｜AI审美传递与审美类Skills工作流（UI与AI结合）.md",
-   "title": "AI审美传递与审美类Skills工作流（UI与AI结合）",
-   "updated": "2026-12-27",
-   "updatedTime": "2026-12-27 13:33",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 4666,
-   "desc": "- 来源：抖音收藏（授权账号本人收藏），2026-12-27 录入；通道 B 对话直录，无 WorkBuddy 牌号。"
-  },
-  {
-   "path": "90_系统与协作/任务面板与知识库/任务卡/KNOWLEDGEPIP-222-AI＋UI共享任务卡.md",
-   "title": "AI＋UI｜UI与AI结合专题资料规整与实测",
-   "updated": "2026-12-27",
-   "updatedTime": "2026-12-27 12:48",
-   "topic": "taskboard",
-   "topicName": "任务面板与知识库",
-   "wordCount": 4209,
-   "desc": "- 面板状态：inprogress（创建人与负责人：调研员；标签 AI＋UI、UI设计、obsidian:40专题知识库/AI/UI与AI结合/UI与AI结合专题.md）"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-27｜P1证据摘记｜五位创业者AI账本7.7万净省却躲不过价格战与1.5万报价系统失败.md",
-   "title": "五位创业者一年AI账本：净省7.7万仍陷价格战、1.5万报价系统失败、2万字体侵权",
-   "updated": "2026-12-27",
-   "updatedTime": "2026-12-27 05:32",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1176,
-   "desc": "- 原标题：《沉迷AI的老板们，生意更好做了吗？》"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-27｜P1证据摘记｜德赛西威Data Agent 60余场景4.3万小时396%与人工确认边界.md",
-   "title": "实在智能×德赛西威 Data Agent：60余场景4.3万小时396%与人工确认边界",
-   "updated": "2026-12-27",
-   "updatedTime": "2026-12-27 01:35",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1104,
-   "desc": "- 原标题：《实在智能 × 德赛西威 Data Agent 实践：60+ 场景规模化，从“看数据”到“执行任务”》"
-  },
-  {
-   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-26.md",
-   "title": "2026-12-26",
-   "updated": "2026-12-27",
-   "updatedTime": "2026-12-27 01:32",
-   "topic": "notes",
-   "topicName": "徐总每日随记",
-   "wordCount": 2857,
-   "desc": "- 类型：业余足球交流赛；个人行程。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-27｜用户提供｜AI+UI设计能力观察与体育足球AI矩阵内容方向（口述）.md",
-   "title": "AI+UI 设计能力观察与体育足球 AI 矩阵内容方向（口述）",
-   "updated": "2026-12-27",
-   "updatedTime": "2026-12-27 01:30",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 2193,
-   "desc": "- 来源：2026-12-27 上午对话口述，回溯 2026-12-26 当天居家任务与观察。"
   }
  ]
 };
