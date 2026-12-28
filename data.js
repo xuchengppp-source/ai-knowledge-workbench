@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-28",
- "generatedTime": "2026-12-28 09:48",
+ "generatedTime": "2026-12-28 11:49",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 13,
- "weeklyChanges": 769,
+ "weeklyPages": 15,
+ "weeklyChanges": 771,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-27｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 636
+   "count": 638
   }
  ],
  "nodes": [
@@ -355,7 +355,7 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-28",
-   "updatedTime": "2026-12-28 01:32",
+   "updatedTime": "2026-12-28 09:51",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -1105,7 +1105,9 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-27｜P1证据摘记｜五位创业者AI账本7.7万净省却躲不过价格战与1.5万报价系统失败",
     "30_资料库/原始资料/已整理｜2026-12-27｜抖音分享｜AI审美传递与审美类Skills工作流（UI与AI结合）",
     "30_资料库/原始资料/未整理｜2026-12-27｜P1证据摘记｜SaaStr全年30减到21个Agent与10K报价收款56到8%、外部强制硬限制",
-    "30_资料库/原始资料/未整理｜2026-12-28｜P1证据摘记｜华为云GRAPE 99天19.2万Agent任务88.5%完成率与Agent Native三层架构"
+    "30_资料库/原始资料/未整理｜2026-12-28｜P1证据摘记｜华为云GRAPE 99天19.2万Agent任务88.5%完成率与Agent Native三层架构",
+    "30_资料库/原始资料/未整理｜2026-12-28｜P1证据摘记｜企业AI落地第一赛认养一头牛2.8小时到半小时与歌力思70%自动下单",
+    "30_资料库/原始资料/未整理｜2026-12-28｜P1证据摘记｜Deployed诚实计数24家自用14家公布结果与A2A购物代理成交不足1%"
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
@@ -1310,7 +1312,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜读懂Token经济学：AI产业底层账本.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 181726
+   "wordCount": 182366
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -26585,6 +26587,32 @@ window.OBSIDIAN_DATA = {
    "wordCount": 2193
   },
   {
+   "path": "30_资料库/原始资料/未整理｜2026-12-28｜P1证据摘记｜Deployed诚实计数24家自用14家公布结果与A2A购物代理成交不足1%.md",
+   "title": "AI Agents in Production in 2026. The Honest Count：24 家自用 Agent 仅 14 家公布结果，A2A 购物代理实测成交不足 1%、Visa 基准失败率 43%",
+   "updated": "2026-12-28",
+   "updatedTime": "2026-12-28 09:51",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 原发布方：Deployed（AIM 旗下企业 AI 生产落地刊物），发布时间 2026-12-22 14:00 UTC；canonical URL 正文可完整读取，bodyac",
+   "wordCount": 1421
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-28｜P1证据摘记｜企业AI落地第一赛认养一头牛2.8小时到半小时与歌力思70%自动下单.md",
+   "title": "企业AI落地第一赛：中国公司到底把什么活交给了AI？——认养一头牛常温发运计划 2.8 小时→半小时、歌力思 70% 常规采购自动下单，以及组织与数据前提",
+   "updated": "2026-12-28",
+   "updatedTime": "2026-12-28 09:51",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 原发布方：网易号自媒体页面，发布时间 2026-12-24 20:00；本轮通过规范 URL 打开正文并回读开头、中段与结尾，bodyaccess=full，sourcecom",
+   "wordCount": 1268
+  },
+  {
    "path": "30_资料库/原始资料/未整理｜2026-12-28｜P1证据摘记｜华为云GRAPE 99天19.2万Agent任务88.5%完成率与Agent Native三层架构.md",
    "title": "36氪拆解华为云 AI Native 方法论：GRAPE 99 天 19.2 万 Agent 任务/88.5% 完成率，需求澄清 26%＋验证评审 33%＋编码 12%，Agent Native 三层架构与两次组织变革",
    "updated": "2026-12-28",
@@ -26855,7 +26883,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "数据与知识资产",
-   "matched": 147,
+   "matched": 148,
    "status": "已形成"
   },
   {
@@ -26885,12 +26913,12 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "业务交付与 FDE",
-   "matched": 118,
+   "matched": 119,
    "status": "已形成"
   },
   {
    "name": "商业化与组织能力",
-   "matched": 78,
+   "matched": 79,
    "status": "已形成"
   }
  ],
@@ -28346,7 +28374,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 189,
-  "fetchedAt": "2026年12月28日 09:48"
+  "fetchedAt": "2026年12月28日 11:49"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -28423,6 +28451,36 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "70_知识流水线/A_原始资料.md",
+   "title": "A_原始资料",
+   "updated": "2026-12-28",
+   "updatedTime": "2026-12-28 09:51",
+   "topic": "pipeline",
+   "topicName": "知识流水线",
+   "wordCount": 182366,
+   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-28｜P1证据摘记｜Deployed诚实计数24家自用14家公布结果与A2A购物代理成交不足1%.md",
+   "title": "AI Agents in Production in 2026. The Honest Count：24 家自用 Agent 仅 14 家公布结果，A2A 购物代理实测成交不足 1%、Visa 基准失败率 43%",
+   "updated": "2026-12-28",
+   "updatedTime": "2026-12-28 09:51",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 1421,
+   "desc": "- 原发布方：Deployed（AIM 旗下企业 AI 生产落地刊物），发布时间 2026-12-22 14:00 UTC；canonical URL 正文可完整读取，bodyac"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-28｜P1证据摘记｜企业AI落地第一赛认养一头牛2.8小时到半小时与歌力思70%自动下单.md",
+   "title": "企业AI落地第一赛：中国公司到底把什么活交给了AI？——认养一头牛常温发运计划 2.8 小时→半小时、歌力思 70% 常规采购自动下单，以及组织与数据前提",
+   "updated": "2026-12-28",
+   "updatedTime": "2026-12-28 09:51",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 1268,
+   "desc": "- 原发布方：网易号自媒体页面，发布时间 2026-12-24 20:00；本轮通过规范 URL 打开正文并回读开头、中段与结尾，bodyaccess=full，sourcecom"
+  },
+  {
    "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-27.md",
    "title": "2026-12-27",
    "updated": "2026-12-28",
@@ -28441,16 +28499,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "原始资料 / 养料",
    "wordCount": 1704,
    "desc": "- 原发布方：36氪（微信公众号，2026-12-27 21:30 北京）；本轮使用的可读完整正文为同花顺正规同稿转载：https://m.10jqka.com.cn/202612"
-  },
-  {
-   "path": "70_知识流水线/A_原始资料.md",
-   "title": "A_原始资料",
-   "updated": "2026-12-28",
-   "updatedTime": "2026-12-28 01:32",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 181726,
-   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
   },
   {
    "path": "70_知识流水线/每日学习整理/2026-12-27｜AI知识增量整理.md",
