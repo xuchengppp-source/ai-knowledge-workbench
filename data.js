@@ -1,6 +1,6 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-29",
- "generatedTime": "2026-12-29 05:50",
+ "generatedTime": "2026-12-29 09:30",
  "rootTitle": "徐总的知识库",
  "weeklyPages": 11,
  "weeklyChanges": 759,
@@ -15310,14 +15310,14 @@ window.OBSIDIAN_DATA = {
    "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-28.md",
    "title": "2026-12-28",
    "updated": "2026-12-29",
-   "updatedTime": "2026-12-29 01:47",
+   "updatedTime": "2026-12-29 08:54",
    "topic": "notes",
    "links": [
     "个人健康"
    ],
    "backlinks": [],
    "desc": "- 昨天仍在考虑社保怎么办、快到期；纠结由公司缴纳还是按灵活就业缴纳（口述“叫公司还是叫灵活”）。",
-   "wordCount": 1274
+   "wordCount": 1486
   },
   {
    "path": "10_个人生活与个人管理/徐总每日随记/当日记录/当日记录说明.md",
@@ -28459,7 +28459,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 189,
-  "fetchedAt": "2026年12月29日 05:50"
+  "fetchedAt": "2026年12月29日 09:30"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -28536,6 +28536,16 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-28.md",
+   "title": "2026-12-28",
+   "updated": "2026-12-29",
+   "updatedTime": "2026-12-29 08:54",
+   "topic": "notes",
+   "topicName": "徐总每日随记",
+   "wordCount": 1486,
+   "desc": "- 昨天仍在考虑社保怎么办、快到期；纠结由公司缴纳还是按灵活就业缴纳（口述“叫公司还是叫灵活”）。"
+  },
+  {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-29",
@@ -28564,16 +28574,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "原始资料 / 养料",
    "wordCount": 1441,
    "desc": "- 原发布方：星岛环球网（署名动态宝），发布时间 2026-12-28 09:36；本轮通过规范 URL 打开正文并回读开头、中段与结尾，bodyaccess=full，sourc"
-  },
-  {
-   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-28.md",
-   "title": "2026-12-28",
-   "updated": "2026-12-29",
-   "updatedTime": "2026-12-29 01:47",
-   "topic": "notes",
-   "topicName": "徐总每日随记",
-   "wordCount": 1274,
-   "desc": "- 昨天仍在考虑社保怎么办、快到期；纠结由公司缴纳还是按灵活就业缴纳（口述“叫公司还是叫灵活”）。"
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-29｜P1证据摘记｜openJiuwen朗新风电RSI智能体91天盲测降77%与披露边界沙箱门控.md",
