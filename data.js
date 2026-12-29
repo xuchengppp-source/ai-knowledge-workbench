@@ -1,8 +1,8 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-29",
- "generatedTime": "2026-12-29 09:51",
+ "generatedTime": "2026-12-29 11:51",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 14,
+ "weeklyPages": 15,
  "weeklyChanges": 762,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-28｜AI知识增量整理.md",
@@ -75,7 +75,7 @@ window.OBSIDIAN_DATA = {
    "key": "bio",
    "icon": "🧬",
    "v3group": "core",
-   "count": 16
+   "count": 17
   },
   {
    "name": "低空经济",
@@ -13635,6 +13635,17 @@ window.OBSIDIAN_DATA = {
    ],
    "desc": "上级：40专题知识库/生物医疗与生物医药/生物医疗与生物医药专题",
    "wordCount": 2557
+  },
+  {
+   "path": "40_专题知识库/生物医疗与生物医药/结直肠癌肝转移案例｜01｜患者画像与端到端就医及试验全流程.md",
+   "title": "结直肠癌肝转移案例｜01｜患者画像与端到端就医及试验全流程",
+   "updated": "2026-12-29",
+   "updatedTime": "2026-12-29 11:07",
+   "topic": "bio",
+   "links": [],
+   "backlinks": [],
+   "desc": "---",
+   "wordCount": 5203
   },
   {
    "path": "40_专题知识库/低空经济/从土地批租到空域资本化：资源变现的类比、约束与待破题口.md",
@@ -28501,7 +28512,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 189,
-  "fetchedAt": "2026年12月29日 09:51"
+  "fetchedAt": "2026年12月29日 11:51"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -28577,6 +28588,16 @@ window.OBSIDIAN_DATA = {
   }
  ],
  "recentUpdates": [
+  {
+   "path": "40_专题知识库/生物医疗与生物医药/结直肠癌肝转移案例｜01｜患者画像与端到端就医及试验全流程.md",
+   "title": "结直肠癌肝转移案例｜01｜患者画像与端到端就医及试验全流程",
+   "updated": "2026-12-29",
+   "updatedTime": "2026-12-29 11:07",
+   "topic": "bio",
+   "topicName": "生物医疗与生物医药",
+   "wordCount": 5203,
+   "desc": "---"
+  },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-29｜P1证据摘记｜中顺洁柔1200账号618调拨人力降至两成与20多名骨干转FDE.md",
    "title": "21世纪经济报道拆广东AI交付层：中顺洁柔1200+账号、618调拨参与人力降至两成以内，20多名业务骨干转FDE并对结果负责",
