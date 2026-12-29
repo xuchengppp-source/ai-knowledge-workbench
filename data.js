@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-29",
- "generatedTime": "2026-12-29 23:02",
+ "generatedTime": "2026-12-29 23:52",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 21,
- "weeklyChanges": 770,
+ "weeklyPages": 22,
+ "weeklyChanges": 771,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-29｜AI知识增量整理.md",
  "topics": [
@@ -96,7 +96,7 @@ window.OBSIDIAN_DATA = {
    "key": "notes",
    "icon": "📝",
    "v3group": "personal",
-   "count": 77
+   "count": 78
   },
   {
    "name": "豆包工作区",
@@ -15369,6 +15369,19 @@ window.OBSIDIAN_DATA = {
    "wordCount": 1486
   },
   {
+   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-29.md",
+   "title": "2026-12-29",
+   "updated": "2026-12-29",
+   "updatedTime": "2026-12-29 23:31",
+   "topic": "notes",
+   "links": [
+    "个人健康"
+   ],
+   "backlinks": [],
+   "desc": "- 中午去新川吃了面。",
+   "wordCount": 1207
+  },
+  {
    "path": "10_个人生活与个人管理/徐总每日随记/当日记录/当日记录说明.md",
    "title": "当日记录说明",
    "updated": "2026-09-09",
@@ -28595,7 +28608,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 189,
-  "fetchedAt": "2026年12月29日 23:02"
+  "fetchedAt": "2026年12月29日 23:52"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -28671,6 +28684,16 @@ window.OBSIDIAN_DATA = {
   }
  ],
  "recentUpdates": [
+  {
+   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-29.md",
+   "title": "2026-12-29",
+   "updated": "2026-12-29",
+   "updatedTime": "2026-12-29 23:31",
+   "topic": "notes",
+   "topicName": "徐总每日随记",
+   "wordCount": 1207,
+   "desc": "- 中午去新川吃了面。"
+  },
   {
    "path": "70_知识流水线/每日学习整理/2026-12-29｜AI知识增量整理.md",
    "title": "2026-12-29｜AI知识增量整理",
