@@ -1,6 +1,6 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-31",
- "generatedTime": "2026-12-31 05:55",
+ "generatedTime": "2026-12-31 07:55",
  "rootTitle": "徐总的知识库",
  "weeklyPages": 27,
  "weeklyChanges": 820,
@@ -358,7 +358,7 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-31",
-   "updatedTime": "2026-12-31 05:29",
+   "updatedTime": "2026-12-31 07:35",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -1344,7 +1344,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-31｜抖音分享｜收藏视频待定位：一位创作者复盘这一年使用AI的变化（口述线索）.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 190970
+   "wordCount": 191013
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -27177,7 +27177,7 @@ window.OBSIDIAN_DATA = {
    "path": "30_资料库/原始资料/未整理｜2026-12-31｜抖音分享｜收藏视频待定位：一位创作者复盘这一年使用AI的变化（口述线索）.md",
    "title": "收藏视频待定位：一位创作者复盘这一年使用AI的变化（口述线索）",
    "updated": "2026-12-31",
-   "updatedTime": "2026-12-31 02:40",
+   "updatedTime": "2026-12-31 07:35",
    "topic": "raw",
    "links": [
     "40_专题知识库/AI/Personal Agents个人智能体/2026年度AI使用变化复盘（素材归集）",
@@ -27189,7 +27189,7 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料.md"
    ],
    "desc": "- 录入时间：2026-12-31 02:40（UTC+8）。",
-   "wordCount": 1449
+   "wordCount": 1905
   },
   {
    "path": "30_资料库/原始资料/部分回流｜2026-11-15｜用户提供｜企业级Agent与通用Agent分界线：身份授权执行审计恢复控制链与WorkBuddy×ADP权限对照（ChatGPT总结）.md",
@@ -28928,7 +28928,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 193,
-  "fetchedAt": "2026年12月31日 05:55"
+  "fetchedAt": "2026年12月31日 07:55"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -29005,6 +29005,26 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "70_知识流水线/A_原始资料.md",
+   "title": "A_原始资料",
+   "updated": "2026-12-31",
+   "updatedTime": "2026-12-31 07:35",
+   "topic": "pipeline",
+   "topicName": "知识流水线",
+   "wordCount": 191013,
+   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-31｜抖音分享｜收藏视频待定位：一位创作者复盘这一年使用AI的变化（口述线索）.md",
+   "title": "收藏视频待定位：一位创作者复盘这一年使用AI的变化（口述线索）",
+   "updated": "2026-12-31",
+   "updatedTime": "2026-12-31 07:35",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 1905,
+   "desc": "- 录入时间：2026-12-31 02:40（UTC+8）。"
+  },
+  {
    "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
    "title": "任务进度工作台｜项目归集索引",
    "updated": "2026-12-31",
@@ -29015,16 +29035,6 @@ window.OBSIDIAN_DATA = {
    "desc": "<!-- aggregate-digest:3fd5a8d069489ddeb5af282db5af064827de6c82df0a43fea110e83502671f1c -->"
   },
   {
-   "path": "70_知识流水线/A_原始资料.md",
-   "title": "A_原始资料",
-   "updated": "2026-12-31",
-   "updatedTime": "2026-12-31 05:29",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 190970,
-   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
-  },
-  {
    "path": "30_资料库/原始资料/未整理｜2026-12-31｜P1证据摘记｜人民邮电报山东电信六耳莱芜政务预审1455件与FDE现场交付.md",
    "title": "山东电信「六耳」莱芜政务预审1455件：15分钟→2分钟、交叉比对100%、本地芯片数据不出域与三级审批权限",
    "updated": "2026-12-31",
@@ -29033,16 +29043,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "原始资料 / 养料",
    "wordCount": 1384,
    "desc": "- 原发布方：人民邮电报（中国工信新闻网转载，发稿时间 2026-12-30 11:06，作者程国林、苏红燕）；本轮通过规范 URL 读至结尾「编辑：张鸣」，bodyaccess="
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-31｜抖音分享｜收藏视频待定位：一位创作者复盘这一年使用AI的变化（口述线索）.md",
-   "title": "收藏视频待定位：一位创作者复盘这一年使用AI的变化（口述线索）",
-   "updated": "2026-12-31",
-   "updatedTime": "2026-12-31 02:40",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1449,
-   "desc": "- 录入时间：2026-12-31 02:40（UTC+8）。"
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-31｜P1证据摘记｜21财经南方电网770场景与伊智9人AI专家团经营结果.md",
