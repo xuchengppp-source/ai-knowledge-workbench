@@ -1,6 +1,6 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-30",
- "generatedTime": "2026-12-30 13:53",
+ "generatedTime": "2026-12-30 15:54",
  "rootTitle": "徐总的知识库",
  "weeklyPages": 30,
  "weeklyChanges": 809,
@@ -11460,13 +11460,13 @@ window.OBSIDIAN_DATA = {
    "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
    "title": "任务进度工作台｜项目归集索引",
    "updated": "2026-12-30",
-   "updatedTime": "2026-12-30 13:49",
+   "updatedTime": "2026-12-30 15:49",
    "topic": "taskboard",
    "links": [],
    "backlinks": [
     "90_系统与协作/任务面板与知识库/00_总入口.md"
    ],
-   "desc": "<!-- aggregate-digest:2febd948f8a804946bb8048c2601077a7e4d18f73ddfa6ecb16dc38ccfce54c8 -->",
+   "desc": "<!-- aggregate-digest:7b6cde8d1b3cdcaa63f06e5782077b99f8163587033e40552fd10599c711d3c6 -->",
    "wordCount": 3445
   },
   {
@@ -13690,7 +13690,7 @@ window.OBSIDIAN_DATA = {
    "path": "40_专题知识库/生物医疗与生物医药/结直肠癌肝转移案例｜01｜患者画像与端到端就医及试验全流程.md",
    "title": "结直肠癌肝转移案例｜01｜患者画像与端到端就医及试验全流程",
    "updated": "2026-12-30",
-   "updatedTime": "2026-12-30 10:24",
+   "updatedTime": "2026-12-30 15:33",
    "topic": "bio",
    "links": [
     "结直肠癌肝转移案例｜02｜病程时间线与诊疗因果链条（医疗线）",
@@ -13698,20 +13698,20 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [],
    "desc": "---",
-   "wordCount": 5616
+   "wordCount": 5731
   },
   {
    "path": "40_专题知识库/生物医疗与生物医药/结直肠癌肝转移案例｜02｜病程时间线与诊疗因果链条（医疗线）.md",
    "title": "结直肠癌肝转移案例｜02｜病程时间线与诊疗因果链条（医疗线）",
    "updated": "2026-12-30",
-   "updatedTime": "2026-12-30 10:24",
+   "updatedTime": "2026-12-30 15:33",
    "topic": "bio",
    "links": [
     "重大疾病诊疗与临床试验决策方法｜知识提炼"
    ],
    "backlinks": [],
    "desc": "- 2026 年 4 月患者接受了结肠癌手术，目的是切除肠道里的原发肿瘤以及周围区域淋巴结。",
-   "wordCount": 10556
+   "wordCount": 14607
   },
   {
    "path": "40_专题知识库/生物医疗与生物医药/重大疾病诊疗与临床试验决策方法｜知识提炼.md",
@@ -28773,7 +28773,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 192,
-  "fetchedAt": "2026年12月30日 13:53"
+  "fetchedAt": "2026年12月30日 15:54"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -28853,11 +28853,31 @@ window.OBSIDIAN_DATA = {
    "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
    "title": "任务进度工作台｜项目归集索引",
    "updated": "2026-12-30",
-   "updatedTime": "2026-12-30 13:49",
+   "updatedTime": "2026-12-30 15:49",
    "topic": "taskboard",
    "topicName": "任务面板与知识库",
    "wordCount": 3445,
-   "desc": "<!-- aggregate-digest:2febd948f8a804946bb8048c2601077a7e4d18f73ddfa6ecb16dc38ccfce54c8 -->"
+   "desc": "<!-- aggregate-digest:7b6cde8d1b3cdcaa63f06e5782077b99f8163587033e40552fd10599c711d3c6 -->"
+  },
+  {
+   "path": "40_专题知识库/生物医疗与生物医药/结直肠癌肝转移案例｜01｜患者画像与端到端就医及试验全流程.md",
+   "title": "结直肠癌肝转移案例｜01｜患者画像与端到端就医及试验全流程",
+   "updated": "2026-12-30",
+   "updatedTime": "2026-12-30 15:33",
+   "topic": "bio",
+   "topicName": "生物医疗与生物医药",
+   "wordCount": 5731,
+   "desc": "---"
+  },
+  {
+   "path": "40_专题知识库/生物医疗与生物医药/结直肠癌肝转移案例｜02｜病程时间线与诊疗因果链条（医疗线）.md",
+   "title": "结直肠癌肝转移案例｜02｜病程时间线与诊疗因果链条（医疗线）",
+   "updated": "2026-12-30",
+   "updatedTime": "2026-12-30 15:33",
+   "topic": "bio",
+   "topicName": "生物医疗与生物医药",
+   "wordCount": 14607,
+   "desc": "- 2026 年 4 月患者接受了结肠癌手术，目的是切除肠道里的原发肿瘤以及周围区域淋巴结。"
   },
   {
    "path": "70_知识流水线/A_原始资料.md",
@@ -28918,26 +28938,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "生物医疗与生物医药",
    "wordCount": 2465,
    "desc": "上级：徐总的知识库"
-  },
-  {
-   "path": "40_专题知识库/生物医疗与生物医药/结直肠癌肝转移案例｜01｜患者画像与端到端就医及试验全流程.md",
-   "title": "结直肠癌肝转移案例｜01｜患者画像与端到端就医及试验全流程",
-   "updated": "2026-12-30",
-   "updatedTime": "2026-12-30 10:24",
-   "topic": "bio",
-   "topicName": "生物医疗与生物医药",
-   "wordCount": 5616,
-   "desc": "---"
-  },
-  {
-   "path": "40_专题知识库/生物医疗与生物医药/结直肠癌肝转移案例｜02｜病程时间线与诊疗因果链条（医疗线）.md",
-   "title": "结直肠癌肝转移案例｜02｜病程时间线与诊疗因果链条（医疗线）",
-   "updated": "2026-12-30",
-   "updatedTime": "2026-12-30 10:24",
-   "topic": "bio",
-   "topicName": "生物医疗与生物医药",
-   "wordCount": 10556,
-   "desc": "- 2026 年 4 月患者接受了结肠癌手术，目的是切除肠道里的原发肿瘤以及周围区域淋巴结。"
   },
   {
    "path": "40_专题知识库/生物医疗与生物医药/重大疾病诊疗与临床试验决策方法｜知识提炼.md",
