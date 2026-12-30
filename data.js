@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-30",
- "generatedTime": "2026-12-30 05:53",
+ "generatedTime": "2026-12-30 09:53",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 21,
- "weeklyChanges": 773,
+ "weeklyPages": 24,
+ "weeklyChanges": 775,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-29｜AI知识增量整理.md",
  "topics": [
@@ -96,7 +96,7 @@ window.OBSIDIAN_DATA = {
    "key": "notes",
    "icon": "📝",
    "v3group": "personal",
-   "count": 78
+   "count": 79
   },
   {
    "name": "豆包工作区",
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 653
+   "count": 655
   }
  ],
  "nodes": [
@@ -357,7 +357,7 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-30",
-   "updatedTime": "2026-12-30 05:29",
+   "updatedTime": "2026-12-30 09:34",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -1124,7 +1124,9 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-30｜用户提供｜深圳数智玄策科技AI+RPA服务商商业模式与盈利模式拆解",
     "30_资料库/原始资料/未整理｜2026-12-30｜P1证据摘记｜个人智能体结盟SAEP155款应用拒绝与豆包手机助手下线90天",
     "30_资料库/原始资料/未整理｜2026-12-30｜P1证据摘记｜中国500强AI时刻苏宁2500席长信58%与1药网缺货率4.9到2.4%",
-    "30_资料库/原始资料/未整理｜2026-12-30｜P1证据摘记｜METR与TML一手报告人类指令跌破3与三道物理防线"
+    "30_资料库/原始资料/未整理｜2026-12-30｜P1证据摘记｜METR与TML一手报告人类指令跌破3与三道物理防线",
+    "30_资料库/原始资料/未整理｜2026-12-30｜P1证据摘记｜Manus跨任务评估469份报告25正文事实错误与单维度判据",
+    "30_资料库/原始资料/未整理｜2026-12-30｜P1证据摘记｜AWSOps智能体多客户生产MTTR与MCP编排验收证据"
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
@@ -1329,7 +1331,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜读懂Token经济学：AI产业底层账本.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 187064
+   "wordCount": 187824
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -15386,6 +15388,17 @@ window.OBSIDIAN_DATA = {
    "wordCount": 1207
   },
   {
+   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-30.md",
+   "title": "2026-12-30",
+   "updated": "2026-12-30",
+   "updatedTime": "2026-12-30 09:51",
+   "topic": "notes",
+   "links": [],
+   "backlinks": [],
+   "desc": "- 类型：工具使用记录 / AI 矩阵成员变动",
+   "wordCount": 1029
+  },
+  {
    "path": "10_个人生活与个人管理/徐总每日随记/当日记录/当日记录说明.md",
    "title": "当日记录说明",
    "updated": "2026-09-09",
@@ -26872,6 +26885,19 @@ window.OBSIDIAN_DATA = {
    "wordCount": 1834
   },
   {
+   "path": "30_资料库/原始资料/未整理｜2026-12-30｜P1证据摘记｜AWSOps智能体多客户生产MTTR与MCP编排验收证据.md",
+   "title": "AWS Ops 智能体（原 DevOps 智能体）多客户生产实测：MCP 编排、MTTR 与审计化灾备",
+   "updated": "2026-12-30",
+   "updatedTime": "2026-12-30 09:34",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 原发布方：AWS 官方客户页（原链接 https://aws.amazon.com/cn/devops-agent/customers/，页面规范跳转至 https://aws",
+   "wordCount": 1979
+  },
+  {
    "path": "30_资料库/原始资料/未整理｜2026-12-30｜P1证据摘记｜METR与TML一手报告人类指令跌破3与三道物理防线.md",
    "title": "人类指令跌破3%，谁来管5万个AI集群？METR与TML一手报告实测与三道物理防线",
    "updated": "2026-12-30",
@@ -26883,6 +26909,19 @@ window.OBSIDIAN_DATA = {
    ],
    "desc": "- 原发布方：阿里云开发者社区／AI Compass 整理核验稿（2026-12-29）；本轮通过规范 URL 打开正文并读至第7节工程结语及精选一手档案清单，bodyaccess",
    "wordCount": 2357
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-30｜P1证据摘记｜Manus跨任务评估469份报告25正文事实错误与单维度判据.md",
+   "title": "Manus 如何跨任务评估模型：单维度判据、Agent-as-a-Judge 与匿名生产数据校验",
+   "updated": "2026-12-30",
+   "updatedTime": "2026-12-30 09:34",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 原发布方：Manus 官方工程博客（工程栏目，页面标注 12 月 28 日；AIHOT 12-30 日报收录标注 2026-12-30）。本轮通过规范 URL 打开正文并读至末",
+   "wordCount": 1904
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-30｜P1证据摘记｜个人智能体结盟SAEP155款应用拒绝与豆包手机助手下线90天.md",
@@ -27171,12 +27210,12 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "模型与推理",
-   "matched": 102,
+   "matched": 103,
    "status": "已形成"
   },
   {
    "name": "数据与知识资产",
-   "matched": 148,
+   "matched": 149,
    "status": "已形成"
   },
   {
@@ -27186,7 +27225,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "工具与协议",
-   "matched": 18,
+   "matched": 19,
    "status": "已形成"
   },
   {
@@ -27196,7 +27235,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "安全、权限与治理",
-   "matched": 60,
+   "matched": 61,
    "status": "已形成"
   },
   {
@@ -28667,7 +28706,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 189,
-  "fetchedAt": "2026年12月30日 05:53"
+  "fetchedAt": "2026年12月30日 09:53"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -28744,14 +28783,44 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2026-12-30.md",
+   "title": "2026-12-30",
+   "updated": "2026-12-30",
+   "updatedTime": "2026-12-30 09:51",
+   "topic": "notes",
+   "topicName": "徐总每日随记",
+   "wordCount": 1029,
+   "desc": "- 类型：工具使用记录 / AI 矩阵成员变动"
+  },
+  {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-30",
-   "updatedTime": "2026-12-30 05:29",
+   "updatedTime": "2026-12-30 09:34",
    "topic": "pipeline",
    "topicName": "知识流水线",
-   "wordCount": 187064,
+   "wordCount": 187824,
    "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-30｜P1证据摘记｜AWSOps智能体多客户生产MTTR与MCP编排验收证据.md",
+   "title": "AWS Ops 智能体（原 DevOps 智能体）多客户生产实测：MCP 编排、MTTR 与审计化灾备",
+   "updated": "2026-12-30",
+   "updatedTime": "2026-12-30 09:34",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 1979,
+   "desc": "- 原发布方：AWS 官方客户页（原链接 https://aws.amazon.com/cn/devops-agent/customers/，页面规范跳转至 https://aws"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-30｜P1证据摘记｜Manus跨任务评估469份报告25正文事实错误与单维度判据.md",
+   "title": "Manus 如何跨任务评估模型：单维度判据、Agent-as-a-Judge 与匿名生产数据校验",
+   "updated": "2026-12-30",
+   "updatedTime": "2026-12-30 09:34",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 1904,
+   "desc": "- 原发布方：Manus 官方工程博客（工程栏目，页面标注 12 月 28 日；AIHOT 12-30 日报收录标注 2026-12-30）。本轮通过规范 URL 打开正文并读至末"
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-30｜P1证据摘记｜METR与TML一手报告人类指令跌破3与三道物理防线.md",
