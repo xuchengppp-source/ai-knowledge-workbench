@@ -1,6 +1,6 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-30",
- "generatedTime": "2026-12-30 17:54",
+ "generatedTime": "2026-12-30 19:54",
  "rootTitle": "徐总的知识库",
  "weeklyPages": 33,
  "weeklyChanges": 812,
@@ -11463,13 +11463,13 @@ window.OBSIDIAN_DATA = {
    "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
    "title": "任务进度工作台｜项目归集索引",
    "updated": "2026-12-30",
-   "updatedTime": "2026-12-30 17:49",
+   "updatedTime": "2026-12-30 18:49",
    "topic": "taskboard",
    "links": [],
    "backlinks": [
     "90_系统与协作/任务面板与知识库/00_总入口.md"
    ],
-   "desc": "<!-- aggregate-digest:e3de60fd70e98f748731e9807343b5e2809799cadecca1cf88a9613f2927b090 -->",
+   "desc": "<!-- aggregate-digest:16a406548b61ee86149c89e1d63c378151940376b079f0fa9f724fd144f40535 -->",
    "wordCount": 3445
   },
   {
@@ -28815,7 +28815,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 192,
-  "fetchedAt": "2026年12月30日 17:54"
+  "fetchedAt": "2026年12月30日 19:54"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -28895,11 +28895,11 @@ window.OBSIDIAN_DATA = {
    "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
    "title": "任务进度工作台｜项目归集索引",
    "updated": "2026-12-30",
-   "updatedTime": "2026-12-30 17:49",
+   "updatedTime": "2026-12-30 18:49",
    "topic": "taskboard",
    "topicName": "任务面板与知识库",
    "wordCount": 3445,
-   "desc": "<!-- aggregate-digest:e3de60fd70e98f748731e9807343b5e2809799cadecca1cf88a9613f2927b090 -->"
+   "desc": "<!-- aggregate-digest:16a406548b61ee86149c89e1d63c378151940376b079f0fa9f724fd144f40535 -->"
   },
   {
    "path": "70_知识流水线/A_原始资料.md",
