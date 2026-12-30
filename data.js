@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-30",
- "generatedTime": "2026-12-30 17:29",
+ "generatedTime": "2026-12-30 17:54",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 30,
- "weeklyChanges": 809,
+ "weeklyPages": 33,
+ "weeklyChanges": 812,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-29｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 657
+   "count": 660
   }
  ],
  "nodes": [
@@ -357,7 +357,7 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-30",
-   "updatedTime": "2026-12-30 13:30",
+   "updatedTime": "2026-12-30 17:32",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -1129,7 +1129,10 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-30｜P1证据摘记｜Manus跨任务评估469份报告25正文事实错误与单维度判据",
     "30_资料库/原始资料/未整理｜2026-12-30｜P1证据摘记｜AWSOps智能体多客户生产MTTR与MCP编排验收证据",
     "30_资料库/原始资料/未整理｜2026-12-30｜P1证据摘记｜双栈A2A生产治理六成员注册与fail-closed鉴权",
-    "30_资料库/原始资料/未整理｜2026-12-30｜P1证据摘记｜Lyft客服Agent评估校准模拟用户与行为级rubric"
+    "30_资料库/原始资料/未整理｜2026-12-30｜P1证据摘记｜Lyft客服Agent评估校准模拟用户与行为级rubric",
+    "30_资料库/原始资料/未整理｜2026-12-30｜P1证据摘记｜甲子光年工程化报告生产部署64.4与操作审计8.2落差及avavox核销65",
+    "30_资料库/原始资料/未整理｜2026-12-30｜P1证据摘记｜南小天手机银行80余场景95准确率与规则人工审计三闸trace_id复查",
+    "30_资料库/原始资料/未整理｜2026-12-30｜P1证据摘记｜联想AI原生0.0与乐享50GMV及营销收入增48ROI5倍"
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
@@ -1334,7 +1337,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-05｜抖音分享｜读懂Token经济学：AI产业底层账本.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 188598
+   "wordCount": 189498
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -11460,14 +11463,14 @@ window.OBSIDIAN_DATA = {
    "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
    "title": "任务进度工作台｜项目归集索引",
    "updated": "2026-12-30",
-   "updatedTime": "2026-12-30 17:19",
+   "updatedTime": "2026-12-30 17:49",
    "topic": "taskboard",
    "links": [],
    "backlinks": [
     "90_系统与协作/任务面板与知识库/00_总入口.md"
    ],
-   "desc": "<!-- aggregate-digest:e16cab18de4a6720df075997f89e2bef133e9a7e708b2ef019acd926a3ccec86 -->",
-   "wordCount": 3444
+   "desc": "<!-- aggregate-digest:e3de60fd70e98f748731e9807343b5e2809799cadecca1cf88a9613f2927b090 -->",
+   "wordCount": 3445
   },
   {
    "path": "90_系统与协作/任务面板与知识库/任务面板与Obsidian同步.md",
@@ -27020,6 +27023,19 @@ window.OBSIDIAN_DATA = {
    "wordCount": 1625
   },
   {
+   "path": "30_资料库/原始资料/未整理｜2026-12-30｜P1证据摘记｜南小天手机银行80余场景95准确率与规则人工审计三闸trace_id复查.md",
+   "title": "南天信息「南小天」手机银行超级智能体：80+场景/95%+与三闸trace_id复查",
+   "updated": "2026-12-30",
+   "updatedTime": "2026-12-30 17:32",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 原发布方与日期：中国网／东方网（南天信息项目披露），2026-12-28。本轮公开正文完整读至结尾，bodyaccess=full，sourcecompleteness=exc",
+   "wordCount": 1095
+  },
+  {
    "path": "30_资料库/原始资料/未整理｜2026-12-30｜P1证据摘记｜双栈A2A生产治理六成员注册与fail-closed鉴权.md",
    "title": "Java+Python双栈A2A治理落地实录：6个A2A成员独立注册、scope=a2a:worker fail-closed鉴权与Casbin 60秒生效",
    "updated": "2026-12-30",
@@ -27031,6 +27047,32 @@ window.OBSIDIAN_DATA = {
    ],
    "desc": "- 原发布方：AI技术达摩院（掘金），发布日 2026-12-30。本轮打开正文并读至文末「总结」与源码领取说明，bodyaccess=full，sourcecompletenes",
    "wordCount": 2443
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-30｜P1证据摘记｜甲子光年工程化报告生产部署64.4与操作审计8.2落差及avavox核销65.md",
+   "title": "甲子光年×神州泰岳工程化报告：生产部署64.4%/审计8.2%与avavox餐饮核销+65%",
+   "updated": "2026-12-30",
+   "updatedTime": "2026-12-30 17:32",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 原发布方与日期：IT之家转载甲子光年智库×神州泰岳《2026 AI工程化价值与应用研究报告》及avavox实践，2026-12-29。本轮公开正文完整读至结尾，bodyacce",
+   "wordCount": 1234
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-30｜P1证据摘记｜联想AI原生0.0与乐享50GMV及营销收入增48ROI5倍.md",
+   "title": "联想《中国企业AI Leader行动指南(2027)》：0.0% AI原生与乐享50%+GMV、营销收入+48%",
+   "updated": "2026-12-30",
+   "updatedTime": "2026-12-30 17:32",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 原发布方与日期：21财经／南方财经（联想沙龙与指南）；第二源 澎湃新闻·湃客 2026-12-30，2026-12-30。本轮公开正文完整读至结尾，bodyaccess=ful",
+   "wordCount": 1232
   },
   {
    "path": "30_资料库/原始资料/部分回流｜2026-11-15｜用户提供｜企业级Agent与通用Agent分界线：身份授权执行审计恢复控制链与WorkBuddy×ADP权限对照（ChatGPT总结）.md",
@@ -27302,17 +27344,17 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "安全、权限与治理",
-   "matched": 62,
+   "matched": 63,
    "status": "已形成"
   },
   {
    "name": "评测与可观测性",
-   "matched": 14,
+   "matched": 15,
    "status": "已形成"
   },
   {
    "name": "业务交付与 FDE",
-   "matched": 122,
+   "matched": 123,
    "status": "已形成"
   },
   {
@@ -28773,7 +28815,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 192,
-  "fetchedAt": "2026年12月30日 17:29"
+  "fetchedAt": "2026年12月30日 17:54"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -28853,11 +28895,51 @@ window.OBSIDIAN_DATA = {
    "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
    "title": "任务进度工作台｜项目归集索引",
    "updated": "2026-12-30",
-   "updatedTime": "2026-12-30 17:19",
+   "updatedTime": "2026-12-30 17:49",
    "topic": "taskboard",
    "topicName": "任务面板与知识库",
-   "wordCount": 3444,
-   "desc": "<!-- aggregate-digest:e16cab18de4a6720df075997f89e2bef133e9a7e708b2ef019acd926a3ccec86 -->"
+   "wordCount": 3445,
+   "desc": "<!-- aggregate-digest:e3de60fd70e98f748731e9807343b5e2809799cadecca1cf88a9613f2927b090 -->"
+  },
+  {
+   "path": "70_知识流水线/A_原始资料.md",
+   "title": "A_原始资料",
+   "updated": "2026-12-30",
+   "updatedTime": "2026-12-30 17:32",
+   "topic": "pipeline",
+   "topicName": "知识流水线",
+   "wordCount": 189498,
+   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-30｜P1证据摘记｜南小天手机银行80余场景95准确率与规则人工审计三闸trace_id复查.md",
+   "title": "南天信息「南小天」手机银行超级智能体：80+场景/95%+与三闸trace_id复查",
+   "updated": "2026-12-30",
+   "updatedTime": "2026-12-30 17:32",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 1095,
+   "desc": "- 原发布方与日期：中国网／东方网（南天信息项目披露），2026-12-28。本轮公开正文完整读至结尾，bodyaccess=full，sourcecompleteness=exc"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-30｜P1证据摘记｜甲子光年工程化报告生产部署64.4与操作审计8.2落差及avavox核销65.md",
+   "title": "甲子光年×神州泰岳工程化报告：生产部署64.4%/审计8.2%与avavox餐饮核销+65%",
+   "updated": "2026-12-30",
+   "updatedTime": "2026-12-30 17:32",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 1234,
+   "desc": "- 原发布方与日期：IT之家转载甲子光年智库×神州泰岳《2026 AI工程化价值与应用研究报告》及avavox实践，2026-12-29。本轮公开正文完整读至结尾，bodyacce"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-30｜P1证据摘记｜联想AI原生0.0与乐享50GMV及营销收入增48ROI5倍.md",
+   "title": "联想《中国企业AI Leader行动指南(2027)》：0.0% AI原生与乐享50%+GMV、营销收入+48%",
+   "updated": "2026-12-30",
+   "updatedTime": "2026-12-30 17:32",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 1232,
+   "desc": "- 原发布方与日期：21财经／南方财经（联想沙龙与指南）；第二源 澎湃新闻·湃客 2026-12-30，2026-12-30。本轮公开正文完整读至结尾，bodyaccess=ful"
   },
   {
    "path": "40_专题知识库/生物医疗与生物医药/结直肠癌肝转移案例｜01｜患者画像与端到端就医及试验全流程.md",
@@ -28878,16 +28960,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "生物医疗与生物医药",
    "wordCount": 14607,
    "desc": "- 2026 年 4 月患者接受了结肠癌手术，目的是切除肠道里的原发肿瘤以及周围区域淋巴结。"
-  },
-  {
-   "path": "70_知识流水线/A_原始资料.md",
-   "title": "A_原始资料",
-   "updated": "2026-12-30",
-   "updatedTime": "2026-12-30 13:30",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 188598,
-   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-30｜P1证据摘记｜双栈A2A生产治理六成员注册与fail-closed鉴权.md",
