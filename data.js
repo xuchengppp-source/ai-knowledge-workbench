@@ -1,6 +1,6 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-31",
- "generatedTime": "2026-12-31 13:56",
+ "generatedTime": "2026-12-31 15:56",
  "rootTitle": "徐总的知识库",
  "weeklyPages": 36,
  "weeklyChanges": 845,
@@ -11495,13 +11495,13 @@ window.OBSIDIAN_DATA = {
    "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
    "title": "任务进度工作台｜项目归集索引",
    "updated": "2026-12-31",
-   "updatedTime": "2026-12-31 13:49",
+   "updatedTime": "2026-12-31 15:19",
    "topic": "taskboard",
    "links": [],
    "backlinks": [
     "90_系统与协作/任务面板与知识库/00_总入口.md"
    ],
-   "desc": "<!-- aggregate-digest:31a1d4990a4f3a6760722603af6b1568fcd00b2db6faf3c7df564e6e2acfd396 -->",
+   "desc": "<!-- aggregate-digest:4026448050b9fb56435695b95b1d8868e8e972d884929b71863af4784a5705c7 -->",
    "wordCount": 3446
   },
   {
@@ -13753,7 +13753,7 @@ window.OBSIDIAN_DATA = {
    "path": "40_专题知识库/生物医疗与生物医药/重大疾病诊疗与临床试验决策方法｜知识提炼.md",
    "title": "重大疾病诊疗与临床试验决策方法｜知识提炼",
    "updated": "2026-12-31",
-   "updatedTime": "2026-12-31 13:46",
+   "updatedTime": "2026-12-31 14:10",
    "topic": "bio",
    "links": [
     "生物医疗与生物医药专题",
@@ -13762,7 +13762,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [],
    "desc": "上级：生物医疗与生物医药专题",
-   "wordCount": 10467
+   "wordCount": 10804
   },
   {
    "path": "40_专题知识库/低空经济/从土地批租到空域资本化：资源变现的类比、约束与待破题口.md",
@@ -29049,7 +29049,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 194,
-  "fetchedAt": "2026年12月31日 13:56"
+  "fetchedAt": "2026年12月31日 15:56"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -29129,11 +29129,21 @@ window.OBSIDIAN_DATA = {
    "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
    "title": "任务进度工作台｜项目归集索引",
    "updated": "2026-12-31",
-   "updatedTime": "2026-12-31 13:49",
+   "updatedTime": "2026-12-31 15:19",
    "topic": "taskboard",
    "topicName": "任务面板与知识库",
    "wordCount": 3446,
-   "desc": "<!-- aggregate-digest:31a1d4990a4f3a6760722603af6b1568fcd00b2db6faf3c7df564e6e2acfd396 -->"
+   "desc": "<!-- aggregate-digest:4026448050b9fb56435695b95b1d8868e8e972d884929b71863af4784a5705c7 -->"
+  },
+  {
+   "path": "40_专题知识库/生物医疗与生物医药/重大疾病诊疗与临床试验决策方法｜知识提炼.md",
+   "title": "重大疾病诊疗与临床试验决策方法｜知识提炼",
+   "updated": "2026-12-31",
+   "updatedTime": "2026-12-31 14:10",
+   "topic": "bio",
+   "topicName": "生物医疗与生物医药",
+   "wordCount": 10804,
+   "desc": "上级：生物医疗与生物医药专题"
   },
   {
    "path": "40_专题知识库/生物医疗与生物医药/结直肠癌肝转移案例｜01｜患者画像与端到端就医及试验全流程.md",
@@ -29144,16 +29154,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "生物医疗与生物医药",
    "wordCount": 8500,
    "desc": "---"
-  },
-  {
-   "path": "40_专题知识库/生物医疗与生物医药/重大疾病诊疗与临床试验决策方法｜知识提炼.md",
-   "title": "重大疾病诊疗与临床试验决策方法｜知识提炼",
-   "updated": "2026-12-31",
-   "updatedTime": "2026-12-31 13:46",
-   "topic": "bio",
-   "topicName": "生物医疗与生物医药",
-   "wordCount": 10467,
-   "desc": "上级：生物医疗与生物医药专题"
   },
   {
    "path": "70_知识流水线/A_原始资料.md",
