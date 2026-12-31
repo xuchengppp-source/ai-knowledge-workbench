@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-31",
- "generatedTime": "2026-12-31 09:55",
+ "generatedTime": "2026-12-31 09:58",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 27,
- "weeklyChanges": 820,
+ "weeklyPages": 29,
+ "weeklyChanges": 822,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-30｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 667
+   "count": 669
   }
  ],
  "nodes": [
@@ -358,7 +358,7 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-31",
-   "updatedTime": "2026-12-31 09:25",
+   "updatedTime": "2026-12-31 09:58",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -1138,7 +1138,9 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-31｜P1证据摘记｜21财经南方电网770场景与伊智9人AI专家团经营结果",
     "30_资料库/原始资料/未整理｜2026-12-31｜抖音分享｜收藏视频待定位：一位创作者复盘这一年使用AI的变化（口述线索）",
     "40_专题知识库/AI/Personal Agents个人智能体/2026年度AI使用变化复盘（素材归集）",
-    "30_资料库/原始资料/未整理｜2026-12-31｜P1证据摘记｜人民邮电报山东电信六耳莱芜政务预审1455件与FDE现场交付"
+    "30_资料库/原始资料/未整理｜2026-12-31｜P1证据摘记｜人民邮电报山东电信六耳莱芜政务预审1455件与FDE现场交付",
+    "30_资料库/原始资料/未整理｜2026-12-31｜P1证据摘记｜arXiv企业Agent裁判基准23%标签分歧与SOP分型判据",
+    "30_资料库/原始资料/未整理｜2026-12-31｜P1证据摘记｜CaveatBench领域特定冒充攻击使购物Agent误购率75至81.5%"
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
@@ -1344,7 +1346,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-31｜抖音分享｜收藏视频待定位：一位创作者复盘这一年使用AI的变化（口述线索）.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 191065
+   "wordCount": 191755
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -27115,6 +27117,32 @@ window.OBSIDIAN_DATA = {
    "wordCount": 1591
   },
   {
+   "path": "30_资料库/原始资料/未整理｜2026-12-31｜P1证据摘记｜CaveatBench领域特定冒充攻击使购物Agent误购率75至81.5%.md",
+   "title": "《Domain-Specific Attacks are Necessary for Measuring Agent Robustness》：同名同价冒充卖家群使购物Agent误购率75.0%–81.5%，通用攻击评测低估71.5个百分点",
+   "updated": "2026-12-31",
+   "updatedTime": "2026-12-31 09:57",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 原发布方：arXiv（cs.CR / cs.AI / cs.CL），作者 Eman Maali、Matthew Wicker，v1 提交 2026-12-29 04:14 UT",
+   "wordCount": 2006
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-31｜P1证据摘记｜arXiv企业Agent裁判基准23%标签分歧与SOP分型判据.md",
+   "title": "《The Label Is Not the Truth》：2039次Agent运行23%基准标签与人工SOP合规标注分歧，SOP型裁判按策略/决策程序分型设计",
+   "updated": "2026-12-31",
+   "updatedTime": "2026-12-31 09:57",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 原发布方：arXiv（cs.AI），作者 Ankur Tomar，v1 提交 2026-12-28 20:07 UTC；正文 HTML https://arxiv.org/ht",
+   "wordCount": 1882
+  },
+  {
    "path": "30_资料库/原始资料/未整理｜2026-12-31｜P1证据摘记｜人民邮电报山东电信六耳莱芜政务预审1455件与FDE现场交付.md",
    "title": "山东电信「六耳」莱芜政务预审1455件：15分钟→2分钟、交叉比对100%、本地芯片数据不出域与三级审批权限",
    "updated": "2026-12-31",
@@ -27457,12 +27485,12 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "安全、权限与治理",
-   "matched": 64,
+   "matched": 65,
    "status": "已形成"
   },
   {
    "name": "评测与可观测性",
-   "matched": 15,
+   "matched": 16,
    "status": "已形成"
   },
   {
@@ -28928,7 +28956,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 194,
-  "fetchedAt": "2026年12月31日 09:55"
+  "fetchedAt": "2026年12月31日 09:58"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -29008,11 +29036,31 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-31",
-   "updatedTime": "2026-12-31 09:25",
+   "updatedTime": "2026-12-31 09:58",
    "topic": "pipeline",
    "topicName": "知识流水线",
-   "wordCount": 191065,
+   "wordCount": 191755,
    "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-31｜P1证据摘记｜CaveatBench领域特定冒充攻击使购物Agent误购率75至81.5%.md",
+   "title": "《Domain-Specific Attacks are Necessary for Measuring Agent Robustness》：同名同价冒充卖家群使购物Agent误购率75.0%–81.5%，通用攻击评测低估71.5个百分点",
+   "updated": "2026-12-31",
+   "updatedTime": "2026-12-31 09:57",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 2006,
+   "desc": "- 原发布方：arXiv（cs.CR / cs.AI / cs.CL），作者 Eman Maali、Matthew Wicker，v1 提交 2026-12-29 04:14 UT"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-31｜P1证据摘记｜arXiv企业Agent裁判基准23%标签分歧与SOP分型判据.md",
+   "title": "《The Label Is Not the Truth》：2039次Agent运行23%基准标签与人工SOP合规标注分歧，SOP型裁判按策略/决策程序分型设计",
+   "updated": "2026-12-31",
+   "updatedTime": "2026-12-31 09:57",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 1882,
+   "desc": "- 原发布方：arXiv（cs.AI），作者 Ankur Tomar，v1 提交 2026-12-28 20:07 UTC；正文 HTML https://arxiv.org/ht"
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-31｜抖音分享｜收藏视频待定位：一位创作者复盘这一年使用AI的变化（口述线索）.md",
