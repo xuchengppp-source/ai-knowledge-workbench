@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2027-01-01",
- "generatedTime": "2027-01-01 01:19",
+ "generatedTime": "2027-01-01 03:20",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 32,
- "weeklyChanges": 872,
+ "weeklyPages": 35,
+ "weeklyChanges": 875,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-31｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 681
+   "count": 684
   }
  ],
  "nodes": [
@@ -359,7 +359,7 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2027-01-01",
-   "updatedTime": "2027-01-01 01:18",
+   "updatedTime": "2027-01-01 01:42",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -1151,7 +1151,10 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-31｜P1证据摘记｜arXiv MASRange多智能体实测23of24记忆投毒致下游排款",
     "30_资料库/原始资料/未整理｜2026-12-31｜P1证据摘记｜网易智企EasyData生产数仓Agent三层架构与157条门禁规则",
     "30_资料库/原始资料/已整理｜2027-01-01｜用户提供｜2026年AI发展趋势与个人Agent使用复盘：从Chat到Agent、Harness与业务闭环（对话口述）",
-    "30_资料库/原始资料/已整理｜2027-01-01｜用户提供｜AI信息焦虑与业务闭环：从完成感幻觉到真实项目流水线（对话口述）"
+    "30_资料库/原始资料/已整理｜2027-01-01｜用户提供｜AI信息焦虑与业务闭环：从完成感幻觉到真实项目流水线（对话口述）",
+    "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-01｜加州立法信息｜AB1979健康聊天机器人纳入CMIA与AI临床职能禁令",
+    "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-02｜arXiv｜DualContract-Bench合同契约执行机制实测与宿主强制锚点",
+    "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-03｜arXiv｜AgentOrdeal 91场景11目标越权实测与MCP工具层差异"
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
@@ -1357,7 +1360,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-31｜抖音分享｜2026年终总结：AI改变的和没变的，27年新机会（小天fotos）.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 195235
+   "wordCount": 196263
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -11524,13 +11527,13 @@ window.OBSIDIAN_DATA = {
    "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
    "title": "任务进度工作台｜项目归集索引",
    "updated": "2027-01-01",
-   "updatedTime": "2027-01-01 00:20",
+   "updatedTime": "2027-01-01 02:20",
    "topic": "taskboard",
    "links": [],
    "backlinks": [
     "90_系统与协作/任务面板与知识库/00_总入口.md"
    ],
-   "desc": "<!-- aggregate-digest:2a910efc50b99f3a920614bd8469886dbc696979d8aaf7d9c58c3015d97f120e -->",
+   "desc": "<!-- aggregate-digest:270d0bc307b1b52eb822ab7181b54f004e4a64f2b439490c0a8a43e6bdef95d1 -->",
    "wordCount": 3446
   },
   {
@@ -22232,7 +22235,7 @@ window.OBSIDIAN_DATA = {
    "path": "30_资料库/原始资料/已整理｜2027-01-01｜用户提供｜2026年AI发展趋势与个人Agent使用复盘：从Chat到Agent、Harness与业务闭环（对话口述）.md",
    "title": "2026年AI发展趋势与个人Agent使用复盘：从Chat到Agent、Harness与业务闭环（对话口述）",
    "updated": "2027-01-01",
-   "updatedTime": "2027-01-01 01:19",
+   "updatedTime": "2027-01-01 01:40",
    "topic": "raw",
    "links": [
     "40_专题知识库/AI/AI技术哲学与未来展望/从OpenClaw到Grok Bot：AI Agent产品范式从任务执行到持久化数字工作主体",
@@ -22244,13 +22247,13 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/已整理｜2027-01-01｜用户提供｜AI信息焦虑与业务闭环：从完成感幻觉到真实项目流水线（对话口述）.md"
    ],
    "desc": "- 来源：徐总在对话中的连续口述，由豆包整理。",
-   "wordCount": 5996
+   "wordCount": 6557
   },
   {
    "path": "30_资料库/原始资料/已整理｜2027-01-01｜用户提供｜AI信息焦虑与业务闭环：从完成感幻觉到真实项目流水线（对话口述）.md",
    "title": "AI信息焦虑与业务闭环：从完成感幻觉到真实项目流水线（对话口述）",
    "updated": "2027-01-01",
-   "updatedTime": "2027-01-01 01:19",
+   "updatedTime": "2027-01-01 01:40",
    "topic": "raw",
    "links": [
     "40_专题知识库/AI/AI技术哲学与未来展望/从OpenClaw到Grok Bot：AI Agent产品范式从任务执行到持久化数字工作主体",
@@ -22262,7 +22265,7 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料.md"
    ],
    "desc": "- 来源：徐总在对话中的连续口述，由豆包整理。",
-   "wordCount": 3786
+   "wordCount": 4386
   },
   {
    "path": "30_资料库/原始资料/未整理 - 2026-12-20 - MX狗哥 - 山东与腾讯培养FDE.md",
@@ -27452,6 +27455,45 @@ window.OBSIDIAN_DATA = {
    "wordCount": 6239
   },
   {
+   "path": "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-01｜加州立法信息｜AB1979健康聊天机器人纳入CMIA与AI临床职能禁令.md",
+   "title": "加州AB 1979于2027-01-01生效：健康聊天机器人纳入CMIA、AI不得独立执行持证临床职能",
+   "updated": "2027-01-01",
+   "updatedTime": "2027-01-01 01:36",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "displayId：AI-0101-01 ｜ raw：raw-20270101-003 ｜ 获取日期：2027-01-01",
+   "wordCount": 1267
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-02｜arXiv｜DualContract-Bench合同契约执行机制实测与宿主强制锚点.md",
+   "title": "DualContract-Bench：455次Agent运行实测契约越权+5.4pp，宿主强制锚点降10.9pp、恢复拒绝样例降7.8pp",
+   "updated": "2027-01-01",
+   "updatedTime": "2027-01-01 01:36",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "displayId：AI-0101-02 ｜ raw：raw-20270101-004 ｜ 获取日期：2027-01-01",
+   "wordCount": 776
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-03｜arXiv｜AgentOrdeal 91场景11目标越权实测与MCP工具层差异.md",
+   "title": "AgentOrdeal：91个安全场景实测11个目标75.8–93.5，MCP v2 filesystem 16.4/memory 48.6/everything 100",
+   "updated": "2027-01-01",
+   "updatedTime": "2027-01-01 01:36",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "displayId：AI-0101-03 ｜ raw：raw-20270101-005 ｜ 获取日期：2027-01-01",
+   "wordCount": 707
+  },
+  {
    "path": "30_资料库/原始资料/部分回流｜2026-11-15｜用户提供｜企业级Agent与通用Agent分界线：身份授权执行审计恢复控制链与WorkBuddy×ADP权限对照（ChatGPT总结）.md",
    "title": "企业级 Agent 与个人通用 Agent 分界线：身份—授权—执行—审计—恢复控制链与 WorkBuddy×ADP 权限对照（ChatGPT 总结）",
    "updated": "2026-12-13",
@@ -27716,17 +27758,17 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "工具与协议",
-   "matched": 19,
+   "matched": 20,
    "status": "已形成"
   },
   {
    "name": "记忆与上下文",
-   "matched": 33,
+   "matched": 34,
    "status": "已形成"
   },
   {
    "name": "安全、权限与治理",
-   "matched": 67,
+   "matched": 68,
    "status": "已形成"
   },
   {
@@ -29197,7 +29239,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 194,
-  "fetchedAt": "2027年1月1日 01:19"
+  "fetchedAt": "2027年1月1日 03:20"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -29274,44 +29316,74 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
+   "title": "任务进度工作台｜项目归集索引",
+   "updated": "2027-01-01",
+   "updatedTime": "2027-01-01 02:20",
+   "topic": "taskboard",
+   "topicName": "任务面板与知识库",
+   "wordCount": 3446,
+   "desc": "<!-- aggregate-digest:270d0bc307b1b52eb822ab7181b54f004e4a64f2b439490c0a8a43e6bdef95d1 -->"
+  },
+  {
+   "path": "70_知识流水线/A_原始资料.md",
+   "title": "A_原始资料",
+   "updated": "2027-01-01",
+   "updatedTime": "2027-01-01 01:42",
+   "topic": "pipeline",
+   "topicName": "知识流水线",
+   "wordCount": 196263,
+   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
    "path": "30_资料库/原始资料/已整理｜2027-01-01｜用户提供｜2026年AI发展趋势与个人Agent使用复盘：从Chat到Agent、Harness与业务闭环（对话口述）.md",
    "title": "2026年AI发展趋势与个人Agent使用复盘：从Chat到Agent、Harness与业务闭环（对话口述）",
    "updated": "2027-01-01",
-   "updatedTime": "2027-01-01 01:19",
+   "updatedTime": "2027-01-01 01:40",
    "topic": "raw",
    "topicName": "原始资料 / 养料",
-   "wordCount": 5996,
+   "wordCount": 6557,
    "desc": "- 来源：徐总在对话中的连续口述，由豆包整理。"
   },
   {
    "path": "30_资料库/原始资料/已整理｜2027-01-01｜用户提供｜AI信息焦虑与业务闭环：从完成感幻觉到真实项目流水线（对话口述）.md",
    "title": "AI信息焦虑与业务闭环：从完成感幻觉到真实项目流水线（对话口述）",
    "updated": "2027-01-01",
-   "updatedTime": "2027-01-01 01:19",
+   "updatedTime": "2027-01-01 01:40",
    "topic": "raw",
    "topicName": "原始资料 / 养料",
-   "wordCount": 3786,
+   "wordCount": 4386,
    "desc": "- 来源：徐总在对话中的连续口述，由豆包整理。"
   },
   {
-   "path": "70_知识流水线/A_原始资料.md",
-   "title": "A_原始资料",
+   "path": "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-03｜arXiv｜AgentOrdeal 91场景11目标越权实测与MCP工具层差异.md",
+   "title": "AgentOrdeal：91个安全场景实测11个目标75.8–93.5，MCP v2 filesystem 16.4/memory 48.6/everything 100",
    "updated": "2027-01-01",
-   "updatedTime": "2027-01-01 01:18",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 195235,
-   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+   "updatedTime": "2027-01-01 01:36",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 707,
+   "desc": "displayId：AI-0101-03 ｜ raw：raw-20270101-005 ｜ 获取日期：2027-01-01"
   },
   {
-   "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
-   "title": "任务进度工作台｜项目归集索引",
+   "path": "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-02｜arXiv｜DualContract-Bench合同契约执行机制实测与宿主强制锚点.md",
+   "title": "DualContract-Bench：455次Agent运行实测契约越权+5.4pp，宿主强制锚点降10.9pp、恢复拒绝样例降7.8pp",
    "updated": "2027-01-01",
-   "updatedTime": "2027-01-01 00:20",
-   "topic": "taskboard",
-   "topicName": "任务面板与知识库",
-   "wordCount": 3446,
-   "desc": "<!-- aggregate-digest:2a910efc50b99f3a920614bd8469886dbc696979d8aaf7d9c58c3015d97f120e -->"
+   "updatedTime": "2027-01-01 01:36",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 776,
+   "desc": "displayId：AI-0101-02 ｜ raw：raw-20270101-004 ｜ 获取日期：2027-01-01"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-01｜加州立法信息｜AB1979健康聊天机器人纳入CMIA与AI临床职能禁令.md",
+   "title": "加州AB 1979于2027-01-01生效：健康聊天机器人纳入CMIA、AI不得独立执行持证临床职能",
+   "updated": "2027-01-01",
+   "updatedTime": "2027-01-01 01:36",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 1267,
+   "desc": "displayId：AI-0101-01 ｜ raw：raw-20270101-003 ｜ 获取日期：2027-01-01"
   },
   {
    "path": "70_知识流水线/每日学习整理/2026-12-31｜AI知识增量整理.md",
