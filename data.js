@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2027-01-01",
- "generatedTime": "2027-01-01 05:20",
+ "generatedTime": "2027-01-01 07:20",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 35,
- "weeklyChanges": 875,
+ "weeklyPages": 39,
+ "weeklyChanges": 879,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-31｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 684
+   "count": 688
   }
  ],
  "nodes": [
@@ -359,7 +359,7 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2027-01-01",
-   "updatedTime": "2027-01-01 01:42",
+   "updatedTime": "2027-01-01 05:34",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -1154,7 +1154,11 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/已整理｜2027-01-01｜用户提供｜AI信息焦虑与业务闭环：从完成感幻觉到真实项目流水线（对话口述）",
     "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-01｜加州立法信息｜AB1979健康聊天机器人纳入CMIA与AI临床职能禁令",
     "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-02｜arXiv｜DualContract-Bench合同契约执行机制实测与宿主强制锚点",
-    "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-03｜arXiv｜AgentOrdeal 91场景11目标越权实测与MCP工具层差异"
+    "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-03｜arXiv｜AgentOrdeal 91场景11目标越权实测与MCP工具层差异",
+    "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-13｜王吉伟｜Agent查库四层纵深与阿里DMS 12000 Agent四态治理",
+    "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-14｜arXiv｜ProtoGuard形式协议与运行时治理GCR4.1升至98.9",
+    "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-15｜arXiv｜SignoffBench审批摘要19产品审计与45错误放行",
+    "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-16｜arXiv｜Second Look执行前复核时机与信息差异实测"
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
@@ -1360,7 +1364,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-31｜抖音分享｜2026年终总结：AI改变的和没变的，27年新机会（小天fotos）.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 196263
+   "wordCount": 197562
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -11527,13 +11531,13 @@ window.OBSIDIAN_DATA = {
    "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
    "title": "任务进度工作台｜项目归集索引",
    "updated": "2027-01-01",
-   "updatedTime": "2027-01-01 04:20",
+   "updatedTime": "2027-01-01 05:50",
    "topic": "taskboard",
    "links": [],
    "backlinks": [
     "90_系统与协作/任务面板与知识库/00_总入口.md"
    ],
-   "desc": "<!-- aggregate-digest:e47131d0b1a7ec5438a5b83c6f93a168518ab95fef2e78cc02654e8367c7b15f -->",
+   "desc": "<!-- aggregate-digest:cb748d6074444bcbec6eb533981a5df30a4fd68c844e65b3ca9333dd0357a162 -->",
    "wordCount": 3446
   },
   {
@@ -27494,6 +27498,58 @@ window.OBSIDIAN_DATA = {
    "wordCount": 707
   },
   {
+   "path": "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-13｜王吉伟｜Agent查库四层纵深与阿里DMS 12000 Agent四态治理.md",
+   "title": "P1 证据摘记｜Agent 查库四层纵深防御与阿里云 DMS 治理实测",
+   "updated": "2027-01-01",
+   "updatedTime": "2027-01-01 05:34",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 本轮稳定标识：AI-0101-13（raw-20270101-006）",
+   "wordCount": 1219
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-14｜arXiv｜ProtoGuard形式协议与运行时治理GCR4.1升至98.9.md",
+   "title": "P1 证据摘记｜ProtoGuard：形式化多智能体协议与运行时治理",
+   "updated": "2027-01-01",
+   "updatedTime": "2027-01-01 05:34",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 本轮稳定标识：AI-0101-14（raw-20270101-007）",
+   "wordCount": 913
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-15｜arXiv｜SignoffBench审批摘要19产品审计与45错误放行.md",
+   "title": "P1 证据摘记｜SignoffBench：Agent 请求人工批准时的摘要缺陷",
+   "updated": "2027-01-01",
+   "updatedTime": "2027-01-01 05:34",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 本轮稳定标识：AI-0101-15（raw-20270101-008）",
+   "wordCount": 865
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-16｜arXiv｜Second Look执行前复核时机与信息差异实测.md",
+   "title": "P1 证据摘记｜执行前二次复核的时机与信息内容",
+   "updated": "2027-01-01",
+   "updatedTime": "2027-01-01 05:34",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 本轮稳定标识：AI-0101-16（raw-20270101-009）",
+   "wordCount": 941
+  },
+  {
    "path": "30_资料库/原始资料/部分回流｜2026-11-15｜用户提供｜企业级Agent与通用Agent分界线：身份授权执行审计恢复控制链与WorkBuddy×ADP权限对照（ChatGPT总结）.md",
    "title": "企业级 Agent 与个人通用 Agent 分界线：身份—授权—执行—审计—恢复控制链与 WorkBuddy×ADP 权限对照（ChatGPT 总结）",
    "updated": "2026-12-13",
@@ -27768,7 +27824,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "安全、权限与治理",
-   "matched": 68,
+   "matched": 70,
    "status": "已形成"
   },
   {
@@ -29239,7 +29295,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 194,
-  "fetchedAt": "2027年1月1日 05:20"
+  "fetchedAt": "2027年1月1日 07:20"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -29319,21 +29375,61 @@ window.OBSIDIAN_DATA = {
    "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
    "title": "任务进度工作台｜项目归集索引",
    "updated": "2027-01-01",
-   "updatedTime": "2027-01-01 04:20",
+   "updatedTime": "2027-01-01 05:50",
    "topic": "taskboard",
    "topicName": "任务面板与知识库",
    "wordCount": 3446,
-   "desc": "<!-- aggregate-digest:e47131d0b1a7ec5438a5b83c6f93a168518ab95fef2e78cc02654e8367c7b15f -->"
+   "desc": "<!-- aggregate-digest:cb748d6074444bcbec6eb533981a5df30a4fd68c844e65b3ca9333dd0357a162 -->"
   },
   {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2027-01-01",
-   "updatedTime": "2027-01-01 01:42",
+   "updatedTime": "2027-01-01 05:34",
    "topic": "pipeline",
    "topicName": "知识流水线",
-   "wordCount": 196263,
+   "wordCount": 197562,
    "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-13｜王吉伟｜Agent查库四层纵深与阿里DMS 12000 Agent四态治理.md",
+   "title": "P1 证据摘记｜Agent 查库四层纵深防御与阿里云 DMS 治理实测",
+   "updated": "2027-01-01",
+   "updatedTime": "2027-01-01 05:34",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 1219,
+   "desc": "- 本轮稳定标识：AI-0101-13（raw-20270101-006）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-14｜arXiv｜ProtoGuard形式协议与运行时治理GCR4.1升至98.9.md",
+   "title": "P1 证据摘记｜ProtoGuard：形式化多智能体协议与运行时治理",
+   "updated": "2027-01-01",
+   "updatedTime": "2027-01-01 05:34",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 913,
+   "desc": "- 本轮稳定标识：AI-0101-14（raw-20270101-007）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-15｜arXiv｜SignoffBench审批摘要19产品审计与45错误放行.md",
+   "title": "P1 证据摘记｜SignoffBench：Agent 请求人工批准时的摘要缺陷",
+   "updated": "2027-01-01",
+   "updatedTime": "2027-01-01 05:34",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 865,
+   "desc": "- 本轮稳定标识：AI-0101-15（raw-20270101-008）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-16｜arXiv｜Second Look执行前复核时机与信息差异实测.md",
+   "title": "P1 证据摘记｜执行前二次复核的时机与信息内容",
+   "updated": "2027-01-01",
+   "updatedTime": "2027-01-01 05:34",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 941,
+   "desc": "- 本轮稳定标识：AI-0101-16（raw-20270101-009）"
   },
   {
    "path": "30_资料库/原始资料/已整理｜2027-01-01｜用户提供｜2026年AI发展趋势与个人Agent使用复盘：从Chat到Agent、Harness与业务闭环（对话口述）.md",
