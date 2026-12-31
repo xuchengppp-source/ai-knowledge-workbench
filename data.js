@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
- "generatedAt": "2026-12-31",
- "generatedTime": "2026-12-31 23:02",
+ "generatedAt": "2027-01-01",
+ "generatedTime": "2027-01-01 01:19",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 44,
- "weeklyChanges": 894,
+ "weeklyPages": 32,
+ "weeklyChanges": 872,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-31｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 679
+   "count": 681
   }
  ],
  "nodes": [
@@ -358,8 +358,8 @@ window.OBSIDIAN_DATA = {
   {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
-   "updated": "2026-12-31",
-   "updatedTime": "2026-12-31 22:22",
+   "updated": "2027-01-01",
+   "updatedTime": "2027-01-01 01:18",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -1149,7 +1149,9 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI产业链与数字基础设施/企业案例：蜀道集团AI基础设施与Token运营路径——算力底座、联合运营、技术托管与租赁金融化（战略推演）",
     "30_资料库/原始资料/未整理｜2026-12-31｜P1证据摘记｜arXiv ExecSafe轨迹三维验收与96.5完成率下28.5隐蔽越权",
     "30_资料库/原始资料/未整理｜2026-12-31｜P1证据摘记｜arXiv MASRange多智能体实测23of24记忆投毒致下游排款",
-    "30_资料库/原始资料/未整理｜2026-12-31｜P1证据摘记｜网易智企EasyData生产数仓Agent三层架构与157条门禁规则"
+    "30_资料库/原始资料/未整理｜2026-12-31｜P1证据摘记｜网易智企EasyData生产数仓Agent三层架构与157条门禁规则",
+    "30_资料库/原始资料/已整理｜2027-01-01｜用户提供｜2026年AI发展趋势与个人Agent使用复盘：从Chat到Agent、Harness与业务闭环（对话口述）",
+    "30_资料库/原始资料/已整理｜2027-01-01｜用户提供｜AI信息焦虑与业务闭环：从完成感幻觉到真实项目流水线（对话口述）"
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
@@ -1355,7 +1357,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-31｜抖音分享｜2026年终总结：AI改变的和没变的，27年新机会（小天fotos）.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 194187
+   "wordCount": 195235
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -11521,14 +11523,14 @@ window.OBSIDIAN_DATA = {
   {
    "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
    "title": "任务进度工作台｜项目归集索引",
-   "updated": "2026-12-31",
-   "updatedTime": "2026-12-31 19:19",
+   "updated": "2027-01-01",
+   "updatedTime": "2027-01-01 00:20",
    "topic": "taskboard",
    "links": [],
    "backlinks": [
     "90_系统与协作/任务面板与知识库/00_总入口.md"
    ],
-   "desc": "<!-- aggregate-digest:30c39ce04323131fbcd074dc90ca7b3ea2117bb5211fb3dc9dd00ac12f7d4aa5 -->",
+   "desc": "<!-- aggregate-digest:2a910efc50b99f3a920614bd8469886dbc696979d8aaf7d9c58c3015d97f120e -->",
    "wordCount": 3446
   },
   {
@@ -22227,6 +22229,42 @@ window.OBSIDIAN_DATA = {
    "wordCount": 5043
   },
   {
+   "path": "30_资料库/原始资料/已整理｜2027-01-01｜用户提供｜2026年AI发展趋势与个人Agent使用复盘：从Chat到Agent、Harness与业务闭环（对话口述）.md",
+   "title": "2026年AI发展趋势与个人Agent使用复盘：从Chat到Agent、Harness与业务闭环（对话口述）",
+   "updated": "2027-01-01",
+   "updatedTime": "2027-01-01 01:19",
+   "topic": "raw",
+   "links": [
+    "40_专题知识库/AI/AI技术哲学与未来展望/从OpenClaw到Grok Bot：AI Agent产品范式从任务执行到持久化数字工作主体",
+    "40_专题知识库/AI/企业AI与智能体商业化/2026年AI商业化生态认知框架：从六种形态到三条路径的商业判断",
+    "40_专题知识库/AI/Personal Agents个人智能体/2026年度AI使用变化复盘（素材归集）"
+   ],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md",
+    "30_资料库/原始资料/已整理｜2027-01-01｜用户提供｜AI信息焦虑与业务闭环：从完成感幻觉到真实项目流水线（对话口述）.md"
+   ],
+   "desc": "- 来源：徐总在对话中的连续口述，由豆包整理。",
+   "wordCount": 5996
+  },
+  {
+   "path": "30_资料库/原始资料/已整理｜2027-01-01｜用户提供｜AI信息焦虑与业务闭环：从完成感幻觉到真实项目流水线（对话口述）.md",
+   "title": "AI信息焦虑与业务闭环：从完成感幻觉到真实项目流水线（对话口述）",
+   "updated": "2027-01-01",
+   "updatedTime": "2027-01-01 01:19",
+   "topic": "raw",
+   "links": [
+    "40_专题知识库/AI/AI技术哲学与未来展望/从OpenClaw到Grok Bot：AI Agent产品范式从任务执行到持久化数字工作主体",
+    "40_专题知识库/AI/企业AI与智能体商业化/2026年AI商业化生态认知框架：从六种形态到三条路径的商业判断",
+    "40_专题知识库/AI/Personal Agents个人智能体/2026年度AI使用变化复盘（素材归集）",
+    "30_资料库/原始资料/已整理｜2027-01-01｜用户提供｜2026年AI发展趋势与个人Agent使用复盘：从Chat到Agent、Harness与业务闭环（对话口述）"
+   ],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 来源：徐总在对话中的连续口述，由豆包整理。",
+   "wordCount": 3786
+  },
+  {
    "path": "30_资料库/原始资料/未整理 - 2026-12-20 - MX狗哥 - 山东与腾讯培养FDE.md",
    "title": "未整理 - 2026-12-20 - MX狗哥 - 山东与腾讯培养FDE",
    "updated": "2026-12-20",
@@ -29159,7 +29197,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 194,
-  "fetchedAt": "2026年12月31日 23:02"
+  "fetchedAt": "2027年1月1日 01:19"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -29236,6 +29274,46 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "30_资料库/原始资料/已整理｜2027-01-01｜用户提供｜2026年AI发展趋势与个人Agent使用复盘：从Chat到Agent、Harness与业务闭环（对话口述）.md",
+   "title": "2026年AI发展趋势与个人Agent使用复盘：从Chat到Agent、Harness与业务闭环（对话口述）",
+   "updated": "2027-01-01",
+   "updatedTime": "2027-01-01 01:19",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 5996,
+   "desc": "- 来源：徐总在对话中的连续口述，由豆包整理。"
+  },
+  {
+   "path": "30_资料库/原始资料/已整理｜2027-01-01｜用户提供｜AI信息焦虑与业务闭环：从完成感幻觉到真实项目流水线（对话口述）.md",
+   "title": "AI信息焦虑与业务闭环：从完成感幻觉到真实项目流水线（对话口述）",
+   "updated": "2027-01-01",
+   "updatedTime": "2027-01-01 01:19",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 3786,
+   "desc": "- 来源：徐总在对话中的连续口述，由豆包整理。"
+  },
+  {
+   "path": "70_知识流水线/A_原始资料.md",
+   "title": "A_原始资料",
+   "updated": "2027-01-01",
+   "updatedTime": "2027-01-01 01:18",
+   "topic": "pipeline",
+   "topicName": "知识流水线",
+   "wordCount": 195235,
+   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
+   "title": "任务进度工作台｜项目归集索引",
+   "updated": "2027-01-01",
+   "updatedTime": "2027-01-01 00:20",
+   "topic": "taskboard",
+   "topicName": "任务面板与知识库",
+   "wordCount": 3446,
+   "desc": "<!-- aggregate-digest:2a910efc50b99f3a920614bd8469886dbc696979d8aaf7d9c58c3015d97f120e -->"
+  },
+  {
    "path": "70_知识流水线/每日学习整理/2026-12-31｜AI知识增量整理.md",
    "title": "2026-12-31｜AI知识增量整理",
    "updated": "2026-12-31",
@@ -29276,16 +29354,6 @@ window.OBSIDIAN_DATA = {
    "desc": "上级：徐总的知识库"
   },
   {
-   "path": "70_知识流水线/A_原始资料.md",
-   "title": "A_原始资料",
-   "updated": "2026-12-31",
-   "updatedTime": "2026-12-31 22:22",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 194187,
-   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
-  },
-  {
    "path": "60_问题与洞察/我的洞察/蜀道集团研究线.md",
    "title": "蜀道集团研究线：主体综述与跨专题聚合",
    "updated": "2026-12-31",
@@ -29304,16 +29372,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "原始资料 / 养料",
    "wordCount": 6239,
    "desc": "- 录入时间：2026-12-31；同日补充 5 张战略规划截图。"
-  },
-  {
-   "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
-   "title": "任务进度工作台｜项目归集索引",
-   "updated": "2026-12-31",
-   "updatedTime": "2026-12-31 19:19",
-   "topic": "taskboard",
-   "topicName": "任务面板与知识库",
-   "wordCount": 3446,
-   "desc": "<!-- aggregate-digest:30c39ce04323131fbcd074dc90ca7b3ea2117bb5211fb3dc9dd00ac12f7d4aa5 -->"
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-31｜P1证据摘记｜arXiv ExecSafe轨迹三维验收与96.5完成率下28.5隐蔽越权.md",
@@ -29534,146 +29592,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "原始资料 / 养料",
    "wordCount": 2212,
    "desc": "- 来源：X（通道C:X采集）"
-  },
-  {
-   "path": "70_知识流水线/每日学习整理/2026-12-30｜AI知识增量整理.md",
-   "title": "2026-12-30｜AI知识增量整理",
-   "updated": "2026-12-30",
-   "updatedTime": "2026-12-30 23:02",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 8528,
-   "desc": "- 日期：2026-12-30（周三）"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-30｜P1证据摘记｜南小天手机银行80余场景95准确率与规则人工审计三闸trace_id复查.md",
-   "title": "南天信息「南小天」手机银行超级智能体：80+场景/95%+与三闸trace_id复查",
-   "updated": "2026-12-30",
-   "updatedTime": "2026-12-30 17:32",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1095,
-   "desc": "- 原发布方与日期：中国网／东方网（南天信息项目披露），2026-12-28。本轮公开正文完整读至结尾，bodyaccess=full，sourcecompleteness=exc"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-30｜P1证据摘记｜甲子光年工程化报告生产部署64.4与操作审计8.2落差及avavox核销65.md",
-   "title": "甲子光年×神州泰岳工程化报告：生产部署64.4%/审计8.2%与avavox餐饮核销+65%",
-   "updated": "2026-12-30",
-   "updatedTime": "2026-12-30 17:32",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1234,
-   "desc": "- 原发布方与日期：IT之家转载甲子光年智库×神州泰岳《2026 AI工程化价值与应用研究报告》及avavox实践，2026-12-29。本轮公开正文完整读至结尾，bodyacce"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-30｜P1证据摘记｜联想AI原生0.0与乐享50GMV及营销收入增48ROI5倍.md",
-   "title": "联想《中国企业AI Leader行动指南(2027)》：0.0% AI原生与乐享50%+GMV、营销收入+48%",
-   "updated": "2026-12-30",
-   "updatedTime": "2026-12-30 17:32",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1232,
-   "desc": "- 原发布方与日期：21财经／南方财经（联想沙龙与指南）；第二源 澎湃新闻·湃客 2026-12-30，2026-12-30。本轮公开正文完整读至结尾，bodyaccess=ful"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-30｜P1证据摘记｜双栈A2A生产治理六成员注册与fail-closed鉴权.md",
-   "title": "Java+Python双栈A2A治理落地实录：6个A2A成员独立注册、scope=a2a:worker fail-closed鉴权与Casbin 60秒生效",
-   "updated": "2026-12-30",
-   "updatedTime": "2026-12-30 13:30",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 2443,
-   "desc": "- 原发布方：AI技术达摩院（掘金），发布日 2026-12-30。本轮打开正文并读至文末「总结」与源码领取说明，bodyaccess=full，sourcecompletenes"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-30｜P1证据摘记｜Lyft客服Agent评估校准模拟用户与行为级rubric.md",
-   "title": "Lyft客服Agent生产评估校准：27万交互/月、离线>90%通过率失真后改用真实语料＋pass/fail rubric",
-   "updated": "2026-12-30",
-   "updatedTime": "2026-12-30 13:30",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1786,
-   "desc": "- 原发布方与日期：Romiel Inolino 2026-12-30 复核解读；底层一手来源为 LangChain 官方博客（Jess Ou，2026-08-04，含Lyft团队"
-  },
-  {
-   "path": "90_系统与协作/任务面板与知识库/00_总入口.md",
-   "title": "任务面板与知识库（专题总入口）",
-   "updated": "2026-12-30",
-   "updatedTime": "2026-12-30 10:49",
-   "topic": "taskboard",
-   "topicName": "任务面板与知识库",
-   "wordCount": 1320,
-   "desc": "核心框架文档：90系统与协作/任务面板与知识库/项目文件夹与知识库闭环标准"
-  },
-  {
-   "path": "30_资料库/原始资料/已整理｜2026-12-30｜用户提供｜深圳数智玄策科技AI+RPA服务商商业模式与盈利模式拆解.md",
-   "title": "深圳数智玄策科技 AI+RPA 服务商商业模式与盈利模式拆解",
-   "updated": "2026-12-30",
-   "updatedTime": "2026-12-30 10:33",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 5043,
-   "desc": "- 来源：2026-12-29 至 2026-12-30 对话讨论。用户口述：朋友的公司，负责人据称从影刀出来；对话中结合公开网页检索核对企业工商信息、招聘介绍、产品定位、生态伙伴"
-  },
-  {
-   "path": "40_专题知识库/生物医疗与生物医药/生物医疗与生物医药专题.md",
-   "title": "生物医疗与生物医药专题",
-   "updated": "2026-12-30",
-   "updatedTime": "2026-12-30 10:24",
-   "topic": "bio",
-   "topicName": "生物医疗与生物医药",
-   "wordCount": 2465,
-   "desc": "上级：徐总的知识库"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-30｜P1证据摘记｜AWSOps智能体多客户生产MTTR与MCP编排验收证据.md",
-   "title": "AWS Ops 智能体（原 DevOps 智能体）多客户生产实测：MCP 编排、MTTR 与审计化灾备",
-   "updated": "2026-12-30",
-   "updatedTime": "2026-12-30 09:34",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1979,
-   "desc": "- 原发布方：AWS 官方客户页（原链接 https://aws.amazon.com/cn/devops-agent/customers/，页面规范跳转至 https://aws"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-30｜P1证据摘记｜Manus跨任务评估469份报告25正文事实错误与单维度判据.md",
-   "title": "Manus 如何跨任务评估模型：单维度判据、Agent-as-a-Judge 与匿名生产数据校验",
-   "updated": "2026-12-30",
-   "updatedTime": "2026-12-30 09:34",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1904,
-   "desc": "- 原发布方：Manus 官方工程博客（工程栏目，页面标注 12 月 28 日；AIHOT 12-30 日报收录标注 2026-12-30）。本轮通过规范 URL 打开正文并读至末"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-30｜P1证据摘记｜METR与TML一手报告人类指令跌破3与三道物理防线.md",
-   "title": "人类指令跌破3%，谁来管5万个AI集群？METR与TML一手报告实测与三道物理防线",
-   "updated": "2026-12-30",
-   "updatedTime": "2026-12-30 05:29",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 2357,
-   "desc": "- 原发布方：阿里云开发者社区／AI Compass 整理核验稿（2026-12-29）；本轮通过规范 URL 打开正文并读至第7节工程结语及精选一手档案清单，bodyaccess"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-30｜P1证据摘记｜个人智能体结盟SAEP155款应用拒绝与豆包手机助手下线90天.md",
-   "title": "个人智能体的下一步不是统一而是结盟：豆包手机助手开售90天两机型下线、SAEP首批155款应用拒绝、工信部42号文把授权写进规则",
-   "updated": "2026-12-30",
-   "updatedTime": "2026-12-30 01:29",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1517,
-   "desc": "- 原发布方：蓝鲸新闻／科技新知（作者白杨，2026-12-29 17:03，网易订阅）；本轮通过规范 URL 打开正文并读至结尾及18条信源出处，bodyaccess=full，"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2026-12-30｜P1证据摘记｜中国500强AI时刻苏宁2500席长信58%与1药网缺货率4.9到2.4%.md",
-   "title": "中国500强的AI时刻：苏宁2500席/48场景/36智能体、长信基金58%流程由Skill承接、1药网缺货率4.9%→2.4%与五步FDE对外输出",
-   "updated": "2026-12-30",
-   "updatedTime": "2026-12-30 01:29",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1625,
-   "desc": "- 原发布方：钛媒体APP（2026-12-29 19:31，作者 Deepwrite秦报局，文末注明「本文系作者 ToB深水区 授权钛媒体发表」）；本轮通过规范 URL 打开正文"
   }
  ]
 };
