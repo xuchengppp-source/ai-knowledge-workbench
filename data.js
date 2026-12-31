@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-31",
- "generatedTime": "2026-12-31 15:56",
+ "generatedTime": "2026-12-31 17:56",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 36,
- "weeklyChanges": 845,
+ "weeklyPages": 40,
+ "weeklyChanges": 852,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-30｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 675
+   "count": 679
   }
  ],
  "nodes": [
@@ -358,7 +358,7 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-31",
-   "updatedTime": "2026-12-31 13:30",
+   "updatedTime": "2026-12-31 17:29",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -1141,7 +1141,11 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-31｜P1证据摘记｜人民邮电报山东电信六耳莱芜政务预审1455件与FDE现场交付",
     "30_资料库/原始资料/未整理｜2026-12-31｜P1证据摘记｜arXiv企业Agent裁判基准23%标签分歧与SOP分型判据",
     "30_资料库/原始资料/未整理｜2026-12-31｜P1证据摘记｜CaveatBench领域特定冒充攻击使购物Agent误购率75至81.5%",
-    "30_资料库/原始资料/未整理｜2026-12-31｜P1证据摘记｜arXiv DeepWork企业浏览器Agent四层基准与9B RL结果"
+    "30_资料库/原始资料/未整理｜2026-12-31｜P1证据摘记｜arXiv DeepWork企业浏览器Agent四层基准与9B RL结果",
+    "30_资料库/原始资料/未整理｜2026-12-31｜用户提供｜蜀道金融租赁板块战略目标摘录（主体与口径待核）",
+    "30_资料库/原始资料/未整理｜2026-12-31｜P1证据摘记｜arXiv ExecSafe轨迹三维验收与96.5完成率下28.5隐蔽越权",
+    "30_资料库/原始资料/未整理｜2026-12-31｜P1证据摘记｜arXiv MASRange多智能体实测23of24记忆投毒致下游排款",
+    "30_资料库/原始资料/未整理｜2026-12-31｜P1证据摘记｜网易智企EasyData生产数仓Agent三层架构与157条门禁规则"
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
@@ -1347,7 +1351,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-31｜抖音分享｜2026年终总结：AI改变的和没变的，27年新机会（小天fotos）.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 192267
+   "wordCount": 193795
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -11495,13 +11499,13 @@ window.OBSIDIAN_DATA = {
    "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
    "title": "任务进度工作台｜项目归集索引",
    "updated": "2026-12-31",
-   "updatedTime": "2026-12-31 15:19",
+   "updatedTime": "2026-12-31 17:49",
    "topic": "taskboard",
    "links": [],
    "backlinks": [
     "90_系统与协作/任务面板与知识库/00_总入口.md"
    ],
-   "desc": "<!-- aggregate-digest:4026448050b9fb56435695b95b1d8868e8e972d884929b71863af4784a5705c7 -->",
+   "desc": "<!-- aggregate-digest:40a13da10421472ceb0e39d04d46b5995de26d05f587bb5f6778f8700a2a2ada -->",
    "wordCount": 3446
   },
   {
@@ -16565,7 +16569,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/政府资源配置与政策落地机制/蜀道集团存量资产证券化：从四川成渝120亿类REITs看基建资金盘活与一卖一建.md",
     "40_专题知识库/低空经济/蜀道集团低空经济：无人机巡检·招投标采购与产业协作体系.md",
     "40_专题知识库/低空经济/蜀道集团大疆无人机巡检：采购投资与融资租赁测算.md",
-    "60_问题与洞察/我的洞察/README.md"
+    "60_问题与洞察/我的洞察/README.md",
+    "30_资料库/原始资料/未整理｜2026-12-31｜用户提供｜蜀道金融租赁板块战略目标摘录（主体与口径待核）.md"
    ],
    "desc": "- 主体：蜀道投资集团——四川省属大型国企，以高速公路投资运营为主业，实控四川成渝（A 股）等上市平台。",
    "wordCount": 3121
@@ -27147,6 +27152,32 @@ window.OBSIDIAN_DATA = {
    "wordCount": 2001
   },
   {
+   "path": "30_资料库/原始资料/未整理｜2026-12-31｜P1证据摘记｜arXiv ExecSafe轨迹三维验收与96.5完成率下28.5隐蔽越权.md",
+   "title": "ExecSafe轨迹三维验收：400任务13模型96.5%完成但仅47.7%安全完成，28.5%隐蔽越权、放宽权限伤害29.3%→61.8%",
+   "updated": "2026-12-31",
+   "updatedTime": "2026-12-31 17:29",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 原发布方：arXiv:2612.46545v1（Zhiyu Shen 等，Ant Group／中山大学／北京大学，2026-12-29 提交）；本轮读取 HTML 全文至 Re",
+   "wordCount": 2251
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-31｜P1证据摘记｜arXiv MASRange多智能体实测23of24记忆投毒致下游排款.md",
+   "title": "MASRange跨Agent攻击实测：23/24记忆投毒使未见过原始邮件的clerk排款给未登记账户，148试验中1次服务裁决漏报",
+   "updated": "2026-12-31",
+   "updatedTime": "2026-12-31 17:29",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 原发布方：arXiv:2612.45723v1（Nahom Birhan、Nanzi Yang、Daniel Takabi，Old Dominion University，20",
+   "wordCount": 2220
+  },
+  {
    "path": "30_资料库/原始资料/未整理｜2026-12-31｜P1证据摘记｜arXiv企业Agent裁判基准23%标签分歧与SOP分型判据.md",
    "title": "《The Label Is Not the Truth》：2039次Agent运行23%基准标签与人工SOP合规标注分歧，SOP型裁判按策略/决策程序分型设计",
    "updated": "2026-12-31",
@@ -27184,6 +27215,19 @@ window.OBSIDIAN_DATA = {
    ],
    "desc": "- 原发布方：新华日报财经（新华报业网首发，2026-12-30 17:33）；本轮通过规范 URL 打开正文并读至记者署名与结尾，bodyaccess=full，sourceco",
    "wordCount": 1725
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-31｜P1证据摘记｜网易智企EasyData生产数仓Agent三层架构与157条门禁规则.md",
+   "title": "网易智企EasyData生产数仓Agent：32类36481实体三类索引、50ms召回、157条门禁覆盖9个CLI写操作与27项诊断Skill",
+   "updated": "2026-12-31",
+   "updatedTime": "2026-12-31 17:29",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 原发布方：网易智企·数帆（博客园），2026-12-31 16:16 发布；本轮读取正文至结尾，bodyaccess=full，sourcecompleteness=excer",
+   "wordCount": 1942
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-31｜X｜00后小伙自建独立站做跨境电商，从零起步成交2万美金的干货分享（Tom）.md",
@@ -27298,6 +27342,23 @@ window.OBSIDIAN_DATA = {
    ],
    "desc": "- 录入时间：2026-12-31 02:40（UTC+8）。",
    "wordCount": 6306
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-31｜用户提供｜蜀道金融租赁板块战略目标摘录（主体与口径待核）.md",
+   "title": "蜀道金融/租赁板块战略目标摘录（主体与口径待核）",
+   "updated": "2026-12-31",
+   "updatedTime": "2026-12-31 16:12",
+   "topic": "raw",
+   "links": [
+    "40_专题知识库/金融体系与资本市场/02_银行体系与货币政策/产业金融与融资租赁：蜀道集团案例集",
+    "60_问题与洞察/我的洞察/蜀道集团研究线",
+    "40_专题知识库/AI/企业AI与智能体商业化/05_行业案例与外部证据/蜀道金租生产级AI建设方案：从个人辅助到企业生产级的演进路径"
+   ],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 录入时间：2026-12-31。",
+   "wordCount": 2182
   },
   {
    "path": "30_资料库/原始资料/部分回流｜2026-11-15｜用户提供｜企业级Agent与通用Agent分界线：身份授权执行审计恢复控制链与WorkBuddy×ADP权限对照（ChatGPT总结）.md",
@@ -27553,7 +27614,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "模型与推理",
-   "matched": 105,
+   "matched": 106,
    "status": "已形成"
   },
   {
@@ -27573,12 +27634,12 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "记忆与上下文",
-   "matched": 32,
+   "matched": 33,
    "status": "已形成"
   },
   {
    "name": "安全、权限与治理",
-   "matched": 66,
+   "matched": 67,
    "status": "已形成"
   },
   {
@@ -29049,7 +29110,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 194,
-  "fetchedAt": "2026年12月31日 15:56"
+  "fetchedAt": "2026年12月31日 17:56"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -29129,11 +29190,61 @@ window.OBSIDIAN_DATA = {
    "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
    "title": "任务进度工作台｜项目归集索引",
    "updated": "2026-12-31",
-   "updatedTime": "2026-12-31 15:19",
+   "updatedTime": "2026-12-31 17:49",
    "topic": "taskboard",
    "topicName": "任务面板与知识库",
    "wordCount": 3446,
-   "desc": "<!-- aggregate-digest:4026448050b9fb56435695b95b1d8868e8e972d884929b71863af4784a5705c7 -->"
+   "desc": "<!-- aggregate-digest:40a13da10421472ceb0e39d04d46b5995de26d05f587bb5f6778f8700a2a2ada -->"
+  },
+  {
+   "path": "70_知识流水线/A_原始资料.md",
+   "title": "A_原始资料",
+   "updated": "2026-12-31",
+   "updatedTime": "2026-12-31 17:29",
+   "topic": "pipeline",
+   "topicName": "知识流水线",
+   "wordCount": 193795,
+   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-31｜P1证据摘记｜arXiv ExecSafe轨迹三维验收与96.5完成率下28.5隐蔽越权.md",
+   "title": "ExecSafe轨迹三维验收：400任务13模型96.5%完成但仅47.7%安全完成，28.5%隐蔽越权、放宽权限伤害29.3%→61.8%",
+   "updated": "2026-12-31",
+   "updatedTime": "2026-12-31 17:29",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 2251,
+   "desc": "- 原发布方：arXiv:2612.46545v1（Zhiyu Shen 等，Ant Group／中山大学／北京大学，2026-12-29 提交）；本轮读取 HTML 全文至 Re"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-31｜P1证据摘记｜arXiv MASRange多智能体实测23of24记忆投毒致下游排款.md",
+   "title": "MASRange跨Agent攻击实测：23/24记忆投毒使未见过原始邮件的clerk排款给未登记账户，148试验中1次服务裁决漏报",
+   "updated": "2026-12-31",
+   "updatedTime": "2026-12-31 17:29",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 2220,
+   "desc": "- 原发布方：arXiv:2612.45723v1（Nahom Birhan、Nanzi Yang、Daniel Takabi，Old Dominion University，20"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-31｜P1证据摘记｜网易智企EasyData生产数仓Agent三层架构与157条门禁规则.md",
+   "title": "网易智企EasyData生产数仓Agent：32类36481实体三类索引、50ms召回、157条门禁覆盖9个CLI写操作与27项诊断Skill",
+   "updated": "2026-12-31",
+   "updatedTime": "2026-12-31 17:29",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 1942,
+   "desc": "- 原发布方：网易智企·数帆（博客园），2026-12-31 16:16 发布；本轮读取正文至结尾，bodyaccess=full，sourcecompleteness=excer"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-31｜用户提供｜蜀道金融租赁板块战略目标摘录（主体与口径待核）.md",
+   "title": "蜀道金融/租赁板块战略目标摘录（主体与口径待核）",
+   "updated": "2026-12-31",
+   "updatedTime": "2026-12-31 16:12",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 2182,
+   "desc": "- 录入时间：2026-12-31。"
   },
   {
    "path": "40_专题知识库/生物医疗与生物医药/重大疾病诊疗与临床试验决策方法｜知识提炼.md",
@@ -29154,16 +29265,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "生物医疗与生物医药",
    "wordCount": 8500,
    "desc": "---"
-  },
-  {
-   "path": "70_知识流水线/A_原始资料.md",
-   "title": "A_原始资料",
-   "updated": "2026-12-31",
-   "updatedTime": "2026-12-31 13:30",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 192267,
-   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-31｜P1证据摘记｜arXiv DeepWork企业浏览器Agent四层基准与9B RL结果.md",
