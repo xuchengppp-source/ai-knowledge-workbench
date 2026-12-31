@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-31",
- "generatedTime": "2026-12-31 13:29",
+ "generatedTime": "2026-12-31 13:56",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 35,
- "weeklyChanges": 844,
+ "weeklyPages": 36,
+ "weeklyChanges": 845,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-30｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 674
+   "count": 675
   }
  ],
  "nodes": [
@@ -358,7 +358,7 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-31",
-   "updatedTime": "2026-12-31 11:06",
+   "updatedTime": "2026-12-31 13:30",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -1140,7 +1140,8 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/Personal Agents个人智能体/2026年度AI使用变化复盘（素材归集）",
     "30_资料库/原始资料/未整理｜2026-12-31｜P1证据摘记｜人民邮电报山东电信六耳莱芜政务预审1455件与FDE现场交付",
     "30_资料库/原始资料/未整理｜2026-12-31｜P1证据摘记｜arXiv企业Agent裁判基准23%标签分歧与SOP分型判据",
-    "30_资料库/原始资料/未整理｜2026-12-31｜P1证据摘记｜CaveatBench领域特定冒充攻击使购物Agent误购率75至81.5%"
+    "30_资料库/原始资料/未整理｜2026-12-31｜P1证据摘记｜CaveatBench领域特定冒充攻击使购物Agent误购率75至81.5%",
+    "30_资料库/原始资料/未整理｜2026-12-31｜P1证据摘记｜arXiv DeepWork企业浏览器Agent四层基准与9B RL结果"
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
@@ -1346,7 +1347,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-31｜抖音分享｜2026年终总结：AI改变的和没变的，27年新机会（小天fotos）.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 191803
+   "wordCount": 192267
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -11494,13 +11495,13 @@ window.OBSIDIAN_DATA = {
    "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
    "title": "任务进度工作台｜项目归集索引",
    "updated": "2026-12-31",
-   "updatedTime": "2026-12-31 13:19",
+   "updatedTime": "2026-12-31 13:49",
    "topic": "taskboard",
    "links": [],
    "backlinks": [
     "90_系统与协作/任务面板与知识库/00_总入口.md"
    ],
-   "desc": "<!-- aggregate-digest:9b9f5b0ebe6233471222a8d2e16332ac2421fd2ec47dfb60a2bd31817aecaa59 -->",
+   "desc": "<!-- aggregate-digest:31a1d4990a4f3a6760722603af6b1568fcd00b2db6faf3c7df564e6e2acfd396 -->",
    "wordCount": 3446
   },
   {
@@ -13724,7 +13725,7 @@ window.OBSIDIAN_DATA = {
    "path": "40_专题知识库/生物医疗与生物医药/结直肠癌肝转移案例｜01｜患者画像与端到端就医及试验全流程.md",
    "title": "结直肠癌肝转移案例｜01｜患者画像与端到端就医及试验全流程",
    "updated": "2026-12-31",
-   "updatedTime": "2026-12-31 12:53",
+   "updatedTime": "2026-12-31 13:46",
    "topic": "bio",
    "links": [
     "结直肠癌肝转移案例｜02｜病程时间线与诊疗因果链条（医疗线）",
@@ -13732,7 +13733,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [],
    "desc": "---",
-   "wordCount": 8305
+   "wordCount": 8500
   },
   {
    "path": "40_专题知识库/生物医疗与生物医药/结直肠癌肝转移案例｜02｜病程时间线与诊疗因果链条（医疗线）.md",
@@ -13752,7 +13753,7 @@ window.OBSIDIAN_DATA = {
    "path": "40_专题知识库/生物医疗与生物医药/重大疾病诊疗与临床试验决策方法｜知识提炼.md",
    "title": "重大疾病诊疗与临床试验决策方法｜知识提炼",
    "updated": "2026-12-31",
-   "updatedTime": "2026-12-31 12:53",
+   "updatedTime": "2026-12-31 13:46",
    "topic": "bio",
    "links": [
     "生物医疗与生物医药专题",
@@ -13761,7 +13762,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [],
    "desc": "上级：生物医疗与生物医药专题",
-   "wordCount": 8497
+   "wordCount": 10467
   },
   {
    "path": "40_专题知识库/低空经济/从土地批租到空域资本化：资源变现的类比、约束与待破题口.md",
@@ -27133,6 +27134,19 @@ window.OBSIDIAN_DATA = {
    "wordCount": 2006
   },
   {
+   "path": "30_资料库/原始资料/未整理｜2026-12-31｜P1证据摘记｜arXiv DeepWork企业浏览器Agent四层基准与9B RL结果.md",
+   "title": "DeepWork企业浏览器Agent四层基准：13模型L4 0.0%、0/39，9B安全24/24并19倍降本超越397B",
+   "updated": "2026-12-31",
+   "updatedTime": "2026-12-31 13:30",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 原发布方：arXiv 2612.08483（Retriever AI / rtrvr.ai，Bhavani Kalisetty、Arjun Chintapalli，2026年1",
+   "wordCount": 2001
+  },
+  {
    "path": "30_资料库/原始资料/未整理｜2026-12-31｜P1证据摘记｜arXiv企业Agent裁判基准23%标签分歧与SOP分型判据.md",
    "title": "《The Label Is Not the Truth》：2039次Agent运行23%基准标签与人工SOP合规标注分歧，SOP型裁判按策略/决策程序分型设计",
    "updated": "2026-12-31",
@@ -27539,7 +27553,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "模型与推理",
-   "matched": 104,
+   "matched": 105,
    "status": "已形成"
   },
   {
@@ -27564,7 +27578,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "安全、权限与治理",
-   "matched": 65,
+   "matched": 66,
    "status": "已形成"
   },
   {
@@ -29035,7 +29049,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 194,
-  "fetchedAt": "2026年12月31日 13:29"
+  "fetchedAt": "2026年12月31日 13:56"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -29115,21 +29129,51 @@ window.OBSIDIAN_DATA = {
    "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
    "title": "任务进度工作台｜项目归集索引",
    "updated": "2026-12-31",
-   "updatedTime": "2026-12-31 13:19",
+   "updatedTime": "2026-12-31 13:49",
    "topic": "taskboard",
    "topicName": "任务面板与知识库",
    "wordCount": 3446,
-   "desc": "<!-- aggregate-digest:9b9f5b0ebe6233471222a8d2e16332ac2421fd2ec47dfb60a2bd31817aecaa59 -->"
+   "desc": "<!-- aggregate-digest:31a1d4990a4f3a6760722603af6b1568fcd00b2db6faf3c7df564e6e2acfd396 -->"
   },
   {
    "path": "40_专题知识库/生物医疗与生物医药/结直肠癌肝转移案例｜01｜患者画像与端到端就医及试验全流程.md",
    "title": "结直肠癌肝转移案例｜01｜患者画像与端到端就医及试验全流程",
    "updated": "2026-12-31",
-   "updatedTime": "2026-12-31 12:53",
+   "updatedTime": "2026-12-31 13:46",
    "topic": "bio",
    "topicName": "生物医疗与生物医药",
-   "wordCount": 8305,
+   "wordCount": 8500,
    "desc": "---"
+  },
+  {
+   "path": "40_专题知识库/生物医疗与生物医药/重大疾病诊疗与临床试验决策方法｜知识提炼.md",
+   "title": "重大疾病诊疗与临床试验决策方法｜知识提炼",
+   "updated": "2026-12-31",
+   "updatedTime": "2026-12-31 13:46",
+   "topic": "bio",
+   "topicName": "生物医疗与生物医药",
+   "wordCount": 10467,
+   "desc": "上级：生物医疗与生物医药专题"
+  },
+  {
+   "path": "70_知识流水线/A_原始资料.md",
+   "title": "A_原始资料",
+   "updated": "2026-12-31",
+   "updatedTime": "2026-12-31 13:30",
+   "topic": "pipeline",
+   "topicName": "知识流水线",
+   "wordCount": 192267,
+   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2026-12-31｜P1证据摘记｜arXiv DeepWork企业浏览器Agent四层基准与9B RL结果.md",
+   "title": "DeepWork企业浏览器Agent四层基准：13模型L4 0.0%、0/39，9B安全24/24并19倍降本超越397B",
+   "updated": "2026-12-31",
+   "updatedTime": "2026-12-31 13:30",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 2001,
+   "desc": "- 原发布方：arXiv 2612.08483（Retriever AI / rtrvr.ai，Bhavani Kalisetty、Arjun Chintapalli，2026年1"
   },
   {
    "path": "40_专题知识库/生物医疗与生物医药/结直肠癌肝转移案例｜02｜病程时间线与诊疗因果链条（医疗线）.md",
@@ -29140,16 +29184,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "生物医疗与生物医药",
    "wordCount": 18873,
    "desc": "- 2026 年 4 月患者接受了结肠癌手术，目的是切除肠道里的原发肿瘤以及周围区域淋巴结。"
-  },
-  {
-   "path": "40_专题知识库/生物医疗与生物医药/重大疾病诊疗与临床试验决策方法｜知识提炼.md",
-   "title": "重大疾病诊疗与临床试验决策方法｜知识提炼",
-   "updated": "2026-12-31",
-   "updatedTime": "2026-12-31 12:53",
-   "topic": "bio",
-   "topicName": "生物医疗与生物医药",
-   "wordCount": 8497,
-   "desc": "上级：生物医疗与生物医药专题"
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-31｜微信公众号｜企业级Agent为什么正在批量死亡？（极客公园）.md",
@@ -29210,16 +29244,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "原始资料 / 养料",
    "wordCount": 6306,
    "desc": "- 录入时间：2026-12-31 02:40（UTC+8）。"
-  },
-  {
-   "path": "70_知识流水线/A_原始资料.md",
-   "title": "A_原始资料",
-   "updated": "2026-12-31",
-   "updatedTime": "2026-12-31 11:06",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 191803,
-   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
   },
   {
    "path": "30_资料库/原始资料/附件｜2026-12-31｜抖音分享｜小天fotos年度AI变化ASR/raw-20261231-006_逐字稿_带时间戳.md",
