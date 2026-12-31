@@ -1,7 +1,49 @@
 window.AI_DAILY_INSIGHTS = {
-  "updated": "2026-12-28",
-  "edition": "AI 按结果收费，先约定什么算办成",
+  "updated": "2026-12-31",
+  "edition": "Agent 的评测高分，可能掩盖真正的交付错误",
   "cards": [
+    {
+      "id": "agent-eval-real-behavior",
+      "topic": "生产级 Agent · 交付评测",
+      "title": "Agent 的评测高分，可能掩盖真正的交付错误",
+      "why": "Manus 在469份研究报告中，抽查摘要和结论未发现事实错误，但抽查正文后发现117份含错误。Lyft 原先用过于配合的模拟用户，离线通过率一度超过90%，后来改用真实语料和更难缠的模拟用户。两者都说明要把评测样本、具体失败行为和线上结果对齐，不能用一个总分给 Agent 放行。",
+      "watch": "用真实业务失败案例建独立通过/失败判据：事实依据、字段写入、越权修改和升级人工；检查评测是否能识别真实失败，再逐步放量。",
+      "sources": [
+        {
+          "title": "Manus 工程博客｜跨任务评估模型",
+          "url": "https://manus.im/zh-cn/blog/how-manus-evaluates-models-across-tasks",
+          "note": "469份报告的正文抽检发现117份有事实错误；另有50项多轮网页任务基准。厂商工程自述，未提供独立审计。",
+          "priority": "P1"
+        },
+        {
+          "title": "LangChain × Lyft｜生产客服 Agent 评测实践",
+          "url": "https://www.langchain.com/blog/customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone-and-latam-airlines",
+          "note": "早期模拟用户过于配合，离线通过率超90%；后来用真实语料、行为级判据和5%–10%灰度。公司经验，未披露校准后的离线通过率或节省成本。",
+          "priority": "P1"
+        }
+      ]
+    },
+    {
+      "id": "fde-delivery-contract-vs-operation",
+      "topic": "企业 Agent · FDE 交付商业化",
+      "title": "小团队快速签约之后，还要证明能持续办成真实业务",
+      "why": "新华日报财经报道五人团队20个工作日为券商搭建16个智能体、合同六位数，但未披露上线后效果。莱芜政务预审则公开了两个月1455件的运行量及15分钟缩到约2分钟的单件时长，并由窗口人员终审。二者衡量的是不同阶段：小团队快速搭建与签约是一关，交付后持续办成真实业务是另一关。",
+      "watch": "把报价拆成场景交付与上线验收：先明确实际任务量、错误类型、人工复核、维护成本；拿到首家真实运行结果后再验证第二家能否低成本复制。",
+      "sources": [
+        {
+          "title": "新华日报财经｜AI 应用四份账本",
+          "url": "https://www.xhby.net/content/s6b34d0f9e4b0246e95057d4a.html",
+          "note": "创始人受访称五人团队20个工作日搭建16个智能体、六位数合同；未披露验收、回款和独立核实结果。",
+          "priority": "P1"
+        },
+        {
+          "title": "人民邮电报｜莱芜政务智能预审",
+          "url": "https://www.cnii.com.cn/rmydb/202612/t20261230_777213.html",
+          "note": "项目方披露两个月1455件，单件约15→2分钟；附件比对与文书实质校验准确率不同，人工终审仍保留，未提供对照组及独立审计。",
+          "priority": "P1"
+        }
+      ]
+    },
     {
       "id": "agent-outcome-billing-acceptance",
       "topic": "企业 Agent · 商业化",
@@ -84,88 +126,47 @@ window.AI_DAILY_INSIGHTS = {
           "note": "Razorpay 公布可在支持的入口接多品牌目录、结账与 UPI；5,000+ 是其公布的覆盖口径，不是实际成交规模。"
         }
       ]
-    },
-    {
-      "id": "agent-self-build-trust-cost",
-      "topic": "企业 Agent · 自建与采购",
-      "title": "Agent 一天能跑，能放心交给它做，要另算一笔账",
-      "why": "SaaStr 自建 CRM 的只读原型一天做出，逐步放权花了一年、500–1,000 小时，大部分在检查而不是写代码。OffDeal 用现成 SDK 替换 12 条以上易断的流程，把自建集中在买家寻源等行业方法上。做采购或报价时，把通用底座和独有业务能力分开；算力费不能代替验收、维护和业务人员的复核工时。",
-      "watch": "报价把只读试跑、写入试点和正式放权分成不同验收节点。选一个常规流程和一个差异化流程，以相同质量比较复核时间、失败返工和维护成本后，再决定采购还是自建。",
-      "sources": [
-        {
-          "title": "SaaStr｜自建 CRM 与营收 Agent 复盘",
-          "url": "https://www.saastr.com/we-vibe-coded-our-own-crm/",
-          "note": "创始人自报约 500 美元/月硬成本；500–1,000 小时主要花在检查与建立信任，时间成本不是现金支出，也不是行业均值。",
-          "priority": "P1"
-        },
-        {
-          "title": "Anthropic｜OffDeal 的并购顾问 Agent",
-          "url": "https://claude.com/customers/offdeal",
-          "note": "客户案例披露 12+ 流程合并、内部评测 25% 到 85%。买家名单约 200 美元是算力费用，不含研发维护，不能直接当全成本。",
-          "priority": "P1"
-        }
-      ]
-    },
-    {
-      "id": "agent-authorization-at-execution",
-      "topic": "生产级 Agent · 授权与撤权",
-      "title": "Agent 的暂停按钮，必须能挡住下一次工具调用",
-      "why": "仅在启动时检查权限，管不住已经在运行的任务。Hyland 和 AWS 在启动前、工具调用前都核验已审批的版本及权限，暂停后旧任务的下一次工具调用也被拒。CNCF 的独立演示把赔付限额和权限变更挡在平台层。交付验收因此要加一项：运行到一半撤权，下一笔写入或外发是否可靠失败。",
-      "watch": "用一个正在跑的测试任务撤销工具权限，验下一次请求是否被拦、恢复授权后是否有记录。已发出去的动作要另配取消或补偿流程，不能指望按暂停就回滚。",
-      "sources": [
-        {
-          "title": "AWS × Hyland｜启动与工具调用双检查原型",
-          "url": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/",
-          "note": "原型通过 11 项自定义检查，验证暂停和撤销可挡后续调用；已发出的调用不会被取消。尚非生产部署。",
-          "priority": "P1"
-        },
-        {
-          "title": "CNCF｜由平台约束 Agent 的高风险操作",
-          "url": "https://www.cncf.io/blog/2026/12/15/the-platform-must-account-for-what-its-agents-do/",
-          "note": "独立演示把赔付上限及禁止 Agent 改权限放在平台侧；未给出生产故障率或撤权时延。",
-          "priority": "P2"
-        }
-      ]
     }
   ],
   "feishuIds": [
-    "agent-outcome-billing-acceptance"
+    "agent-eval-real-behavior",
+    "fde-delivery-contract-vs-operation"
   ],
   "trendGroups": [
     {
+      "id": "governance",
+      "label": "Agent 可靠性",
+      "heading": "评测要反映真实失败，放量要看业务结果",
+      "summary": "用真实失败校准单项判据和灰度门禁；增长实验仍须同时看业务指标与风险底线。",
+      "cardIds": [
+        "agent-eval-real-behavior",
+        "agent-growth-online-guardrails"
+      ]
+    },
+    {
       "id": "agent-commercialization",
       "label": "Agent 商业化",
-      "heading": "先定义办成，再谈按结果付费",
-      "summary": "账单里的结果不一定是业务办结。先区分自动办结、流程转人工与再次求助，再比较供应商的报价。",
+      "heading": "先约定业务验收，再谈报价与交付规模",
+      "summary": "合同和搭建速度不等于落地效益；分清自动办结、移交与人工补办，核对上线运行结果。",
       "cardIds": [
+        "fde-delivery-contract-vs-operation",
         "agent-outcome-billing-acceptance"
       ]
     },
     {
       "id": "delivery",
       "label": "研发与交付",
-      "heading": "Agent 能做交付，也能查异常；高风险处置仍由人负责",
-      "summary": "保留基线和可回溯的证据，让 Agent 先定位回归或对账差异，再由人处理。采购与自建仍要把复核、返工和维护算进每件验收通过的成本。",
+      "heading": "让 Agent 查清异常，保留复核责任",
+      "summary": "核实回归与对账差异的真实证据，再由人处理高风险变更。",
       "cardIds": [
-        "agent-delivery-review-capacity",
-        "agent-self-build-trust-cost"
-      ]
-    },
-    {
-      "id": "governance",
-      "label": "Agent 可靠性",
-      "heading": "Agent 的放权要能撤，实验能不能放量要看结果",
-      "summary": "运行中撤权要拦住下一次调用；增长实验不能只看产量，须同时核对真实业务指标和风险底线。",
-      "cardIds": [
-        "agent-growth-online-guardrails",
-        "agent-authorization-at-execution"
+        "agent-delivery-review-capacity"
       ]
     },
     {
       "id": "commerce",
       "label": "AI 电商",
       "heading": "先进入买家的候选，再决定交易由谁完成",
-      "summary": "外贸的规格、起订量和交期影响 AI 能否选到你；消费端则要分清推荐入口和收银台。",
+      "summary": "规格、起订量和交期影响 AI 是否选到供应商；消费端分清推荐入口与收银台。",
       "cardIds": [
         "agent-commerce-checkout-control"
       ]

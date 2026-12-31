@@ -1,6 +1,6 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2026-12-31",
- "generatedTime": "2026-12-31 07:55",
+ "generatedTime": "2026-12-31 09:55",
  "rootTitle": "徐总的知识库",
  "weeklyPages": 27,
  "weeklyChanges": 820,
@@ -358,7 +358,7 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-31",
-   "updatedTime": "2026-12-31 07:35",
+   "updatedTime": "2026-12-31 09:25",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -1344,7 +1344,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-31｜抖音分享｜收藏视频待定位：一位创作者复盘这一年使用AI的变化（口述线索）.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 191013
+   "wordCount": 191065
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -11489,13 +11489,13 @@ window.OBSIDIAN_DATA = {
    "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
    "title": "任务进度工作台｜项目归集索引",
    "updated": "2026-12-31",
-   "updatedTime": "2026-12-31 05:49",
+   "updatedTime": "2026-12-31 08:19",
    "topic": "taskboard",
    "links": [],
    "backlinks": [
     "90_系统与协作/任务面板与知识库/00_总入口.md"
    ],
-   "desc": "<!-- aggregate-digest:3fd5a8d069489ddeb5af282db5af064827de6c82df0a43fea110e83502671f1c -->",
+   "desc": "<!-- aggregate-digest:e0e1bfe57f2790fe9bbd4b8acd0a8eee7a4f49fb93b50f3a5186a6859d2fb7f2 -->",
    "wordCount": 3445
   },
   {
@@ -27177,7 +27177,7 @@ window.OBSIDIAN_DATA = {
    "path": "30_资料库/原始资料/未整理｜2026-12-31｜抖音分享｜收藏视频待定位：一位创作者复盘这一年使用AI的变化（口述线索）.md",
    "title": "收藏视频待定位：一位创作者复盘这一年使用AI的变化（口述线索）",
    "updated": "2026-12-31",
-   "updatedTime": "2026-12-31 07:35",
+   "updatedTime": "2026-12-31 09:25",
    "topic": "raw",
    "links": [
     "40_专题知识库/AI/Personal Agents个人智能体/2026年度AI使用变化复盘（素材归集）",
@@ -27189,7 +27189,7 @@ window.OBSIDIAN_DATA = {
     "70_知识流水线/A_原始资料.md"
    ],
    "desc": "- 录入时间：2026-12-31 02:40（UTC+8）。",
-   "wordCount": 1905
+   "wordCount": 2069
   },
   {
    "path": "30_资料库/原始资料/部分回流｜2026-11-15｜用户提供｜企业级Agent与通用Agent分界线：身份授权执行审计恢复控制链与WorkBuddy×ADP权限对照（ChatGPT总结）.md",
@@ -28878,7 +28878,7 @@ window.OBSIDIAN_DATA = {
  ],
  "tasks": {
   "summary": {
-   "in_progress": 33,
+   "in_progress": 34,
    "todo": 36,
    "in_review": 25,
    "blocked": 1
@@ -28927,8 +28927,8 @@ window.OBSIDIAN_DATA = {
     "assignee": "Codex"
    }
   ],
-  "total": 193,
-  "fetchedAt": "2026年12月31日 07:55"
+  "total": 194,
+  "fetchedAt": "2026年12月31日 09:55"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -29008,31 +29008,31 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2026-12-31",
-   "updatedTime": "2026-12-31 07:35",
+   "updatedTime": "2026-12-31 09:25",
    "topic": "pipeline",
    "topicName": "知识流水线",
-   "wordCount": 191013,
+   "wordCount": 191065,
    "desc": "前序：70知识流水线/00采集与发现（采集台账）"
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-31｜抖音分享｜收藏视频待定位：一位创作者复盘这一年使用AI的变化（口述线索）.md",
    "title": "收藏视频待定位：一位创作者复盘这一年使用AI的变化（口述线索）",
    "updated": "2026-12-31",
-   "updatedTime": "2026-12-31 07:35",
+   "updatedTime": "2026-12-31 09:25",
    "topic": "raw",
    "topicName": "原始资料 / 养料",
-   "wordCount": 1905,
+   "wordCount": 2069,
    "desc": "- 录入时间：2026-12-31 02:40（UTC+8）。"
   },
   {
    "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
    "title": "任务进度工作台｜项目归集索引",
    "updated": "2026-12-31",
-   "updatedTime": "2026-12-31 05:49",
+   "updatedTime": "2026-12-31 08:19",
    "topic": "taskboard",
    "topicName": "任务面板与知识库",
    "wordCount": 3445,
-   "desc": "<!-- aggregate-digest:3fd5a8d069489ddeb5af282db5af064827de6c82df0a43fea110e83502671f1c -->"
+   "desc": "<!-- aggregate-digest:e0e1bfe57f2790fe9bbd4b8acd0a8eee7a4f49fb93b50f3a5186a6859d2fb7f2 -->"
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-31｜P1证据摘记｜人民邮电报山东电信六耳莱芜政务预审1455件与FDE现场交付.md",
