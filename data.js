@@ -1,6 +1,6 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2027-01-02",
- "generatedTime": "2027-01-02 03:23",
+ "generatedTime": "2027-01-02 05:23",
  "rootTitle": "徐总的知识库",
  "weeklyPages": 24,
  "weeklyChanges": 847,
@@ -11556,13 +11556,13 @@ window.OBSIDIAN_DATA = {
    "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
    "title": "任务进度工作台｜项目归集索引",
    "updated": "2027-01-02",
-   "updatedTime": "2027-01-02 01:50",
+   "updatedTime": "2027-01-02 04:20",
    "topic": "taskboard",
    "links": [],
    "backlinks": [
     "90_系统与协作/任务面板与知识库/00_总入口.md"
    ],
-   "desc": "<!-- aggregate-digest:657f0ee932a42a0b6ee03eaaed5326d922776f61aad47fb49d6e976527f76c8a -->",
+   "desc": "<!-- aggregate-digest:c8b1781160534218ad553ff26c1c743c8cbfac58780d04dc67f0025669a2afd1 -->",
    "wordCount": 3437
   },
   {
@@ -29440,7 +29440,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 194,
-  "fetchedAt": "2027年1月2日 03:23"
+  "fetchedAt": "2027年1月2日 05:23"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -29520,11 +29520,11 @@ window.OBSIDIAN_DATA = {
    "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
    "title": "任务进度工作台｜项目归集索引",
    "updated": "2027-01-02",
-   "updatedTime": "2027-01-02 01:50",
+   "updatedTime": "2027-01-02 04:20",
    "topic": "taskboard",
    "topicName": "任务面板与知识库",
    "wordCount": 3437,
-   "desc": "<!-- aggregate-digest:657f0ee932a42a0b6ee03eaaed5326d922776f61aad47fb49d6e976527f76c8a -->"
+   "desc": "<!-- aggregate-digest:c8b1781160534218ad553ff26c1c743c8cbfac58780d04dc67f0025669a2afd1 -->"
   },
   {
    "path": "30_资料库/原始资料/未整理｜2027-01-02｜AI-0102-02｜arXiv｜TrustContrast多智能体信任边界最小对照基准与CoT放行悖论.md",
