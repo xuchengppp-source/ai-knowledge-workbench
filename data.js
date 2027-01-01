@@ -1,6 +1,6 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2027-01-01",
- "generatedTime": "2027-01-01 11:21",
+ "generatedTime": "2027-01-01 13:21",
  "rootTitle": "徐总的知识库",
  "weeklyPages": 43,
  "weeklyChanges": 885,
@@ -11533,13 +11533,13 @@ window.OBSIDIAN_DATA = {
    "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
    "title": "任务进度工作台｜项目归集索引",
    "updated": "2027-01-01",
-   "updatedTime": "2027-01-01 10:50",
+   "updatedTime": "2027-01-01 13:20",
    "topic": "taskboard",
    "links": [],
    "backlinks": [
     "90_系统与协作/任务面板与知识库/00_总入口.md"
    ],
-   "desc": "<!-- aggregate-digest:622ee63f42fde4f895beb63e5984c91080d0c9b47846a28136b666c1788c3f23 -->",
+   "desc": "<!-- aggregate-digest:8c7dd82019813966794f59dcdaf646a65f4d50c46c2f88dceab37379ec69c1ed -->",
    "wordCount": 3385
   },
   {
@@ -27893,7 +27893,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "业务交付与 FDE",
-   "matched": 125,
+   "matched": 124,
    "status": "已形成"
   },
   {
@@ -29354,7 +29354,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 194,
-  "fetchedAt": "2027年1月1日 11:21"
+  "fetchedAt": "2027年1月1日 13:21"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -29434,11 +29434,11 @@ window.OBSIDIAN_DATA = {
    "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
    "title": "任务进度工作台｜项目归集索引",
    "updated": "2027-01-01",
-   "updatedTime": "2027-01-01 10:50",
+   "updatedTime": "2027-01-01 13:20",
    "topic": "taskboard",
    "topicName": "任务面板与知识库",
    "wordCount": 3385,
-   "desc": "<!-- aggregate-digest:622ee63f42fde4f895beb63e5984c91080d0c9b47846a28136b666c1788c3f23 -->"
+   "desc": "<!-- aggregate-digest:8c7dd82019813966794f59dcdaf646a65f4d50c46c2f88dceab37379ec69c1ed -->"
   },
   {
    "path": "70_知识流水线/A_原始资料.md",
