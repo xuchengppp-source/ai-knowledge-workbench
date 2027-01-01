@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2027-01-01",
- "generatedTime": "2027-01-01 09:21",
+ "generatedTime": "2027-01-01 11:21",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 41,
- "weeklyChanges": 883,
+ "weeklyPages": 43,
+ "weeklyChanges": 885,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2026-12-31｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 688
+   "count": 690
   }
  ],
  "nodes": [
@@ -359,7 +359,7 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2027-01-01",
-   "updatedTime": "2027-01-01 05:34",
+   "updatedTime": "2027-01-01 09:24",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -1158,7 +1158,9 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-13｜王吉伟｜Agent查库四层纵深与阿里DMS 12000 Agent四态治理",
     "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-14｜arXiv｜ProtoGuard形式协议与运行时治理GCR4.1升至98.9",
     "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-15｜arXiv｜SignoffBench审批摘要19产品审计与45错误放行",
-    "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-16｜arXiv｜Second Look执行前复核时机与信息差异实测"
+    "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-16｜arXiv｜Second Look执行前复核时机与信息差异实测",
+    "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-32｜arXiv｜A2A任务绑定claim丰富认证ProVerif六属性与425测试",
+    "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-33｜arXiv｜Auth2State记忆授权基准与Mem0默认写入37至57点合规落差"
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
@@ -1364,7 +1366,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-31｜抖音分享｜2026年终总结：AI改变的和没变的，27年新机会（小天fotos）.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 197562
+   "wordCount": 198340
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -11531,14 +11533,14 @@ window.OBSIDIAN_DATA = {
    "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
    "title": "任务进度工作台｜项目归集索引",
    "updated": "2027-01-01",
-   "updatedTime": "2027-01-01 09:20",
+   "updatedTime": "2027-01-01 10:50",
    "topic": "taskboard",
    "links": [],
    "backlinks": [
     "90_系统与协作/任务面板与知识库/00_总入口.md"
    ],
-   "desc": "<!-- aggregate-digest:4bd31ba7a4914b2596f439654383223ec39c1ad37dc9099ab750499b0c61d69e -->",
-   "wordCount": 3446
+   "desc": "<!-- aggregate-digest:622ee63f42fde4f895beb63e5984c91080d0c9b47846a28136b666c1788c3f23 -->",
+   "wordCount": 3385
   },
   {
    "path": "90_系统与协作/任务面板与知识库/任务面板与Obsidian同步.md",
@@ -27581,6 +27583,32 @@ window.OBSIDIAN_DATA = {
    "wordCount": 941
   },
   {
+   "path": "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-32｜arXiv｜A2A任务绑定claim丰富认证ProVerif六属性与425测试.md",
+   "title": "P1 证据摘记｜A2A 任务绑定、claim 丰富的 Agent Client 认证机制",
+   "updated": "2027-01-01",
+   "updatedTime": "2027-01-01 09:24",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 本轮稳定标识：AI-0101-32（raw-20270101-010）",
+   "wordCount": 1865
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-33｜arXiv｜Auth2State记忆授权基准与Mem0默认写入37至57点合规落差.md",
+   "title": "P1 证据摘记｜Auth2State：LLM Agent 记忆的个性化授权与 Mem0 默认写入落差",
+   "updated": "2027-01-01",
+   "updatedTime": "2027-01-01 09:24",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 本轮稳定标识：AI-0101-33（raw-20270101-011）",
+   "wordCount": 1607
+  },
+  {
    "path": "30_资料库/原始资料/部分回流｜2026-11-15｜用户提供｜企业级Agent与通用Agent分界线：身份授权执行审计恢复控制链与WorkBuddy×ADP权限对照（ChatGPT总结）.md",
    "title": "企业级 Agent 与个人通用 Agent 分界线：身份—授权—执行—审计—恢复控制链与 WorkBuddy×ADP 权限对照（ChatGPT 总结）",
    "updated": "2026-12-13",
@@ -27850,7 +27878,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "记忆与上下文",
-   "matched": 34,
+   "matched": 35,
    "status": "已形成"
   },
   {
@@ -27865,7 +27893,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "业务交付与 FDE",
-   "matched": 124,
+   "matched": 125,
    "status": "已形成"
   },
   {
@@ -29326,7 +29354,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 194,
-  "fetchedAt": "2027年1月1日 09:21"
+  "fetchedAt": "2027年1月1日 11:21"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -29406,11 +29434,41 @@ window.OBSIDIAN_DATA = {
    "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
    "title": "任务进度工作台｜项目归集索引",
    "updated": "2027-01-01",
-   "updatedTime": "2027-01-01 09:20",
+   "updatedTime": "2027-01-01 10:50",
    "topic": "taskboard",
    "topicName": "任务面板与知识库",
-   "wordCount": 3446,
-   "desc": "<!-- aggregate-digest:4bd31ba7a4914b2596f439654383223ec39c1ad37dc9099ab750499b0c61d69e -->"
+   "wordCount": 3385,
+   "desc": "<!-- aggregate-digest:622ee63f42fde4f895beb63e5984c91080d0c9b47846a28136b666c1788c3f23 -->"
+  },
+  {
+   "path": "70_知识流水线/A_原始资料.md",
+   "title": "A_原始资料",
+   "updated": "2027-01-01",
+   "updatedTime": "2027-01-01 09:24",
+   "topic": "pipeline",
+   "topicName": "知识流水线",
+   "wordCount": 198340,
+   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-32｜arXiv｜A2A任务绑定claim丰富认证ProVerif六属性与425测试.md",
+   "title": "P1 证据摘记｜A2A 任务绑定、claim 丰富的 Agent Client 认证机制",
+   "updated": "2027-01-01",
+   "updatedTime": "2027-01-01 09:24",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 1865,
+   "desc": "- 本轮稳定标识：AI-0101-32（raw-20270101-010）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-33｜arXiv｜Auth2State记忆授权基准与Mem0默认写入37至57点合规落差.md",
+   "title": "P1 证据摘记｜Auth2State：LLM Agent 记忆的个性化授权与 Mem0 默认写入落差",
+   "updated": "2027-01-01",
+   "updatedTime": "2027-01-01 09:24",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 1607,
+   "desc": "- 本轮稳定标识：AI-0101-33（raw-20270101-011）"
   },
   {
    "path": "10_个人生活与个人管理/徐总每日随记/月度复盘/2026-12月度复盘.md",
@@ -29431,16 +29489,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "徐总每日随记",
    "wordCount": 1342,
    "desc": "- 类型：个人日程 / 起床提醒 / 电话提醒链路测试"
-  },
-  {
-   "path": "70_知识流水线/A_原始资料.md",
-   "title": "A_原始资料",
-   "updated": "2027-01-01",
-   "updatedTime": "2027-01-01 05:34",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 197562,
-   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
   },
   {
    "path": "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-13｜王吉伟｜Agent查库四层纵深与阿里DMS 12000 Agent四态治理.md",
