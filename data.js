@@ -1,6 +1,6 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2027-01-01",
- "generatedTime": "2027-01-01 23:01",
+ "generatedTime": "2027-01-01 23:22",
  "rootTitle": "徐总的知识库",
  "weeklyPages": 44,
  "weeklyChanges": 889,
@@ -11553,13 +11553,13 @@ window.OBSIDIAN_DATA = {
    "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
    "title": "任务进度工作台｜项目归集索引",
    "updated": "2027-01-01",
-   "updatedTime": "2027-01-01 22:50",
+   "updatedTime": "2027-01-01 23:20",
    "topic": "taskboard",
    "links": [],
    "backlinks": [
     "90_系统与协作/任务面板与知识库/00_总入口.md"
    ],
-   "desc": "<!-- aggregate-digest:a0bd77715abacd0032149f9b2df6f479eae12a88892b6fe36cd480b81458d91c -->",
+   "desc": "<!-- aggregate-digest:08b6fa8f0ba7ea78b7608aee12e5ac9fde4716e0bb7d08d224597a3ef83da80b -->",
    "wordCount": 3441
   },
   {
@@ -27913,7 +27913,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "业务交付与 FDE",
-   "matched": 124,
+   "matched": 125,
    "status": "已形成"
   },
   {
@@ -29374,7 +29374,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 194,
-  "fetchedAt": "2027年1月1日 23:01"
+  "fetchedAt": "2027年1月1日 23:22"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -29451,6 +29451,16 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
+   "title": "任务进度工作台｜项目归集索引",
+   "updated": "2027-01-01",
+   "updatedTime": "2027-01-01 23:20",
+   "topic": "taskboard",
+   "topicName": "任务面板与知识库",
+   "wordCount": 3441,
+   "desc": "<!-- aggregate-digest:08b6fa8f0ba7ea78b7608aee12e5ac9fde4716e0bb7d08d224597a3ef83da80b -->"
+  },
+  {
    "path": "70_知识流水线/每日学习整理/2027-01-01｜AI知识增量整理.md",
    "title": "2027-01-01｜AI知识增量整理",
    "updated": "2027-01-01",
@@ -29459,16 +29469,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "知识流水线",
    "wordCount": 11165,
    "desc": "- 日期：2027-01-01（周五，元旦）"
-  },
-  {
-   "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
-   "title": "任务进度工作台｜项目归集索引",
-   "updated": "2027-01-01",
-   "updatedTime": "2027-01-01 22:50",
-   "topic": "taskboard",
-   "topicName": "任务面板与知识库",
-   "wordCount": 3441,
-   "desc": "<!-- aggregate-digest:a0bd77715abacd0032149f9b2df6f479eae12a88892b6fe36cd480b81458d91c -->"
   },
   {
    "path": "40_专题知识库/生物医疗与生物医药/结直肠癌肝转移案例｜02｜病程时间线与诊疗因果链条（医疗线）.md",
