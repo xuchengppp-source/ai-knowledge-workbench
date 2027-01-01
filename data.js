@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2027-01-02",
- "generatedTime": "2027-01-02 05:23",
+ "generatedTime": "2027-01-02 07:23",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 24,
- "weeklyChanges": 847,
+ "weeklyPages": 27,
+ "weeklyChanges": 850,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2027-01-01｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 693
+   "count": 696
   }
  ],
  "nodes": [
@@ -360,7 +360,7 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2027-01-02",
-   "updatedTime": "2027-01-02 01:34",
+   "updatedTime": "2027-01-02 05:31",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -1164,7 +1164,10 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-33｜arXiv｜Auth2State记忆授权基准与Mem0默认写入37至57点合规落差",
     "30_资料库/原始资料/未整理｜2027-01-02｜AI-0102-01｜arXiv｜两解析器一次工具调用治理层与执行参数分歧实测",
     "30_资料库/原始资料/未整理｜2027-01-02｜AI-0102-02｜arXiv｜TrustContrast多智能体信任边界最小对照基准与CoT放行悖论",
-    "30_资料库/原始资料/未整理｜2027-01-02｜AI-0102-03｜路演时间｜智能体结果付费合同账期与三档观察口径"
+    "30_资料库/原始资料/未整理｜2027-01-02｜AI-0102-03｜路演时间｜智能体结果付费合同账期与三档观察口径",
+    "30_资料库/原始资料/未整理｜2027-01-02｜AI-0102-16｜arXiv｜PersonalOSWorld持久个人智能体跨会话基准与授权悬崖",
+    "30_资料库/原始资料/未整理｜2027-01-02｜AI-0102-17｜arXiv｜EarliestBlame最小权限工具调用最早归因与运行时LEAP",
+    "30_资料库/原始资料/未整理｜2027-01-02｜AI-0102-18｜中国经营报｜智能体交付结果付费与银行营销实测账本"
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
@@ -1370,7 +1373,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-31｜抖音分享｜2026年终总结：AI改变的和没变的，27年新机会（小天fotos）.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 199420
+   "wordCount": 200505
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -27695,6 +27698,45 @@ window.OBSIDIAN_DATA = {
    "wordCount": 1901
   },
   {
+   "path": "30_资料库/原始资料/未整理｜2027-01-02｜AI-0102-16｜arXiv｜PersonalOSWorld持久个人智能体跨会话基准与授权悬崖.md",
+   "title": "P1 证据摘记｜PersonalOSWorld：真实桌面环境中的持久个人智能体基准",
+   "updated": "2027-01-02",
+   "updatedTime": "2027-01-02 05:31",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 本轮稳定标识：AI-0102-16（raw-20270102-004）",
+   "wordCount": 1727
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2027-01-02｜AI-0102-17｜arXiv｜EarliestBlame最小权限工具调用最早归因与运行时LEAP.md",
+   "title": "P1 证据摘记｜When Agents Make Sensitive Access Necessary：最小权限工具使用的最早归因",
+   "updated": "2027-01-02",
+   "updatedTime": "2027-01-02 05:31",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 本轮稳定标识：AI-0102-17（raw-20270102-005）",
+   "wordCount": 1723
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2027-01-02｜AI-0102-18｜中国经营报｜智能体交付结果付费与银行营销实测账本.md",
+   "title": "P1 证据摘记｜迎接价值兑现：智能体迈向「交付结果」",
+   "updated": "2027-01-02",
+   "updatedTime": "2027-01-02 05:31",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 本轮稳定标识：AI-0102-18（raw-20270102-006）",
+   "wordCount": 1431
+  },
+  {
    "path": "30_资料库/原始资料/部分回流｜2026-11-15｜用户提供｜企业级Agent与通用Agent分界线：身份授权执行审计恢复控制链与WorkBuddy×ADP权限对照（ChatGPT总结）.md",
    "title": "企业级 Agent 与个人通用 Agent 分界线：身份—授权—执行—审计—恢复控制链与 WorkBuddy×ADP 权限对照（ChatGPT 总结）",
    "updated": "2026-12-13",
@@ -27969,7 +28011,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "安全、权限与治理",
-   "matched": 71,
+   "matched": 72,
    "status": "已形成"
   },
   {
@@ -27979,7 +28021,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "业务交付与 FDE",
-   "matched": 124,
+   "matched": 125,
    "status": "已形成"
   },
   {
@@ -29440,7 +29482,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 194,
-  "fetchedAt": "2027年1月2日 05:23"
+  "fetchedAt": "2027年1月2日 07:23"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -29517,6 +29559,46 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "70_知识流水线/A_原始资料.md",
+   "title": "A_原始资料",
+   "updated": "2027-01-02",
+   "updatedTime": "2027-01-02 05:31",
+   "topic": "pipeline",
+   "topicName": "知识流水线",
+   "wordCount": 200505,
+   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2027-01-02｜AI-0102-16｜arXiv｜PersonalOSWorld持久个人智能体跨会话基准与授权悬崖.md",
+   "title": "P1 证据摘记｜PersonalOSWorld：真实桌面环境中的持久个人智能体基准",
+   "updated": "2027-01-02",
+   "updatedTime": "2027-01-02 05:31",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 1727,
+   "desc": "- 本轮稳定标识：AI-0102-16（raw-20270102-004）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2027-01-02｜AI-0102-17｜arXiv｜EarliestBlame最小权限工具调用最早归因与运行时LEAP.md",
+   "title": "P1 证据摘记｜When Agents Make Sensitive Access Necessary：最小权限工具使用的最早归因",
+   "updated": "2027-01-02",
+   "updatedTime": "2027-01-02 05:31",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 1723,
+   "desc": "- 本轮稳定标识：AI-0102-17（raw-20270102-005）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2027-01-02｜AI-0102-18｜中国经营报｜智能体交付结果付费与银行营销实测账本.md",
+   "title": "P1 证据摘记｜迎接价值兑现：智能体迈向「交付结果」",
+   "updated": "2027-01-02",
+   "updatedTime": "2027-01-02 05:31",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 1431,
+   "desc": "- 本轮稳定标识：AI-0102-18（raw-20270102-006）"
+  },
+  {
    "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
    "title": "任务进度工作台｜项目归集索引",
    "updated": "2027-01-02",
@@ -29545,16 +29627,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "原始资料 / 养料",
    "wordCount": 1901,
    "desc": "- 本轮稳定标识：AI-0102-03（raw-20270102-003）"
-  },
-  {
-   "path": "70_知识流水线/A_原始资料.md",
-   "title": "A_原始资料",
-   "updated": "2027-01-02",
-   "updatedTime": "2027-01-02 01:34",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 199420,
-   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
   },
   {
    "path": "30_资料库/原始资料/未整理｜2027-01-02｜AI-0102-01｜arXiv｜两解析器一次工具调用治理层与执行参数分歧实测.md",
