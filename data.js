@@ -1,6 +1,6 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2027-01-01",
- "generatedTime": "2027-01-01 19:21",
+ "generatedTime": "2027-01-01 21:22",
  "rootTitle": "徐总的知识库",
  "weeklyPages": 43,
  "weeklyChanges": 885,
@@ -11533,14 +11533,14 @@ window.OBSIDIAN_DATA = {
    "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
    "title": "任务进度工作台｜项目归集索引",
    "updated": "2027-01-01",
-   "updatedTime": "2027-01-01 19:20",
+   "updatedTime": "2027-01-01 19:50",
    "topic": "taskboard",
    "links": [],
    "backlinks": [
     "90_系统与协作/任务面板与知识库/00_总入口.md"
    ],
-   "desc": "<!-- aggregate-digest:f16db73eb77b8e9136afccfce0ce2feacd08e292b42f3b437a69022417bc75f5 -->",
-   "wordCount": 3446
+   "desc": "<!-- aggregate-digest:ef1b1685f4327078b93ae44be57e4a34fbfac54f2d14ae1b1b2895df69a6f529 -->",
+   "wordCount": 3441
   },
   {
    "path": "90_系统与协作/任务面板与知识库/任务面板与Obsidian同步.md",
@@ -29354,7 +29354,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 194,
-  "fetchedAt": "2027年1月1日 19:21"
+  "fetchedAt": "2027年1月1日 21:22"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -29434,11 +29434,11 @@ window.OBSIDIAN_DATA = {
    "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
    "title": "任务进度工作台｜项目归集索引",
    "updated": "2027-01-01",
-   "updatedTime": "2027-01-01 19:20",
+   "updatedTime": "2027-01-01 19:50",
    "topic": "taskboard",
    "topicName": "任务面板与知识库",
-   "wordCount": 3446,
-   "desc": "<!-- aggregate-digest:f16db73eb77b8e9136afccfce0ce2feacd08e292b42f3b437a69022417bc75f5 -->"
+   "wordCount": 3441,
+   "desc": "<!-- aggregate-digest:ef1b1685f4327078b93ae44be57e4a34fbfac54f2d14ae1b1b2895df69a6f529 -->"
   },
   {
    "path": "40_专题知识库/生物医疗与生物医药/结直肠癌肝转移案例｜02｜病程时间线与诊疗因果链条（医疗线）.md",
