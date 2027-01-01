@@ -1,6 +1,6 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2027-01-01",
- "generatedTime": "2027-01-01 13:21",
+ "generatedTime": "2027-01-01 15:21",
  "rootTitle": "徐总的知识库",
  "weeklyPages": 43,
  "weeklyChanges": 885,
@@ -11533,14 +11533,14 @@ window.OBSIDIAN_DATA = {
    "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
    "title": "任务进度工作台｜项目归集索引",
    "updated": "2027-01-01",
-   "updatedTime": "2027-01-01 13:20",
+   "updatedTime": "2027-01-01 15:20",
    "topic": "taskboard",
    "links": [],
    "backlinks": [
     "90_系统与协作/任务面板与知识库/00_总入口.md"
    ],
-   "desc": "<!-- aggregate-digest:8c7dd82019813966794f59dcdaf646a65f4d50c46c2f88dceab37379ec69c1ed -->",
-   "wordCount": 3385
+   "desc": "<!-- aggregate-digest:8689d3bf1d99f4fa9bb6cecc46af5d393c1da8da7bafa26e4c88b13ebf82e6c6 -->",
+   "wordCount": 3446
   },
   {
    "path": "90_系统与协作/任务面板与知识库/任务面板与Obsidian同步.md",
@@ -13762,8 +13762,8 @@ window.OBSIDIAN_DATA = {
   {
    "path": "40_专题知识库/生物医疗与生物医药/结直肠癌肝转移案例｜01｜患者画像与端到端就医及试验全流程.md",
    "title": "结直肠癌肝转移案例｜01｜患者画像与端到端就医及试验全流程",
-   "updated": "2026-12-31",
-   "updatedTime": "2026-12-31 13:46",
+   "updated": "2027-01-01",
+   "updatedTime": "2027-01-01 13:59",
    "topic": "bio",
    "links": [
     "结直肠癌肝转移案例｜02｜病程时间线与诊疗因果链条（医疗线）",
@@ -13771,13 +13771,13 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [],
    "desc": "---",
-   "wordCount": 8500
+   "wordCount": 8766
   },
   {
    "path": "40_专题知识库/生物医疗与生物医药/结直肠癌肝转移案例｜02｜病程时间线与诊疗因果链条（医疗线）.md",
    "title": "结直肠癌肝转移案例｜02｜病程时间线与诊疗因果链条（医疗线）",
-   "updated": "2026-12-31",
-   "updatedTime": "2026-12-31 12:53",
+   "updated": "2027-01-01",
+   "updatedTime": "2027-01-01 14:25",
    "topic": "bio",
    "links": [
     "结直肠癌肝转移案例｜02｜病程时间线与诊疗因果链条（医疗线）",
@@ -13785,13 +13785,13 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [],
    "desc": "- 2026 年 4 月患者接受了结肠癌手术，目的是切除肠道里的原发肿瘤以及周围区域淋巴结。",
-   "wordCount": 18873
+   "wordCount": 22378
   },
   {
    "path": "40_专题知识库/生物医疗与生物医药/重大疾病诊疗与临床试验决策方法｜知识提炼.md",
    "title": "重大疾病诊疗与临床试验决策方法｜知识提炼",
-   "updated": "2026-12-31",
-   "updatedTime": "2026-12-31 14:10",
+   "updated": "2027-01-01",
+   "updatedTime": "2027-01-01 14:25",
    "topic": "bio",
    "links": [
     "生物医疗与生物医药专题",
@@ -13800,7 +13800,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [],
    "desc": "上级：生物医疗与生物医药专题",
-   "wordCount": 10804
+   "wordCount": 11491
   },
   {
    "path": "40_专题知识库/低空经济/从土地批租到空域资本化：资源变现的类比、约束与待破题口.md",
@@ -29354,7 +29354,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 194,
-  "fetchedAt": "2027年1月1日 13:21"
+  "fetchedAt": "2027年1月1日 15:21"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -29434,11 +29434,41 @@ window.OBSIDIAN_DATA = {
    "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
    "title": "任务进度工作台｜项目归集索引",
    "updated": "2027-01-01",
-   "updatedTime": "2027-01-01 13:20",
+   "updatedTime": "2027-01-01 15:20",
    "topic": "taskboard",
    "topicName": "任务面板与知识库",
-   "wordCount": 3385,
-   "desc": "<!-- aggregate-digest:8c7dd82019813966794f59dcdaf646a65f4d50c46c2f88dceab37379ec69c1ed -->"
+   "wordCount": 3446,
+   "desc": "<!-- aggregate-digest:8689d3bf1d99f4fa9bb6cecc46af5d393c1da8da7bafa26e4c88b13ebf82e6c6 -->"
+  },
+  {
+   "path": "40_专题知识库/生物医疗与生物医药/结直肠癌肝转移案例｜02｜病程时间线与诊疗因果链条（医疗线）.md",
+   "title": "结直肠癌肝转移案例｜02｜病程时间线与诊疗因果链条（医疗线）",
+   "updated": "2027-01-01",
+   "updatedTime": "2027-01-01 14:25",
+   "topic": "bio",
+   "topicName": "生物医疗与生物医药",
+   "wordCount": 22378,
+   "desc": "- 2026 年 4 月患者接受了结肠癌手术，目的是切除肠道里的原发肿瘤以及周围区域淋巴结。"
+  },
+  {
+   "path": "40_专题知识库/生物医疗与生物医药/重大疾病诊疗与临床试验决策方法｜知识提炼.md",
+   "title": "重大疾病诊疗与临床试验决策方法｜知识提炼",
+   "updated": "2027-01-01",
+   "updatedTime": "2027-01-01 14:25",
+   "topic": "bio",
+   "topicName": "生物医疗与生物医药",
+   "wordCount": 11491,
+   "desc": "上级：生物医疗与生物医药专题"
+  },
+  {
+   "path": "40_专题知识库/生物医疗与生物医药/结直肠癌肝转移案例｜01｜患者画像与端到端就医及试验全流程.md",
+   "title": "结直肠癌肝转移案例｜01｜患者画像与端到端就医及试验全流程",
+   "updated": "2027-01-01",
+   "updatedTime": "2027-01-01 13:59",
+   "topic": "bio",
+   "topicName": "生物医疗与生物医药",
+   "wordCount": 8766,
+   "desc": "---"
   },
   {
    "path": "70_知识流水线/A_原始资料.md",
@@ -29671,26 +29701,6 @@ window.OBSIDIAN_DATA = {
    "desc": "- 原发布方：网易智企·数帆（博客园），2026-12-31 16:16 发布；本轮读取正文至结尾，bodyaccess=full，sourcecompleteness=excer"
   },
   {
-   "path": "40_专题知识库/生物医疗与生物医药/重大疾病诊疗与临床试验决策方法｜知识提炼.md",
-   "title": "重大疾病诊疗与临床试验决策方法｜知识提炼",
-   "updated": "2026-12-31",
-   "updatedTime": "2026-12-31 14:10",
-   "topic": "bio",
-   "topicName": "生物医疗与生物医药",
-   "wordCount": 10804,
-   "desc": "上级：生物医疗与生物医药专题"
-  },
-  {
-   "path": "40_专题知识库/生物医疗与生物医药/结直肠癌肝转移案例｜01｜患者画像与端到端就医及试验全流程.md",
-   "title": "结直肠癌肝转移案例｜01｜患者画像与端到端就医及试验全流程",
-   "updated": "2026-12-31",
-   "updatedTime": "2026-12-31 13:46",
-   "topic": "bio",
-   "topicName": "生物医疗与生物医药",
-   "wordCount": 8500,
-   "desc": "---"
-  },
-  {
    "path": "30_资料库/原始资料/未整理｜2026-12-31｜P1证据摘记｜arXiv DeepWork企业浏览器Agent四层基准与9B RL结果.md",
    "title": "DeepWork企业浏览器Agent四层基准：13模型L4 0.0%、0/39，9B安全24/24并19倍降本超越397B",
    "updated": "2026-12-31",
@@ -29699,16 +29709,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "原始资料 / 养料",
    "wordCount": 2001,
    "desc": "- 原发布方：arXiv 2612.08483（Retriever AI / rtrvr.ai，Bhavani Kalisetty、Arjun Chintapalli，2026年1"
-  },
-  {
-   "path": "40_专题知识库/生物医疗与生物医药/结直肠癌肝转移案例｜02｜病程时间线与诊疗因果链条（医疗线）.md",
-   "title": "结直肠癌肝转移案例｜02｜病程时间线与诊疗因果链条（医疗线）",
-   "updated": "2026-12-31",
-   "updatedTime": "2026-12-31 12:53",
-   "topic": "bio",
-   "topicName": "生物医疗与生物医药",
-   "wordCount": 18873,
-   "desc": "- 2026 年 4 月患者接受了结肠癌手术，目的是切除肠道里的原发肿瘤以及周围区域淋巴结。"
   },
   {
    "path": "30_资料库/原始资料/未整理｜2026-12-31｜微信公众号｜企业级Agent为什么正在批量死亡？（极客公园）.md",
