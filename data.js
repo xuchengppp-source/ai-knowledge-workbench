@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2027-01-02",
- "generatedTime": "2027-01-02 01:22",
+ "generatedTime": "2027-01-02 03:23",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 21,
- "weeklyChanges": 844,
+ "weeklyPages": 24,
+ "weeklyChanges": 847,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2027-01-01｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 690
+   "count": 693
   }
  ],
  "nodes": [
@@ -359,8 +359,8 @@ window.OBSIDIAN_DATA = {
   {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
-   "updated": "2027-01-01",
-   "updatedTime": "2027-01-01 09:24",
+   "updated": "2027-01-02",
+   "updatedTime": "2027-01-02 01:34",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -1161,7 +1161,10 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-15｜arXiv｜SignoffBench审批摘要19产品审计与45错误放行",
     "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-16｜arXiv｜Second Look执行前复核时机与信息差异实测",
     "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-32｜arXiv｜A2A任务绑定claim丰富认证ProVerif六属性与425测试",
-    "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-33｜arXiv｜Auth2State记忆授权基准与Mem0默认写入37至57点合规落差"
+    "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-33｜arXiv｜Auth2State记忆授权基准与Mem0默认写入37至57点合规落差",
+    "30_资料库/原始资料/未整理｜2027-01-02｜AI-0102-01｜arXiv｜两解析器一次工具调用治理层与执行参数分歧实测",
+    "30_资料库/原始资料/未整理｜2027-01-02｜AI-0102-02｜arXiv｜TrustContrast多智能体信任边界最小对照基准与CoT放行悖论",
+    "30_资料库/原始资料/未整理｜2027-01-02｜AI-0102-03｜路演时间｜智能体结果付费合同账期与三档观察口径"
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
@@ -1367,7 +1370,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-31｜抖音分享｜2026年终总结：AI改变的和没变的，27年新机会（小天fotos）.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 198340
+   "wordCount": 199420
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -11553,13 +11556,13 @@ window.OBSIDIAN_DATA = {
    "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
    "title": "任务进度工作台｜项目归集索引",
    "updated": "2027-01-02",
-   "updatedTime": "2027-01-02 01:20",
+   "updatedTime": "2027-01-02 01:50",
    "topic": "taskboard",
    "links": [],
    "backlinks": [
     "90_系统与协作/任务面板与知识库/00_总入口.md"
    ],
-   "desc": "<!-- aggregate-digest:fdafe3a2df9a48f4a946dc5302f258d2d062798bd6fee6b516fdb97772f6cfbb -->",
+   "desc": "<!-- aggregate-digest:657f0ee932a42a0b6ee03eaaed5326d922776f61aad47fb49d6e976527f76c8a -->",
    "wordCount": 3437
   },
   {
@@ -27653,6 +27656,45 @@ window.OBSIDIAN_DATA = {
    "wordCount": 1607
   },
   {
+   "path": "30_资料库/原始资料/未整理｜2027-01-02｜AI-0102-01｜arXiv｜两解析器一次工具调用治理层与执行参数分歧实测.md",
+   "title": "P1 证据摘记｜Two Parsers, One Tool Call：治理层与工具收到的参数不是同一份",
+   "updated": "2027-01-02",
+   "updatedTime": "2027-01-02 01:34",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 本轮稳定标识：AI-0102-01（raw-20270102-001）",
+   "wordCount": 1260
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2027-01-02｜AI-0102-02｜arXiv｜TrustContrast多智能体信任边界最小对照基准与CoT放行悖论.md",
+   "title": "P1 证据摘记｜TrustContrast：多智能体信任边界的最小对照基准与 CoT 放行悖论",
+   "updated": "2027-01-02",
+   "updatedTime": "2027-01-02 01:35",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 本轮稳定标识：AI-0102-02（raw-20270102-002）",
+   "wordCount": 1425
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2027-01-02｜AI-0102-03｜路演时间｜智能体结果付费合同账期与三档观察口径.md",
+   "title": "P1 证据摘记｜智能体卖的是结果，还是账期？——政务 AI 合同付款依据与结果结算边界",
+   "updated": "2027-01-02",
+   "updatedTime": "2027-01-02 01:35",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 本轮稳定标识：AI-0102-03（raw-20270102-003）",
+   "wordCount": 1901
+  },
+  {
    "path": "30_资料库/原始资料/部分回流｜2026-11-15｜用户提供｜企业级Agent与通用Agent分界线：身份授权执行审计恢复控制链与WorkBuddy×ADP权限对照（ChatGPT总结）.md",
    "title": "企业级 Agent 与个人通用 Agent 分界线：身份—授权—执行—审计—恢复控制链与 WorkBuddy×ADP 权限对照（ChatGPT 总结）",
    "updated": "2026-12-13",
@@ -27917,7 +27959,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "工具与协议",
-   "matched": 20,
+   "matched": 21,
    "status": "已形成"
   },
   {
@@ -27927,7 +27969,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "安全、权限与治理",
-   "matched": 70,
+   "matched": 71,
    "status": "已形成"
   },
   {
@@ -29398,7 +29440,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 194,
-  "fetchedAt": "2027年1月2日 01:22"
+  "fetchedAt": "2027年1月2日 03:23"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -29478,11 +29520,51 @@ window.OBSIDIAN_DATA = {
    "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
    "title": "任务进度工作台｜项目归集索引",
    "updated": "2027-01-02",
-   "updatedTime": "2027-01-02 01:20",
+   "updatedTime": "2027-01-02 01:50",
    "topic": "taskboard",
    "topicName": "任务面板与知识库",
    "wordCount": 3437,
-   "desc": "<!-- aggregate-digest:fdafe3a2df9a48f4a946dc5302f258d2d062798bd6fee6b516fdb97772f6cfbb -->"
+   "desc": "<!-- aggregate-digest:657f0ee932a42a0b6ee03eaaed5326d922776f61aad47fb49d6e976527f76c8a -->"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2027-01-02｜AI-0102-02｜arXiv｜TrustContrast多智能体信任边界最小对照基准与CoT放行悖论.md",
+   "title": "P1 证据摘记｜TrustContrast：多智能体信任边界的最小对照基准与 CoT 放行悖论",
+   "updated": "2027-01-02",
+   "updatedTime": "2027-01-02 01:35",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 1425,
+   "desc": "- 本轮稳定标识：AI-0102-02（raw-20270102-002）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2027-01-02｜AI-0102-03｜路演时间｜智能体结果付费合同账期与三档观察口径.md",
+   "title": "P1 证据摘记｜智能体卖的是结果，还是账期？——政务 AI 合同付款依据与结果结算边界",
+   "updated": "2027-01-02",
+   "updatedTime": "2027-01-02 01:35",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 1901,
+   "desc": "- 本轮稳定标识：AI-0102-03（raw-20270102-003）"
+  },
+  {
+   "path": "70_知识流水线/A_原始资料.md",
+   "title": "A_原始资料",
+   "updated": "2027-01-02",
+   "updatedTime": "2027-01-02 01:34",
+   "topic": "pipeline",
+   "topicName": "知识流水线",
+   "wordCount": 199420,
+   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2027-01-02｜AI-0102-01｜arXiv｜两解析器一次工具调用治理层与执行参数分歧实测.md",
+   "title": "P1 证据摘记｜Two Parsers, One Tool Call：治理层与工具收到的参数不是同一份",
+   "updated": "2027-01-02",
+   "updatedTime": "2027-01-02 01:34",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 1260,
+   "desc": "- 本轮稳定标识：AI-0102-01（raw-20270102-001）"
   },
   {
    "path": "40_专题知识库/生物医疗与生物医药/重大疾病诊疗与临床试验决策方法｜知识提炼.md",
@@ -29543,16 +29625,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "生物医疗与生物医药",
    "wordCount": 8766,
    "desc": "---"
-  },
-  {
-   "path": "70_知识流水线/A_原始资料.md",
-   "title": "A_原始资料",
-   "updated": "2027-01-01",
-   "updatedTime": "2027-01-01 09:24",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 198340,
-   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
   },
   {
    "path": "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-32｜arXiv｜A2A任务绑定claim丰富认证ProVerif六属性与425测试.md",
