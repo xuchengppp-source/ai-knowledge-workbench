@@ -1,8 +1,8 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2027-01-02",
- "generatedTime": "2027-01-02 07:23",
+ "generatedTime": "2027-01-02 09:23",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 27,
+ "weeklyPages": 28,
  "weeklyChanges": 850,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2027-01-01｜AI知识增量整理.md",
@@ -11559,13 +11559,13 @@ window.OBSIDIAN_DATA = {
    "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
    "title": "任务进度工作台｜项目归集索引",
    "updated": "2027-01-02",
-   "updatedTime": "2027-01-02 04:20",
+   "updatedTime": "2027-01-02 08:50",
    "topic": "taskboard",
    "links": [],
    "backlinks": [
     "90_系统与协作/任务面板与知识库/00_总入口.md"
    ],
-   "desc": "<!-- aggregate-digest:c8b1781160534218ad553ff26c1c743c8cbfac58780d04dc67f0025669a2afd1 -->",
+   "desc": "<!-- aggregate-digest:d3359f94330c51427e521f01bac9d2abae89dfb708fec1f4cfe0923819ad9ee6 -->",
    "wordCount": 3437
   },
   {
@@ -11685,15 +11685,15 @@ window.OBSIDIAN_DATA = {
   {
    "path": "90_系统与协作/任务面板与知识库/多智能体Session扫描与每日工作总结机制.md",
    "title": "多智能体 Session 扫描与每日工作总结机制",
-   "updated": "2026-11-16",
-   "updatedTime": "2026-11-16 18:13",
+   "updated": "2027-01-02",
+   "updatedTime": "2027-01-02 08:32",
    "topic": "taskboard",
    "links": [],
    "backlinks": [
     "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "由于 trajectory.jsonl 没有时间戳，无法直接按日期过滤消息，采用增量扫描：",
-   "wordCount": 4841
+   "wordCount": 6518
   },
   {
    "path": "90_系统与协作/任务面板与知识库/多智能体协作工作台：WorkBuddy豆包Codex与Harness Alpha设计.md",
@@ -29433,7 +29433,7 @@ window.OBSIDIAN_DATA = {
  "tasks": {
   "summary": {
    "in_progress": 34,
-   "todo": 36,
+   "todo": 37,
    "in_review": 25,
    "blocked": 1
   },
@@ -29451,6 +29451,13 @@ window.OBSIDIAN_DATA = {
     "status": "in_progress",
     "priority": "urgent",
     "assignee": "伊森"
+   },
+   {
+    "id": "KP-229",
+    "title": "四Bot工作聊天记录汇聚与跨端上下文归档",
+    "status": "todo",
+    "priority": "high",
+    "assignee": "贾维斯"
    },
    {
     "id": "KP-227",
@@ -29472,17 +29479,10 @@ window.OBSIDIAN_DATA = {
     "status": "in_progress",
     "priority": "high",
     "assignee": "Oliver"
-   },
-   {
-    "id": "KP-202",
-    "title": "202 客户资产汇聚：C076 单客户单星验收通过，待复核",
-    "status": "in_review",
-    "priority": "high",
-    "assignee": "Codex"
    }
   ],
-  "total": 194,
-  "fetchedAt": "2027年1月2日 07:23"
+  "total": 195,
+  "fetchedAt": "2027年1月2日 09:23"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -29559,6 +29559,26 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
+   "title": "任务进度工作台｜项目归集索引",
+   "updated": "2027-01-02",
+   "updatedTime": "2027-01-02 08:50",
+   "topic": "taskboard",
+   "topicName": "任务面板与知识库",
+   "wordCount": 3437,
+   "desc": "<!-- aggregate-digest:d3359f94330c51427e521f01bac9d2abae89dfb708fec1f4cfe0923819ad9ee6 -->"
+  },
+  {
+   "path": "90_系统与协作/任务面板与知识库/多智能体Session扫描与每日工作总结机制.md",
+   "title": "多智能体 Session 扫描与每日工作总结机制",
+   "updated": "2027-01-02",
+   "updatedTime": "2027-01-02 08:32",
+   "topic": "taskboard",
+   "topicName": "任务面板与知识库",
+   "wordCount": 6518,
+   "desc": "由于 trajectory.jsonl 没有时间戳，无法直接按日期过滤消息，采用增量扫描："
+  },
+  {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2027-01-02",
@@ -29597,16 +29617,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "原始资料 / 养料",
    "wordCount": 1431,
    "desc": "- 本轮稳定标识：AI-0102-18（raw-20270102-006）"
-  },
-  {
-   "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
-   "title": "任务进度工作台｜项目归集索引",
-   "updated": "2027-01-02",
-   "updatedTime": "2027-01-02 04:20",
-   "topic": "taskboard",
-   "topicName": "任务面板与知识库",
-   "wordCount": 3437,
-   "desc": "<!-- aggregate-digest:c8b1781160534218ad553ff26c1c743c8cbfac58780d04dc67f0025669a2afd1 -->"
   },
   {
    "path": "30_资料库/原始资料/未整理｜2027-01-02｜AI-0102-02｜arXiv｜TrustContrast多智能体信任边界最小对照基准与CoT放行悖论.md",

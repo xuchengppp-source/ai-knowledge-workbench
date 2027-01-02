@@ -1,7 +1,80 @@
 window.AI_DAILY_INSIGHTS = {
-  "updated": "2027-01-01",
-  "edition": "审批不是安全兜底，跨 Agent 交接要能验证",
+  "updated": "2027-01-02",
+  "edition": "持续个人 Agent 的授权与商业结果，需要可验证的证据",
   "cards": [
+    {
+      "id": "personal-agent-persistent-authorization",
+      "topic": "个人 Agent · 持久记忆与授权",
+      "title": "个人智能体越长期使用，越要能记住授权的边界",
+      "why": "PersonalOSWorld 把任务放进有一年历史、跨多次会话的桌面环境，最强评测模型的整体通过率仍只有24.5%。Auth2State 则发现，固定模型的显式记忆决策改走默认 Mem0 入库后，隐私合规率下降37–57个百分点。两者说明：长期上下文不能只靠记得更多，更要让授权范围、有效时间和撤回在存储与执行两端可验证。",
+      "watch": "用真实的跨会话任务测试延期、授权撤回、缺失资料、重启和人工接管。工作记录可检索，不等于可以用于其他项目；高风险执行前重新确认有效授权。",
+      "sources": [
+        {
+          "title": "PersonalOSWorld｜持久个人智能体评测",
+          "url": "https://arxiv.org/abs/2612.51073",
+          "priority": "P1",
+          "note": "46个个人世界，102个跨4–8会话任务；8个模型的816条轨迹中最佳整体通过率24.5%，安全否决率12.7%。英文合成环境，非真实用户账号或生产结果。"
+        },
+        {
+          "title": "Auth2State｜长期记忆的授权与状态",
+          "url": "https://arxiv.org/abs/2612.40465",
+          "priority": "P1",
+          "note": "60个合成画像，比较明确决策/API重放与Mem0默认入库，9个模型后一路径的隐私合规率下降37–57个百分点。作者基准，不能外推为所有记忆框架。"
+        }
+      ]
+    },
+    {
+      "id": "agent-runtime-governance-precision",
+      "topic": "生产级 Agent · 运行时治理",
+      "title": "权限检查不仅要拦错，还要识别真实执行值和合法请求",
+      "why": "一项工具参数实验发现，治理层观察与工具实际参数的一致率仅502/746，特定集成发生9次越权放行；TrustContrast 又发现，把拒绝设为强默认虽然可降低攻击逃逸，却可能大幅误拦合法协作。安全门禁不能只看拦截率或是否装了Hook，必须核对执行值，并对合法与非法的近似请求成对验收。",
+      "watch": "统一工具参数解析与规范化，再写策略检查；用同一批合法与越界请求计算漏放、误拒、业务完成率与人工升级量。增加权限检查时，不把合法操作连同风险一起全部拦死。",
+      "sources": [
+        {
+          "title": "Two Parsers, One Tool Call｜治理与执行参数一致性",
+          "url": "https://arxiv.org/abs/2612.50997",
+          "priority": "P1",
+          "note": "101份参数样本、14个Agent技术栈、4242次运行；746次Hook观察中502次与执行值相同。一种集成配置出现9次绕过，另一实现无绕过但误拒43次。合成测试，非生产安全事故率。"
+        },
+        {
+          "title": "TrustContrast｜多智能体合法与攻击孪生对照",
+          "url": "https://arxiv.org/abs/2612.50113",
+          "priority": "P1",
+          "note": "250对最小对照、3个开源模型；作者发现拒绝前置策略能降攻击逃逸却出现36%或85.2%过度拒绝。合成样本与有限模型规模，需按业务校准。"
+        }
+      ]
+    },
+    {
+      "id": "agent-outcome-billing-acceptance",
+      "topic": "企业 Agent · 商业化",
+      "title": "按结果收费不等于按验收付款，还要核对回款和归因",
+      "why": "公开合同分析显示，江苏一项63万元项目按50%/40%/10%里程碑付款，另一项目有试运行、验收和质保约束，并非按成功业务结果逐件结算。银行营销案例虽披露触达5.8万余户、落地2700余户，尚未公开独立归因和实际结果结算。应把功能验收、可归因的业务结果、合同付款权和现金到账分开，不能仅凭效率变化或报价方式说商业闭环成立。",
+      "watch": "实际合同应明确成功单元、扣减/退款、人工兜底、模型与接口超额成本，跟踪验收争议、应收款及真实回款，再验证第二个客户能否复制。",
+      "sources": [
+        {
+          "title": "路演时间｜智能体卖的是结果，还是账期？",
+          "url": "https://www.huxiu.com/article/4919133.html",
+          "priority": "P1",
+          "note": "基于公开合同的媒体分析；江苏63万元合同分50%/40%/10%节点付款，连云港177.8万元合同含试运行、等保测评与质保。未发现样本中政务按业务结果规模结算证据。"
+        },
+        {
+          "title": "中国经营报｜智能体迈向交付结果",
+          "url": "https://finance.sina.com.cn/jjxw/2027-01-02/doc-inkheqms3910575.shtml",
+          "priority": "P1",
+          "note": "银行项目方受访称首季触达5.8万余户、落地2700余户、有效商机转化提升31%。未提供独立对照、合同结算和收入归因，结果付费仍为厂商判断。"
+        },
+        {
+          "title": "Intercom｜Fin 结果计费口径",
+          "url": "https://www.intercom.com/help/en/articles/8205718-fin-ai-agent-outcomes",
+          "note": "聊天和邮件按结果计费。首答后 48 小时内回到同一会话继续求助，可冲销原解决计数；按预设流程成功移交也可能计费。这是账单规则，不是实际办结率。"
+        },
+        {
+          "title": "Zendesk｜自动解决分级和扣费规则",
+          "url": "https://support.zendesk.com/hc/en-us/articles/9570369117338-About-automated-resolution-tiers",
+          "note": "该分级方案只对通过模型复核的自动解决扣额度，转人工不计；消息和邮件按首条消息起算 72 小时关窗。会话复核不等于业务系统已交付。"
+        }
+      ]
+    },
     {
       "id": "agent-preexecution-approval-evidence",
       "topic": "生产级 Agent · 人工审批",
@@ -70,90 +143,38 @@ window.AI_DAILY_INSIGHTS = {
           "priority": "P2"
         }
       ]
-    },
-    {
-      "id": "agent-eval-real-behavior",
-      "topic": "生产级 Agent · 交付评测",
-      "title": "Agent 的评测高分，可能掩盖真正的交付错误",
-      "why": "Manus 在469份研究报告中，抽查摘要和结论未发现事实错误，但抽查正文后发现117份含错误。Lyft 原先用过于配合的模拟用户，离线通过率一度超过90%，后来改用真实语料和更难缠的模拟用户。两者都说明要把评测样本、具体失败行为和线上结果对齐，不能用一个总分给 Agent 放行。",
-      "watch": "用真实业务失败案例建独立通过/失败判据：事实依据、字段写入、越权修改和升级人工；检查评测是否能识别真实失败，再逐步放量。",
-      "sources": [
-        {
-          "title": "Manus 工程博客｜跨任务评估模型",
-          "url": "https://manus.im/zh-cn/blog/how-manus-evaluates-models-across-tasks",
-          "note": "469份报告的正文抽检发现117份有事实错误；另有50项多轮网页任务基准。厂商工程自述，未提供独立审计。",
-          "priority": "P1"
-        },
-        {
-          "title": "LangChain × Lyft｜生产客服 Agent 评测实践",
-          "url": "https://www.langchain.com/blog/customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone-and-latam-airlines",
-          "note": "早期模拟用户过于配合，离线通过率超90%；后来用真实语料、行为级判据和5%–10%灰度。公司经验，未披露校准后的离线通过率或节省成本。",
-          "priority": "P1"
-        }
-      ]
-    },
-    {
-      "id": "agent-outcome-billing-acceptance",
-      "topic": "企业 Agent · 商业化",
-      "title": "AI 按结果收费，先约定什么算办成",
-      "why": "同样叫按结果收费，Intercom 可把特定的流程移交计费；Zendesk 只从额度扣除通过复核、未转人工的自动解决。差异不只是单价：同一批工单，两家可能算出不同的计费量，也给业务团队留下不同的人工工作。企业采购或对客户报价，应先统一验收口径，再比较每件真正办成的全成本。",
-      "watch": "拿同一批真实工单，把独立办结、转人工和再次求助分开计数；对账时同时算服务费、补办时间和错误返工，别直接拿供应商的结果数横比。",
-      "sources": [
-        {
-          "title": "Intercom｜Fin 结果计费口径",
-          "url": "https://www.intercom.com/help/en/articles/8205718-fin-ai-agent-outcomes",
-          "note": "聊天和邮件按结果计费。首答后 48 小时内回到同一会话继续求助，可冲销原解决计数；按预设流程成功移交也可能计费。这是账单规则，不是实际办结率。"
-        },
-        {
-          "title": "Zendesk｜自动解决分级和扣费规则",
-          "url": "https://support.zendesk.com/hc/en-us/articles/9570369117338-About-automated-resolution-tiers",
-          "note": "该分级方案只对通过模型复核的自动解决扣额度，转人工不计；消息和邮件按首条消息起算 72 小时关窗。会话复核不等于业务系统已交付。"
-        }
-      ]
-    },
-    {
-      "id": "agent-delivery-review-capacity",
-      "topic": "企业 Agent · 上线后查异常",
-      "title": "Agent 不只负责生产，也能先把异常查清",
-      "why": "评审和测试不必一上来就再堆人。Perplexity 把每天的线上巡检交给 Agent：发现变慢就对照近期改动，复现后附上前后数据，仍由工程师审核合入。摩根士丹利让 Agent 跨系统调查对账差异、给出处置建议，财务人员保留审核责任。可先交给 Agent 的是查原因、备证据，而不是放开改代码或改账。",
-      "watch": "先选一种经常发生的异常，分开记 Agent 提交了几件可复查的调查、人工复核用了多久、多少次需要推翻建议。不要只数处理量。",
-      "sources": [
-        {
-          "title": "Perplexity 工程博客｜从线上指标回查性能退化",
-          "url": "https://www.perplexity.ai/en-GB/hub/blog/how-perplexity-made-sessions-faster",
-          "note": "工作日比对生产指标与合并记录，复现后提交带基准的修复草案，工程师仍逐项审核。站内会话切换中位加载时间从 860 降到 545 毫秒，是多项改动的整体结果，不能全归功于 Agent。",
-          "priority": "P2"
-        },
-        {
-          "title": "Anthropic × 摩根士丹利｜财务对账差异调查",
-          "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
-          "note": "首月处理 18,000 条差异，跨系统调查并建议动作，由财务人员审核。供应商和客户共同披露，未给出误判率或节省工时；差异处理量不是自动结案量。",
-          "priority": "P2"
-        }
-      ]
     }
   ],
   "feishuIds": [
-    "agent-preexecution-approval-evidence",
-    "multiagent-runtime-delegation-contract",
-    "fde-delivery-contract-vs-operation"
+    "personal-agent-persistent-authorization",
+    "agent-runtime-governance-precision",
+    "agent-outcome-billing-acceptance"
   ],
   "trendGroups": [
     {
+      "id": "personal-agent",
+      "label": "个人 Agent",
+      "heading": "持久上下文必须与授权生命周期一致",
+      "summary": "跨会话记忆、存储状态与真实执行授权分离验证。",
+      "cardIds": [
+        "personal-agent-persistent-authorization"
+      ]
+    },
+    {
       "id": "governance",
       "label": "Agent 可靠性",
-      "heading": "真实失败是验收依据，停止条件先于审批",
-      "summary": "把执行前检查与人工批准分离，评测要反映真实失败及遗漏证据。",
+      "heading": "安全治理既防漏放，也防误拒",
+      "summary": "核对工具实际执行值、独立停止规则与合法业务通过率；不把审批当安全兜底。",
       "cardIds": [
-        "agent-preexecution-approval-evidence",
-        "agent-eval-real-behavior"
+        "agent-runtime-governance-precision",
+        "agent-preexecution-approval-evidence"
       ]
     },
     {
       "id": "collaboration",
       "label": "多 Agent 协作",
       "heading": "协作规则和权限边界都需要运行时验证",
-      "summary": "明确任务交接顺序和授权范围，靠可验证规则补足角色提示词。",
+      "summary": "保持可核验的交接顺序与授权链。",
       "cardIds": [
         "multiagent-runtime-delegation-contract"
       ]
@@ -161,20 +182,11 @@ window.AI_DAILY_INSIGHTS = {
     {
       "id": "agent-commercialization",
       "label": "Agent 商业化",
-      "heading": "单项交付与完整业务结果分开验收",
-      "summary": "把签约、实际运行、续约与交易成本分别量化；明确何谓真正办成。",
+      "heading": "从真实业务结果到结算回款，分开核算",
+      "summary": "分别验证功能验收、业务结果、归因、合同结算和实际回款。",
       "cardIds": [
-        "fde-delivery-contract-vs-operation",
-        "agent-outcome-billing-acceptance"
-      ]
-    },
-    {
-      "id": "delivery",
-      "label": "研发与交付",
-      "heading": "让 Agent 查清异常，保留复核责任",
-      "summary": "核实回归与对账差异的真实证据，再由人处理高风险变更。",
-      "cardIds": [
-        "agent-delivery-review-capacity"
+        "agent-outcome-billing-acceptance",
+        "fde-delivery-contract-vs-operation"
       ]
     }
   ]
