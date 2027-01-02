@@ -1,6 +1,6 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2027-01-02",
- "generatedTime": "2027-01-02 11:23",
+ "generatedTime": "2027-01-02 13:24",
  "rootTitle": "徐总的知识库",
  "weeklyPages": 32,
  "weeklyChanges": 855,
@@ -11563,13 +11563,13 @@ window.OBSIDIAN_DATA = {
    "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
    "title": "任务进度工作台｜项目归集索引",
    "updated": "2027-01-02",
-   "updatedTime": "2027-01-02 11:20",
+   "updatedTime": "2027-01-02 12:50",
    "topic": "taskboard",
    "links": [],
    "backlinks": [
     "90_系统与协作/任务面板与知识库/00_总入口.md"
    ],
-   "desc": "<!-- aggregate-digest:ebd2c74a837b0b66bcec5c0a223fce760bea95b2d56233743f47062bbf111083 -->",
+   "desc": "<!-- aggregate-digest:995d07219e53238fe7e33613f581c69be11a1f464b73e02f0ce90770e4ed4c22 -->",
    "wordCount": 3437
   },
   {
@@ -11690,14 +11690,14 @@ window.OBSIDIAN_DATA = {
    "path": "90_系统与协作/任务面板与知识库/多智能体Session扫描与每日工作总结机制.md",
    "title": "多智能体 Session 扫描与每日工作总结机制",
    "updated": "2027-01-02",
-   "updatedTime": "2027-01-02 11:00",
+   "updatedTime": "2027-01-02 13:02",
    "topic": "taskboard",
    "links": [],
    "backlinks": [
     "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "由于 trajectory.jsonl 没有时间戳，无法直接按日期过滤消息，采用增量扫描：",
-   "wordCount": 7934
+   "wordCount": 8053
   },
   {
    "path": "90_系统与协作/任务面板与知识库/多智能体协作工作台：WorkBuddy豆包Codex与Harness Alpha设计.md",
@@ -29540,7 +29540,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 195,
-  "fetchedAt": "2027年1月2日 11:23"
+  "fetchedAt": "2027年1月2日 13:24"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -29617,24 +29617,24 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
-   "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
-   "title": "任务进度工作台｜项目归集索引",
-   "updated": "2027-01-02",
-   "updatedTime": "2027-01-02 11:20",
-   "topic": "taskboard",
-   "topicName": "任务面板与知识库",
-   "wordCount": 3437,
-   "desc": "<!-- aggregate-digest:ebd2c74a837b0b66bcec5c0a223fce760bea95b2d56233743f47062bbf111083 -->"
-  },
-  {
    "path": "90_系统与协作/任务面板与知识库/多智能体Session扫描与每日工作总结机制.md",
    "title": "多智能体 Session 扫描与每日工作总结机制",
    "updated": "2027-01-02",
-   "updatedTime": "2027-01-02 11:00",
+   "updatedTime": "2027-01-02 13:02",
    "topic": "taskboard",
    "topicName": "任务面板与知识库",
-   "wordCount": 7934,
+   "wordCount": 8053,
    "desc": "由于 trajectory.jsonl 没有时间戳，无法直接按日期过滤消息，采用增量扫描："
+  },
+  {
+   "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
+   "title": "任务进度工作台｜项目归集索引",
+   "updated": "2027-01-02",
+   "updatedTime": "2027-01-02 12:50",
+   "topic": "taskboard",
+   "topicName": "任务面板与知识库",
+   "wordCount": 3437,
+   "desc": "<!-- aggregate-digest:995d07219e53238fe7e33613f581c69be11a1f464b73e02f0ce90770e4ed4c22 -->"
   },
   {
    "path": "70_知识流水线/A_原始资料.md",
