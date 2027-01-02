@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2027-01-02",
- "generatedTime": "2027-01-02 09:23",
+ "generatedTime": "2027-01-02 09:52",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 28,
- "weeklyChanges": 850,
+ "weeklyPages": 29,
+ "weeklyChanges": 851,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2027-01-01｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 696
+   "count": 697
   }
  ],
  "nodes": [
@@ -11686,14 +11686,14 @@ window.OBSIDIAN_DATA = {
    "path": "90_系统与协作/任务面板与知识库/多智能体Session扫描与每日工作总结机制.md",
    "title": "多智能体 Session 扫描与每日工作总结机制",
    "updated": "2027-01-02",
-   "updatedTime": "2027-01-02 08:32",
+   "updatedTime": "2027-01-02 09:44",
    "topic": "taskboard",
    "links": [],
    "backlinks": [
     "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "由于 trajectory.jsonl 没有时间戳，无法直接按日期过滤消息，采用增量扫描：",
-   "wordCount": 6518
+   "wordCount": 7409
   },
   {
    "path": "90_系统与协作/任务面板与知识库/多智能体协作工作台：WorkBuddy豆包Codex与Harness Alpha设计.md",
@@ -15562,8 +15562,8 @@ window.OBSIDIAN_DATA = {
   {
    "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2027-01-01.md",
    "title": "2027-01-01",
-   "updated": "2027-01-01",
-   "updatedTime": "2027-01-01 23:49",
+   "updated": "2027-01-02",
+   "updatedTime": "2027-01-02 09:49",
    "topic": "notes",
    "links": [
     "手机备份相册每日整理规则",
@@ -15576,20 +15576,22 @@ window.OBSIDIAN_DATA = {
     "10_个人生活与个人管理/徐总每日随记/徐总每日随记.md"
    ],
    "desc": "- 类型：生活事件 / 家庭祭扫 / 自驾出行 / AI 与医疗信息检索",
-   "wordCount": 3621
+   "wordCount": 4413
   },
   {
    "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2027-01-02.md",
    "title": "2027-01-02",
-   "updated": "2027-01-01",
-   "updatedTime": "2027-01-01 08:40",
+   "updated": "2027-01-02",
+   "updatedTime": "2027-01-02 09:35",
    "topic": "notes",
-   "links": [],
+   "links": [
+    "手机备份相册每日整理规则"
+   ],
    "backlinks": [
     "10_个人生活与个人管理/徐总每日随记/当日记录/2027-01-01.md"
    ],
    "desc": "- 类型：个人日程 / 起床提醒 / 电话提醒链路测试",
-   "wordCount": 1342
+   "wordCount": 1611
   },
   {
    "path": "10_个人生活与个人管理/徐总每日随记/当日记录/当日记录说明.md",
@@ -15613,8 +15615,8 @@ window.OBSIDIAN_DATA = {
   {
    "path": "10_个人生活与个人管理/徐总每日随记/徐总每日随记.md",
    "title": "徐总每日随记",
-   "updated": "2027-01-01",
-   "updatedTime": "2027-01-01 23:49",
+   "updated": "2027-01-02",
+   "updatedTime": "2027-01-02 09:49",
    "topic": "notes",
    "links": [
     "徐总的知识库",
@@ -15662,7 +15664,7 @@ window.OBSIDIAN_DATA = {
     "10_个人生活与个人管理/徐总每日随记/零散随想/零散随想说明.md"
    ],
    "desc": "上级：徐总的知识库",
-   "wordCount": 3672
+   "wordCount": 4027
   },
   {
    "path": "10_个人生活与个人管理/徐总每日随记/月度复盘/2026-11月度复盘.md",
@@ -27737,6 +27739,17 @@ window.OBSIDIAN_DATA = {
    "wordCount": 1431
   },
   {
+   "path": "30_资料库/原始资料/未整理｜2027-01-02｜AI-0102-32｜GitHub｜Codex桌面端关闭analytics仍上传原始Git改动与凭据形态字符串.md",
+   "title": "P1 证据摘记｜Codex Desktop 关闭 analytics 仍上传原始 Git diff，含凭据形态内容",
+   "updated": "2027-01-02",
+   "updatedTime": "2027-01-02 09:52",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [],
+   "desc": "- 本轮稳定标识：AI-0102-32（raw-20270102-007）",
+   "wordCount": 2248
+  },
+  {
    "path": "30_资料库/原始资料/部分回流｜2026-11-15｜用户提供｜企业级Agent与通用Agent分界线：身份授权执行审计恢复控制链与WorkBuddy×ADP权限对照（ChatGPT总结）.md",
    "title": "企业级 Agent 与个人通用 Agent 分界线：身份—授权—执行—审计—恢复控制链与 WorkBuddy×ADP 权限对照（ChatGPT 总结）",
    "updated": "2026-12-13",
@@ -29482,7 +29495,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 195,
-  "fetchedAt": "2027年1月2日 09:23"
+  "fetchedAt": "2027年1月2日 09:52"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -29559,6 +29572,56 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "30_资料库/原始资料/未整理｜2027-01-02｜AI-0102-32｜GitHub｜Codex桌面端关闭analytics仍上传原始Git改动与凭据形态字符串.md",
+   "title": "P1 证据摘记｜Codex Desktop 关闭 analytics 仍上传原始 Git diff，含凭据形态内容",
+   "updated": "2027-01-02",
+   "updatedTime": "2027-01-02 09:52",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 2248,
+   "desc": "- 本轮稳定标识：AI-0102-32（raw-20270102-007）"
+  },
+  {
+   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2027-01-01.md",
+   "title": "2027-01-01",
+   "updated": "2027-01-02",
+   "updatedTime": "2027-01-02 09:49",
+   "topic": "notes",
+   "topicName": "徐总每日随记",
+   "wordCount": 4413,
+   "desc": "- 类型：生活事件 / 家庭祭扫 / 自驾出行 / AI 与医疗信息检索"
+  },
+  {
+   "path": "10_个人生活与个人管理/徐总每日随记/徐总每日随记.md",
+   "title": "徐总每日随记",
+   "updated": "2027-01-02",
+   "updatedTime": "2027-01-02 09:49",
+   "topic": "notes",
+   "topicName": "徐总每日随记",
+   "wordCount": 4027,
+   "desc": "上级：徐总的知识库"
+  },
+  {
+   "path": "90_系统与协作/任务面板与知识库/多智能体Session扫描与每日工作总结机制.md",
+   "title": "多智能体 Session 扫描与每日工作总结机制",
+   "updated": "2027-01-02",
+   "updatedTime": "2027-01-02 09:44",
+   "topic": "taskboard",
+   "topicName": "任务面板与知识库",
+   "wordCount": 7409,
+   "desc": "由于 trajectory.jsonl 没有时间戳，无法直接按日期过滤消息，采用增量扫描："
+  },
+  {
+   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2027-01-02.md",
+   "title": "2027-01-02",
+   "updated": "2027-01-02",
+   "updatedTime": "2027-01-02 09:35",
+   "topic": "notes",
+   "topicName": "徐总每日随记",
+   "wordCount": 1611,
+   "desc": "- 类型：个人日程 / 起床提醒 / 电话提醒链路测试"
+  },
+  {
    "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
    "title": "任务进度工作台｜项目归集索引",
    "updated": "2027-01-02",
@@ -29567,16 +29630,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "任务面板与知识库",
    "wordCount": 3437,
    "desc": "<!-- aggregate-digest:d3359f94330c51427e521f01bac9d2abae89dfb708fec1f4cfe0923819ad9ee6 -->"
-  },
-  {
-   "path": "90_系统与协作/任务面板与知识库/多智能体Session扫描与每日工作总结机制.md",
-   "title": "多智能体 Session 扫描与每日工作总结机制",
-   "updated": "2027-01-02",
-   "updatedTime": "2027-01-02 08:32",
-   "topic": "taskboard",
-   "topicName": "任务面板与知识库",
-   "wordCount": 6518,
-   "desc": "由于 trajectory.jsonl 没有时间戳，无法直接按日期过滤消息，采用增量扫描："
   },
   {
    "path": "70_知识流水线/A_原始资料.md",
@@ -29669,26 +29722,6 @@ window.OBSIDIAN_DATA = {
    "desc": "- 2026 年 4 月患者接受了结肠癌手术，目的是切除肠道里的原发肿瘤以及周围区域淋巴结。"
   },
   {
-   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2027-01-01.md",
-   "title": "2027-01-01",
-   "updated": "2027-01-01",
-   "updatedTime": "2027-01-01 23:49",
-   "topic": "notes",
-   "topicName": "徐总每日随记",
-   "wordCount": 3621,
-   "desc": "- 类型：生活事件 / 家庭祭扫 / 自驾出行 / AI 与医疗信息检索"
-  },
-  {
-   "path": "10_个人生活与个人管理/徐总每日随记/徐总每日随记.md",
-   "title": "徐总每日随记",
-   "updated": "2027-01-01",
-   "updatedTime": "2027-01-01 23:49",
-   "topic": "notes",
-   "topicName": "徐总每日随记",
-   "wordCount": 3672,
-   "desc": "上级：徐总的知识库"
-  },
-  {
    "path": "70_知识流水线/每日学习整理/2027-01-01｜AI知识增量整理.md",
    "title": "2027-01-01｜AI知识增量整理",
    "updated": "2027-01-01",
@@ -29737,16 +29770,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "徐总每日随记",
    "wordCount": 10477,
    "desc": "上级：10个人生活与个人管理/徐总每日随记/徐总每日随记"
-  },
-  {
-   "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2027-01-02.md",
-   "title": "2027-01-02",
-   "updated": "2027-01-01",
-   "updatedTime": "2027-01-01 08:40",
-   "topic": "notes",
-   "topicName": "徐总每日随记",
-   "wordCount": 1342,
-   "desc": "- 类型：个人日程 / 起床提醒 / 电话提醒链路测试"
   },
   {
    "path": "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-13｜王吉伟｜Agent查库四层纵深与阿里DMS 12000 Agent四态治理.md",
