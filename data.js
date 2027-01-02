@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
- "generatedAt": "2027-01-02",
- "generatedTime": "2027-01-02 23:25",
+ "generatedAt": "2027-01-03",
+ "generatedTime": "2027-01-03 01:25",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 34,
- "weeklyChanges": 872,
+ "weeklyPages": 20,
+ "weeklyChanges": 855,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2027-01-02｜AI知识增量整理.md",
  "topics": [
@@ -11584,15 +11584,15 @@ window.OBSIDIAN_DATA = {
   {
    "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
    "title": "任务进度工作台｜项目归集索引",
-   "updated": "2027-01-02",
-   "updatedTime": "2027-01-02 22:50",
+   "updated": "2027-01-03",
+   "updatedTime": "2027-01-03 01:20",
    "topic": "taskboard",
    "links": [],
    "backlinks": [
     "90_系统与协作/任务面板与知识库/00_总入口.md"
    ],
-   "desc": "<!-- aggregate-digest:e2a0c932ed52c96da5e7a6ce6034549bab7443eb731cdd0b66b1fd6daf195130 -->",
-   "wordCount": 3432
+   "desc": "<!-- aggregate-digest:33b9762da78a3e2fdab1153ed817ab2f874e2dec5e369e8ae862a55dc9b7d8cc -->",
+   "wordCount": 3431
   },
   {
    "path": "90_系统与协作/任务面板与知识库/任务面板与Obsidian同步.md",
@@ -11712,14 +11712,14 @@ window.OBSIDIAN_DATA = {
    "path": "90_系统与协作/任务面板与知识库/多智能体Session扫描与每日工作总结机制.md",
    "title": "多智能体 Session 扫描与每日工作总结机制",
    "updated": "2027-01-02",
-   "updatedTime": "2027-01-02 13:02",
+   "updatedTime": "2027-01-02 23:41",
    "topic": "taskboard",
    "links": [],
    "backlinks": [
     "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "由于 trajectory.jsonl 没有时间戳，无法直接按日期过滤消息，采用增量扫描：",
-   "wordCount": 8053
+   "wordCount": 8265
   },
   {
    "path": "90_系统与协作/任务面板与知识库/多智能体协作工作台：WorkBuddy豆包Codex与Harness Alpha设计.md",
@@ -13829,7 +13829,7 @@ window.OBSIDIAN_DATA = {
    "path": "40_专题知识库/生物医疗与生物医药/结直肠癌肝转移案例｜02｜病程时间线与诊疗因果链条（医疗线）.md",
    "title": "结直肠癌肝转移案例｜02｜病程时间线与诊疗因果链条（医疗线）",
    "updated": "2027-01-02",
-   "updatedTime": "2027-01-02 17:13",
+   "updatedTime": "2027-01-02 23:41",
    "topic": "bio",
    "links": [
     "结直肠癌肝转移案例｜02｜病程时间线与诊疗因果链条（医疗线）",
@@ -13837,13 +13837,13 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [],
    "desc": "- 2026 年 4 月患者接受了结肠癌手术，目的是切除肠道里的原发肿瘤以及周围区域淋巴结。",
-   "wordCount": 32409
+   "wordCount": 33644
   },
   {
    "path": "40_专题知识库/生物医疗与生物医药/重大疾病诊疗与临床试验决策方法｜知识提炼.md",
    "title": "重大疾病诊疗与临床试验决策方法｜知识提炼",
    "updated": "2027-01-02",
-   "updatedTime": "2027-01-02 17:13",
+   "updatedTime": "2027-01-02 23:41",
    "topic": "bio",
    "links": [
     "生物医疗与生物医药专题",
@@ -13852,7 +13852,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [],
    "desc": "上级：生物医疗与生物医药专题",
-   "wordCount": 17259
+   "wordCount": 17695
   },
   {
    "path": "40_专题知识库/低空经济/从土地批租到空域资本化：资源变现的类比、约束与待破题口.md",
@@ -28268,7 +28268,7 @@ window.OBSIDIAN_DATA = {
      "path": "40_专题知识库/AI/01_企业AI与生产级Agent总框架.md",
      "title": "01_企业AI与生产级Agent总框架",
      "kind": "note",
-     "wordCount": 30167,
+     "wordCount": 31827,
      "excerpt": "企业 AI 与生产级 Agent 总框架[!important] AI 总专题第一核心框架本页正文是企业 AI 与生产级 Agent 的主判断框架。近期 ChatGPT 对话原文统一保存在 30_资料库/原始资料/已整理",
      "hasBody": true
     },
@@ -28418,7 +28418,7 @@ window.OBSIDIAN_DATA = {
      "path": "40_专题知识库/AI/01_企业AI与生产级Agent总框架.md",
      "title": "01_企业AI与生产级Agent总框架",
      "kind": "note",
-     "wordCount": 30167,
+     "wordCount": 31827,
      "excerpt": "企业 AI 与生产级 Agent 总框架[!important] AI 总专题第一核心框架本页正文是企业 AI 与生产级 Agent 的主判断框架。近期 ChatGPT 对话原文统一保存在 30_资料库/原始资料/已整理",
      "hasBody": true
     },
@@ -29562,7 +29562,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 195,
-  "fetchedAt": "2027年1月2日 23:25"
+  "fetchedAt": "2027年1月3日 01:25"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -29639,6 +29639,46 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
+   "title": "任务进度工作台｜项目归集索引",
+   "updated": "2027-01-03",
+   "updatedTime": "2027-01-03 01:20",
+   "topic": "taskboard",
+   "topicName": "任务面板与知识库",
+   "wordCount": 3431,
+   "desc": "<!-- aggregate-digest:33b9762da78a3e2fdab1153ed817ab2f874e2dec5e369e8ae862a55dc9b7d8cc -->"
+  },
+  {
+   "path": "90_系统与协作/任务面板与知识库/多智能体Session扫描与每日工作总结机制.md",
+   "title": "多智能体 Session 扫描与每日工作总结机制",
+   "updated": "2027-01-02",
+   "updatedTime": "2027-01-02 23:41",
+   "topic": "taskboard",
+   "topicName": "任务面板与知识库",
+   "wordCount": 8265,
+   "desc": "由于 trajectory.jsonl 没有时间戳，无法直接按日期过滤消息，采用增量扫描："
+  },
+  {
+   "path": "40_专题知识库/生物医疗与生物医药/结直肠癌肝转移案例｜02｜病程时间线与诊疗因果链条（医疗线）.md",
+   "title": "结直肠癌肝转移案例｜02｜病程时间线与诊疗因果链条（医疗线）",
+   "updated": "2027-01-02",
+   "updatedTime": "2027-01-02 23:41",
+   "topic": "bio",
+   "topicName": "生物医疗与生物医药",
+   "wordCount": 33644,
+   "desc": "- 2026 年 4 月患者接受了结肠癌手术，目的是切除肠道里的原发肿瘤以及周围区域淋巴结。"
+  },
+  {
+   "path": "40_专题知识库/生物医疗与生物医药/重大疾病诊疗与临床试验决策方法｜知识提炼.md",
+   "title": "重大疾病诊疗与临床试验决策方法｜知识提炼",
+   "updated": "2027-01-02",
+   "updatedTime": "2027-01-02 23:41",
+   "topic": "bio",
+   "topicName": "生物医疗与生物医药",
+   "wordCount": 17695,
+   "desc": "上级：生物医疗与生物医药专题"
+  },
+  {
    "path": "70_知识流水线/每日学习整理/2027-01-02｜AI知识增量整理.md",
    "title": "2027-01-02｜AI知识增量整理",
    "updated": "2027-01-02",
@@ -29649,36 +29689,6 @@ window.OBSIDIAN_DATA = {
    "desc": "- 日期：2027-01-02（周六）"
   },
   {
-   "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
-   "title": "任务进度工作台｜项目归集索引",
-   "updated": "2027-01-02",
-   "updatedTime": "2027-01-02 22:50",
-   "topic": "taskboard",
-   "topicName": "任务面板与知识库",
-   "wordCount": 3432,
-   "desc": "<!-- aggregate-digest:e2a0c932ed52c96da5e7a6ce6034549bab7443eb731cdd0b66b1fd6daf195130 -->"
-  },
-  {
-   "path": "40_专题知识库/生物医疗与生物医药/结直肠癌肝转移案例｜02｜病程时间线与诊疗因果链条（医疗线）.md",
-   "title": "结直肠癌肝转移案例｜02｜病程时间线与诊疗因果链条（医疗线）",
-   "updated": "2027-01-02",
-   "updatedTime": "2027-01-02 17:13",
-   "topic": "bio",
-   "topicName": "生物医疗与生物医药",
-   "wordCount": 32409,
-   "desc": "- 2026 年 4 月患者接受了结肠癌手术，目的是切除肠道里的原发肿瘤以及周围区域淋巴结。"
-  },
-  {
-   "path": "40_专题知识库/生物医疗与生物医药/重大疾病诊疗与临床试验决策方法｜知识提炼.md",
-   "title": "重大疾病诊疗与临床试验决策方法｜知识提炼",
-   "updated": "2027-01-02",
-   "updatedTime": "2027-01-02 17:13",
-   "topic": "bio",
-   "topicName": "生物医疗与生物医药",
-   "wordCount": 17259,
-   "desc": "上级：生物医疗与生物医药专题"
-  },
-  {
    "path": "70_知识流水线/Obsidian知识底座治理与知识自主生长方案.md",
    "title": "Obsidian知识底座治理与知识自主生长方案",
    "updated": "2027-01-02",
@@ -29687,16 +29697,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "知识流水线",
    "wordCount": 7615,
    "desc": "上级：70知识流水线/知识流水线、徐总的知识库"
-  },
-  {
-   "path": "90_系统与协作/任务面板与知识库/多智能体Session扫描与每日工作总结机制.md",
-   "title": "多智能体 Session 扫描与每日工作总结机制",
-   "updated": "2027-01-02",
-   "updatedTime": "2027-01-02 13:02",
-   "topic": "taskboard",
-   "topicName": "任务面板与知识库",
-   "wordCount": 8053,
-   "desc": "由于 trajectory.jsonl 没有时间戳，无法直接按日期过滤消息，采用增量扫描："
   },
   {
    "path": "70_知识流水线/A_原始资料.md",
@@ -29837,146 +29837,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "原始资料 / 养料",
    "wordCount": 1260,
    "desc": "- 本轮稳定标识：AI-0102-01（raw-20270102-001）"
-  },
-  {
-   "path": "70_知识流水线/每日学习整理/2027-01-01｜AI知识增量整理.md",
-   "title": "2027-01-01｜AI知识增量整理",
-   "updated": "2027-01-01",
-   "updatedTime": "2027-01-01 23:01",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 11165,
-   "desc": "- 日期：2027-01-01（周五，元旦）"
-  },
-  {
-   "path": "40_专题知识库/生物医疗与生物医药/结直肠癌肝转移案例｜01｜患者画像与端到端就医及试验全流程.md",
-   "title": "结直肠癌肝转移案例｜01｜患者画像与端到端就医及试验全流程",
-   "updated": "2027-01-01",
-   "updatedTime": "2027-01-01 13:59",
-   "topic": "bio",
-   "topicName": "生物医疗与生物医药",
-   "wordCount": 8766,
-   "desc": "---"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-32｜arXiv｜A2A任务绑定claim丰富认证ProVerif六属性与425测试.md",
-   "title": "P1 证据摘记｜A2A 任务绑定、claim 丰富的 Agent Client 认证机制",
-   "updated": "2027-01-01",
-   "updatedTime": "2027-01-01 09:24",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1865,
-   "desc": "- 本轮稳定标识：AI-0101-32（raw-20270101-010）"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-33｜arXiv｜Auth2State记忆授权基准与Mem0默认写入37至57点合规落差.md",
-   "title": "P1 证据摘记｜Auth2State：LLM Agent 记忆的个性化授权与 Mem0 默认写入落差",
-   "updated": "2027-01-01",
-   "updatedTime": "2027-01-01 09:24",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1607,
-   "desc": "- 本轮稳定标识：AI-0101-33（raw-20270101-011）"
-  },
-  {
-   "path": "10_个人生活与个人管理/徐总每日随记/月度复盘/2026-12月度复盘.md",
-   "title": "2026-12月度复盘",
-   "updated": "2027-01-01",
-   "updatedTime": "2027-01-01 09:05",
-   "topic": "notes",
-   "topicName": "徐总每日随记",
-   "wordCount": 10477,
-   "desc": "上级：10个人生活与个人管理/徐总每日随记/徐总每日随记"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-13｜王吉伟｜Agent查库四层纵深与阿里DMS 12000 Agent四态治理.md",
-   "title": "P1 证据摘记｜Agent 查库四层纵深防御与阿里云 DMS 治理实测",
-   "updated": "2027-01-01",
-   "updatedTime": "2027-01-01 05:34",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1219,
-   "desc": "- 本轮稳定标识：AI-0101-13（raw-20270101-006）"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-14｜arXiv｜ProtoGuard形式协议与运行时治理GCR4.1升至98.9.md",
-   "title": "P1 证据摘记｜ProtoGuard：形式化多智能体协议与运行时治理",
-   "updated": "2027-01-01",
-   "updatedTime": "2027-01-01 05:34",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 913,
-   "desc": "- 本轮稳定标识：AI-0101-14（raw-20270101-007）"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-15｜arXiv｜SignoffBench审批摘要19产品审计与45错误放行.md",
-   "title": "P1 证据摘记｜SignoffBench：Agent 请求人工批准时的摘要缺陷",
-   "updated": "2027-01-01",
-   "updatedTime": "2027-01-01 05:34",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 865,
-   "desc": "- 本轮稳定标识：AI-0101-15（raw-20270101-008）"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-16｜arXiv｜Second Look执行前复核时机与信息差异实测.md",
-   "title": "P1 证据摘记｜执行前二次复核的时机与信息内容",
-   "updated": "2027-01-01",
-   "updatedTime": "2027-01-01 05:34",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 941,
-   "desc": "- 本轮稳定标识：AI-0101-16（raw-20270101-009）"
-  },
-  {
-   "path": "30_资料库/原始资料/已整理｜2027-01-01｜用户提供｜2026年AI发展趋势与个人Agent使用复盘：从Chat到Agent、Harness与业务闭环（对话口述）.md",
-   "title": "2026年AI发展趋势与个人Agent使用复盘：从Chat到Agent、Harness与业务闭环（对话口述）",
-   "updated": "2027-01-01",
-   "updatedTime": "2027-01-01 01:40",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 6557,
-   "desc": "- 来源：徐总在对话中的连续口述，由豆包整理。"
-  },
-  {
-   "path": "30_资料库/原始资料/已整理｜2027-01-01｜用户提供｜AI信息焦虑与业务闭环：从完成感幻觉到真实项目流水线（对话口述）.md",
-   "title": "AI信息焦虑与业务闭环：从完成感幻觉到真实项目流水线（对话口述）",
-   "updated": "2027-01-01",
-   "updatedTime": "2027-01-01 01:40",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 4386,
-   "desc": "- 来源：徐总在对话中的连续口述，由豆包整理。"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-03｜arXiv｜AgentOrdeal 91场景11目标越权实测与MCP工具层差异.md",
-   "title": "AgentOrdeal：91个安全场景实测11个目标75.8–93.5，MCP v2 filesystem 16.4/memory 48.6/everything 100",
-   "updated": "2027-01-01",
-   "updatedTime": "2027-01-01 01:36",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 707,
-   "desc": "displayId：AI-0101-03 ｜ raw：raw-20270101-005 ｜ 获取日期：2027-01-01"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-02｜arXiv｜DualContract-Bench合同契约执行机制实测与宿主强制锚点.md",
-   "title": "DualContract-Bench：455次Agent运行实测契约越权+5.4pp，宿主强制锚点降10.9pp、恢复拒绝样例降7.8pp",
-   "updated": "2027-01-01",
-   "updatedTime": "2027-01-01 01:36",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 776,
-   "desc": "displayId：AI-0101-02 ｜ raw：raw-20270101-004 ｜ 获取日期：2027-01-01"
-  },
-  {
-   "path": "30_资料库/原始资料/未整理｜2027-01-01｜AI-0101-01｜加州立法信息｜AB1979健康聊天机器人纳入CMIA与AI临床职能禁令.md",
-   "title": "加州AB 1979于2027-01-01生效：健康聊天机器人纳入CMIA、AI不得独立执行持证临床职能",
-   "updated": "2027-01-01",
-   "updatedTime": "2027-01-01 01:36",
-   "topic": "raw",
-   "topicName": "原始资料 / 养料",
-   "wordCount": 1267,
-   "desc": "displayId：AI-0101-01 ｜ raw：raw-20270101-003 ｜ 获取日期：2027-01-01"
   }
  ]
 };
