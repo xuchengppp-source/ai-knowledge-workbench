@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2027-01-02",
- "generatedTime": "2027-01-02 09:52",
+ "generatedTime": "2027-01-02 11:23",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 29,
- "weeklyChanges": 851,
+ "weeklyPages": 32,
+ "weeklyChanges": 855,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2027-01-01｜AI知识增量整理.md",
  "topics": [
@@ -132,7 +132,7 @@ window.OBSIDIAN_DATA = {
    "icon": "🗂",
    "color": "raw",
    "v3group": "raw",
-   "count": 697
+   "count": 700
   }
  ],
  "nodes": [
@@ -360,7 +360,7 @@ window.OBSIDIAN_DATA = {
    "path": "70_知识流水线/A_原始资料.md",
    "title": "A_原始资料",
    "updated": "2027-01-02",
-   "updatedTime": "2027-01-02 05:31",
+   "updatedTime": "2027-01-02 09:53",
    "topic": "pipeline",
    "links": [
     "40_专题知识库/AI/企业AI与智能体商业化/04_项目与客户落地/己未文化/己未ADP试点搭建记录",
@@ -1167,7 +1167,11 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2027-01-02｜AI-0102-03｜路演时间｜智能体结果付费合同账期与三档观察口径",
     "30_资料库/原始资料/未整理｜2027-01-02｜AI-0102-16｜arXiv｜PersonalOSWorld持久个人智能体跨会话基准与授权悬崖",
     "30_资料库/原始资料/未整理｜2027-01-02｜AI-0102-17｜arXiv｜EarliestBlame最小权限工具调用最早归因与运行时LEAP",
-    "30_资料库/原始资料/未整理｜2027-01-02｜AI-0102-18｜中国经营报｜智能体交付结果付费与银行营销实测账本"
+    "30_资料库/原始资料/未整理｜2027-01-02｜AI-0102-18｜中国经营报｜智能体交付结果付费与银行营销实测账本",
+    "30_资料库/原始资料/未整理｜2027-01-02｜AI-0102-32｜GitHub｜Codex桌面端关闭analytics仍上传原始Git改动与凭据形态字符串",
+    "30_资料库/原始资料/未整理｜2027-01-02｜AI-0102-33｜IT之家｜Anthropic向Sift长期共享聊天标题位置与UmberFinch设备扫描争议",
+    "30_资料库/原始资料/未整理｜2027-01-02｜AI-0102-34｜arXiv｜CapProof携带证明授权层与权限洗白防护实测",
+    "30_资料库/原始资料/未整理｜2027-01-02｜AI-0102-35｜arXiv｜ACP协议级会话状态与Agentic Web错误承诺防护实测"
    ],
    "backlinks": [
     "70_知识流水线/00_采集与发现.md",
@@ -1373,7 +1377,7 @@ window.OBSIDIAN_DATA = {
     "30_资料库/原始资料/未整理｜2026-12-31｜抖音分享｜2026年终总结：AI改变的和没变的，27年新机会（小天fotos）.md"
    ],
    "desc": "前序：70知识流水线/00采集与发现（采集台账）",
-   "wordCount": 200505
+   "wordCount": 202144
   },
   {
    "path": "70_知识流水线/Agent Notifier统一通知机制.md",
@@ -11559,13 +11563,13 @@ window.OBSIDIAN_DATA = {
    "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
    "title": "任务进度工作台｜项目归集索引",
    "updated": "2027-01-02",
-   "updatedTime": "2027-01-02 08:50",
+   "updatedTime": "2027-01-02 11:20",
    "topic": "taskboard",
    "links": [],
    "backlinks": [
     "90_系统与协作/任务面板与知识库/00_总入口.md"
    ],
-   "desc": "<!-- aggregate-digest:d3359f94330c51427e521f01bac9d2abae89dfb708fec1f4cfe0923819ad9ee6 -->",
+   "desc": "<!-- aggregate-digest:ebd2c74a837b0b66bcec5c0a223fce760bea95b2d56233743f47062bbf111083 -->",
    "wordCount": 3437
   },
   {
@@ -11686,14 +11690,14 @@ window.OBSIDIAN_DATA = {
    "path": "90_系统与协作/任务面板与知识库/多智能体Session扫描与每日工作总结机制.md",
    "title": "多智能体 Session 扫描与每日工作总结机制",
    "updated": "2027-01-02",
-   "updatedTime": "2027-01-02 09:44",
+   "updatedTime": "2027-01-02 11:00",
    "topic": "taskboard",
    "links": [],
    "backlinks": [
     "70_知识流水线/自动体检与索引快照/知识库自动索引快照.md"
    ],
    "desc": "由于 trajectory.jsonl 没有时间戳，无法直接按日期过滤消息，采用增量扫描：",
-   "wordCount": 7409
+   "wordCount": 7934
   },
   {
    "path": "90_系统与协作/任务面板与知识库/多智能体协作工作台：WorkBuddy豆包Codex与Harness Alpha设计.md",
@@ -27745,9 +27749,50 @@ window.OBSIDIAN_DATA = {
    "updatedTime": "2027-01-02 09:52",
    "topic": "raw",
    "links": [],
-   "backlinks": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
    "desc": "- 本轮稳定标识：AI-0102-32（raw-20270102-007）",
    "wordCount": 2248
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2027-01-02｜AI-0102-33｜IT之家｜Anthropic向Sift长期共享聊天标题位置与UmberFinch设备扫描争议.md",
+   "title": "P1 证据摘记｜Anthropic 承认长期误向 Sift 共享聊天标题、URL 与位置，叠加 UmberFinch 设备扫描争议",
+   "updated": "2027-01-02",
+   "updatedTime": "2027-01-02 09:52",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 本轮稳定标识：AI-0102-33（raw-20270102-008）",
+   "wordCount": 1808
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2027-01-02｜AI-0102-34｜arXiv｜CapProof携带证明授权层与权限洗白防护实测.md",
+   "title": "P1 证据摘记｜CapProof：面向有状态工具调用智能体的携带证明授权层",
+   "updated": "2027-01-02",
+   "updatedTime": "2027-01-02 09:52",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 本轮稳定标识：AI-0102-34（raw-20270102-009）",
+   "wordCount": 1602
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2027-01-02｜AI-0102-35｜arXiv｜ACP协议级会话状态与Agentic Web错误承诺防护实测.md",
+   "title": "P1 证据摘记｜Reliability Must Be a Protocol-Level Requirement of the Agentic Web（ACP vs MCP）",
+   "updated": "2027-01-02",
+   "updatedTime": "2027-01-02 09:52",
+   "topic": "raw",
+   "links": [],
+   "backlinks": [
+    "70_知识流水线/A_原始资料.md"
+   ],
+   "desc": "- 本轮稳定标识：AI-0102-35（raw-20270102-010）",
+   "wordCount": 1547
   },
   {
    "path": "30_资料库/原始资料/部分回流｜2026-11-15｜用户提供｜企业级Agent与通用Agent分界线：身份授权执行审计恢复控制链与WorkBuddy×ADP权限对照（ChatGPT总结）.md",
@@ -28014,7 +28059,7 @@ window.OBSIDIAN_DATA = {
   },
   {
    "name": "工具与协议",
-   "matched": 21,
+   "matched": 23,
    "status": "已形成"
   },
   {
@@ -29495,7 +29540,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 195,
-  "fetchedAt": "2027年1月2日 09:52"
+  "fetchedAt": "2027年1月2日 11:23"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -29572,6 +29617,56 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
+   "title": "任务进度工作台｜项目归集索引",
+   "updated": "2027-01-02",
+   "updatedTime": "2027-01-02 11:20",
+   "topic": "taskboard",
+   "topicName": "任务面板与知识库",
+   "wordCount": 3437,
+   "desc": "<!-- aggregate-digest:ebd2c74a837b0b66bcec5c0a223fce760bea95b2d56233743f47062bbf111083 -->"
+  },
+  {
+   "path": "90_系统与协作/任务面板与知识库/多智能体Session扫描与每日工作总结机制.md",
+   "title": "多智能体 Session 扫描与每日工作总结机制",
+   "updated": "2027-01-02",
+   "updatedTime": "2027-01-02 11:00",
+   "topic": "taskboard",
+   "topicName": "任务面板与知识库",
+   "wordCount": 7934,
+   "desc": "由于 trajectory.jsonl 没有时间戳，无法直接按日期过滤消息，采用增量扫描："
+  },
+  {
+   "path": "70_知识流水线/A_原始资料.md",
+   "title": "A_原始资料",
+   "updated": "2027-01-02",
+   "updatedTime": "2027-01-02 09:53",
+   "topic": "pipeline",
+   "topicName": "知识流水线",
+   "wordCount": 202144,
+   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2027-01-02｜AI-0102-33｜IT之家｜Anthropic向Sift长期共享聊天标题位置与UmberFinch设备扫描争议.md",
+   "title": "P1 证据摘记｜Anthropic 承认长期误向 Sift 共享聊天标题、URL 与位置，叠加 UmberFinch 设备扫描争议",
+   "updated": "2027-01-02",
+   "updatedTime": "2027-01-02 09:52",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 1808,
+   "desc": "- 本轮稳定标识：AI-0102-33（raw-20270102-008）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2027-01-02｜AI-0102-34｜arXiv｜CapProof携带证明授权层与权限洗白防护实测.md",
+   "title": "P1 证据摘记｜CapProof：面向有状态工具调用智能体的携带证明授权层",
+   "updated": "2027-01-02",
+   "updatedTime": "2027-01-02 09:52",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 1602,
+   "desc": "- 本轮稳定标识：AI-0102-34（raw-20270102-009）"
+  },
+  {
    "path": "30_资料库/原始资料/未整理｜2027-01-02｜AI-0102-32｜GitHub｜Codex桌面端关闭analytics仍上传原始Git改动与凭据形态字符串.md",
    "title": "P1 证据摘记｜Codex Desktop 关闭 analytics 仍上传原始 Git diff，含凭据形态内容",
    "updated": "2027-01-02",
@@ -29580,6 +29675,16 @@ window.OBSIDIAN_DATA = {
    "topicName": "原始资料 / 养料",
    "wordCount": 2248,
    "desc": "- 本轮稳定标识：AI-0102-32（raw-20270102-007）"
+  },
+  {
+   "path": "30_资料库/原始资料/未整理｜2027-01-02｜AI-0102-35｜arXiv｜ACP协议级会话状态与Agentic Web错误承诺防护实测.md",
+   "title": "P1 证据摘记｜Reliability Must Be a Protocol-Level Requirement of the Agentic Web（ACP vs MCP）",
+   "updated": "2027-01-02",
+   "updatedTime": "2027-01-02 09:52",
+   "topic": "raw",
+   "topicName": "原始资料 / 养料",
+   "wordCount": 1547,
+   "desc": "- 本轮稳定标识：AI-0102-35（raw-20270102-010）"
   },
   {
    "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2027-01-01.md",
@@ -29602,16 +29707,6 @@ window.OBSIDIAN_DATA = {
    "desc": "上级：徐总的知识库"
   },
   {
-   "path": "90_系统与协作/任务面板与知识库/多智能体Session扫描与每日工作总结机制.md",
-   "title": "多智能体 Session 扫描与每日工作总结机制",
-   "updated": "2027-01-02",
-   "updatedTime": "2027-01-02 09:44",
-   "topic": "taskboard",
-   "topicName": "任务面板与知识库",
-   "wordCount": 7409,
-   "desc": "由于 trajectory.jsonl 没有时间戳，无法直接按日期过滤消息，采用增量扫描："
-  },
-  {
    "path": "10_个人生活与个人管理/徐总每日随记/当日记录/2027-01-02.md",
    "title": "2027-01-02",
    "updated": "2027-01-02",
@@ -29620,26 +29715,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "徐总每日随记",
    "wordCount": 1611,
    "desc": "- 类型：个人日程 / 起床提醒 / 电话提醒链路测试"
-  },
-  {
-   "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
-   "title": "任务进度工作台｜项目归集索引",
-   "updated": "2027-01-02",
-   "updatedTime": "2027-01-02 08:50",
-   "topic": "taskboard",
-   "topicName": "任务面板与知识库",
-   "wordCount": 3437,
-   "desc": "<!-- aggregate-digest:d3359f94330c51427e521f01bac9d2abae89dfb708fec1f4cfe0923819ad9ee6 -->"
-  },
-  {
-   "path": "70_知识流水线/A_原始资料.md",
-   "title": "A_原始资料",
-   "updated": "2027-01-02",
-   "updatedTime": "2027-01-02 05:31",
-   "topic": "pipeline",
-   "topicName": "知识流水线",
-   "wordCount": 200505,
-   "desc": "前序：70知识流水线/00采集与发现（采集台账）"
   },
   {
    "path": "30_资料库/原始资料/未整理｜2027-01-02｜AI-0102-16｜arXiv｜PersonalOSWorld持久个人智能体跨会话基准与授权悬崖.md",
