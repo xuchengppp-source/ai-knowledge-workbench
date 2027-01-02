@@ -1,6 +1,6 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2027-01-02",
- "generatedTime": "2027-01-02 17:24",
+ "generatedTime": "2027-01-02 21:24",
  "rootTitle": "徐总的知识库",
  "weeklyPages": 33,
  "weeklyChanges": 868,
@@ -11565,13 +11565,13 @@ window.OBSIDIAN_DATA = {
    "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
    "title": "任务进度工作台｜项目归集索引",
    "updated": "2027-01-02",
-   "updatedTime": "2027-01-02 17:20",
+   "updatedTime": "2027-01-02 20:20",
    "topic": "taskboard",
    "links": [],
    "backlinks": [
     "90_系统与协作/任务面板与知识库/00_总入口.md"
    ],
-   "desc": "<!-- aggregate-digest:72340579703ff7987a48c2fa3e4bdcd55a2828d248d7310ba3bef144e6c91768 -->",
+   "desc": "<!-- aggregate-digest:765405155b7325e9454f2f1464fd68ad28cd104c59dfad95cfbea05190086f7f -->",
    "wordCount": 3437
   },
   {
@@ -29542,7 +29542,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 195,
-  "fetchedAt": "2027年1月2日 17:24"
+  "fetchedAt": "2027年1月2日 21:24"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -29622,11 +29622,11 @@ window.OBSIDIAN_DATA = {
    "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
    "title": "任务进度工作台｜项目归集索引",
    "updated": "2027-01-02",
-   "updatedTime": "2027-01-02 17:20",
+   "updatedTime": "2027-01-02 20:20",
    "topic": "taskboard",
    "topicName": "任务面板与知识库",
    "wordCount": 3437,
-   "desc": "<!-- aggregate-digest:72340579703ff7987a48c2fa3e4bdcd55a2828d248d7310ba3bef144e6c91768 -->"
+   "desc": "<!-- aggregate-digest:765405155b7325e9454f2f1464fd68ad28cd104c59dfad95cfbea05190086f7f -->"
   },
   {
    "path": "40_专题知识库/生物医疗与生物医药/结直肠癌肝转移案例｜02｜病程时间线与诊疗因果链条（医疗线）.md",
