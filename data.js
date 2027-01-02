@@ -1,9 +1,9 @@
 window.OBSIDIAN_DATA = {
  "generatedAt": "2027-01-02",
- "generatedTime": "2027-01-02 13:24",
+ "generatedTime": "2027-01-02 17:24",
  "rootTitle": "徐总的知识库",
- "weeklyPages": 32,
- "weeklyChanges": 855,
+ "weeklyPages": 33,
+ "weeklyChanges": 868,
  "sourceIndex": "知识库索引.md",
  "digest": "70_知识流水线/每日学习整理/2027-01-01｜AI知识增量整理.md",
  "topics": [
@@ -1827,8 +1827,8 @@ window.OBSIDIAN_DATA = {
   {
    "path": "70_知识流水线/Obsidian知识底座治理与知识自主生长方案.md",
    "title": "Obsidian知识底座治理与知识自主生长方案",
-   "updated": "2026-12-13",
-   "updatedTime": "2026-12-13 22:33",
+   "updated": "2027-01-02",
+   "updatedTime": "2027-01-02 15:48",
    "topic": "pipeline",
    "links": [
     "70_知识流水线/知识流水线",
@@ -1841,7 +1841,9 @@ window.OBSIDIAN_DATA = {
     "40_专题知识库/AI/AI Agent工程知识/AI Agent工程知识专题",
     "70_知识流水线/任务面板与Obsidian同步",
     "70_知识流水线/知识卡片与Agent调用标准",
-    "70_知识流水线/AI知识系统：从原始资料到可调用知识与反馈循环"
+    "70_知识流水线/AI知识系统：从原始资料到可调用知识与反馈循环",
+    "结直肠癌肝转移案例｜02｜病程时间线与诊疗因果链条（医疗线）",
+    "重大疾病诊疗与临床试验决策方法｜知识提炼"
    ],
    "backlinks": [
     "70_知识流水线/AI知识系统：从原始资料到可调用知识与反馈循环.md",
@@ -1856,7 +1858,7 @@ window.OBSIDIAN_DATA = {
     "90_系统与协作/任务面板与知识库/智能体协作-任务面板操作手册.md"
    ],
    "desc": "上级：70知识流水线/知识流水线、徐总的知识库",
-   "wordCount": 6971
+   "wordCount": 7615
   },
   {
    "path": "70_知识流水线/README.md",
@@ -11563,13 +11565,13 @@ window.OBSIDIAN_DATA = {
    "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
    "title": "任务进度工作台｜项目归集索引",
    "updated": "2027-01-02",
-   "updatedTime": "2027-01-02 12:50",
+   "updatedTime": "2027-01-02 17:20",
    "topic": "taskboard",
    "links": [],
    "backlinks": [
     "90_系统与协作/任务面板与知识库/00_总入口.md"
    ],
-   "desc": "<!-- aggregate-digest:995d07219e53238fe7e33613f581c69be11a1f464b73e02f0ce90770e4ed4c22 -->",
+   "desc": "<!-- aggregate-digest:72340579703ff7987a48c2fa3e4bdcd55a2828d248d7310ba3bef144e6c91768 -->",
    "wordCount": 3437
   },
   {
@@ -13807,7 +13809,7 @@ window.OBSIDIAN_DATA = {
    "path": "40_专题知识库/生物医疗与生物医药/结直肠癌肝转移案例｜02｜病程时间线与诊疗因果链条（医疗线）.md",
    "title": "结直肠癌肝转移案例｜02｜病程时间线与诊疗因果链条（医疗线）",
    "updated": "2027-01-02",
-   "updatedTime": "2027-01-02 00:46",
+   "updatedTime": "2027-01-02 17:13",
    "topic": "bio",
    "links": [
     "结直肠癌肝转移案例｜02｜病程时间线与诊疗因果链条（医疗线）",
@@ -13815,13 +13817,13 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [],
    "desc": "- 2026 年 4 月患者接受了结肠癌手术，目的是切除肠道里的原发肿瘤以及周围区域淋巴结。",
-   "wordCount": 27643
+   "wordCount": 32409
   },
   {
    "path": "40_专题知识库/生物医疗与生物医药/重大疾病诊疗与临床试验决策方法｜知识提炼.md",
    "title": "重大疾病诊疗与临床试验决策方法｜知识提炼",
    "updated": "2027-01-02",
-   "updatedTime": "2027-01-02 01:02",
+   "updatedTime": "2027-01-02 17:13",
    "topic": "bio",
    "links": [
     "生物医疗与生物医药专题",
@@ -13830,7 +13832,7 @@ window.OBSIDIAN_DATA = {
    ],
    "backlinks": [],
    "desc": "上级：生物医疗与生物医药专题",
-   "wordCount": 14500
+   "wordCount": 17259
   },
   {
    "path": "40_专题知识库/低空经济/从土地批租到空域资本化：资源变现的类比、约束与待破题口.md",
@@ -28246,7 +28248,7 @@ window.OBSIDIAN_DATA = {
      "path": "40_专题知识库/AI/01_企业AI与生产级Agent总框架.md",
      "title": "01_企业AI与生产级Agent总框架",
      "kind": "note",
-     "wordCount": 27884,
+     "wordCount": 30167,
      "excerpt": "企业 AI 与生产级 Agent 总框架[!important] AI 总专题第一核心框架本页正文是企业 AI 与生产级 Agent 的主判断框架。近期 ChatGPT 对话原文统一保存在 30_资料库/原始资料/已整理",
      "hasBody": true
     },
@@ -28396,7 +28398,7 @@ window.OBSIDIAN_DATA = {
      "path": "40_专题知识库/AI/01_企业AI与生产级Agent总框架.md",
      "title": "01_企业AI与生产级Agent总框架",
      "kind": "note",
-     "wordCount": 27884,
+     "wordCount": 30167,
      "excerpt": "企业 AI 与生产级 Agent 总框架[!important] AI 总专题第一核心框架本页正文是企业 AI 与生产级 Agent 的主判断框架。近期 ChatGPT 对话原文统一保存在 30_资料库/原始资料/已整理",
      "hasBody": true
     },
@@ -29540,7 +29542,7 @@ window.OBSIDIAN_DATA = {
    }
   ],
   "total": 195,
-  "fetchedAt": "2027年1月2日 13:24"
+  "fetchedAt": "2027年1月2日 17:24"
  },
  "knowledgeCardCenter": {
   "cards": [
@@ -29617,6 +29619,46 @@ window.OBSIDIAN_DATA = {
  ],
  "recentUpdates": [
   {
+   "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
+   "title": "任务进度工作台｜项目归集索引",
+   "updated": "2027-01-02",
+   "updatedTime": "2027-01-02 17:20",
+   "topic": "taskboard",
+   "topicName": "任务面板与知识库",
+   "wordCount": 3437,
+   "desc": "<!-- aggregate-digest:72340579703ff7987a48c2fa3e4bdcd55a2828d248d7310ba3bef144e6c91768 -->"
+  },
+  {
+   "path": "40_专题知识库/生物医疗与生物医药/结直肠癌肝转移案例｜02｜病程时间线与诊疗因果链条（医疗线）.md",
+   "title": "结直肠癌肝转移案例｜02｜病程时间线与诊疗因果链条（医疗线）",
+   "updated": "2027-01-02",
+   "updatedTime": "2027-01-02 17:13",
+   "topic": "bio",
+   "topicName": "生物医疗与生物医药",
+   "wordCount": 32409,
+   "desc": "- 2026 年 4 月患者接受了结肠癌手术，目的是切除肠道里的原发肿瘤以及周围区域淋巴结。"
+  },
+  {
+   "path": "40_专题知识库/生物医疗与生物医药/重大疾病诊疗与临床试验决策方法｜知识提炼.md",
+   "title": "重大疾病诊疗与临床试验决策方法｜知识提炼",
+   "updated": "2027-01-02",
+   "updatedTime": "2027-01-02 17:13",
+   "topic": "bio",
+   "topicName": "生物医疗与生物医药",
+   "wordCount": 17259,
+   "desc": "上级：生物医疗与生物医药专题"
+  },
+  {
+   "path": "70_知识流水线/Obsidian知识底座治理与知识自主生长方案.md",
+   "title": "Obsidian知识底座治理与知识自主生长方案",
+   "updated": "2027-01-02",
+   "updatedTime": "2027-01-02 15:48",
+   "topic": "pipeline",
+   "topicName": "知识流水线",
+   "wordCount": 7615,
+   "desc": "上级：70知识流水线/知识流水线、徐总的知识库"
+  },
+  {
    "path": "90_系统与协作/任务面板与知识库/多智能体Session扫描与每日工作总结机制.md",
    "title": "多智能体 Session 扫描与每日工作总结机制",
    "updated": "2027-01-02",
@@ -29625,16 +29667,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "任务面板与知识库",
    "wordCount": 8053,
    "desc": "由于 trajectory.jsonl 没有时间戳，无法直接按日期过滤消息，采用增量扫描："
-  },
-  {
-   "path": "90_系统与协作/任务面板与知识库/任务进度工作台｜项目归集索引.md",
-   "title": "任务进度工作台｜项目归集索引",
-   "updated": "2027-01-02",
-   "updatedTime": "2027-01-02 12:50",
-   "topic": "taskboard",
-   "topicName": "任务面板与知识库",
-   "wordCount": 3437,
-   "desc": "<!-- aggregate-digest:995d07219e53238fe7e33613f581c69be11a1f464b73e02f0ce90770e4ed4c22 -->"
   },
   {
    "path": "70_知识流水线/A_原始资料.md",
@@ -29775,26 +29807,6 @@ window.OBSIDIAN_DATA = {
    "topicName": "原始资料 / 养料",
    "wordCount": 1260,
    "desc": "- 本轮稳定标识：AI-0102-01（raw-20270102-001）"
-  },
-  {
-   "path": "40_专题知识库/生物医疗与生物医药/重大疾病诊疗与临床试验决策方法｜知识提炼.md",
-   "title": "重大疾病诊疗与临床试验决策方法｜知识提炼",
-   "updated": "2027-01-02",
-   "updatedTime": "2027-01-02 01:02",
-   "topic": "bio",
-   "topicName": "生物医疗与生物医药",
-   "wordCount": 14500,
-   "desc": "上级：生物医疗与生物医药专题"
-  },
-  {
-   "path": "40_专题知识库/生物医疗与生物医药/结直肠癌肝转移案例｜02｜病程时间线与诊疗因果链条（医疗线）.md",
-   "title": "结直肠癌肝转移案例｜02｜病程时间线与诊疗因果链条（医疗线）",
-   "updated": "2027-01-02",
-   "updatedTime": "2027-01-02 00:46",
-   "topic": "bio",
-   "topicName": "生物医疗与生物医药",
-   "wordCount": 27643,
-   "desc": "- 2026 年 4 月患者接受了结肠癌手术，目的是切除肠道里的原发肿瘤以及周围区域淋巴结。"
   },
   {
    "path": "70_知识流水线/每日学习整理/2027-01-01｜AI知识增量整理.md",
